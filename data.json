@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T03:36:49+09:00",
- "updated_label": "12월 18일 03:36",
+ "updated_at": "2026-12-18T07:29:07+09:00",
+ "updated_label": "12월 18일 07:29",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -17,6 +17,9 @@
    "orig_price": "56,700원",
    "orig_num": 56700,
    "rocket": false,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 14360,
    "coupang_url": "https://www.coupang.com/vp/products/2310625403",
    "own_link": false
   },
@@ -33,6 +36,9 @@
    "orig_price": "21,000원",
    "orig_num": 21000,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 6900,
    "coupang_url": "https://www.coupang.com/vp/products/9782699655",
    "own_link": false
   },
@@ -49,6 +55,9 @@
    "orig_price": "30,000원",
    "orig_num": 30000,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 13330,
    "coupang_url": "https://www.coupang.com/vp/products/7038219542",
    "own_link": false
   },
@@ -65,6 +74,9 @@
    "orig_price": "42,400원",
    "orig_num": 42400,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 13330,
    "coupang_url": "https://www.coupang.com/vp/products/9740284811",
    "own_link": false
   },
@@ -81,6 +93,9 @@
    "orig_price": "31,400원",
    "orig_num": 31400,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 12290,
    "coupang_url": "https://www.coupang.com/vp/products/8732144384",
    "own_link": false
   },
@@ -97,6 +112,9 @@
    "orig_price": "32,900원",
    "orig_num": 32900,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 13990,
    "coupang_url": "https://www.coupang.com/vp/products/8990163426",
    "own_link": false
   },
@@ -113,6 +131,9 @@
    "orig_price": "29,800원",
    "orig_num": 29800,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 11920,
    "coupang_url": "https://www.coupang.com/vp/products/7684845965",
    "own_link": false
   },
@@ -129,6 +150,9 @@
    "orig_price": "59,900원",
    "orig_num": 59900,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 29500,
    "coupang_url": "https://www.coupang.com/vp/products/4548468621",
    "own_link": false
   },
@@ -145,6 +169,9 @@
    "orig_price": "45,000원",
    "orig_num": 45000,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 17220,
    "coupang_url": "https://www.coupang.com/vp/products/4881873573",
    "own_link": false
   },
@@ -161,6 +188,9 @@
    "orig_price": "30,000원",
    "orig_num": 30000,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 10500,
    "coupang_url": "https://www.coupang.com/vp/products/7322032372",
    "own_link": false
   },
@@ -177,6 +207,9 @@
    "orig_price": "27,960원",
    "orig_num": 27960,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 9100,
    "coupang_url": "https://www.coupang.com/vp/products/9708523520",
    "own_link": false
   },
@@ -193,6 +226,9 @@
    "orig_price": "50,000원",
    "orig_num": 50000,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 16720,
    "coupang_url": "https://www.coupang.com/vp/products/8817296521",
    "own_link": false
   },
@@ -209,6 +245,9 @@
    "orig_price": "41,120원",
    "orig_num": 41120,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 18710,
    "coupang_url": "https://www.coupang.com/vp/products/8788466505",
    "own_link": false
   },
@@ -225,6 +264,9 @@
    "orig_price": "41,900원",
    "orig_num": 41900,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 9000,
    "coupang_url": "https://www.coupang.com/vp/products/8200166041",
    "own_link": false
   },
@@ -241,6 +283,9 @@
    "orig_price": "26,000원",
    "orig_num": 26000,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 6990,
    "coupang_url": "https://www.coupang.com/vp/products/8350617034",
    "own_link": false
   },
@@ -257,6 +302,9 @@
    "orig_price": "28,550원",
    "orig_num": 28550,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 8170,
    "coupang_url": "https://www.coupang.com/vp/products/8631363798",
    "own_link": false
   },
@@ -273,6 +321,9 @@
    "orig_price": "23,400원",
    "orig_num": 23400,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 8990,
    "coupang_url": "https://www.coupang.com/vp/products/6715891271",
    "own_link": false
   },
@@ -289,6 +340,9 @@
    "orig_price": "25,000원",
    "orig_num": 25000,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 9690,
    "coupang_url": "https://www.coupang.com/vp/products/7072250210",
    "own_link": false
   },
@@ -305,6 +359,9 @@
    "orig_price": "18,900원",
    "orig_num": 18900,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 8980,
    "coupang_url": "https://www.coupang.com/vp/products/8466035425",
    "own_link": false
   },
@@ -321,6 +378,9 @@
    "orig_price": "19,900원",
    "orig_num": 19900,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 9900,
    "coupang_url": "https://www.coupang.com/vp/products/312729338",
    "own_link": false
   },
@@ -337,6 +397,9 @@
    "orig_price": "18,980원",
    "orig_num": 18980,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 9450,
    "coupang_url": "https://www.coupang.com/vp/products/7012051412",
    "own_link": false
   },
@@ -353,6 +416,9 @@
    "orig_price": "13,000원",
    "orig_num": 13000,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 5990,
    "coupang_url": "https://www.coupang.com/vp/products/6751073637",
    "own_link": false
   },
@@ -369,6 +435,9 @@
    "orig_price": "35,900원",
    "orig_num": 35900,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 12680,
    "coupang_url": "https://www.coupang.com/vp/products/8936529996",
    "own_link": false
   },
@@ -385,6 +454,9 @@
    "orig_price": "82,300원",
    "orig_num": 82300,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 21900,
    "coupang_url": "https://www.coupang.com/vp/products/9150828084",
    "own_link": false
   },
@@ -401,6 +473,9 @@
    "orig_price": "59,000원",
    "orig_num": 59000,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 26630,
    "coupang_url": "https://www.coupang.com/vp/products/6528214120",
    "own_link": false
   },
@@ -417,6 +492,9 @@
    "orig_price": "178,500원",
    "orig_num": 178500,
    "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 82480,
    "coupang_url": "https://www.coupang.com/vp/products/9555759794",
    "own_link": false
   }
@@ -431,136 +509,122 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "남희석 딸 서울대 이대 합격",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%82%A8%ED%9D%AC%EC%84%9D%20%EB%94%B8%20%EC%84%9C%EC%9A%B8%EB%8C%80%20%EC%9D%B4%EB%8C%80%20%ED%95%A9%EA%B2%A9",
-   "news_title": "남희석 ‘자식농사 대박’…둘째 딸, 서울대·이대 동시 합격",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/020/0003770627?ntype=RANKING"
+   "keyword": "고려대 대법원장 탄핵 규탄",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84",
+   "news_title": "고대생 2201명 철야 광장 총회... 2166명 찬성 ‘대법원장 탄핵 규탄 결의’",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUpXLXRyRFVQUWpWNGNrN2pnUTNtZURzemJZd2hZbGRsRXIybGRoWXFMVUhwUExzSlZJSzN5UDRSY2J4dnVfTUE2TTZUWldCQWtVLUVCbkREalMxUmZ5WmJ4eFBjdkp4djlIZDd5Q0NrY2NGOV8yUi1GN2JCd2k1ODNKRzR5Tm1tUVRmeGZhc3g?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "고려대 학생총회 대법원장 탄핵",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5",
-   "news_title": "자정 넘긴 고려대생 1500명, 광장서 “대법원장 탄핵 규탄”",
+   "keyword": "한국은행 지방 이전 논란",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
+   "news_title": "한은 \"세종으로 옮기려면 1조원 든다\"...금고 등 신축에 최소 8년",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/023/0004016039?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/008/0005456950?ntype=RANKING"
   },
   {
    "rank": 3,
-   "keyword": "어벤져스 둠스데이 개봉",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20%EA%B0%9C%EB%B4%89",
-   "news_title": "'어벤져스: 둠스데이' 개봉 이틀째 100만 돌파…평가는 엇갈려",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1McWVsWUFuSnBaRGp2UDJXZ2hJOG1WMWpWc2t4TkRtd1dpTjNyYXFyOFllOW1FbWpEQXh3ZVhEbHhneUpIRzNLSWRZdWJHczRITEFPbTRGNHkzcDDSAWBBVV95cUxPTzRRenVYbFM4a19kVzhjOWhlNHhHOWxwb1lpMkpaNEFkeXV1c2hMWnRuckhWQ2VSNTBWb01OMkZzWWh0Q0V1QkZDaUtyUWhjZXF0X2QycnhqNHlQbDNWbVM?oc=5"
+   "keyword": "미국 엡스틴 법안 거부권 무력화",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%97%A1%EC%8A%A4%ED%8B%B4%20%EB%B2%95%EC%95%88%20%EA%B1%B0%EB%B6%80%EA%B6%8C%20%EB%AC%B4%EB%A0%A5%ED%99%94",
+   "news_title": "미 의회, 트럼프 ‘엡스틴 법안 거부권’ 무력화…트럼프 2기 첫 사례",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/international/international_general/1292569.html"
   },
   {
    "rank": 4,
-   "keyword": "이재명 페루 대통령 회담",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%ED%8E%98%EB%A3%A8%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%ED%9A%8C%EB%8B%B4",
-   "news_title": "李대통령 \"페루와 조선·항공 호혜적 협력…K방산 기여 기대\"",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261218002500001"
+   "keyword": "겨울 추위 한파 시작",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%20%EC%B6%94%EC%9C%84%20%ED%95%9C%ED%8C%8C%20%EC%8B%9C%EC%9E%91",
+   "news_title": "영하로 내려간 아침…본격적인 겨울 추위 이어져",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tZGhsMEs4N0JUQ1dqcnQ2S3ZBLVhVcHhtbXBhWHppS0FBbU94OTdtcE4wVE9VVjlybDNBTWFIOFJMZDZ3Y1A4ZzZoLUtQYlIwa1RxcXdlaXdVVFk?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "스팀 겨울할인",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%8A%A4%ED%8C%80%20%EA%B2%A8%EC%9A%B8%ED%95%A0%EC%9D%B8",
-   "news_title": "스팀 겨울할인",
-   "news_source": "디스이즈게임",
-   "news_url": "https://www.thisisgame.com/articles/434380"
+   "keyword": "뉴욕증시 AI 반도체 랠리",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%89%B4%EC%9A%95%EC%A6%9D%EC%8B%9C%20AI%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%9E%A0%EB%A6%AC",
+   "news_title": "[뉴욕증시] AI 투자 낙관론 재점화…필리 지수 9% 급등 마감",
+   "news_source": "연합인포맥스",
+   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BN0p2blB0ZWFfM2U3SHoyLWtBVkZyQ1BrRWplYzJhZ0JGdXZwX0tYSlROdC1sdFVCZ05wdjlSVnVTYzRyaE81Q2JwZ09CdUFyTnI3QlhaS19hNlNLNkc1b2RMUVBNYTRGTkxLUXBENjc?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "우리은행 개인정보 유출",
+   "keyword": "한페루 정상회담 방산 협력",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%9A%B0%EB%A6%AC%EC%9D%80%ED%96%89%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
-   "news_title": "우리은행·SC제일은행도 해킹 피해…고객 개인정보 유출",
-   "news_source": "KBS 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQcWJocV95U2NiSFZBVHc5UVkzSkFhbDltV1ZpYThfUTdhVEhlUFRIcklEVDZxUjJ0enFVWUJSVzBCQkdjdlU2NTFab0ZPMGZKZXF2dVNxZGVOc0U?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%ED%8E%98%EB%A3%A8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EB%B0%A9%EC%82%B0%20%ED%98%91%EB%A0%A5",
+   "news_title": "이 대통령, 페루와 정상회담서 “전차·장갑차 도입 등 지속적 협력 희망”",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ob1BuUG1iMmgybHl5cDZ3Y0dJVVY3RTdHdVMzT0NRcHl6NlZqS3lENTNCaEM0VU15T2paRDk4elZoM1hNQVBUMENMR2RybUtiVDgwZi1zb20tRkZKTnR4QVpfTXVGR1VscDBz?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "AI 비서 티켓팅 놀티켓",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=AI%20%EB%B9%84%EC%84%9C%20%ED%8B%B0%EC%BC%93%ED%8C%85%20%EB%86%80%ED%8B%B0%EC%BC%93",
-   "news_title": "AI 비서로 티켓팅 가능해서 난리난 놀티켓",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4438614739"
+   "keyword": "마이크론 실적 주가 폭등",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%8B%A4%EC%A0%81%20%EC%A3%BC%EA%B0%80%20%ED%8F%AD%EB%93%B1",
+   "news_title": "마이크론 보면 세력 맘임.",
+   "news_source": "엠팍",
+   "news_url": "https://mlbpark.donga.com/mp/b.php?id=202612180120689838&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   },
   {
    "rank": 8,
+   "keyword": "영등포 버스 8중 추돌",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%98%81%EB%93%B1%ED%8F%AC%20%EB%B2%84%EC%8A%A4%208%EC%A4%91%20%EC%B6%94%EB%8F%8C",
+   "news_title": "영등포) 버스 8중추돌 사망사고 \"페달 블박\" 공개 ㄷㄷ..mp4 23",
+   "news_source": "뽐뿌",
+   "news_url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228544"
+  },
+  {
+   "rank": 9,
+   "keyword": "지드래곤 앨범 커버 직접 제작",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%EB%93%9C%EB%9E%98%EA%B3%A4%20%EC%95%A8%EB%B2%94%20%EC%BB%A4%EB%B2%84%20%EC%A7%81%EC%A0%91%20%EC%A0%9C%EC%9E%91",
+   "news_title": "하다하다 앨범 커버까지 직접 만드는 지드래곤",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4438498926"
+  },
+  {
+   "rank": 10,
    "keyword": "김포 아파트 41억 낙찰",
    "category": "경제",
    "link": "https://search.naver.com/search.naver?query=%EA%B9%80%ED%8F%AC%20%EC%95%84%ED%8C%8C%ED%8A%B8%2041%EC%96%B5%20%EB%82%99%EC%B0%B0",
    "news_title": "41억에 낙찰된 김포 아파트",
    "news_source": "더쿠",
    "news_url": "https://theqoo.net/hot/4438465983"
-  },
-  {
-   "rank": 9,
-   "keyword": "파친코 이민진 작가 발언",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8C%8C%EC%B9%9C%EC%BD%94%20%EC%9D%B4%EB%AF%BC%EC%A7%84%20%EC%9E%91%EA%B0%80%20%EB%B0%9C%EC%96%B8",
-   "news_title": "파친코 이민진 작가 \"한국에는 불평등이 아주 많아요. 전 세계가 열광하는 멋진 음악, 영화, 드라마 같은 한류가 있지만, 동시에 OECD 국가 중 노인 빈곤율 1위, 자살률 1위, 성형수술률 1위인 나라이기도 하죠. 저는 그 부분을 잊을 수가 없어요.\"",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4438649756"
-  },
-  {
-   "rank": 10,
-   "keyword": "유럽중앙은행 금리 인상",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%EB%9F%BD%EC%A4%91%EC%95%99%EC%9D%80%ED%96%89%20%EA%B8%88%EB%A6%AC%20%EC%9D%B8%EC%83%81",
-   "news_title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"(종합2보)",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261217189253082"
   }
  ],
  "community": [
   {
-   "rank": 5,
-   "title": "한국인이 기대하고 먹으면 백프로 실망한다는 그 음식",
+   "rank": 2,
+   "title": "AI 비서로 티켓팅 가능해서 난리난 놀티켓",
+   "category": "IT",
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4438614739"
+  },
+  {
+   "rank": 3,
+   "title": "ㅈ된 주말날씨 ㄷㄷ",
    "category": "생활",
    "source": "더쿠",
-   "url": "https://theqoo.net/hot/4438464994"
+   "url": "https://theqoo.net/hot/4438578395"
   },
   {
-   "rank": 6,
-   "title": "2026년 유행 디저트(음식) 이중에서 몇개 먹어봤어?",
+   "rank": 7,
+   "title": "아하아하 갑자기 장기휴무하는 식당 조심해야 하는 이유",
    "category": "생활",
-   "source": "더쿠",
-   "url": "https://theqoo.net/hot/4438587007"
-  },
-  {
-   "rank": 11,
-   "title": "오! 모닝캄 프리미엄 됐네요",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612180120689427&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 14,
-   "title": "에픽게임즈 My Time at Sandrock 무료 배포",
-   "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757339"
-  },
-  {
-   "rank": 15,
-   "title": "AWTF 2026 대회, 5개월 만에 100배 달성한 GPT-6.3 Astra",
-   "category": "IT",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19310139?od=T31&po=0&category=0&groupCd="
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490537&_dcbest=1&page=1"
   }
  ],
  "counts": {
   "deals": 26,
   "trends": 10,
-  "community": 5
+  "community": 3
  },
- "digest": "6d8006847eb4f114f9491531d961bad2ca53e3b76cd54936f6e05dad00b757ec"
+ "digest": "4d63512fd115dd1e215b68d9cb2eb00ef1ee4b16c45861c8b4971c62f9a2fdb3"
 }
