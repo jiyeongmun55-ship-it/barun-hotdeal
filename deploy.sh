@@ -73,13 +73,18 @@ else
 fi
 rm -f "$push_log"
 
-echo "== 3. GitHub Pages 켜기"
-if gh api "repos/${OWNER}/${REPO}/pages" >/dev/null 2>&1; then
-  echo "   이미 켜져 있습니다."
+echo "== 3. GitHub Pages 확인"
+if gh api "repos/${OWNER}/${REPO}/pages" --jq '.source.branch + " " + .source.path' 2>/dev/null | grep -q .; then
+  echo "   이미 켜져 있습니다: $(gh api "repos/${OWNER}/${REPO}/pages" --jq '.source.branch + " " + .source.path')"
 else
-  gh api -X POST "repos/${OWNER}/${REPO}/pages" \
-    -f "source[branch]=${BRANCH}" -f "source[path]=/" >/dev/null
-  echo "   켰습니다 (${BRANCH} / 루트)."
+  # 권한이 없으면 403 이 납니다. 그때는 저장소 Settings → Pages 에서 직접 켜면 됩니다.
+  if gh api -X POST "repos/${OWNER}/${REPO}/pages" \
+      -f "source[branch]=${BRANCH}" -f "source[path]=/" >/dev/null 2>&1; then
+    echo "   켰습니다 (${BRANCH} / 루트)."
+  else
+    echo "!! Pages 를 켤 권한이 없습니다. github.com/${OWNER}/${REPO}/settings/pages 에서" >&2
+    echo "   Source: Deploy from a branch → ${BRANCH} → / (root) → Save 로 한 번만 켜주세요." >&2
+  fi
 fi
 
 echo "== 4. 배포 확인"
