@@ -20,8 +20,17 @@ if gh repo view "${OWNER}/${REPO}" >/dev/null 2>&1; then
   echo "   이미 있습니다: ${OWNER}/${REPO}"
 else
   echo "   새로 만듭니다…"
-  gh repo create "${OWNER}/${REPO}" --public \
-    --description "바른핫딜 — 오늘의 쿠팡 핫딜 모음 (쿠팡 파트너스)"
+  if ! create_log=$(gh repo create "${OWNER}/${REPO}" --public \
+      --description "바른핫딜 — 오늘의 쿠팡 핫딜 모음 (쿠팡 파트너스)" 2>&1); then
+    echo "${create_log}" >&2
+    cat >&2 <<'MSG'
+!! 저장소를 만들 권한이 없습니다. 둘 중 하나가 필요합니다.
+   1) Pickle 앱 → GitHub 연결 설정에서 저장소 만들기(새 저장소) 권한을 켜기
+   2) GitHub(github.com/new)에서 public 저장소 barun-hotdeal 을 직접 만들기
+   그 뒤 이 스크립트를 다시 실행하면 남은 단계(푸시·Pages·확인)를 진행합니다.
+MSG
+    exit 3
+  fi
 fi
 
 echo "== 2. 커밋과 푸시"
