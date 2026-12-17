@@ -1,0 +1,391 @@
+/* 바른핫딜 — 화면 로직 (외부 라이브러리 없음) */
+(function () {
+  "use strict";
+
+  var state = {
+    data: null,
+    links: {},
+    filter: "all",
+    query: "",
+    sort: "discount"
+  };
+
+  var el = {
+    stamp: document.getElementById("stampText"),
+    footStamp: document.getElementById("footStamp"),
+    count: document.getElementById("dealCount"),
+    chips: document.getElementById("chips"),
+    grid: document.getElementById("deals"),
+    empty: document.getElementById("dealsEmpty"),
+    result: document.getElementById("resultCount"),
+    search: document.getElementById("search"),
+    sort: document.getElementById("sort"),
+    trends: document.getElementById("trends"),
+    community: document.getElementById("community"),
+    fail: document.getElementById("fail"),
+    retry: document.getElementById("retryBtn"),
+    share: document.getElementById("shareBtn"),
+    toast: document.getElementById("toast"),
+    tabs: Array.prototype.slice.call(document.querySelectorAll(".tab"))
+  };
+
+  /* ------------------------------------------------------------ utils --- */
+
+  function esc(text) {
+    return String(text == null ? "" : text)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  var toastTimer = null;
+  function toast(message) {
+    el.toast.textContent = message;
+    el.toast.classList.add("is-on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      el.toast.classList.remove("is-on");
+    }, 2200);
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(function () {
+        toast("링크를 복사했어요");
+      }).catch(function () {
+        fallbackCopy(text);
+      });
+    }
+    fallbackCopy(text);
+    return Promise.resolve();
+  }
+
+  function fallbackCopy(text) {
+    var area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    try {
+      document.execCommand("copy");
+      toast("링크를 복사했어요");
+    } catch (error) {
+      toast("복사에 실패했어요. 길게 눌러 복사해 주세요.");
+    }
+    document.body.removeChild(area);
+  }
+
+  function hoursSince(iso) {
+    if (!iso) return Infinity;
+    var then = new Date(iso).getTime();
+    if (!isFinite(then)) return Infinity;
+    return (Date.now() - then) / 3600000;
+  }
+
+  function dealUrl(deal) {
+    var own = state.links[String(deal.product_id)];
+    return own || deal.coupang_url ||
+      ("https://www.coupang.com/vp/products/" + deal.product_id);
+  }
+
+  /* ------------------------------------------------------------- data --- */
+
+  function fetchLinks() {
+    return fetch("links.json", { cache: "no-store" })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (json) {
+        if (!json) return {};
+        var links = json.links && typeof json.links === "object" ? json.links : json;
+        var clean = {};
+        Object.keys(links).forEach(function (key) {
+          if (key.charAt(0) === "_") return;
+          if (typeof links[key] === "string" && links[key]) clean[key] = links[key];
+        });
+        return clean;
+      })
+      .catch(function () { return {}; });
+  }
+
+  function fetchData() {
+    var bucket = Math.floor(Date.now() / 300000); // 5분 단위로 캐시를 비튼다
+    return fetch("data.json?v=" + bucket, { cache: "no-store" }).then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    });
+  }
+
+  function start() {
+    el.fail.hidden = true;
+    Promise.all([fetchData(), fetchLinks()]).then(function (results) {
+      var data = results[0];
+      state.data = data;
+      state.links = results[1] || {};
+
+      // 대표님이 links.json 에 넣은 제휴 링크가 있으면 그 주소를 쓴다.
+      (data.deals || []).forEach(function (deal) {
+        var own = state.links[String(deal.product_id)];
+        if (own) {
+          deal.coupang_url = own;
+          deal.own_link = true;
+        }
+        if (!deal.coupang_url) {
+          deal.coupang_url = "https://www.coupang.com/vp/products/" + deal.product_id;
+        }
+      });
+
+      renderAll();
+    }).catch(function () {
+      el.fail.hidden = false;
+      el.stamp.textContent = "자료를 불러오지 못했어요";
+    });
+  }
+
+  function renderAll() {
+    var data = state.data || {};
+    var deals = data.deals || [];
+    var label = data.updated_label || "";
+    var stale = hoursSince(data.updated_at) > 8;
+
+    el.stamp.textContent = label
+      ? label + " 기준" + (stale ? " · 갱신 지연" : "")
+      : "오늘의 핫딜";
+    el.footStamp.textContent = label ? "마지막 갱신 " + label : "매시간 자동 갱신";
+    el.count.textContent = deals.length ? String(deals.length) : "0";
+
+    buildChips(deals);
+    renderDeals();
+    renderTrends(data.trends || []);
+    renderCommunity(data.community || []);
+  }
+
+  /* ------------------------------------------------------------ chips --- */
+
+  function buildChips(deals) {
+    var chips = [
+      { key: "all", label: "전체" },
+      { key: "rocket", label: "🚚 로켓배송" },
+      { key: "big", label: "🔥 60% 이상" }
+    ];
+    var seen = {};
+    deals.forEach(function (deal) {
+      var cat = deal.category;
+      if (!cat || seen[cat]) return;
+      seen[cat] = true;
+      chips.push({ key: "cat:" + cat, label: cat });
+    });
+
+    el.chips.innerHTML = chips.map(function (chip) {
+      var on = state.filter === chip.key ? " is-on" : "";
+      return '<button type="button" class="chip' + on + '" data-filter="' +
+        esc(chip.key) + '" aria-pressed="' + (state.filter === chip.key) + '">' +
+        esc(chip.label) + "</button>";
+    }).join("");
+  }
+
+  function matches(deal) {
+    if (state.filter === "rocket" && !deal.rocket) return false;
+    if (state.filter === "big" && (deal.discount_num || 0) < 60) return false;
+    if (state.filter.indexOf("cat:") === 0 &&
+        deal.category !== state.filter.slice(4)) return false;
+
+    var query = state.query.trim().toLowerCase();
+    if (!query) return true;
+    var hay = (deal.title || "") + " " + (deal.category || "");
+    return hay.toLowerCase().indexOf(query) !== -1;
+  }
+
+  function sorted(list) {
+    var copy = list.slice();
+    var key = state.sort;
+    copy.sort(function (a, b) {
+      if (key === "cheap") return (a.price_num || 0) - (b.price_num || 0);
+      if (key === "expensive") return (b.price_num || 0) - (a.price_num || 0);
+      if ((b.discount_num || 0) !== (a.discount_num || 0)) {
+        return (b.discount_num || 0) - (a.discount_num || 0);
+      }
+      return (a.price_num || 0) - (b.price_num || 0);
+    });
+    return copy;
+  }
+
+  /* ------------------------------------------------------------ cards --- */
+
+  function cardOf(deal) {
+    var pct = String(deal.discount || "").replace("%", "").trim();
+    var url = dealUrl(deal);
+    var tags = [];
+    if (deal.rocket) tags.push('<span class="tag tag--rocket">로켓배송</span>');
+    if (deal.category) tags.push('<span class="tag tag--cat">' + esc(deal.category) + "</span>");
+
+    var priceBits = ['<span class="price__now">' + esc(deal.price) + "</span>"];
+    if (deal.orig_price) {
+      priceBits.push('<span class="price__was">' + esc(deal.orig_price) + "</span>");
+    }
+    if (deal.price_label) {
+      priceBits.push('<span class="price__label">' + esc(deal.price_label) + "</span>");
+    }
+    if (deal.unit) {
+      priceBits.push('<span class="price__unit">' + esc(deal.unit) + "</span>");
+    }
+
+    return '<article class="card">' +
+      '<div class="card__top">' +
+        (pct ? '<span class="off">' + esc(pct) + "<small>%</small></span>" : "") +
+        tags.join("") +
+      "</div>" +
+      '<h2 class="card__title">' + esc(deal.title) + "</h2>" +
+      '<div class="price">' + priceBits.join("") + "</div>" +
+      '<div class="card__cta">' +
+        '<a class="buy" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer sponsored">' +
+          '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h2l2.2 9.2A2 2 0 0 0 10.1 17h7.2a2 2 0 0 0 2-1.6L21 8H7"/><circle cx="10.5" cy="20" r="1.3"/><circle cx="17.5" cy="20" r="1.3"/></svg>' +
+          "쿠팡에서 보기</a>" +
+        '<button type="button" class="copy" data-url="' + esc(url) + '">링크 복사</button>' +
+      "</div>" +
+    "</article>";
+  }
+
+  function renderDeals() {
+    var deals = (state.data && state.data.deals) || [];
+    var list = sorted(deals.filter(matches));
+
+    el.result.textContent = list.length + "개 상품";
+    el.grid.innerHTML = list.map(cardOf).join("");
+    el.empty.hidden = list.length > 0;
+  }
+
+  /* ------------------------------------------------------------- list --- */
+
+  function renderTrends(trends) {
+    if (!trends.length) {
+      el.trends.innerHTML = '<li><div class="item"><div class="item__body"><p class="item__title">오늘의 키워드를 모으는 중이에요.</p></div></div></li>';
+      return;
+    }
+    el.trends.innerHTML = trends.map(function (item) {
+      var hot = item.rank <= 3 ? " item--hot" : "";
+      var meta = [];
+      if (item.category) meta.push('<span class="tag tag--cat">' + esc(item.category) + "</span>");
+      if (item.news_source) meta.push('<span>' + esc(item.news_source) + "</span>");
+      var news = item.news_title
+        ? '<p class="item__news">' + esc(item.news_title) + "</p>"
+        : "";
+      return '<li><a class="item' + hot + '" href="' + esc(item.link) +
+        '" target="_blank" rel="noopener noreferrer">' +
+        '<span class="item__rank">' + esc(item.rank) + "</span>" +
+        '<div class="item__body"><p class="item__title">' + esc(item.keyword) + "</p>" +
+        (meta.length ? '<p class="item__meta">' + meta.join("") + "</p>" : "") +
+        news + "</div></a></li>";
+    }).join("");
+  }
+
+  function renderCommunity(items) {
+    if (!items.length) {
+      el.community.innerHTML = '<li><div class="item"><div class="item__body"><p class="item__title">오늘은 보여드릴 이야기가 없어요.</p></div></div></li>';
+      return;
+    }
+    el.community.innerHTML = items.map(function (item) {
+      var hot = item.rank <= 3 ? " item--hot" : "";
+      var meta = [];
+      if (item.source) meta.push("<span>" + esc(item.source) + "</span>");
+      if (item.category) meta.push('<span class="tag tag--cat">' + esc(item.category) + "</span>");
+      return '<li><a class="item' + hot + '" href="' + esc(item.url) +
+        '" target="_blank" rel="noopener noreferrer">' +
+        '<span class="item__rank">' + esc(item.rank) + "</span>" +
+        '<div class="item__body"><p class="item__title">' + esc(item.title) + "</p>" +
+        (meta.length ? '<p class="item__meta">' + meta.join("") + "</p>" : "") +
+        "</div></a></li>";
+    }).join("");
+  }
+
+  /* ------------------------------------------------------------- tabs --- */
+
+  function showTab(name, updateHash) {
+    var known = ["deals", "issues", "community"];
+    if (known.indexOf(name) === -1) name = "deals";
+
+    el.tabs.forEach(function (tab) {
+      var on = tab.getAttribute("data-tab") === name;
+      tab.classList.toggle("is-on", on);
+      tab.setAttribute("aria-selected", on ? "true" : "false");
+      var panel = document.getElementById("panel-" + tab.getAttribute("data-tab"));
+      if (panel) panel.hidden = !on;
+    });
+
+    if (updateHash !== false) {
+      try {
+        history.replaceState(null, "", name === "deals" ? location.pathname : "#" + name);
+      } catch (error) { /* 사파리 파일 모드 등에서 무시 */ }
+    }
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  /* ----------------------------------------------------------- events --- */
+
+  el.tabs.forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      showTab(tab.getAttribute("data-tab"));
+    });
+  });
+
+  el.chips.addEventListener("click", function (event) {
+    var chip = event.target.closest(".chip");
+    if (!chip) return;
+    state.filter = chip.getAttribute("data-filter");
+    buildChips((state.data && state.data.deals) || []);
+    renderDeals();
+  });
+
+  el.grid.addEventListener("click", function (event) {
+    var button = event.target.closest(".copy");
+    if (!button) return;
+    copyText(button.getAttribute("data-url"));
+  });
+
+  var searchTimer = null;
+  el.search.addEventListener("input", function () {
+    clearTimeout(searchTimer);
+    var value = el.search.value;
+    searchTimer = setTimeout(function () {
+      state.query = value;
+      renderDeals();
+    }, 120);
+  });
+
+  el.sort.addEventListener("change", function () {
+    state.sort = el.sort.value;
+    renderDeals();
+  });
+
+  el.share.addEventListener("click", function () {
+    var url = location.origin + location.pathname;
+    var payload = {
+      title: "바른핫딜 — 오늘의 쿠팡 핫딜",
+      text: "오늘 뜬 쿠팡 핫딜 모아봤어요",
+      url: url
+    };
+    if (navigator.share) {
+      navigator.share(payload).catch(function () { /* 사용자가 취소 */ });
+    } else {
+      copyText(url);
+    }
+  });
+
+  el.retry.addEventListener("click", start);
+
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState !== "visible" || !state.data) return;
+    if (hoursSince(state.data.updated_at) < 0.25) return; // 15분 이내면 그대로
+    fetchData().then(function (data) {
+      state.data = data;
+      renderAll();
+    }).catch(function () { /* 조용히 넘어간다 */ });
+  });
+
+  /* ------------------------------------------------------------- boot --- */
+
+  showTab((location.hash || "").replace("#", "") || "deals", false);
+  start();
+})();

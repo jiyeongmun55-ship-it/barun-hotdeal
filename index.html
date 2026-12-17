@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>바른핫딜 | 오늘의 쿠팡 핫딜</title>
+<meta name="description" content="오늘 뜬 쿠팡 핫딜과 실시간 이슈를 한 화면에. 매시간 자동으로 새로 고칩니다.">
+<meta name="theme-color" content="#ff3d2e">
+<meta name="color-scheme" content="light dark">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="바른핫딜">
+<meta name="application-name" content="바른핫딜">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="바른핫딜">
+<meta property="og:title" content="바른핫딜 | 오늘의 쿠팡 핫딜">
+<meta property="og:description" content="오늘 뜬 쿠팡 핫딜과 실시간 이슈를 한 화면에. 매시간 자동으로 새로 고칩니다.">
+<meta property="og:url" content="https://jiyeongmun55-ship-it.github.io/barun-hotdeal/">
+<meta property="og:image" content="https://jiyeongmun55-ship-it.github.io/barun-hotdeal/icons/icon-512.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="head">
+  <div class="wrap head__row">
+    <div class="brand">
+      <span class="brand__mark" aria-hidden="true">핫</span>
+      <div class="brand__text">
+        <h1>바른핫딜</h1>
+        <p>오늘 뜬 쿠팡 핫딜만 골라 담았어요</p>
+      </div>
+    </div>
+    <button id="shareBtn" class="ghost-btn" type="button" aria-label="이 페이지 공유하기">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0-12 4 3m-4-3-4 3M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>
+      <span>공유</span>
+    </button>
+  </div>
+
+  <div class="wrap">
+    <p class="disclosure" role="note">
+      <span aria-hidden="true">📢</span>
+      이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </p>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="콘텐츠 탭">
+  <div class="wrap tabs__row" role="tablist">
+    <button class="tab is-on" type="button" role="tab" id="tab-deals" data-tab="deals" aria-controls="panel-deals" aria-selected="true">
+      🔥 핫딜 <span class="tab__n" id="dealCount">–</span>
+    </button>
+    <button class="tab" type="button" role="tab" id="tab-issues" data-tab="issues" aria-controls="panel-issues" aria-selected="false">
+      📈 실시간 이슈
+    </button>
+    <button class="tab" type="button" role="tab" id="tab-community" data-tab="community" aria-controls="panel-community" aria-selected="false">
+      💬 커뮤니티
+    </button>
+  </div>
+</nav>
+
+<main class="wrap main">
+
+  <section id="panel-deals" role="tabpanel" aria-labelledby="tab-deals">
+    <div class="bar">
+      <p class="stamp">
+        <span class="dot" aria-hidden="true"></span>
+        <span id="stampText">불러오는 중…</span>
+      </p>
+      <label class="search">
+        <span class="sr">상품 검색</span>
+        <input id="search" type="search" placeholder="상품 검색" autocomplete="off" enterkeyhint="search">
+      </label>
+    </div>
+
+    <div class="chips" id="chips" role="group" aria-label="핫딜 필터"></div>
+
+    <div class="sortbar">
+      <span id="resultCount" class="muted"></span>
+      <label class="sort">
+        <span class="sr">정렬</span>
+        <select id="sort">
+          <option value="discount">할인율 높은 순</option>
+          <option value="cheap">낮은 가격 순</option>
+          <option value="expensive">높은 가격 순</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="grid" id="deals" aria-live="polite"></div>
+    <p class="empty" id="dealsEmpty" hidden>조건에 맞는 핫딜이 없어요. 필터를 풀어 보세요.</p>
+  </section>
+
+  <section id="panel-issues" role="tabpanel" aria-labelledby="tab-issues" hidden>
+    <p class="note">지금 사람들이 많이 찾는 키워드예요. 키워드를 누르면 네이버에서 바로 검색됩니다.</p>
+    <ol class="list" id="trends"></ol>
+  </section>
+
+  <section id="panel-community" role="tabpanel" aria-labelledby="tab-community" hidden>
+    <p class="note">커뮤니티에서 오늘 많이 본 이야기 중 생활·IT·경제 쪽만 골랐어요.</p>
+    <ol class="list" id="community"></ol>
+  </section>
+
+  <p class="fail" id="fail" hidden>
+    핫딜 목록을 불러오지 못했어요. 잠시 뒤 새로 고침해 주세요.
+    <button type="button" id="retryBtn" class="link-btn">다시 불러오기</button>
+  </p>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__disc">
+      <strong>쿠팡 파트너스 안내</strong><br>
+      이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+      상품 가격과 재고는 수시로 바뀌므로 결제 화면에서 최종 금액을 확인해 주세요.
+    </p>
+
+    <details class="howto">
+      <summary>아이폰 홈 화면에 앱처럼 추가하기</summary>
+      <ol>
+        <li>Safari로 이 페이지를 엽니다.</li>
+        <li>아래쪽 <b>공유</b> 버튼(□↑)을 누릅니다.</li>
+        <li><b>홈 화면에 추가</b>를 선택하고 <b>추가</b>를 누릅니다.</li>
+      </ol>
+    </details>
+
+    <p class="foot__meta">
+      <span id="footStamp">–</span> · 매시간 자동 갱신 · 바른핫딜
+    </p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>

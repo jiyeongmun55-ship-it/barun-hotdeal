@@ -1,0 +1,72 @@
+#!/usr/bin/env bash
+# 바른핫딜 배포 스크립트
+#   1) 공개 저장소가 없으면 만든다   2) 커밋해서 올린다
+#   3) GitHub Pages 를 main 브랜치 / 경로로 켠다   4) 사이트가 200 으로 뜰 때까지 확인한다
+#
+# 사용법:  bash deploy.sh
+set -euo pipefail
+
+OWNER="jiyeongmun55-ship-it"
+REPO="barun-hotdeal"
+BRANCH="main"
+SITE="https://${OWNER}.github.io/${REPO}/"
+GIT_NAME="jiyeongmun55-ship-it"
+GIT_EMAIL="364055079+jiyeongmun55-ship-it@users.noreply.github.com"
+
+cd "$(dirname "$0")"
+
+echo "== 1. 저장소 확인"
+if gh repo view "${OWNER}/${REPO}" >/dev/null 2>&1; then
+  echo "   이미 있습니다: ${OWNER}/${REPO}"
+else
+  echo "   새로 만듭니다…"
+  gh repo create "${OWNER}/${REPO}" --public \
+    --description "바른핫딜 — 오늘의 쿠팡 핫딜 모음 (쿠팡 파트너스)"
+fi
+
+echo "== 2. 커밋과 푸시"
+if [ ! -d .git ]; then
+  git init -q
+  git branch -M "${BRANCH}"
+fi
+git config user.name "${GIT_NAME}"
+git config user.email "${GIT_EMAIL}"
+if ! git remote get-url origin >/dev/null 2>&1; then
+  git remote add origin "https://github.com/${OWNER}/${REPO}.git"
+fi
+git add -A
+if ! git diff --cached --quiet; then
+  git commit -q -m "feat: 바른핫딜 공개 페이지"
+fi
+# 공개 저장소 커밋 기록에 개인 메일이 남지 않았는지 확인
+if git log --pretty='%ae%n%ce' | grep -qiE 'gmail\.com|naver\.com|daum\.net|hotmail\.com'; then
+  echo "!! 커밋 기록에 개인 메일이 있습니다. push 를 멈춥니다." >&2
+  git log -3 --pretty='%h %an <%ae>' >&2
+  exit 1
+fi
+git push -u origin "${BRANCH}"
+
+echo "== 3. GitHub Pages 켜기"
+if gh api "repos/${OWNER}/${REPO}/pages" >/dev/null 2>&1; then
+  echo "   이미 켜져 있습니다."
+else
+  gh api -X POST "repos/${OWNER}/${REPO}/pages" \
+    -f "source[branch]=${BRANCH}" -f "source[path]=/" >/dev/null
+  echo "   켰습니다 (${BRANCH} / 루트)."
+fi
+
+echo "== 4. 배포 확인"
+for i in $(seq 1 40); do
+  code=$(curl -s -o /dev/null -w '%{http_code}' "${SITE}" || true)
+  body=$(curl -s "${SITE}" 2>/dev/null | head -c 400 || true)
+  if [ "$code" = "200" ] && printf '%s' "$body" | grep -q '바른핫딜'; then
+    echo "   완료! ${SITE} (HTTP ${code})"
+    exit 0
+  fi
+  echo "   대기 중… (${i}/40, HTTP ${code})"
+  sleep 15
+done
+
+echo "!! 10분 안에 200 이 확인되지 않았습니다. Actions 탭의 'pages build and deployment' 로그를 확인하세요." >&2
+gh api "repos/${OWNER}/${REPO}/pages/builds/latest" --jq '.status, .error.message' 2>/dev/null || true
+exit 1
