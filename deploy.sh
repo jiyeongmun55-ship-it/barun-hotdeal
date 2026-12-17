@@ -44,7 +44,25 @@ if git log --pretty='%ae%n%ce' | grep -qiE 'gmail\.com|naver\.com|daum\.net|hotm
   git log -3 --pretty='%h %an <%ae>' >&2
   exit 1
 fi
-git push -u origin "${BRANCH}"
+
+push_log=$(mktemp)
+if git push -u origin "${BRANCH}" 2>"$push_log"; then
+  cat "$push_log"
+else
+  cat "$push_log" >&2
+  if grep -qi 'workflow' "$push_log"; then
+    echo "   워크플로 파일을 올릴 권한이 없습니다. 자동 갱신 없이 올립니다." >&2
+    mkdir -p .disabled
+    mv .github/workflows .disabled/workflows 2>/dev/null || true
+    git add -A && git commit -q -m "chore: 워크플로 권한 없음 — 자동 갱신 제외" || true
+    git push -u origin "${BRANCH}"
+    echo "!! 매시간 자동 갱신은 꺼진 상태입니다. Actions 권한을 켜면 .disabled/workflows 를 되돌려 올리세요." >&2
+  else
+    echo "!! 푸시가 거부되었습니다. 위 메시지를 확인하세요." >&2
+    exit 1
+  fi
+fi
+rm -f "$push_log"
 
 echo "== 3. GitHub Pages 켜기"
 if gh api "repos/${OWNER}/${REPO}/pages" >/dev/null 2>&1; then

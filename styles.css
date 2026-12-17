@@ -298,6 +298,7 @@ body {
   grid-template-columns: 1fr;
   gap: 12px;
 }
+.grid > * { min-width: 0; }
 
 .card {
   display: flex;
@@ -352,6 +353,7 @@ body {
   font-weight: 600;
   line-height: 1.4;
   letter-spacing: -.01em;
+  overflow-wrap: anywhere;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -363,6 +365,7 @@ body {
   align-items: baseline;
   flex-wrap: wrap;
   gap: 6px;
+  row-gap: 2px;
 }
 .price__now {
   font-size: 19px;
@@ -459,6 +462,7 @@ body {
   font-weight: 650;
   line-height: 1.4;
   letter-spacing: -.01em;
+  overflow-wrap: anywhere;
 }
 
 .item__meta {

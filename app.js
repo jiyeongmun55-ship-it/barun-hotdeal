@@ -118,25 +118,26 @@
     });
   }
 
+  function applyLinks(data) {
+    (data.deals || []).forEach(function (deal) {
+      var own = state.links[String(deal.product_id)];
+      if (own) {
+        deal.coupang_url = own;
+        deal.own_link = true;
+      }
+      if (!deal.coupang_url) {
+        deal.coupang_url = "https://www.coupang.com/vp/products/" + deal.product_id;
+      }
+    });
+  }
+
   function start() {
     el.fail.hidden = true;
     Promise.all([fetchData(), fetchLinks()]).then(function (results) {
       var data = results[0];
       state.data = data;
       state.links = results[1] || {};
-
-      // 대표님이 links.json 에 넣은 제휴 링크가 있으면 그 주소를 쓴다.
-      (data.deals || []).forEach(function (deal) {
-        var own = state.links[String(deal.product_id)];
-        if (own) {
-          deal.coupang_url = own;
-          deal.own_link = true;
-        }
-        if (!deal.coupang_url) {
-          deal.coupang_url = "https://www.coupang.com/vp/products/" + deal.product_id;
-        }
-      });
-
+      applyLinks(data);
       renderAll();
     }).catch(function () {
       el.fail.hidden = false;
@@ -380,6 +381,7 @@
     if (hoursSince(state.data.updated_at) < 0.25) return; // 15분 이내면 그대로
     fetchData().then(function (data) {
       state.data = data;
+      applyLinks(data);
       renderAll();
     }).catch(function () { /* 조용히 넘어간다 */ });
   });
