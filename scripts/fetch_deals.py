@@ -232,10 +232,89 @@ def parse_page(doc: str):
     return deals, trends, community
 
 
+# ---------------------------------------------------------- price history ---
+# 상품별 가격 기록. 가격이 바뀔 때만 한 줄씩 쌓는다(같은 가격이면 그대로).
+LOW_WINDOW_DAYS = 30   # "최근 N일 최저가"의 최대 기간
+LOW_MIN_DAYS = 3       # 기록이 이 기간보다 짧으면 최저가로 표시하지 않는다
+KEEP_DAYS = 60         # 목록에서 사라진 상품은 이 기간이 지나면 기록을 지운다
+
+
+def load_history(path: str) -> dict:
+    try:
+        with open(path, encoding="utf-8") as handle:
+            data = json.load(handle)
+        products = data.get("products") if isinstance(data, dict) else None
+        return {"version": 1, "products": products if isinstance(products, dict) else {}}
+    except (OSError, ValueError):
+        return {"version": 1, "products": {}}
+
+
+def _parse_time(text: str):
+    try:
+        return datetime.fromisoformat(text)
+    except (TypeError, ValueError):
+        return None
+
+
+def update_history(history: dict, deals, now: datetime) -> None:
+    """이번에 본 가격을 기록에 더하고, 오래된 기록을 정리한다."""
+    products = history.setdefault("products", {})
+    stamp = now.isoformat(timespec="seconds")
+    current = set()
+    for deal in deals:
+        price = deal.get("price_num") or 0
+        if price <= 0:
+            continue
+        pid = deal["product_id"]
+        current.add(pid)
+        entry = products.setdefault(pid, {"title": deal["title"], "points": []})
+        entry["title"] = deal["title"]
+        points = entry.setdefault("points", [])
+        if not points or points[-1][1] != price:
+            points.append([stamp, price])
+
+    window_start = now - timedelta(days=LOW_WINDOW_DAYS)
+    for pid in list(products):
+        points = products[pid].get("points") or []
+        # 기간 밖의 기록은 지우되, 기간 시작 시점의 가격을 알 수 있게 마지막 한 줄은 남긴다.
+        inside = [p for p in points if (_parse_time(p[0]) or now) >= window_start]
+        before = [p for p in points if (_parse_time(p[0]) or now) < window_start]
+        products[pid]["points"] = before[-1:] + inside
+        last = _parse_time(points[-1][0]) if points else None
+        if pid not in current and (last is None or now - last > timedelta(days=KEEP_DAYS)):
+            del products[pid]
+
+
+def mark_lowest(deals, history: dict, now: datetime) -> None:
+    """지금 가격이 기록된 기간 안에서 가장 낮으면 is_low 를 켠다.
+
+    - 기록이 LOW_MIN_DAYS 일보다 짧으면 표시하지 않는다.
+    - 기간 안에 더 비싼 가격이 한 번은 있어야 한다(가격이 그대로면 '최저가'라 하지 않는다).
+    """
+    products = history.get("products", {})
+    window_start = now - timedelta(days=LOW_WINDOW_DAYS)
+    for deal in deals:
+        deal["is_low"] = False
+        deal["low_days"] = 0
+        price = deal.get("price_num") or 0
+        points = (products.get(deal["product_id"]) or {}).get("points") or []
+        if price <= 0 or not points:
+            continue
+        first = _parse_time(points[0][0]) or now
+        days = min(LOW_WINDOW_DAYS, int((now - max(first, window_start)).total_seconds() // 86400))
+        prices = [p[1] for p in points]
+        deal["low_days"] = days
+        deal["low_price_num"] = min(prices)
+        deal["is_low"] = (
+            days >= LOW_MIN_DAYS and price <= min(prices) and max(prices) > price
+        )
+
+
 # ------------------------------------------------------------------ build ---
 def digest_of(deals, trends, community) -> str:
     payload = {
-        "deals": [[d["product_id"], d["title"], d["price"], d["discount"]] for d in deals],
+        "deals": [[d["product_id"], d["title"], d["price"], d["discount"],
+                   d.get("is_low", False), d.get("low_days", 0)] for d in deals],
         "trends": [[t["rank"], t["keyword"]] for t in trends],
         "community": [[c["rank"], c["title"]] for c in community],
     }
@@ -278,12 +357,21 @@ def build_payload(deals, trends, community, links):
     }
 
 
+def write_json(path: str, data, indent=1) -> None:
+    temp = path + ".tmp"
+    with open(temp, "w", encoding="utf-8") as handle:
+        json.dump(data, handle, ensure_ascii=False, indent=indent)
+        handle.write("\n")
+    os.replace(temp, path)
+
+
 def main() -> int:
     here = os.path.dirname(os.path.abspath(__file__))
     root = os.path.dirname(here)
     parser = argparse.ArgumentParser(description="바른핫딜 data.json 갱신")
     parser.add_argument("--out", default=os.path.join(root, "data.json"))
     parser.add_argument("--links", default=os.path.join(root, "links.json"))
+    parser.add_argument("--history", default=os.path.join(root, "price_history.json"))
     parser.add_argument("--source", default=SOURCE_URL)
     parser.add_argument(
         "--force", action="store_true", help="내용이 같아도 파일을 다시 쓴다"
@@ -296,6 +384,12 @@ def main() -> int:
     except Exception as exc:  # noqa: BLE001 - 실패하면 기존 파일을 지킨다
         print("수집 실패: %s: %s" % (type(exc).__name__, exc), file=sys.stderr)
         return 1
+
+    now = datetime.now(KST)
+    history = load_history(args.history)
+    update_history(history, deals, now)
+    mark_lowest(deals, history, now)
+    write_json(args.history, history, indent=None)
 
     links = load_links(args.links)
     payload = build_payload(deals, trends, community, links)
@@ -313,14 +407,11 @@ def main() -> int:
         return 0
 
     payload["digest"] = digest
-    temp = args.out + ".tmp"
-    with open(temp, "w", encoding="utf-8") as handle:
-        json.dump(payload, handle, ensure_ascii=False, indent=1)
-        handle.write("\n")
-    os.replace(temp, args.out)
+    write_json(args.out, payload)
     print(
-        "갱신 완료: 핫딜 %d건 · 이슈 %d건 · 커뮤니티 %d건 · 내 링크 %d개"
-        % (len(deals), len(trends), len(community), len(links))
+        "갱신 완료: 핫딜 %d건 · 최저가 %d건 · 이슈 %d건 · 커뮤니티 %d건 · 내 링크 %d개"
+        % (len(deals), sum(1 for d in deals if d.get("is_low")), len(trends),
+           len(community), len(links))
     )
     return 0
 

@@ -1,0 +1,35 @@
+name: 핫딜 자동 갱신
+
+on:
+  schedule:
+    - cron: "7 * * * *"   # 매시 7분 (UTC 기준이지만 분은 한국시간과 같음)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-deals
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: data.json · price_history.json 갱신
+        run: python3 scripts/fetch_deals.py
+      - name: 바뀐 내용이 있으면 커밋
+        run: |
+          git config user.name "jiyeongmun55-ship-it"
+          git config user.email "364055079+jiyeongmun55-ship-it@users.noreply.github.com"
+          git add data.json price_history.json
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+            exit 0
+          fi
+          git commit -m "chore: 핫딜 자동 갱신"
+          git push

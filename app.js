@@ -50,19 +50,20 @@
     }, 2200);
   }
 
-  function copyText(text) {
+  function copyText(text, done) {
+    done = done || "링크를 복사했어요";
     if (navigator.clipboard && navigator.clipboard.writeText) {
       return navigator.clipboard.writeText(text).then(function () {
-        toast("링크를 복사했어요");
+        toast(done);
       }).catch(function () {
-        fallbackCopy(text);
+        fallbackCopy(text, done);
       });
     }
-    fallbackCopy(text);
+    fallbackCopy(text, done);
     return Promise.resolve();
   }
 
-  function fallbackCopy(text) {
+  function fallbackCopy(text, done) {
     var area = document.createElement("textarea");
     area.value = text;
     area.setAttribute("readonly", "");
@@ -72,7 +73,7 @@
     area.select();
     try {
       document.execCommand("copy");
-      toast("링크를 복사했어요");
+      toast(done || "링크를 복사했어요");
     } catch (error) {
       toast("복사에 실패했어요. 길게 눌러 복사해 주세요.");
     }
@@ -171,6 +172,9 @@
       { key: "rocket", label: "🚚 로켓배송" },
       { key: "big", label: "🔥 60% 이상" }
     ];
+    if (deals.some(function (deal) { return deal.is_low; })) {
+      chips.splice(1, 0, { key: "low", label: "📉 최저가" });
+    }
     var seen = {};
     deals.forEach(function (deal) {
       var cat = deal.category;
@@ -190,6 +194,7 @@
   function matches(deal) {
     if (state.filter === "rocket" && !deal.rocket) return false;
     if (state.filter === "big" && (deal.discount_num || 0) < 60) return false;
+    if (state.filter === "low" && !deal.is_low) return false;
     if (state.filter.indexOf("cat:") === 0 &&
         deal.category !== state.filter.slice(4)) return false;
 
@@ -215,10 +220,28 @@
 
   /* ------------------------------------------------------------ cards --- */
 
+  function lowLabel(deal) {
+    return "최근 " + deal.low_days + "일 최저가";
+  }
+
+  function threadsText(deal) {
+    var stamp = (state.data && state.data.updated_label) || "";
+    var lines = [
+      "[쿠팡 파트너스 활동으로 수수료를 받을 수 있어요]",
+      "🔥 " + deal.title,
+      lowLabel(deal) + " · " + deal.price + (deal.discount ? " (" + deal.discount + " 할인)" : ""),
+      (stamp ? stamp + " 기준, " : "") + "바른핫딜 가격 기록으로 본 최저가예요.",
+      "가격은 매시간 바뀌니 결제 전에 최종 금액을 꼭 확인하세요.",
+      dealUrl(deal)
+    ];
+    return lines.join("\n");
+  }
+
   function cardOf(deal) {
     var pct = String(deal.discount || "").replace("%", "").trim();
     var url = dealUrl(deal);
     var tags = [];
+    if (deal.is_low) tags.push('<span class="tag tag--low">📉 ' + esc(lowLabel(deal)) + "</span>");
     if (deal.rocket) tags.push('<span class="tag tag--rocket">로켓배송</span>');
     if (deal.category) tags.push('<span class="tag tag--cat">' + esc(deal.category) + "</span>");
 
@@ -246,6 +269,9 @@
           "쿠팡에서 보기</a>" +
         '<button type="button" class="copy" data-url="' + esc(url) + '">링크 복사</button>' +
       "</div>" +
+      (deal.is_low
+        ? '<button type="button" class="copy copy--post" data-post="' + esc(deal.product_id) + '">스레드 글 복사</button>'
+        : "") +
     "</article>";
   }
 
@@ -342,6 +368,14 @@
   el.grid.addEventListener("click", function (event) {
     var button = event.target.closest(".copy");
     if (!button) return;
+    var postId = button.getAttribute("data-post");
+    if (postId) {
+      var deal = ((state.data && state.data.deals) || []).filter(function (item) {
+        return String(item.product_id) === postId;
+      })[0];
+      if (deal) copyText(threadsText(deal), "스레드 글을 복사했어요");
+      return;
+    }
     copyText(button.getAttribute("data-url"));
   });
 

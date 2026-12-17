@@ -342,6 +342,10 @@ body {
 @media (prefers-color-scheme: dark) {
   .tag--rocket { background: #16233c; color: #9dbcff; }
 }
+.tag--low { background: #e7f7ee; color: #12804a; }
+@media (prefers-color-scheme: dark) {
+  .tag--low { background: #13281d; color: #7fdcaa; }
+}
 .tag--cat { background: var(--brand-soft); color: #b8412c; }
 @media (prefers-color-scheme: dark) {
   .tag--cat { background: #2a1a18; color: #ffab9e; }
@@ -420,6 +424,7 @@ body {
   font-family: inherit;
   cursor: pointer;
 }
+.copy--post { width: 100%; margin-top: 8px; }
 
 /* -------------------------------------------------------------- list --- */
 .list {
