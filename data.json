@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T23:48:14+09:00",
- "updated_label": "12월 18일 23:48",
+ "updated_at": "2026-12-19T00:40:09+09:00",
+ "updated_label": "12월 19일 00:40",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -451,115 +451,108 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "두산베어스 정수빈 재계약",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EB%91%90%EC%82%B0%EB%B2%A0%EC%96%B4%EC%8A%A4%20%EC%A0%95%EC%88%98%EB%B9%88%20%EC%9E%AC%EA%B3%84%EC%95%BD",
-   "news_title": "두산베어스 정수빈",
-   "news_source": "X 트렌드",
-   "news_url": "https://twitter.com/search?q=%EB%91%90%EC%82%B0%EB%B2%A0%EC%96%B4%EC%8A%A4%20%EC%A0%95%EC%88%98%EB%B9%88"
+   "keyword": "마이크론 실적 주가 급락",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%8B%A4%EC%A0%81%20%EC%A3%BC%EA%B0%80%20%EA%B8%89%EB%9D%BD",
+   "news_title": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)",
+   "news_source": "연합인포맥스",
+   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QZjNVeTNqRTFZZVZlVEVlNGYtVmRhSFAzUmNnU2twOTJKOTloYWk4VlU1NjBPSlhZQU5Dc081clh0LTFVVS1JZkcwZEd6NUIyNnFwd1Y3TUxHMkFKc09OdGVUdnFsbjExUEtmcE5GVVY?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "이재명 대통령 미국 방문",
+   "keyword": "산후조리원 침입 성추행범 체포",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EB%AF%B8%EA%B5%AD%20%EB%B0%A9%EB%AC%B8",
-   "news_title": "이 대통령, 페루 해군기지 방문…양국 공동건조 상륙지원함 인도 축하",
-   "news_source": "대한민국 정책브리핑",
-   "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVXotdXY5Tko2XzNkYjNpVHlNbHMxdGtBUXVyck9vZDFfRWI3UjltMDZNMzFrdkRKS00zS2lDcnFLU3lYcTZFSFc1bVdKVWxLcU1OX3UwU2dFZ3JBMXRVckw4SkNVdXp3Qm4tUw?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%82%B0%ED%9B%84%EC%A1%B0%EB%A6%AC%EC%9B%90%20%EC%B9%A8%EC%9E%85%20%EC%84%B1%EC%B6%94%ED%96%89%EB%B2%94%20%EC%B2%B4%ED%8F%AC",
+   "news_title": "산후조리원 침입해 산모 강제 추행‥소화기로 문도 부숴",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/214/0001543147?ntype=RANKING"
   },
   {
    "rank": 3,
-   "keyword": "일본 홋카이도 강진",
+   "keyword": "아이큐 54 현역 입대 병무청 실수",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%ED%99%8B%EC%B9%B4%EC%9D%B4%EB%8F%84%20%EA%B0%95%EC%A7%84",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%ED%81%90%2054%20%ED%98%84%EC%97%AD%20%EC%9E%85%EB%8C%80%20%EB%B3%91%EB%AC%B4%EC%B2%AD%20%EC%8B%A4%EC%88%98",
+   "news_title": "IQ 54인데 현역 입대…전역 한 달 전 밝혀진 병무청 ‘황당 실수’",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/025/0003573685?ntype=RANKING"
+  },
+  {
+   "rank": 4,
+   "keyword": "일본 홋카이도 지진",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%ED%99%8B%EC%B9%B4%EC%9D%B4%EB%8F%84%20%EC%A7%80%EC%A7%84",
    "news_title": "日 홋카이도 인근 해역서 규모 7.2 지진…쓰나미 발생 위험",
    "news_source": "네이버 뉴스",
    "news_url": "https://n.news.naver.com/article/421/0009353834?ntype=RANKING"
   },
   {
-   "rank": 4,
-   "keyword": "모두의 AI 이용자 급증",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EB%AA%A8%EB%91%90%EC%9D%98%20AI%20%EC%9D%B4%EC%9A%A9%EC%9E%90%20%EA%B8%89%EC%A6%9D",
-   "news_title": "모두의 AI, 평균 이용자 203만명·앱 다운로드 120만건",
-   "news_source": "연합인포맥스",
-   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MM0tjaHBFX3dCakxuM1o3ZHZRUUl0MVRvdE9uU2U5NzQ2TGxKM0Z6bkhTNFRITkFsWEJtYTMyb1dvZzdYYlVXaFlQUkJUQ3dNcWVfeGV0VktRUlAwNDA1QWZDZHZKNnNEV1lrclBCdzc?oc=5"
-  },
-  {
    "rank": 5,
-   "keyword": "조희대 탄핵 반대 총회",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EB%B0%98%EB%8C%80%20%EC%B4%9D%ED%9A%8C",
-   "news_title": "‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
-  },
-  {
-   "rank": 6,
-   "keyword": "서대문 빌라 화재 사건",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EB%8C%80%EB%AC%B8%20%EB%B9%8C%EB%9D%BC%20%ED%99%94%EC%9E%AC%20%EC%82%AC%EA%B1%B4",
-   "news_title": "서대문구청, ‘대학가 화재 빌라’ 불법 개조 확인…“시정 조치 예정”",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/society/society_general/1292697.html"
-  },
-  {
-   "rank": 7,
-   "keyword": "고 강수연 빌딩 매각",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%20%EA%B0%95%EC%88%98%EC%97%B0%20%EB%B9%8C%EB%94%A9%20%EB%A7%A4%EA%B0%81",
-   "news_title": "고 강수연 ‘175억 건물’ 사들인 이준호, 철거 후 신축 추진",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/009/0005779880?ntype=RANKING"
-  },
-  {
-   "rank": 8,
-   "keyword": "주말 폭설과 한파",
+   "keyword": "주말 강력 한파와 폭설",
    "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%EB%A7%90%20%ED%8F%AD%EC%84%A4%EA%B3%BC%20%ED%95%9C%ED%8C%8C",
+   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%EB%A7%90%20%EA%B0%95%EB%A0%A5%20%ED%95%9C%ED%8C%8C%EC%99%80%20%ED%8F%AD%EC%84%A4",
    "news_title": "\"포근했던 12월 끝\"...주말 체감 -10℃, 일요일엔 눈",
    "news_source": "YTN",
    "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1paGRTdFZwN2t3b0Z3NDV0enVxZlEwbFhJYnlQQjFQd2V1RlpNYW5rbWtDY1BJeGFNbWZ6Qkp6ekZJaDNwZWJLTzBRc2VpelRiYVhReGpwYkdfWEdfY3c?oc=5"
   },
   {
+   "rank": 6,
+   "keyword": "영국 귀족 상원 폐지 개혁",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%98%81%EA%B5%AD%20%EA%B7%80%EC%A1%B1%20%EC%83%81%EC%9B%90%20%ED%8F%90%EC%A7%80%20%EA%B0%9C%ED%98%81",
+   "news_title": "700년 전통 ‘귀족원’ 없애고 ‘상원’ 신설…버넘의 국가개조 승부수에 영국 들썩",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUw5aE1SN1IzcnJaaktCSUtJTUV1czRpSUxUYnoxc2xPbWVHSHU1cjRGMzE4cXotNExURk1VOXROa2d5RWFCeFJqbHhaT2p2eEV3M1FqRlJtNHdYY3FHM2t2dmFGNGY2WWJoR29sd3RkWVpBd3l3NjNGS1VlVTZiRGQtYmpfemJEZXRVTTVsQWd4akFkUGJGTE9faTZHZw?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "대학가 조희대 탄핵 규탄",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%99%EA%B0%80%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84",
+   "news_title": "고려대 이어 서울대도 학생총회···불붙는 대학가 ‘조희대 탄핵 규탄’",
+   "news_source": "주간경향",
+   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SYkpsQUM1LXY0RjVEWkM4ZmM4MkxBYWd4VER6TTN3Y3BaVDlRUlppME9COFp4Tnh3dTQyRDZ1SU9VcjkxM0U0ZnNnNC1LWVUxamxBdXpUNWJtQVFqc2c?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "대통령 미국 마러라고 방문",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%86%B5%EB%A0%B9%20%EB%AF%B8%EA%B5%AD%20%EB%A7%88%EB%9F%AC%EB%9D%BC%EA%B3%A0%20%EB%B0%A9%EB%AC%B8",
+   "news_title": "이 대통령, 페루 해군기지 방문…양국 공동건조 상륙지원함 인도 축하",
+   "news_source": "대한민국 정책브리핑",
+   "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVXotdXY5Tko2XzNkYjNpVHlNbHMxdGtBUXVyck9vZDFfRWI3UjltMDZNMzFrdkRKS00zS2lDcnFLU3lYcTZFSFc1bVdKVWxLcU1OX3UwU2dFZ3JBMXRVckw4SkNVdXp3Qm4tUw?oc=5"
+  },
+  {
    "rank": 9,
-   "keyword": "성심당 딸기시루 대란",
+   "keyword": "삼성전자 외국인 지분율 급락",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%EC%8B%AC%EB%8B%B9%20%EB%94%B8%EA%B8%B0%EC%8B%9C%EB%A3%A8%20%EB%8C%80%EB%9E%80",
-   "news_title": "“가격 제안 받아요” 4만원짜리 성심당 딸기시루가 15만원?…도 넘은 구매대행",
+   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%A7%80%EB%B6%84%EC%9C%A8%20%EA%B8%89%EB%9D%BD",
+   "news_title": "‘2009년 이후 무려 17년 만’ 외국인 계속 주식 팔더니…삼성전자 보유율 ‘45.61%’ 급락 [투자360]",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/009/0005779998?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/016/0002739107?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "약수역 돌진 교통사고",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%BD%EC%88%98%EC%97%AD%20%EB%8F%8C%EC%A7%84%20%EA%B5%90%ED%86%B5%EC%82%AC%EA%B3%A0",
-   "news_title": "[단독] 급발진? 2명 사망 '약수역 돌진', 뒷좌석 향해 몸 돌렸다가…",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/437/0000526327?ntype=RANKING"
+   "keyword": "정은채 김충재 결별",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%9D%80%EC%B1%84%20%EA%B9%80%EC%B6%A9%EC%9E%AC%20%EA%B2%B0%EB%B3%84",
+   "news_title": "정은채·김충재, 공개 연애 약 3년 만에 결별…\"앞날 응원\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIbWVtcG9rNXdqZzNoc0VYR2RnWTNiUzlMNjlDR3BpSk9zRG1CalNYYzVkaE41Vl9TVVJyYWtjSTM3bk9LRXlGdUh6TUJSV2lyNmJDLVR4dHZyd2vSAWBBVV95cUxNeFpoeVpGVVNQTVl2aUdPZFVvNUYzY2dib1FIMGc0eWhXNkdDTWRDRXdZUTV1dmJ4a2ktQVlORFJvNVVHUTRpMlVQcFM5Ylh5VFhqdlB1TXdJcjFwUXBQLXY?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 3,
-   "title": "이번 싼타페 신형 가격 보니, 투싼 그돈씨 싼타페",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612180120703071&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
    "rank": 5,
-   "title": "자취 5년차 생활비 42만원 방어 절약 백과사전",
+   "title": "중국에서 마운자로 10미리 꼽고 먹은거 풀어봄",
    "category": "생활",
-   "source": "더쿠",
-   "url": "https://theqoo.net/hot/4438995640"
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490997&_dcbest=1&page=1"
   }
  ],
  "counts": {
   "deals": 23,
   "trends": 10,
-  "community": 2
+  "community": 1
  },
- "digest": "d33cff028c54ea634bf570468cb97c20f8c31c1e153647428e3db0ce27ec151c"
+ "digest": "abbe75ff08c1d1643c5d764a5ea1dd85c7198c66794498e11d4f88a4dd42ef20"
 }
