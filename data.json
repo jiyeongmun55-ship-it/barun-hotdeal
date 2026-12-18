@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T09:57:14+09:00",
- "updated_label": "12월 18일 09:57",
+ "updated_at": "2026-12-18T10:54:26+09:00",
+ "updated_label": "12월 18일 10:54",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -432,109 +432,109 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "마이크론 실적발표 주가",
+   "keyword": "고려대 학생총회 탄핵 규탄",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84",
+   "news_title": "‘조희대 탄핵 규탄’ 고려대 학생총회 개의…소집 6시간여 만에",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UMDZBd0FhVFZvcGNTTi1yQ0JKcTROX3NtRmZtWXc3b0tZZTd1a3ZxQUlfd3ZtQmFqWFhJLUZ6eGl1YlNIcXgyQ2ZWalZHbENLNEhreGJsU1huUEoyYzUtRXZ2VzZVTU8zRVUtUGw4MmFsUQ?oc=5"
+  },
+  {
+   "rank": 2,
+   "keyword": "한국은행 지방 이전 반발",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%8B%A4%EC%A0%81%EB%B0%9C%ED%91%9C%20%EC%A3%BC%EA%B0%80",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%B0%9C",
+   "news_title": "한은 지방 이전 반발 확산…팀·부장도 \"즉각 철회하라\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261218058000002"
+  },
+  {
+   "rank": 3,
+   "keyword": "고려대 대자보 훼손 사건",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20%EB%8C%80%EC%9E%90%EB%B3%B4%20%ED%9B%BC%EC%86%90%20%EC%82%AC%EA%B1%B4",
+   "news_title": "경찰, 고려대 대자보 훼손 30대 남성 검거… 술취해 범행",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/011/0004694189?ntype=RANKING"
+  },
+  {
+   "rank": 4,
+   "keyword": "싼타페 페이스리프트 가격",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%8B%BC%ED%83%80%ED%8E%98%20%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%A6%AC%ED%94%84%ED%8A%B8%20%EA%B0%80%EA%B2%A9",
+   "news_title": "싼타페 F/L 가격표 67",
+   "news_source": "뽐뿌",
+   "news_url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985191"
+  },
+  {
+   "rank": 5,
+   "keyword": "한국갤럽 대통령 지지율",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EA%B0%A4%EB%9F%BD%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8",
+   "news_title": "李대통령 지지율, 31%로 또 최저치…3주새 10%p 하락[한국갤럽]",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261218056500001"
+  },
+  {
+   "rank": 6,
+   "keyword": "한페루 정상회담 방산",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%ED%8E%98%EB%A3%A8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EB%B0%A9%EC%82%B0",
+   "news_title": "한-페루 정상회담...\"방산·핵심광물 협력 확대\"",
+   "news_source": "YTN",
+   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93d0JKZGlTMWkwblpmeFBPNEtuNWp5TnBnNzZ4TEVGWmgwU2VwQXVwNXNzbUpWYXBIcGMyYURhQUtrYVlGbWtXVlBFd3NsS2QydnoyNnFOX2hVTEMzNFE?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "정은채 김충재 결별",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%9D%80%EC%B1%84%20%EA%B9%80%EC%B6%A9%EC%9E%AC%20%EA%B2%B0%EB%B3%84",
+   "news_title": "정은채·김충재, 열애 3년만 소원해져 '결별'..\"서로 응원하기로\"[공식]",
+   "news_source": "Chosunbiz",
+   "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQnRGNVg1S1ZNRWFIMHhfUjZvYnNacHo2ckRtTEYxUjZKbGhxbWdCRnJtaF9zX2ZuUGxjRlhqUFZ1ZEtXTVo3UXNSc1NObFg1TkxDRktKbFd1cVF2ZmRVWTctdWZxcUJldU51RVozVjU4MmlrNkVBNVhjR2VqQkl4VFM2bS0yaGFuX2pydF82SjNNUTjSAacBQVVfeXFMUGNyZTlpY2FMeVh2YXlNQi1MRzFHMU50Y3BLQUxWUF9Bb0JzLVgxbURkeW9BanJPcDF2NC0zSm1jc0YtVGZSLURJU2dwYUxiZGxTOHBSbm10cV9Eb2RnUHJuWURycXQ0aXk3bzRqS1FpUUxHTFVLbEQ4ckZqNXFGT0VqdjVGV0dMcmF5d3pUczNLcHZVQWRvVG9zbTR3Vk9QZEpkcm1pY3M?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "마이크론 실적 주가",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%8B%A4%EC%A0%81%20%EC%A3%BC%EA%B0%80",
    "news_title": "마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락",
    "news_source": "머니투데이",
    "news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DQkQ3SWt2UnUwRXhpUUx2bDZaQUdUT09LaXByMkY0MzhKTlM1RlpiMEFTR3ZycjROU21VWm1LZjVQVEdBT2xMRmVhUkVNN290LXk3UVJKQ1lHVkF5a2RaTVlFLXNoTy1f0gFuQVVfeXFMTl9pM2ZFU0VVcHNCXzNvRkY1Z0Npb3pSMlZ3Y0ZXSV9GYXN5eWhmM3JCSHN3eGt6cTlQUGRhd0ZZZ2FKLTQzajNJaXVkU3NfdHVHZXRyVXVCZTVnSy1RS0pTdnRxRzR4Rm9xeGw3T1E?oc=5"
   },
   {
-   "rank": 2,
-   "keyword": "고려대 학생총회 탄핵 규탄",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84",
-   "news_title": "고대 학생총회 새벽 종료…‘曺탄핵 규탄’ 98.4% 찬성으로 의결",
-   "news_source": "동아일보",
-   "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wcHdsY24wd3JiOTRWZUFLLTgxcUJGRms1QjI4S2xFd3NvMXhjZ1gzXzU0RThSSWh2dVFHenUzeWtkbU1CQl9WUU8tSHkzSWRpTFljNWJ6YUYzdWg5bUtkWllLVWNFVTZPT1RBQkNsZVplRi1VTXc40gFmQVVfeXFMTmRwQXAwMEJTdU9ZTHRlVHlqSmRTelVwMDhvMzFKMTd1d2RPYWNtS0drTEU5NEMxemZabmZ2eUtkeGJZLTZtc2ZjMmNhZzAwb1hZMW5ieVJjb0NvdWk3aEJUa0hSVlp3?oc=5"
-  },
-  {
-   "rank": 3,
-   "keyword": "어벤져스 둠스데이 흥행",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20%ED%9D%A5%ED%96%89",
-   "news_title": "'어벤져스: 둠스데이' 개봉 이틀째 100만 돌파…평가는 엇갈려",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1McWVsWUFuSnBaRGp2UDJXZ2hJOG1WMWpWc2t4TkRtd1dpTjNyYXFyOFllOW1FbWpEQXh3ZVhEbHhneUpIRzNLSWRZdWJHczRITEFPbTRGNHkzcDDSAWBBVV95cUxPTzRRenVYbFM4a19kVzhjOWhlNHhHOWxwb1lpMkpaNEFkeXV1c2hMWnRuckhWQ2VSNTBWb01OMkZzWWh0Q0V1QkZDaUtyUWhjZXF0X2QycnhqNHlQbDNWbVM?oc=5"
-  },
-  {
-   "rank": 4,
-   "keyword": "엔비디아 AI반도체 급등",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20AI%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B8%89%EB%93%B1",
-   "news_title": "[밤사이 해외뉴스 영상]엔비디아 칩 밀수 의혹 놓고 러트닉·베선트 책임 공방",
-   "news_source": "한국경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PdElmcE9zb205ZklOTHVSbEJLc2xMNDZGdDZuWW5NVjNOWTE0ck9hYVFYWjUzaUlGaDY2eDV5Z1RkY0dqOWVwc19IWDF1Nk5JcURtcll4aTR4Zw?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "한페루 정상회담 방산협력",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%ED%8E%98%EB%A3%A8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EB%B0%A9%EC%82%B0%ED%98%91%EB%A0%A5",
-   "news_title": "이 대통령, 한-페루 공동건조 함정 인도 축하…“잠수함 협력도”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByX2EwZ1pRbEloNmNEaGhfVkFBMjBaZWdmVUladjE4VjhJUkFuSDJjLWhKeHQ4dmw5MXU4Snc5c0E3aUZMSXdGTmVTN3JWX3RPLTQwZEdDc1pxYi1WZUZ3TlpkV2lqNFdZSHJn?oc=5"
-  },
-  {
-   "rank": 6,
-   "keyword": "배달 오토바이 아파트 갈등",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%B0%EB%8B%AC%20%EC%98%A4%ED%86%A0%EB%B0%94%EC%9D%B4%20%EC%95%84%ED%8C%8C%ED%8A%B8%20%EA%B0%88%EB%93%B1",
-   "news_title": "강남 아파트, 배달 오토바이 막아 놓고 '피해자' 행세?... 경찰·배민에 해결 촉구",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/469/0000972172?ntype=RANKING"
-  },
-  {
-   "rank": 7,
-   "keyword": "황인범 2도움 8강진출",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%ED%99%A9%EC%9D%B8%EB%B2%94%202%EB%8F%84%EC%9B%80%208%EA%B0%95%EC%A7%84%EC%B6%9C",
-   "news_title": "황인범, 2도움 ‘펄펄’…소속팀 포르투, 포르투갈컵 8강 진출",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/sports/soccer/1292575.html"
-  },
-  {
-   "rank": 8,
-   "keyword": "미스터 트롯4 방송",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%8A%A4%ED%84%B0%20%ED%8A%B8%EB%A1%AF4%20%EB%B0%A9%EC%86%A1",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
-  },
-  {
    "rank": 9,
-   "keyword": "강원도 대설 피해 고립",
+   "keyword": "산사태 추락 사고 뉴스",
    "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%95%EC%9B%90%EB%8F%84%20%EB%8C%80%EC%84%A4%20%ED%94%BC%ED%95%B4%20%EA%B3%A0%EB%A6%BD",
-   "news_title": "1m 넘는 대설에 갇힌 강원도...고립에 시설물 붕괴도",
+   "link": "https://search.naver.com/search.naver?query=%EC%82%B0%EC%82%AC%ED%83%9C%20%EC%B6%94%EB%9D%BD%20%EC%82%AC%EA%B3%A0%20%EB%89%B4%EC%8A%A4",
+   "news_title": "엘리베이터 앞 '퍽' 밀친 순간 \"으악!\"‥7층 높이 '추락' 중태",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/052/0002448427?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/214/0001542893?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "전공의 스마트안경 부정시험",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B3%B5%EC%9D%98%20%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%95%88%EA%B2%BD%20%EB%B6%80%EC%A0%95%EC%8B%9C%ED%97%98",
-   "news_title": "[단독] 수상한데? \"벗어봐\"…전공의 시험서 '스마트안경' 적발",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/437/0000526125?ntype=RANKING"
+   "keyword": "하정우 차정원 결혼",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%98%EC%A0%95%EC%9A%B0%20%EC%B0%A8%EC%A0%95%EC%9B%90%20%EA%B2%B0%ED%98%BC",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
   }
  ],
  "community": [
   {
-   "rank": 2,
+   "rank": 9,
+   "title": "3교대 근무하며 1억 만든 간호사",
+   "category": "생활",
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2764646"
+  },
+  {
+   "rank": 12,
    "title": "AI 비서로 티켓팅 가능해서 난리난 놀티켓",
    "category": "IT",
    "source": "더쿠",
    "url": "https://theqoo.net/hot/4438614739"
-  },
-  {
-   "rank": 6,
-   "title": "Gemini 에이전트에 순식간에 마음을 빼앗겼음",
-   "category": "IT",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490575&_dcbest=1&page=1"
   }
  ],
  "counts": {
@@ -542,5 +542,5 @@
   "trends": 10,
   "community": 2
  },
- "digest": "4d6fbb627bb2c9e388b19d46f1becc886a84d55184f98c10e85dd8aa4e628b5d"
+ "digest": "909ce7be1ea4d7d339a0713bfcbd168e8ba3ddefca41668f56b0a8c693c47ae6"
 }
