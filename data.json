@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T13:49:28+09:00",
- "updated_label": "12월 18일 13:49",
+ "updated_at": "2026-12-18T14:44:20+09:00",
+ "updated_label": "12월 18일 14:44",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -432,109 +432,109 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "일본 기준금리 1.5프로 인상",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC%201.5%ED%94%84%EB%A1%9C%20%EC%9D%B8%EC%83%81",
-   "news_title": "[속보]일본은행 금리 0.25%p 인상…연 1.5%",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/008/0005457293?ntype=RANKING"
+   "keyword": "둠스데이 영화 논란",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20%EC%98%81%ED%99%94%20%EB%85%BC%EB%9E%80",
+   "news_title": "둠스데이",
+   "news_source": "X 트렌드",
+   "news_url": "https://twitter.com/search?q=%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4"
   },
   {
    "rank": 2,
-   "keyword": "대법원장 탄핵 규탄 고대생",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%20%EA%B3%A0%EB%8C%80%EC%83%9D",
-   "news_title": "\"내일 시험보다 더 중요\"... 대법원장 탄핵 규탄하러 나선 고려대 새내기들",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN0Y3V3ZRWWs5QXRvYTdxQW9tS0VJTGYtR1Q5RldqMC0xSTZHU0JpZ19Na0lFRVlKWGI5WTRURmVOQXliR1gtUTA1V3p2anhkeUxJcjR4QVBxc3plQVR3cjRNY3hHWDhoRUhlakxlQnNxRjMwVGRoRU5ZV1hxSWFzLU1HMjdQOC1SSk0tdXQ4dUU?oc=5"
+   "keyword": "용인 반도체 클러스터",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%9A%A9%EC%9D%B8%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0",
+   "news_title": "SK하이닉스, 정부·안성시와 용인 반도체 클러스터 상생협력 강화",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/economy/marketing/1292633.html"
   },
   {
    "rank": 3,
-   "keyword": "대통령 지지율 최저 국힘 역전",
+   "keyword": "토지거래허가구역 연장",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%20%EC%B5%9C%EC%A0%80%20%EA%B5%AD%ED%9E%98%20%EC%97%AD%EC%A0%84",
-   "news_title": "이 대통령 지지율 31% 또 최저…국힘 33%＞민주 32% [갤럽]",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xemhCVC1aUFhqbzVPek5aMFhWdlNsOU5CRHJWd3dlRHFIc0c0cGM1d0Y3NERjamowdWVrRkN2cUhsZ1hoaDlEeGYyUHF5bHpzRWR1QkEtTEMtTDFPOGh6WWxPaDhlckgyc1M2VGhwMEh3ZUZV?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80%EA%B5%AC%EC%97%AD%20%EC%97%B0%EC%9E%A5",
+   "news_title": "속보 서울·경기 12개 지역 토지거래허가구역 6개월 연장",
+   "news_source": "YTN",
+   "news_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tanB6TjFRTklvTW15UEdyOTRrYmQzR0tUMkdVek82Q0kybVZPWUhVLWZfY29QcTlqYzZsUkliVlVXaFNOeVFWaEowRGh1M05CeVlrWW9TZUM2SS1aclJtUHctaw?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "임성근 국회 위증 무죄 파기환송",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%84%B1%EA%B7%BC%20%EA%B5%AD%ED%9A%8C%20%EC%9C%84%EC%A6%9D%20%EB%AC%B4%EC%A3%84%20%ED%8C%8C%EA%B8%B0%ED%99%98%EC%86%A1",
-   "news_title": "[속보] 대법, '국회 위증' 임성근 무죄 취지 파기환송",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4438768381"
+   "keyword": "홍창기 보상선수 박민",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%ED%99%8D%EC%B0%BD%EA%B8%B0%20%EB%B3%B4%EC%83%81%EC%84%A0%EC%88%98%20%EB%B0%95%EB%AF%BC",
+   "news_title": "프로야구 LG, FA 홍창기 보상선수로 KIA 내야수 박민 지명",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261218105800007"
   },
   {
    "rank": 5,
-   "keyword": "중국 병든 돼지고기 유통 파동",
+   "keyword": "한미정상회담 순방",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B5%AD%20%EB%B3%91%EB%93%A0%20%EB%8F%BC%EC%A7%80%EA%B3%A0%EA%B8%B0%20%EC%9C%A0%ED%86%B5%20%ED%8C%8C%EB%8F%99",
-   "news_title": "\"이제 뭘 믿고 먹나\"…헐값에 산 '병든 돼지' 멀쩡한 고기와 섞어 대량 유통, 中 '발칵'",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/277/0005858113?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EC%88%9C%EB%B0%A9",
+   "news_title": "페루 방문 마친 이 대통령, 마러라고행…내일 새벽 한미 정상회담",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899540&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 6,
-   "keyword": "지하철 2호선 흉기 난동 소동",
+   "keyword": "장동혁 당원게시판",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%ED%95%98%EC%B2%A0%202%ED%98%B8%EC%84%A0%20%ED%9D%89%EA%B8%B0%20%EB%82%9C%EB%8F%99%20%EC%86%8C%EB%8F%99",
-   "news_title": "[단독] \"옆자리 승객 팔 닿아\"…전철 안 손도끼 꺼낸 20대 남성 검거",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/055/0001411428?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%8F%99%ED%98%81%20%EB%8B%B9%EC%9B%90%EA%B2%8C%EC%8B%9C%ED%8C%90",
+   "news_title": "장동혁, ’당원게시판 사태’ 추가 자료 공개…“한동훈 가족 외 제3자 계정 확인“",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUNy1hODFGS05iZDVkRW0yamdlWUNoalFPQUtqQ3hwaWplbUxqaU5xQ2JrVmNDZHpJRnE0X1ctMHZKa1NUOWY4REFxdXB3eWtHdVl3WWo2WGpTWGtkMDVwa2NqX19fbVE?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "대미투자 1호 76억달러 송금",
+   "keyword": "일본 금리 인상",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%AF%B8%ED%88%AC%EC%9E%90%201%ED%98%B8%2076%EC%96%B5%EB%8B%AC%EB%9F%AC%20%EC%86%A1%EA%B8%88",
-   "news_title": "’대미투자 1호’에 76억 달러 추가 송금…누적 총사업비 45%",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DdUg4dlQ1Z0tvOE0zU0xRdktDRVpEbFVGcUhsVGpFd2hGcTJWaUpZZ1NPU3pYVkNuT3V3ZUtwTTlVOEhqOGxnaldlRVExSDdwakgxNnRtTWgzSWlMV20wa2pLbHVGTVk?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EA%B8%88%EB%A6%AC%20%EC%9D%B8%EC%83%81",
+   "news_title": "일본, 기준금리 또 1.5% 인상…31년만에 최고치",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/international/international_general/1292634.html"
   },
   {
    "rank": 8,
-   "keyword": "모로코 현지 소식 및 관심",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EB%AA%A8%EB%A1%9C%EC%BD%94%20%ED%98%84%EC%A7%80%20%EC%86%8C%EC%8B%9D%20%EB%B0%8F%20%EA%B4%80%EC%8B%AC",
-   "news_title": "모로코",
-   "news_source": "더구루",
-   "news_url": "https://www.theguru.co.kr/news/article.html?no=111178"
+   "keyword": "고려대 학생총회",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C",
+   "news_title": "고려대 학생총회 2년 만 개최…'曺탄핵 규탄 결의' 새벽 채택(종합)",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WOGpmYlM0WDV0REdZSHlfUXJMaDZJR1piaXhUdk81bXFYX1BIT0pFbVVyOEFLUEhWQ25aaHF6NDZ2SFAtNzVPOG5TU0VISXpPWEZYNVJpYi1LNlXSAWBBVV95cUxPWm9IOEh0VDZqVlJNTTg2WTZvMVplZ2RrYnA0cVNnbWNfUW15Z1lFZGc0ay1CLU9nQ1dzcThrdThaY1VNc3JreFU2dUMtY2VWcGxUcGZWLUJsVExPMkVqa3I?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "현대 싼타페 차량 관련 소식",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%ED%98%84%EB%8C%80%20%EC%8B%BC%ED%83%80%ED%8E%98%20%EC%B0%A8%EB%9F%89%20%EA%B4%80%EB%A0%A8%20%EC%86%8C%EC%8B%9D",
-   "news_title": "현대 싼타페",
-   "news_source": "Hyundai Motor Group",
-   "news_url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-new-santa-fe-pre-orders-begin"
+   "keyword": "쌍둥이자리 유성우",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%8C%8D%EB%91%A5%EC%9D%B4%EC%9E%90%EB%A6%AC%20%EC%9C%A0%EC%84%B1%EC%9A%B0",
+   "news_title": "[사이테크+] 베들레헴의 별, 실제 천체였을까…궤도역학으로 풀어보니",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ReEV5ZkI4S3ZVNEZ4Wm02N3JabVFyRTdReVVZOU1aX1NwblVMRC1MQ3MxVDdMNjFqcjc3eS1SQmZqSkVFQXhGTWVoVXhrbEJtOWtiUHZYMnZzYkHSAWBBVV95cUxQdlZIeXZEbUZsR0w4cjQxVUZ0THlGLUpheXYxQkZ6cENzNkdZZWhGX25vQzhoTHVJaVU0RmlBd19XOHpTSmRBV3UxOE50YXF6TUtCemt4NU5wN0ZsU1V3X3E?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "평택 위험물 창고 선반 붕괴",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%ED%8F%89%ED%83%9D%20%EC%9C%84%ED%97%98%EB%AC%BC%20%EC%B0%BD%EA%B3%A0%20%EC%84%A0%EB%B0%98%20%EB%B6%95%EA%B4%B4",
-   "news_title": "평택 위험물 창고 선반 붕괴…2명 숨진 채 발견",
-   "news_source": "KBS 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wa2o0bnlHX1dxLXFrakp2QzFfOU1BeTlPTlZtcVp0dFVZQlo5SmlGVG5DSFpyczdaNEx3VlZLalV6VHNfYjdXaV9tVmFCOXNfdkcyV2d3dzBsUnM?oc=5"
+   "keyword": "정은채 김충재 결별",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%9D%80%EC%B1%84%20%EA%B9%80%EC%B6%A9%EC%9E%AC%20%EA%B2%B0%EB%B3%84",
+   "news_title": "정은채·김충재, 공개 연애 3년 만에 결별…\"서로의 앞날 응원\"",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfVERJS3hsdEhWeVU2c2pLYkY1QXhWZmtib0x1YlRPSXFjbGhmWTdOUlFHZTM1SU9NS2RkLU5rTTB6UHhCM0ZrdW4yR1JxTF9ZaVM5dlB0b2hLaTVERm5UQVNCMDI0cEU?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 5,
-   "title": "제주 메디컬 합격",
+   "rank": 2,
+   "title": "월 4만원 내고 분리수거 안 해요... MZ들 지갑 여는 이유",
    "category": "생활",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490678&_dcbest=1&page=1"
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4438704367"
   },
   {
-   "rank": 7,
-   "title": "이케아 식당도 이제 많이 비싸네요",
-   "category": "생활",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19310422?od=T31&po=0&category=0&groupCd="
+   "rank": 4,
+   "title": "요즘 빵집 자동 계산 시스템 수준",
+   "category": "IT",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228803"
   }
  ],
  "counts": {
@@ -542,5 +542,5 @@
   "trends": 10,
   "community": 2
  },
- "digest": "8c82684f9371420554fac4de2d9c2d193f32b88221c55800b70597f8486961c0"
+ "digest": "12dc4c056d2afd9e37d770c97f51ae4af3ad95eb3f6b2f39bedbb475b0cfd389"
 }
