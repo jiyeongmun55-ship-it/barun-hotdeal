@@ -61,7 +61,7 @@
     <button class="tab is-on" type="button" role="tab" id="tab-deals" data-tab="deals" aria-controls="panel-deals" aria-selected="true">
       🔥 핫딜 <span class="tab__n" id="dealCount">–</span>
     </button>
-    <button class="tab" type="button" role="tab" id="tab-toss" data-tab="toss" aria-controls="panel-toss" aria-selected="false" hidden>
+    <button class="tab" type="button" role="tab" id="tab-toss" data-tab="toss" aria-controls="panel-deals" aria-selected="false" hidden>
       💙 토스 <span class="tab__n" id="tossCount">0</span>
     </button>
     <button class="tab" type="button" role="tab" id="tab-issues" data-tab="issues" aria-controls="panel-issues" aria-selected="false">
@@ -103,11 +103,6 @@
 
     <div class="grid" id="deals" aria-live="polite"></div>
     <p class="empty" id="dealsEmpty" hidden>조건에 맞는 핫딜이 없어요. 필터를 풀어 보세요.</p>
-  </section>
-
-  <section id="panel-toss" role="tabpanel" aria-labelledby="tab-toss" hidden>
-    <p class="note">오늘 핫딜 중 토스쇼핑에서도 파는 상품만 모았어요. 토스쇼핑 가격은 쿠팡 가격과 다를 수 있으니 토스에서 확인해 주세요.</p>
-    <div class="grid" id="tossDeals" aria-live="polite"></div>
   </section>
 
   <section id="panel-issues" role="tabpanel" aria-labelledby="tab-issues" hidden>

@@ -18,7 +18,6 @@
     count: document.getElementById("dealCount"),
     chips: document.getElementById("chips"),
     grid: document.getElementById("deals"),
-    tossGrid: document.getElementById("tossDeals"),
     tossTab: document.getElementById("tab-toss"),
     tossCount: document.getElementById("tossCount"),
     empty: document.getElementById("dealsEmpty"),
@@ -176,9 +175,9 @@
     el.count.textContent = deals.length ? String(deals.length) : "0";
 
     showTossDisclosure(deals);
-    buildChips(deals);
-    renderDeals();
     renderToss(deals);
+    buildChips();
+    renderDeals();
     renderTrends(data.trends || []);
     renderCommunity(data.community || []);
   }
@@ -196,7 +195,15 @@
 
   /* ------------------------------------------------------------ chips --- */
 
-  function buildChips(deals) {
+  // 지금 탭에서 보여줄 상품: 핫딜 탭은 쿠팡 전체, 토스 탭은 토스 쉐어링크가 있는 상품만
+  function pool() {
+    var deals = (state.data && state.data.deals) || [];
+    if (state.tab !== "toss") return deals;
+    return deals.filter(function (deal) { return !!tossUrl(deal); });
+  }
+
+  function buildChips() {
+    var deals = pool();
     var chips = [
       { key: "all", label: "전체" },
       { key: "rocket", label: "🚚 로켓배송" },
@@ -269,8 +276,8 @@
 
   function cardOf(deal) {
     var pct = String(deal.discount || "").replace("%", "").trim();
-    var url = dealUrl(deal);
-    var toss = tossUrl(deal);
+    var isToss = state.tab === "toss";
+    var url = isToss ? tossUrl(deal) : dealUrl(deal);
     var tags = [];
     if (deal.is_low) tags.push('<span class="tag tag--low">📉 ' + esc(lowLabel(deal)) + "</span>");
     if (deal.rocket) tags.push('<span class="tag tag--rocket">로켓배송</span>');
@@ -287,6 +294,13 @@
       priceBits.push('<span class="price__unit">' + esc(deal.unit) + "</span>");
     }
 
+    var buyButton = isToss
+      ? '<a class="buy buy--toss" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer sponsored">' +
+          "토스쇼핑에서 보기</a>"
+      : '<a class="buy" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer sponsored">' +
+          '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h2l2.2 9.2A2 2 0 0 0 10.1 17h7.2a2 2 0 0 0 2-1.6L21 8H7"/><circle cx="10.5" cy="20" r="1.3"/><circle cx="17.5" cy="20" r="1.3"/></svg>' +
+          "쿠팡에서 보기</a>";
+
     return '<article class="card">' +
       '<div class="card__top">' +
         (pct ? '<span class="off">' + esc(pct) + "<small>%</small></span>" : "") +
@@ -294,27 +308,19 @@
       "</div>" +
       '<h2 class="card__title">' + esc(deal.title) + "</h2>" +
       '<div class="price">' + priceBits.join("") + "</div>" +
+      (isToss ? '<p class="alt-note">표시 가격은 쿠팡 기준이에요. 토스쇼핑 가격은 다를 수 있어요.</p>' : "") +
       '<div class="card__cta">' +
-        '<a class="buy" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer sponsored">' +
-          '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h2l2.2 9.2A2 2 0 0 0 10.1 17h7.2a2 2 0 0 0 2-1.6L21 8H7"/><circle cx="10.5" cy="20" r="1.3"/><circle cx="17.5" cy="20" r="1.3"/></svg>' +
-          "쿠팡에서 보기</a>" +
+        buyButton +
         '<button type="button" class="copy" data-url="' + esc(url) + '">링크 복사</button>' +
       "</div>" +
-      (toss
-        ? '<div class="card__alt">' +
-            '<a class="buy buy--toss" href="' + esc(toss) + '" target="_blank" rel="noopener noreferrer sponsored">' +
-              "토스쇼핑에서 보기</a>" +
-            '<p class="alt-note">토스쇼핑 가격은 위 쿠팡 가격과 다를 수 있어요. 토스에서 확인해 주세요.</p>' +
-          "</div>"
-        : "") +
-      (deal.is_low
+      (deal.is_low && !isToss
         ? '<button type="button" class="copy copy--post" data-post="' + esc(deal.product_id) + '">스레드 글 복사</button>'
         : "") +
     "</article>";
   }
 
   function renderDeals() {
-    var deals = (state.data && state.data.deals) || [];
+    var deals = pool();
     var list = sorted(deals.filter(matches));
 
     el.result.textContent = list.length + "개 상품";
@@ -323,11 +329,10 @@
   }
 
   function renderToss(deals) {
-    var list = sorted(deals.filter(function (deal) { return !!tossUrl(deal); }));
-    el.tossCount.textContent = String(list.length);
-    el.tossGrid.innerHTML = list.map(cardOf).join("");
-    el.tossTab.hidden = list.length === 0;
-    if (!list.length && state.tab === "toss") showTab("deals");
+    var count = deals.filter(function (deal) { return !!tossUrl(deal); }).length;
+    el.tossCount.textContent = String(count);
+    el.tossTab.hidden = count === 0;
+    if (!count && state.tab === "toss") showTab("deals", false);
   }
 
   /* ------------------------------------------------------------- list --- */
@@ -379,15 +384,25 @@
     var known = ["deals", "toss", "issues", "community"];
     if (known.indexOf(name) === -1) name = "deals";
     if (name === "toss" && state.data && el.tossTab.hidden) name = "deals";
+    var shopChanged = (state.tab === "toss") !== (name === "toss");
     state.tab = name;
 
+    // 핫딜·토스 탭은 같은 화면(검색·카테고리·정렬)을 쓰고 상품만 쇼핑몰별로 바뀐다
+    var panelName = name === "toss" ? "deals" : name;
+    ["deals", "issues", "community"].forEach(function (key) {
+      var panel = document.getElementById("panel-" + key);
+      if (panel) panel.hidden = key !== panelName;
+    });
     el.tabs.forEach(function (tab) {
       var on = tab.getAttribute("data-tab") === name;
       tab.classList.toggle("is-on", on);
       tab.setAttribute("aria-selected", on ? "true" : "false");
-      var panel = document.getElementById("panel-" + tab.getAttribute("data-tab"));
-      if (panel) panel.hidden = !on;
     });
+    if (shopChanged && state.data) {
+      state.filter = "all";
+      buildChips();
+      renderDeals();
+    }
 
     if (updateHash !== false) {
       try {
@@ -409,7 +424,7 @@
     var chip = event.target.closest(".chip");
     if (!chip) return;
     state.filter = chip.getAttribute("data-filter");
-    buildChips((state.data && state.data.deals) || []);
+    buildChips();
     renderDeals();
   });
 
@@ -428,7 +443,6 @@
   }
 
   el.grid.addEventListener("click", onCardClick);
-  el.tossGrid.addEventListener("click", onCardClick);
 
   var searchTimer = null;
   el.search.addEventListener("input", function () {
