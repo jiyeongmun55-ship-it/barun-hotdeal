@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T05:38:09+09:00",
- "updated_label": "12월 19일 05:38",
+ "updated_at": "2026-12-19T06:38:26+09:00",
+ "updated_label": "12월 19일 06:38",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -451,51 +451,42 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "앤트로픽 AI 주가",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20AI%20%EC%A3%BC%EA%B0%80",
-   "news_title": "앤트로픽 공동 창업자, 미 자수성가 여성 부자 1위…순자산 약 44조",
+   "keyword": "대법원장 탄핵 대학가 반발",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EB%8C%80%ED%95%99%EA%B0%80%20%EB%B0%98%EB%B0%9C",
+   "news_title": "서울대, ‘조희대 탄핵 규탄’ 학생총회 초읽기…소집 위한 인원 기준 충족",
    "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/international/international_general/1292700.html"
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNQzFhTWNBRmRuN01qRWJjbkxvdW1qMldhU0VJQVN1TUwzd0NRLTl5T2FvX2drSDZ5LU00YUJIQVhtZGdTZUFZTUlNWjZnME53THQ0b2l0YXp6U1lyVDFyUXJDNE9vQ3g3b09mZnQ3ZTIzZw?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "어벤져스 둠스데이",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4",
-   "news_title": "둠스데이",
-   "news_source": "X 트렌드",
-   "news_url": "https://twitter.com/search?q=%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4"
+   "keyword": "한미정상회담 트럼프",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%ED%8A%B8%EB%9F%BC%ED%94%84",
+   "news_title": "한미, ‘핵잠-마스가’ 구체화 주목… “트럼프 확실한 답변이 관건”",
+   "news_source": "동아일보",
+   "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YMndiUjhfZDBCTkNDc3Bzdm9fQ1kxdXB1OHM1VVludTNvNkFRblBiSUd5MXZTTGJPQzd3Wldya2VqbEh0b3RERUpQWThmb2N3M2N2MEoyT0tORmt6VDJRVFU2dkxkN2pDamNzR1U1RW94RTROZjE00gFmQVVfeXFMTlN1ZFR4QTh5MFNlM3dHczJfX2JpMFVZMnpvWTdlLUd5c0NpZ0tJRHBpWHVCRURGdXBqZDJKbEtSRnVUV3hIeEhXSjJqNjU2bktZa2RILTFpZElCVXB6MjlfWkNQODNn?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "베스티 공중파 1위",
+   "keyword": "이서진 장한나 비서진 논란",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%B2%A0%EC%8A%A4%ED%8B%B0%20%EA%B3%B5%EC%A4%91%ED%8C%8C%201%EC%9C%84",
-   "news_title": "베스티 기어코 공중파1위 했네요",
-   "news_source": "클리앙",
-   "news_url": "https://www.clien.net/service/board/park/19310771?od=T31&po=0&category=0&groupCd="
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%84%9C%EC%A7%84%20%EC%9E%A5%ED%95%9C%EB%82%98%20%EB%B9%84%EC%84%9C%EC%A7%84%20%EB%85%BC%EB%9E%80",
+   "news_title": "이서진, 간부회의서 들락날락..‘예술의전당 사장’ 장한나 “그러면 안돼” (‘비서진’)",
+   "news_source": "미주중앙일보",
+   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DZ05DN0VFWVhmZXVGVGFqSDVURnlDQnI4V2JkSXhqUlZ4dTZRRk95czVROEFGYkhkaEdEQ19Xa25CSGFKaktseEJZLW9QeGlPOVR4d2RXSUR2dGR4bk5ZU1V3?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "주말 한파 눈 예보",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%EB%A7%90%20%ED%95%9C%ED%8C%8C%20%EB%88%88%20%EC%98%88%EB%B3%B4",
-   "news_title": "\"포근했던 12월 끝\"...주말 체감 -10℃, 일요일엔 눈",
-   "news_source": "YTN",
-   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1paGRTdFZwN2t3b0Z3NDV0enVxZlEwbFhJYnlQQjFQd2V1RlpNYW5rbWtDY1BJeGFNbWZ6Qkp6ekZJaDNwZWJLTzBRc2VpelRiYVhReGpwYkdfWEdfY3c?oc=5"
+   "keyword": "대통령 지지율 최저 기록",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%20%EC%B5%9C%EC%A0%80%20%EA%B8%B0%EB%A1%9D",
+   "news_title": "李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽]",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLWFMZTdGYnM5MklrQ2RISjFqNTdkX1RRUDAxenRSd0sxcHVfRC00bEVGU1RGcW91dlRBUGlmR3N5RExaUHNCYXJVLUQyem55S0ItWTYwWTF5M3VZb2lUSDhSNWhvX3JEaFRoN2c0SmFGQ1RsdjYxSGg4ZzJHSm9DZmVPeEtNdw?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "지방 부동산 및 경매",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%EB%B0%A9%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EB%B0%8F%20%EA%B2%BD%EB%A7%A4",
-   "news_title": "6.9억 김포아파트 41억 낙찰…\"0 하나 더 써서 차 한 대 날릴 판\"",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/008/0005457515?ntype=RANKING"
-  },
-  {
-   "rank": 6,
    "keyword": "한국은행 지방 이전 반대",
    "category": "경제",
    "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%8C%80",
@@ -504,49 +495,58 @@
    "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zY2NXVkcxMzV4TXRpSWxUQjBWbUZoalM1dVhCeG42Q3JLaXViOGZNOFU1VnF5M0lKQ1VBdG41V251VmlaX19XbWtfSE5sNzR1a2hQLVl0MGpEaU1NRnRmM1hMSjJiZnloZ19Uam1GTEl5MmhLd3fSAXZBVV95cUxPTDUtMGlGQmdlN0ktTHRYUGRrZHFCY3FyRzE4cjBLNjlYTWpwajlWOTREVnl2R29RaHRqRWxVejF5T1hPSE4xVEMybzF3MG4teU54WFktR3ZqbWR3UURYVXBObU5FNkd6NVNIblVObER6dTVxNW5R?oc=5"
   },
   {
+   "rank": 6,
+   "keyword": "뉴욕증시 랠리 지속",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%89%B4%EC%9A%95%EC%A6%9D%EC%8B%9C%20%EB%9E%A0%EB%A6%AC%20%EC%A7%80%EC%86%8D",
+   "news_title": "[뉴욕증시-1보] 반도체 주춤해도 랠리는 계속…3대 지수 사흘째 동반↑",
+   "news_source": "연합인포맥스",
+   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBITmNhaE1mcy04TmE5Zm80UzFEelR1amNJTkR0Z3F3Y1o2RzdfcURZSVY2VWEtSzlVWExWS3UzR1R0Vi02cGVOdm91NXhHN2ZDU0xmbEx3ZGp4TkdSVXEzcENzdHh2S1h2aldzT2M4QVE?oc=5"
+  },
+  {
    "rank": 7,
-   "keyword": "한미 정상회담 트럼프",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%ED%8A%B8%EB%9F%BC%ED%94%84",
-   "news_title": "한미, ‘핵잠-마스가’ 구체화 주목… “트럼프 확실한 답변이 관건”",
-   "news_source": "동아일보",
-   "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YMndiUjhfZDBCTkNDc3Bzdm9fQ1kxdXB1OHM1VVludTNvNkFRblBiSUd5MXZTTGJPQzd3Wldya2VqbEh0b3RERUpQWThmb2N3M2N2MEoyT0tORmt6VDJRVFU2dkxkN2pDamNzR1U1RW94RTROZjE00gFmQVVfeXFMTlN1ZFR4QTh5MFNlM3dHczJfX2JpMFVZMnpvWTdlLUd5c0NpZ0tJRHBpWHVCRURGdXBqZDJKbEtSRnVUV3hIeEhXSjJqNjU2bktZa2RILTFpZElCVXB6MjlfWkNQODNn?oc=5"
+   "keyword": "스타일리시 뮤직뱅크 1위",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A6%AC%EC%8B%9C%20%EB%AE%A4%EC%A7%81%EB%B1%85%ED%81%AC%201%EC%9C%84",
+   "news_title": "오늘자 뮤직뱅크 1위",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4439052807"
   },
   {
    "rank": 8,
-   "keyword": "일본 독도 영유권 주장",
+   "keyword": "일본 독도 영유권 억지 주장",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EB%8F%85%EB%8F%84%20%EC%98%81%EC%9C%A0%EA%B6%8C%20%EC%A3%BC%EC%9E%A5",
-   "news_title": "日, 개정 안보 3문서에서도 독도 영유권 억지 주장 되풀이",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83MHVxNndGZjlHeERYemYwdFdidnA2S2pBU2w2Nm03YmVHOFBhcGkyVUpFcWRiRHVaVGFDdmg3X3dFQ21iRU0wakxqaDM2Q05ta21oSEJzX3VlRW9jUnF6RlZKWWd3bWw1YkdiM0ZpY2swNTlaZEHSAXZBVV95cUxQMmRQenl4amNBbW1VMXBodGRvQ3Nvc1BaNHpGZHZpVEhvR3BPY2ZpUzM1Y3dkVktRSFRLbXdsdGlOeng1dDg5bEg1MEJhMXo3dTdvcVpXV2JRTmpfb3k1XzlYZWlpb0s2NnVKcEtIQUJFQXBQSGJ3?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EB%8F%85%EB%8F%84%20%EC%98%81%EC%9C%A0%EA%B6%8C%20%EC%96%B5%EC%A7%80%20%EC%A3%BC%EC%9E%A5",
+   "news_title": "일 '독도는 일본 땅' 또 억지 주장…정부, 일 공사·무관 초치",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900197&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 9,
-   "keyword": "호르무즈 해협 상선 피격",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%98%B8%EB%A5%B4%EB%AC%B4%EC%A6%88%20%ED%95%B4%ED%98%91%20%EC%83%81%EC%84%A0%20%ED%94%BC%EA%B2%A9",
-   "news_title": "이란전 발발 후 호르무즈 일대 상선 피격 최소 200건…선원 27명 사망",
-   "news_source": "뉴스1",
-   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yT1EwcTdXZjgtTS1SR0oxdGRxemNFWjZtTnhFTHFROFRfV09BYk9nSTA2QzB5WTVERFdaZHlqTDdiZzB0QWt1eWZBTVZEcWR0cGVFYWRQdkdYRndaa2xLd2Nn?oc=5"
+   "keyword": "김포 아파트 41억 낙찰",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%ED%8F%AC%20%EC%95%84%ED%8C%8C%ED%8A%B8%2041%EC%96%B5%20%EB%82%99%EC%B0%B0",
+   "news_title": "6억대 김포 아파트가 41억원에 낙찰… ‘0’ 하나 실수한 대가는",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/366/0001212680?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "황인범 활약",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%ED%99%A9%EC%9D%B8%EB%B2%94%20%ED%99%9C%EC%95%BD",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
+   "keyword": "주말 영하권 강추위와 눈",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%EB%A7%90%20%EC%98%81%ED%95%98%EA%B6%8C%20%EA%B0%95%EC%B6%94%EC%9C%84%EC%99%80%20%EB%88%88",
+   "news_title": "\"포근했던 12월 끝\"...주말 체감 -10℃, 일요일엔 눈",
+   "news_source": "YTN",
+   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1paGRTdFZwN2t3b0Z3NDV0enVxZlEwbFhJYnlQQjFQd2V1RlpNYW5rbWtDY1BJeGFNbWZ6Qkp6ekZJaDNwZWJLTzBRc2VpelRiYVhReGpwYkdfWEdfY3c?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 7,
-   "title": "앱테크로 돈 버는 거 은근 쏠쏠하네요",
-   "category": "생활",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19310781?od=T31&po=0&category=0&groupCd="
+   "rank": 4,
+   "title": "렉서스에서 제일 비싼 차 LM500h 실물",
+   "category": "IT",
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491154&_dcbest=1&page=1"
   }
  ],
  "counts": {
@@ -554,5 +554,5 @@
   "trends": 10,
   "community": 1
  },
- "digest": "978fb069404014ceb2220b4c01a3c7ecde599db2be2eafcfdfc94e553bccc2b0"
+ "digest": "3363814da2a4eb165ad57f91615d0b604e9bc45e8fea15dd28327dff77f1a672"
 }
