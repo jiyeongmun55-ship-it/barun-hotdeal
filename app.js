@@ -6,6 +6,7 @@
     data: null,
     links: {},
     toss: {},
+    tossItems: [],
     filter: "all",
     query: "",
     sort: "discount",
@@ -146,11 +147,98 @@
     });
   }
 
+  /* ------------------------------------------------ 직접 넣은 토스 상품 --- */
+
+  // scripts/fetch_deals.py 의 CATEGORY_RULES 와 같은 규칙 (바꿀 때 둘 다 고칠 것)
+  var CATEGORY_RULES = [
+    ["가전·디지털", ["청소기", "다리미", "건전지", "충전", "케이블", "이어폰", "스피커",
+      "모니터", "키보드", "마우스", "조명", "가습기", "선풍기", "밥솥",
+      "에어프라이어", "블렌더", "냉장고", "공기청정"]],
+    ["뷰티·패션", ["크림", "세럼", "로션", "스킨", "필링", "마스크", "각질패드", "향수",
+      "샴푸", "바디", "양말", "티셔츠", "의류", "신발", "가방"]],
+    ["식품·음료", ["계란", "김치", "콤부차", "아메리카노", "커피", "육수", "멸치", "생수",
+      "음료", "주스", "과자", "라면", "간식", "쌀", "고기", "해산물", "디저트",
+      "빵", "유제품", "우유", "녹차", "홍차", "과일", "채소", "정육"]],
+    ["생활·주방", ["세제", "유연제", "유연시트", "세탁", "표백", "물티슈", "휴지", "행주",
+      "수세미", "용기", "프라이팬", "냄비", "식기", "커튼", "소파패드", "매트",
+      "베개", "이불", "수납", "정리", "행거", "방향제", "디퓨저", "타월", "수건", "주방",
+      "키친", "홈/키친"]],
+    ["계절·방한", ["핫팩", "발난로", "난로", "넥워머", "바라클라바", "기모", "방한", "겨울",
+      "장갑", "전기요", "온수매트", "크리스마스", "트리 "]]
+  ];
+
+  function classify(title) {
+    var text = String(title || "").toLowerCase();
+    for (var i = 0; i < CATEGORY_RULES.length; i++) {
+      var words = CATEGORY_RULES[i][1];
+      for (var j = 0; j < words.length; j++) {
+        if (text.indexOf(words[j].toLowerCase()) !== -1) return CATEGORY_RULES[i][0];
+      }
+    }
+    return "생활·주방";
+  }
+
+  function toWon(value) {
+    var num = typeof value === "number" ? value : Number(String(value || "").replace(/[^0-9.]/g, ""));
+    return isFinite(num) && num > 0 ? Math.round(num) : 0;
+  }
+
+  function wonText(num) {
+    return num.toLocaleString("ko-KR") + "원";
+  }
+
+  function checkedLabel(text) {
+    var match = /^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(String(text || ""));
+    return match ? Number(match[2]) + "월 " + Number(match[3]) + "일 확인 가격" : "";
+  }
+
+  // toss.json 의 items 를 핫딜 카드와 같은 모양으로 바꾼다. 이름·가격·https 링크가 없으면 건너뜀
+  function normalizeTossItems(json) {
+    var items = json && Array.isArray(json.items) ? json.items : [];
+    var out = [];
+    items.forEach(function (item, index) {
+      if (!item || typeof item !== "object") return;
+      var title = String(item.title || "").trim();
+      var link = String(item.link || "").trim();
+      var price = toWon(item.price);
+      if (!title || !price || !/^https:\/\//i.test(link)) return;
+      var orig = toWon(item.orig_price);
+      if (orig <= price) orig = 0;
+      var discount = orig ? Math.round((1 - price / orig) * 1000) / 10 : 0;
+      out.push({
+        product_id: "toss-" + index,
+        manual: true,
+        title: title,
+        category: String(item.category || "").trim() || classify(title),
+        price: wonText(price),
+        price_num: price,
+        orig_price: orig ? wonText(orig) : "",
+        orig_num: orig,
+        discount: discount ? discount + "%" : "",
+        discount_num: discount,
+        price_label: checkedLabel(item.checked),
+        unit: "",
+        rocket: false,
+        is_low: false,
+        toss_url: link
+      });
+    });
+    return out;
+  }
+
+  function fetchTossItems() {
+    return fetch("toss.json", { cache: "no-store" })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(normalizeTossItems)
+      .catch(function () { return []; });
+  }
+
   function start() {
     el.fail.hidden = true;
-    Promise.all([fetchData(), fetchLinks()]).then(function (results) {
+    Promise.all([fetchData(), fetchLinks(), fetchTossItems()]).then(function (results) {
       var data = results[0];
       state.data = data;
+      state.tossItems = results[2] || [];
       var links = results[1] || {};
       state.links = links.coupang || {};
       state.toss = links.toss || {};
@@ -174,8 +262,8 @@
     el.footStamp.textContent = label ? "마지막 갱신 " + label : "매시간 자동 갱신";
     el.count.textContent = deals.length ? String(deals.length) : "0";
 
-    showTossDisclosure(deals);
-    renderToss(deals);
+    showTossDisclosure();
+    renderToss();
     buildChips();
     renderDeals();
     renderTrends(data.trends || []);
@@ -183,11 +271,17 @@
   }
 
   function tossUrl(deal) {
-    return state.toss[String(deal.product_id)] || "";
+    return deal.toss_url || state.toss[String(deal.product_id)] || "";
   }
 
-  function showTossDisclosure(deals) {
-    var any = deals.some(function (deal) { return !!tossUrl(deal); });
+  // 토스 탭 상품: 쿠팡 핫딜 중 토스 링크를 짝지은 상품 + toss.json 에 직접 넣은 상품
+  function tossDeals() {
+    var deals = (state.data && state.data.deals) || [];
+    return deals.filter(function (deal) { return !!tossUrl(deal); }).concat(state.tossItems);
+  }
+
+  function showTossDisclosure() {
+    var any = tossDeals().length > 0;
     Array.prototype.forEach.call(document.querySelectorAll(".disc-toss"), function (node) {
       node.hidden = !any;
     });
@@ -199,7 +293,7 @@
   function pool() {
     var deals = (state.data && state.data.deals) || [];
     if (state.tab !== "toss") return deals;
-    return deals.filter(function (deal) { return !!tossUrl(deal); });
+    return tossDeals();
   }
 
   function buildChips() {
@@ -308,7 +402,11 @@
       "</div>" +
       '<h2 class="card__title">' + esc(deal.title) + "</h2>" +
       '<div class="price">' + priceBits.join("") + "</div>" +
-      (isToss ? '<p class="alt-note">표시 가격은 쿠팡 기준이에요. 토스쇼핑 가격은 다를 수 있어요.</p>' : "") +
+      (isToss
+        ? '<p class="alt-note">' + (deal.manual
+            ? "토스쇼핑 가격은 바뀔 수 있어요. 결제 전에 확인해 주세요."
+            : "표시 가격은 쿠팡 기준이에요. 토스쇼핑 가격은 다를 수 있어요.") + "</p>"
+        : "") +
       '<div class="card__cta">' +
         buyButton +
         '<button type="button" class="copy" data-url="' + esc(url) + '">링크 복사</button>' +
@@ -328,8 +426,8 @@
     el.empty.hidden = list.length > 0;
   }
 
-  function renderToss(deals) {
-    var count = deals.filter(function (deal) { return !!tossUrl(deal); }).length;
+  function renderToss() {
+    var count = tossDeals().length;
     el.tossCount.textContent = String(count);
     el.tossTab.hidden = count === 0;
     if (!count && state.tab === "toss") showTab("deals", false);
@@ -400,6 +498,8 @@
     });
     if (shopChanged && state.data) {
       state.filter = "all";
+      state.query = "";
+      el.search.value = "";
       buildChips();
       renderDeals();
     }
