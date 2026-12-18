@@ -7,6 +7,7 @@
     links: {},
     toss: {},
     tossItems: [],
+    tossPages: [],
     filter: "all",
     query: "",
     sort: "discount",
@@ -22,6 +23,9 @@
     tossTab: document.getElementById("tab-toss"),
     tossCount: document.getElementById("tossCount"),
     empty: document.getElementById("dealsEmpty"),
+    tossPages: document.getElementById("tossPages"),
+    bar: document.querySelector("#panel-deals .bar"),
+    sortbar: document.querySelector("#panel-deals .sortbar"),
     result: document.getElementById("resultCount"),
     search: document.getElementById("search"),
     sort: document.getElementById("sort"),
@@ -226,11 +230,30 @@
     return out;
   }
 
+  // toss.json 의 pages: 상품 없이 토스쇼핑 페이지(쇼핑 홈·특가 등)로 가는 쉐어링크
+  function normalizeTossPages(json) {
+    var pages = json && Array.isArray(json.pages) ? json.pages : [];
+    var out = [];
+    pages.forEach(function (page) {
+      if (!page || typeof page !== "object") return;
+      var link = String(page.link || "").trim();
+      if (!/^https:\/\//i.test(link)) return;
+      out.push({
+        title: String(page.title || "").trim() || "토스쇼핑 둘러보기",
+        desc: String(page.desc || "").trim(),
+        link: link
+      });
+    });
+    return out;
+  }
+
   function fetchTossItems() {
     return fetch("toss.json", { cache: "no-store" })
       .then(function (res) { return res.ok ? res.json() : null; })
-      .then(normalizeTossItems)
-      .catch(function () { return []; });
+      .then(function (json) {
+        return { items: normalizeTossItems(json), pages: normalizeTossPages(json) };
+      })
+      .catch(function () { return { items: [], pages: [] }; });
   }
 
   function start() {
@@ -238,7 +261,8 @@
     Promise.all([fetchData(), fetchLinks(), fetchTossItems()]).then(function (results) {
       var data = results[0];
       state.data = data;
-      state.tossItems = results[2] || [];
+      state.tossItems = (results[2] && results[2].items) || [];
+      state.tossPages = (results[2] && results[2].pages) || [];
       var links = results[1] || {};
       state.links = links.coupang || {};
       state.toss = links.toss || {};
@@ -281,7 +305,7 @@
   }
 
   function showTossDisclosure() {
-    var any = tossDeals().length > 0;
+    var any = tossDeals().length > 0 || state.tossPages.length > 0;
     Array.prototype.forEach.call(document.querySelectorAll(".disc-toss"), function (node) {
       node.hidden = !any;
     });
@@ -418,20 +442,41 @@
     "</article>";
   }
 
+  function renderTossPages() {
+    var show = state.tab === "toss" && state.tossPages.length > 0;
+    el.tossPages.hidden = !show;
+    if (!show) return;
+    el.tossPages.innerHTML = state.tossPages.map(function (page) {
+      return '<a class="toss-page" href="' + esc(page.link) + '" target="_blank" rel="noopener noreferrer sponsored">' +
+        '<span class="toss-page__title">' + esc(page.title) + "</span>" +
+        (page.desc ? '<span class="toss-page__desc">' + esc(page.desc) + "</span>" : "") +
+        '<span class="toss-page__go">토스쇼핑에서 보기 ›</span>' +
+      "</a>";
+    }).join("");
+  }
+
   function renderDeals() {
     var deals = pool();
     var list = sorted(deals.filter(matches));
+    // 토스 탭에 상품이 하나도 없으면(페이지 링크만 있으면) 검색·필터·정렬은 숨긴다
+    var bare = state.tab === "toss" && deals.length === 0;
 
+    renderTossPages();
+    el.bar.hidden = bare;
+    el.chips.hidden = bare;
+    el.sortbar.hidden = bare;
     el.result.textContent = list.length + "개 상품";
     el.grid.innerHTML = list.map(cardOf).join("");
-    el.empty.hidden = list.length > 0;
+    el.empty.hidden = bare || list.length > 0;
   }
 
   function renderToss() {
     var count = tossDeals().length;
+    var any = count > 0 || state.tossPages.length > 0;
     el.tossCount.textContent = String(count);
-    el.tossTab.hidden = count === 0;
-    if (!count && state.tab === "toss") showTab("deals", false);
+    el.tossCount.hidden = count === 0;
+    el.tossTab.hidden = !any;
+    if (!any && state.tab === "toss") showTab("deals", false);
   }
 
   /* ------------------------------------------------------------- list --- */

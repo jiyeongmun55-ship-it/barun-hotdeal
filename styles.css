@@ -433,6 +433,30 @@ body {
 .copy--post { width: 100%; margin-top: 8px; }
 
 .buy--toss { background: #3182f6; }
+
+/* hidden 속성이 display 규칙에 덮이지 않도록 */
+.bar[hidden], .chips[hidden], .sortbar[hidden], .toss-pages[hidden] { display: none; }
+
+.toss-pages {
+  display: grid;
+  gap: 10px;
+  margin: 14px 0 4px;
+}
+.toss-page {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 18px;
+  border-radius: var(--r);
+  background: #3182f6;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+}
+.toss-page__title { font-size: 17px; font-weight: 800; }
+.toss-page__desc { font-size: 13px; opacity: .9; }
+.toss-page__go { margin-top: 6px; font-size: 13.5px; font-weight: 700; }
+.toss-page:active { transform: scale(.99); }
 .alt-note {
   margin: 0 2px;
   color: var(--ink-3);

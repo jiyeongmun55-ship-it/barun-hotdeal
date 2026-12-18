@@ -101,6 +101,25 @@ def check_toss(data, problems):
     return count
 
 
+def check_toss_pages(data, problems):
+    pages = data.get("pages", []) if isinstance(data, dict) else []
+    if not isinstance(pages, list):
+        problems.append('toss.json 의 "pages" 는 [ ... ] 목록이어야 합니다.')
+        return 0
+    count = 0
+    for index, page in enumerate(pages, 1):
+        label = "toss.json pages %d번째" % index
+        if not isinstance(page, dict):
+            problems.append("%s: { } 로 감싼 모양이 아닙니다." % label)
+            continue
+        link = page.get("link")
+        if not isinstance(link, str) or not HTTPS.match(link.strip()):
+            problems.append("%s: link 가 https:// 로 시작하지 않아 버튼이 나오지 않습니다." % label)
+            continue
+        count += 1
+    return count
+
+
 def main():
     problems = []
     links = load("links.json", problems)
@@ -108,13 +127,14 @@ def main():
         check_links(links, problems)
     toss = load("toss.json", problems)
     shown = check_toss(toss, problems) if toss is not None else 0
+    page_count = check_toss_pages(toss, problems) if toss is not None else 0
 
     if problems:
         print("고칠 곳이 %d군데 있습니다:" % len(problems))
         for problem in problems:
             print(" - " + problem)
         return 1
-    print("links.json · toss.json 이상 없음 (toss.json 상품 %d개가 토스 탭에 나옵니다)" % shown)
+    print("links.json · toss.json 이상 없음 (토스 탭: 직접 넣은 상품 %d개, 페이지 버튼 %d개)" % (shown, page_count))
     return 0
 
 
