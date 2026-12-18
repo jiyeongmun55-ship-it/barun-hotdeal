@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T14:44:20+09:00",
- "updated_label": "12월 18일 14:44",
+ "updated_at": "2026-12-18T15:58:22+09:00",
+ "updated_label": "12월 18일 15:58",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -432,115 +432,100 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "둠스데이 영화 논란",
+   "keyword": "토지거래허가구역 6개월 연장",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80%EA%B5%AC%EC%97%AD%206%EA%B0%9C%EC%9B%94%20%EC%97%B0%EC%9E%A5",
+   "news_title": "[속보] 서울 전역·경기 12곳 토지거래허가구역 6개월 연장",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12UC0xaEVFWjhSMTZuNDBWRThDVWVvNElSd2NLZXo3aER0MFk4RTJJUkxOZ1hkVHRtOG1PV2EtOUZZblJwMDh5WktIU0pCMGhrb0xOLWNEU0RhN3owUmhEQm9tMEUwdFRWTDktNUFrSXIwU1ItZkHSAXZBVV95cUxPNk5PZzJOSWFyMzJwN21fTy0tWkM0U05wSEJVYW51RnhXWVBRMGYzT0pKcU5ybWJoUUcxVFQ1OTRveWdjdGRrVjg3VFp2WDJsWDlPUVFfazYtZUpBSkpvblNyaHZXR043TXRrQTFRX2JnNUkwV2pR?oc=5"
+  },
+  {
+   "rank": 2,
+   "keyword": "어벤져스 둠스데이",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20%EC%98%81%ED%99%94%20%EB%85%BC%EB%9E%80",
+   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4",
    "news_title": "둠스데이",
    "news_source": "X 트렌드",
    "news_url": "https://twitter.com/search?q=%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4"
   },
   {
-   "rank": 2,
-   "keyword": "용인 반도체 클러스터",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%9A%A9%EC%9D%B8%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0",
-   "news_title": "SK하이닉스, 정부·안성시와 용인 반도체 클러스터 상생협력 강화",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/economy/marketing/1292633.html"
-  },
-  {
    "rank": 3,
-   "keyword": "토지거래허가구역 연장",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80%EA%B5%AC%EC%97%AD%20%EC%97%B0%EC%9E%A5",
-   "news_title": "속보 서울·경기 12개 지역 토지거래허가구역 6개월 연장",
-   "news_source": "YTN",
-   "news_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tanB6TjFRTklvTW15UEdyOTRrYmQzR0tUMkdVek82Q0kybVZPWUhVLWZfY29QcTlqYzZsUkliVlVXaFNOeVFWaEowRGh1M05CeVlrWW9TZUM2SS1aclJtUHctaw?oc=5"
+   "keyword": "상상인플러스저축은행 해킹",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%83%81%EC%83%81%EC%9D%B8%ED%94%8C%EB%9F%AC%EC%8A%A4%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89%20%ED%95%B4%ED%82%B9",
+   "news_title": "상상인플러스저축은행 또 해킹…통장 비밀번호까지 유출",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261218119000002"
   },
   {
    "rank": 4,
-   "keyword": "홍창기 보상선수 박민",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%ED%99%8D%EC%B0%BD%EA%B8%B0%20%EB%B3%B4%EC%83%81%EC%84%A0%EC%88%98%20%EB%B0%95%EB%AF%BC",
-   "news_title": "프로야구 LG, FA 홍창기 보상선수로 KIA 내야수 박민 지명",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261218105800007"
+   "keyword": "중국 도축장 충격 실태",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B5%AD%20%EB%8F%84%EC%B6%95%EC%9E%A5%20%EC%B6%A9%EA%B2%A9%20%EC%8B%A4%ED%83%9C",
+   "news_title": "[포착] “온몸에 붉은 반점, 배엔 거대한 종양” 중국서 싹 사라진 영상…도축장 ‘충격 실태’",
+   "news_source": "서울신문",
+   "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wRVlwVHd5dzdDMktzY2VpSEoxNmZIdnRqZkdvYUNUM2F5eUVQZ2NqaWdNYnBnR1VGN0pCSWlfWHZKSFZXYjBmLUZlaDdnaUllNjNkX1VqaDJzU1ZZQ2piS01LdHFqbDdlc0JvYVhfNG9UMHZVdmJF?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "한미정상회담 순방",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EC%88%9C%EB%B0%A9",
-   "news_title": "페루 방문 마친 이 대통령, 마러라고행…내일 새벽 한미 정상회담",
-   "news_source": "SBS",
-   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899540&plink=RSSLINK&cooper=RSSREADER"
+   "keyword": "한국은행 지방 이전 논란",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
+   "news_title": "“심장 분리” 총재 이어 간부, 중간관리자까지…한은 내부 ‘이전 반대론’ 확산",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Sc2RGOGtvM2xtLS11OXBGa2h4bXNGSG1xU19RZnZyazBTSm5ueDBCYVdoalF3MF83TTdqTlNNa3BrRFdYMWctQ1JYbGdmaFpBY2VfbDNBbEdKMnFjWVB2MjNaajhPU1U?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "장동혁 당원게시판",
+   "keyword": "베트남 항공기 맨발 진상",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%8F%99%ED%98%81%20%EB%8B%B9%EC%9B%90%EA%B2%8C%EC%8B%9C%ED%8C%90",
-   "news_title": "장동혁, ’당원게시판 사태’ 추가 자료 공개…“한동훈 가족 외 제3자 계정 확인“",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUNy1hODFGS05iZDVkRW0yamdlWUNoalFPQUtqQ3hwaWplbUxqaU5xQ2JrVmNDZHpJRnE0X1ctMHZKa1NUOWY4REFxdXB3eWtHdVl3WWo2WGpTWGtkMDVwa2NqX19fbVE?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%B2%A0%ED%8A%B8%EB%82%A8%20%ED%95%AD%EA%B3%B5%EA%B8%B0%20%EB%A7%A8%EB%B0%9C%20%EC%A7%84%EC%83%81",
+   "news_title": "비행기 女승객이 맨발 쭉 뻗어 복도·벽까지… “국제 망신, 같은 한국인으로서 부끄러워”",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/081/0003710130?ntype=RANKING"
   },
   {
    "rank": 7,
-   "keyword": "일본 금리 인상",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EA%B8%88%EB%A6%AC%20%EC%9D%B8%EC%83%81",
-   "news_title": "일본, 기준금리 또 1.5% 인상…31년만에 최고치",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/international/international_general/1292634.html"
+   "keyword": "양산 산후조리원 성추행",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%96%91%EC%82%B0%20%EC%82%B0%ED%9B%84%EC%A1%B0%EB%A6%AC%EC%9B%90%20%EC%84%B1%EC%B6%94%ED%96%89",
+   "news_title": "[속보] 30대男이 잠든 산모들 성추행… 양산 산후조리원 ‘발칵’ 현행범 체포",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/081/0003710297?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "고려대 학생총회",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C",
-   "news_title": "고려대 학생총회 2년 만 개최…'曺탄핵 규탄 결의' 새벽 채택(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WOGpmYlM0WDV0REdZSHlfUXJMaDZJR1piaXhUdk81bXFYX1BIT0pFbVVyOEFLUEhWQ25aaHF6NDZ2SFAtNzVPOG5TU0VISXpPWEZYNVJpYi1LNlXSAWBBVV95cUxPWm9IOEh0VDZqVlJNTTg2WTZvMVplZ2RrYnA0cVNnbWNfUW15Z1lFZGc0ay1CLU9nQ1dzcThrdThaY1VNc3JreFU2dUMtY2VWcGxUcGZWLUJsVExPMkVqa3I?oc=5"
+   "keyword": "마이크론 실적 호조",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%8B%A4%EC%A0%81%20%ED%98%B8%EC%A1%B0",
+   "news_title": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)",
+   "news_source": "연합인포맥스",
+   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QZjNVeTNqRTFZZVZlVEVlNGYtVmRhSFAzUmNnU2twOTJKOTloYWk4VlU1NjBPSlhZQU5Dc081clh0LTFVVS1JZkcwZEd6NUIyNnFwd1Y3TUxHMkFKc09OdGVUdnFsbjExUEtmcE5GVVY?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "쌍둥이자리 유성우",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%8C%8D%EB%91%A5%EC%9D%B4%EC%9E%90%EB%A6%AC%20%EC%9C%A0%EC%84%B1%EC%9A%B0",
-   "news_title": "[사이테크+] 베들레헴의 별, 실제 천체였을까…궤도역학으로 풀어보니",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ReEV5ZkI4S3ZVNEZ4Wm02N3JabVFyRTdReVVZOU1aX1NwblVMRC1MQ3MxVDdMNjFqcjc3eS1SQmZqSkVFQXhGTWVoVXhrbEJtOWtiUHZYMnZzYkHSAWBBVV95cUxQdlZIeXZEbUZsR0w4cjQxVUZ0THlGLUpheXYxQkZ6cENzNkdZZWhGX25vQzhoTHVJaVU0RmlBd19XOHpTSmRBV3UxOE50YXF6TUtCemt4NU5wN0ZsU1V3X3E?oc=5"
+   "keyword": "평택 위험물 창고 붕괴",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8F%89%ED%83%9D%20%EC%9C%84%ED%97%98%EB%AC%BC%20%EC%B0%BD%EA%B3%A0%20%EB%B6%95%EA%B4%B4",
+   "news_title": "[사건현장] 평택 붕괴 현장서 고립 작업자 2명 숨진 채 발견",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XMVdSZlVHeFVjNEcwaHBSMzF2OWN4bTBVajNid2s0WEFxdmdmS2kxbDZpZkZPb1FNeGJSWnBLVkQtRXRjN19ZN0VBUFNQOGNId2diQXNscGZNM3hJdGY2WGpUU2liUlU?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "정은채 김충재 결별",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%9D%80%EC%B1%84%20%EA%B9%80%EC%B6%A9%EC%9E%AC%20%EA%B2%B0%EB%B3%84",
-   "news_title": "정은채·김충재, 공개 연애 3년 만에 결별…\"서로의 앞날 응원\"",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfVERJS3hsdEhWeVU2c2pLYkY1QXhWZmtib0x1YlRPSXFjbGhmWTdOUlFHZTM1SU9NS2RkLU5rTTB6UHhCM0ZrdW4yR1JxTF9ZaVM5dlB0b2hLaTVERm5UQVNCMDI0cEU?oc=5"
+   "keyword": "대동 회생절차 신청",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%8F%99%20%ED%9A%8C%EC%83%9D%EC%A0%88%EC%B0%A8%20%EC%8B%A0%EC%B2%AD",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
   }
  ],
- "community": [
-  {
-   "rank": 2,
-   "title": "월 4만원 내고 분리수거 안 해요... MZ들 지갑 여는 이유",
-   "category": "생활",
-   "source": "더쿠",
-   "url": "https://theqoo.net/hot/4438704367"
-  },
-  {
-   "rank": 4,
-   "title": "요즘 빵집 자동 계산 시스템 수준",
-   "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228803"
-  }
- ],
+ "community": [],
  "counts": {
   "deals": 22,
   "trends": 10,
-  "community": 2
+  "community": 0
  },
- "digest": "12dc4c056d2afd9e37d770c97f51ae4af3ad95eb3f6b2f39bedbb475b0cfd389"
+ "digest": "bb104c40de006a2fa689fa9b32653009d27f5cd1c7cb5aaa2c51504d6183086f"
 }
