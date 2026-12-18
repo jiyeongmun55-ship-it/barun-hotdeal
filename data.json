@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T19:45:55+09:00",
- "updated_label": "12월 18일 19:45",
+ "updated_at": "2026-12-18T20:41:58+09:00",
+ "updated_label": "12월 18일 20:41",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -451,6 +451,33 @@
  "trends": [
   {
    "rank": 1,
+   "keyword": "kbs",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=kbs",
+   "news_title": "[한갤] kbs 가요대축제 17-18 사녹 후기(베스티, 키오프 feat 이즈나 미야오 권은비)",
+   "news_source": "디시인사이드",
+   "news_url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490871&_dcbest=1&page=1"
+  },
+  {
+   "rank": 2,
+   "keyword": "장동혁, 한동훈 겨냥",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%8F%99%ED%98%81%2C%20%ED%95%9C%EB%8F%99%ED%9B%88%20%EA%B2%A8%EB%83%A5",
+   "news_title": "장동혁 “‘당게 사건’ 동일 IP에 한동훈 가족 외 3명 더 팀으로 움직여…글 쓴 한동훈은 70년대생”",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96eEc2b3JHWWpqMjVHc0tKam5ibldlY204bVFHdEZDakhKMzNVZHdCQmUyZ09XNmdzd2NkeWxFQk13NExoeGtKY2J2UDhzdGxfV3BIV0dwNjhqQdIBX0FVX3lxTE9kUDl0dnMzRkhSVHp2OHQ1NnlhUnlUMENva1JXaGRnOXRBTVBieHhMdTN5Y2tSOEVQZjhmQTVEaWxReS1tN2p0d2N3Q0dsLWZEUkY2cjZxdS1WQzNZWkxB?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "판사들 대법원장 탄핵 유감",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8C%90%EC%82%AC%EB%93%A4%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EC%9C%A0%EA%B0%90",
+   "news_title": "서울 법원 2곳 판사회의…“조희대 탄핵 유감” 입장 잇달아 내놔",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/society/society_general/1292692.html"
+  },
+  {
+   "rank": 4,
    "keyword": "선관위 특검 구속영장",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EC%84%A0%EA%B4%80%EC%9C%84%20%ED%8A%B9%EA%B2%80%20%EA%B5%AC%EC%86%8D%EC%98%81%EC%9E%A5",
@@ -459,107 +486,65 @@
    "news_url": "https://www.hani.co.kr/arti/society/society_general/1292694.html"
   },
   {
-   "rank": 2,
-   "keyword": "대법원장 탄핵 소추",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EC%86%8C%EC%B6%94",
-   "news_title": "서울대도 ‘탄핵 규탄’ 학생총회 소집 연서명…로스쿨 학생들은 시국선언",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHTW95U29RbFFoQ2VnUUFVV1dPMzVKSWYyWVFKbUstRmotMjQzNW4zeEZlWHBTLWg4RnRqbFJBeUhKcVF1dmhteHRSdzJWNTU1RUhMcFZFWVhjZElFU3VIcjVTdm14ZEJLTDRacDg0dWl4dw?oc=5"
-  },
-  {
-   "rank": 3,
-   "keyword": "이대통령 한미정상회담",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EB%8C%80%ED%86%B5%EB%A0%B9%20%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4",
-   "news_title": "이 대통령, 페루 떠나 다시 마러라고로…\"한미동맹 황금기 여는 전기되길\"",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PZWZGa1JaQlNsckl6VmFCTTc1NXVUajIzb3c4Q3dKV1pNZ1ktTDlIUko0bVFOdHZTOThkamhUMTVLWXJNRThrMXBHSTRlRDVSeU5SQUJ2RkxfTU1wb0F3R0FJMm51dFU?oc=5"
-  },
-  {
-   "rank": 4,
-   "keyword": "마이크론 실적 발표",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%8B%A4%EC%A0%81%20%EB%B0%9C%ED%91%9C",
-   "news_title": "코스피, 美 반도체주 급등에도 약보합 출발…마이크론 시간외 급락 여파",
-   "news_source": "연합인포맥스",
-   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4TklpeUNkcDdxMGpLSEdQTm1iOEJ4cGxEdnN0SV9tNVRPanhNYXg2NzdDd0ttYkdSalk1ODA4S1JyM002Nk1JYzVaNFN6S3FfbWEyYU5EanRoa2hGR3ozMFZXaDFDV1lNMkF5Nmh1QlM?oc=5"
-  },
-  {
    "rank": 5,
-   "keyword": "서울 지하철 2호선 장애",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EC%A7%80%ED%95%98%EC%B2%A0%202%ED%98%B8%EC%84%A0%20%EC%9E%A5%EC%95%A0",
-   "news_title": "서울 지하철 2호선 신호장애로 퇴근길 혼란 극심…복구는 완료",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261218166600004"
+   "keyword": "여친이 짜왔다는 크리스마스 계획 논란 45",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%B9%9C%EC%9D%B4%20%EC%A7%9C%EC%99%94%EB%8B%A4%EB%8A%94%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EA%B3%84%ED%9A%8D%20%EB%85%BC%EB%9E%80%2045",
+   "news_title": "여친이 짜왔다는 크리스마스 계획 논란 45",
+   "news_source": "뽐뿌",
+   "news_url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10229453"
   },
   {
    "rank": 6,
-   "keyword": "차승원 주방 호칭 발언",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%B0%A8%EC%8A%B9%EC%9B%90%20%EC%A3%BC%EB%B0%A9%20%ED%98%B8%EC%B9%AD%20%EB%B0%9C%EC%96%B8",
-   "news_title": "“‘차줌마·차주부’라니, 별로야” 차승원 11년만의 고백…주방에서 요리하면 ‘아줌마’? [돋보기]",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/081/0003710375?ntype=RANKING"
+   "keyword": "이 대통령 지지율 31%, 3주새 10%P",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%2031%25%2C%203%EC%A3%BC%EC%83%88%2010%25P",
+   "news_title": "이 대통령 지지율 31%, 3주새 10%P 하락…총선 야당 당선 기대 54%[한국갤럽]",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBleFkya2gyUXhyX1plT0V6Q3FKdGw4NTRuMzN0Y1ExY0JNY1drcS1zdmpDbVVlS1R3SGppcTVBWDlJQTdiUjVzdlQxWDROUlJ4X2I1MHl4UEpDUdIBX0FVX3lxTE54TzVpT1RQaEtLTTdKcVQ2dDk3dXNvYnVDTFR4VWpUdEdBNXJTUnhxTGU1NkhqWnp0Tk43T2hOZUhZTi1VMlhMejZPaGxMdFl4WExuRzNpQVI0N1A5Nmdn?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "일본 독도 영유권 주장",
+   "keyword": "박동원",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EB%8F%85%EB%8F%84%20%EC%98%81%EC%9C%A0%EA%B6%8C%20%EC%A3%BC%EC%9E%A5",
-   "news_title": "[속보] 국방부, 일 '독도 영유권' 주장에 주한 방위주재관 초치",
-   "news_source": "SBS",
-   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900099&plink=RSSLINK&cooper=RSSREADER"
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%95%EB%8F%99%EC%9B%90",
+   "news_title": "박동원",
+   "news_source": "Chosunbiz",
+   "news_url": "https://biz.chosun.com/sports/baseball/2026/12/18/GM3DQZJUGRSWKYTFGZQTENRQGY/"
   },
   {
    "rank": 8,
-   "keyword": "대법원장 계엄 위헌 지적",
+   "keyword": "천천히 강렬하게",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%EA%B3%84%EC%97%84%20%EC%9C%84%ED%97%8C%20%EC%A7%80%EC%A0%81",
-   "news_title": "법원행정처 \"조희대, 계엄 당시 위헌성 가장 먼저 지적\"…국회에 답변서",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/057/0001983285?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C",
+   "news_title": "천천히 강렬하게",
+   "news_source": "매일경제",
+   "news_url": "https://www.mk.co.kr/news/hot-issues/12235493"
   },
   {
    "rank": 9,
-   "keyword": "쌍둥이자리 유성우 쇼",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%8C%8D%EB%91%A5%EC%9D%B4%EC%9E%90%EB%A6%AC%20%EC%9C%A0%EC%84%B1%EC%9A%B0%20%EC%87%BC",
-   "news_title": "오늘 밤하늘에 ‘별빛이 내린다’···시간당 최대 150개 ‘별똥별 낙하쇼’ 쌍둥이자리 유성우 발생",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qX2lmMXZaSHItSk92emdVanpDdUh2bHpDQWxZZHkyZnk4NUtLSmRMQ0dkM2hNMHN1MzhOZUNrWVFSZUtTSFNUY1N0VDVwdXBranVNMmdTcDVsZ9IBX0FVX3lxTFBuOUFIQzJiOEFscXM4b0hvbk84MVNlUUIxQzBxUVFqdmxUamk3cTVQYVBFSW9zOEJEM0w2UE1hZTdiWjhDNVg1enlLek4tZ1NHclZHYUlXV3cwQ002LTJZ?oc=5"
+   "keyword": "파주 임금 전액 융자 추진",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8C%8C%EC%A3%BC%20%EC%9E%84%EA%B8%88%20%EC%A0%84%EC%95%A1%20%EC%9C%B5%EC%9E%90%20%EC%B6%94%EC%A7%84",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
   },
   {
    "rank": 10,
-   "keyword": "황재균 급격한 체중 감량",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%ED%99%A9%EC%9E%AC%EA%B7%A0%20%EA%B8%89%EA%B2%A9%ED%95%9C%20%EC%B2%B4%EC%A4%91%20%EA%B0%90%EB%9F%89",
-   "news_title": "“몸이 이상해졌다” 방송 중 깜깜해진 눈앞…황재균, 20㎏ 뺐다가 ‘이 증상’ 덮쳤다 [라이프]",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/081/0003710351?ntype=RANKING"
+   "keyword": "평창 선자령서 130ｍ 굴러떨어진 등산객",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8F%89%EC%B0%BD%20%EC%84%A0%EC%9E%90%EB%A0%B9%EC%84%9C%20130%EF%BD%8D%20%EA%B5%B4%EB%9F%AC%EB%96%A8%EC%96%B4%EC%A7%84%20%EB%93%B1%EC%82%B0%EA%B0%9D",
+   "news_title": "평창 선자령서 130ｍ 굴러떨어진 등산객 8시간 만에 구조",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45WWVIN2F1VExtZVlKZ29kN0tNTWRSbHcwQlhjd2FqQTFnSVBDM25OVnRCSmhhRWFiOHJQSU1FODE5Q3JMUzg3UHNXTjNuR09NbGdUeFFqcms1NHRNSzdIQmwwazM4OTQ?oc=5"
   }
  ],
- "community": [
-  {
-   "rank": 10,
-   "title": "외식개발원 신메뉴 말차쌀라떼",
-   "category": "생활",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490877&_dcbest=1&page=1"
-  },
-  {
-   "rank": 11,
-   "title": "나노 바나나3 구도에 맞게 이미지 잘 만들어 주네요",
-   "category": "IT",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19310604?od=T31&po=0&category=0&groupCd="
-  }
- ],
+ "community": [],
  "counts": {
   "deals": 23,
   "trends": 10,
-  "community": 2
+  "community": 0
  },
- "digest": "a5a6898fc1ff8f9a727b62687c415a484439bbbf9dc5b1d01f15c8dbabf927e0"
+ "digest": "9eeb3c675d13297b4a9b500cef3b2a20c76dbd535836f04d1c46170aa5f3d6cc"
 }
