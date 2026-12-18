@@ -8,7 +8,8 @@
     toss: {},
     filter: "all",
     query: "",
-    sort: "discount"
+    sort: "discount",
+    tab: "deals"
   };
 
   var el = {
@@ -17,6 +18,9 @@
     count: document.getElementById("dealCount"),
     chips: document.getElementById("chips"),
     grid: document.getElementById("deals"),
+    tossGrid: document.getElementById("tossDeals"),
+    tossTab: document.getElementById("tab-toss"),
+    tossCount: document.getElementById("tossCount"),
     empty: document.getElementById("dealsEmpty"),
     result: document.getElementById("resultCount"),
     search: document.getElementById("search"),
@@ -174,6 +178,7 @@
     showTossDisclosure(deals);
     buildChips(deals);
     renderDeals();
+    renderToss(deals);
     renderTrends(data.trends || []);
     renderCommunity(data.community || []);
   }
@@ -317,6 +322,14 @@
     el.empty.hidden = list.length > 0;
   }
 
+  function renderToss(deals) {
+    var list = sorted(deals.filter(function (deal) { return !!tossUrl(deal); }));
+    el.tossCount.textContent = String(list.length);
+    el.tossGrid.innerHTML = list.map(cardOf).join("");
+    el.tossTab.hidden = list.length === 0;
+    if (!list.length && state.tab === "toss") showTab("deals");
+  }
+
   /* ------------------------------------------------------------- list --- */
 
   function renderTrends(trends) {
@@ -363,8 +376,10 @@
   /* ------------------------------------------------------------- tabs --- */
 
   function showTab(name, updateHash) {
-    var known = ["deals", "issues", "community"];
+    var known = ["deals", "toss", "issues", "community"];
     if (known.indexOf(name) === -1) name = "deals";
+    if (name === "toss" && state.data && el.tossTab.hidden) name = "deals";
+    state.tab = name;
 
     el.tabs.forEach(function (tab) {
       var on = tab.getAttribute("data-tab") === name;
@@ -398,7 +413,7 @@
     renderDeals();
   });
 
-  el.grid.addEventListener("click", function (event) {
+  function onCardClick(event) {
     var button = event.target.closest(".copy");
     if (!button) return;
     var postId = button.getAttribute("data-post");
@@ -410,7 +425,10 @@
       return;
     }
     copyText(button.getAttribute("data-url"));
-  });
+  }
+
+  el.grid.addEventListener("click", onCardClick);
+  el.tossGrid.addEventListener("click", onCardClick);
 
   var searchTimer = null;
   el.search.addEventListener("input", function () {
