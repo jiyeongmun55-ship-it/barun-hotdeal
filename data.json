@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T17:03:28+09:00",
- "updated_label": "12월 18일 17:03",
+ "updated_at": "2026-12-18T17:53:15+09:00",
+ "updated_label": "12월 18일 17:53",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -470,100 +470,115 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "서울·경기 토지거래 허가구역 연장",
+   "keyword": "서대문구 빌라 화재",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%C2%B7%EA%B2%BD%EA%B8%B0%20%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%20%ED%97%88%EA%B0%80%EA%B5%AC%EC%97%AD%20%EC%97%B0%EC%9E%A5",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EB%B9%8C%EB%9D%BC%20%ED%99%94%EC%9E%AC",
+   "news_title": "[속보] '7명 부상' 서대문구 빌라 화재 20대 구속",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/422/0000937699?ntype=RANKING"
+  },
+  {
+   "rank": 2,
+   "keyword": "산후조리원 산모 추행",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%82%B0%ED%9B%84%EC%A1%B0%EB%A6%AC%EC%9B%90%20%EC%82%B0%EB%AA%A8%20%EC%B6%94%ED%96%89",
+   "news_title": "양산 산후조리원에 30대 취객 침입…산모들 성추행하다 잡혀",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/020/0003770835?ntype=RANKING"
+  },
+  {
+   "rank": 3,
+   "keyword": "일본 자위대원 사망 사건",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EC%9E%90%EC%9C%84%EB%8C%80%EC%9B%90%20%EC%82%AC%EB%A7%9D%20%EC%82%AC%EA%B1%B4",
+   "news_title": "자위대원 사망 부른 ‘폭력 사설훈련’, 방위상만 몰랐나…고이즈미 거취 기로",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/international/international_general/1292678.html"
+  },
+  {
+   "rank": 4,
+   "keyword": "일본은행 기준금리 인상",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%EC%9D%80%ED%96%89%20%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC%20%EC%9D%B8%EC%83%81",
+   "news_title": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상",
+   "news_source": "한국무역협회-KITA.NET",
+   "news_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdFpxbHFnTE40cGlHNnpJSy1BWk9xdXdRVnJWOXVhNFJTMUlKN0o5WHhqUDlNTEVHQWluS3RmZzdzWTFaZk40NnNYTE43T1M3MlBXSzVsY0FDSzdMNG80TVk2RTNfMWVORDB1YWhWemVxSjlwV1dqT3J5LTVRczlVYjBqWWVBNWROWjlVVnBDUjBkelJtRjduS09GOWlGbU1uZUhHNjY4Mlk3U0pTOW9ieVBoYmtVWnpYYk9nd2todkFtTlFfSkpzTXdjaHdKMkNUalBYMDNB?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "한국은행 지방 이전 반대",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%8C%80",
+   "news_title": "재경부 제1차관도 “한은 지방 이전 공식 발표도 전에 파업 얘기···과하다”",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuS3ZGRnZVOEVaWVFrdmRVMmg3UDlJWFlKMVUwRVJOd2wwUmhMQ3RNTjRsRXg1UVFCb29KeW9yWmhmSmpzZG1tV0h2X0c5WkRNOWNmdWFQZWliZ9IBX0FVX3lxTE9IT1BEQUhqb1UyMU5WSjREMnVQRUJLWTJOc3p6U2dmWXg1YjllUDFqYXdhUWxyaGtPaWs0RnBiT3FaeDFTbE5OUzFRakRTNjVvclVwX0VvR1V5emdzV24w?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "토지거래허가구역 6개월 연장",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80%EA%B5%AC%EC%97%AD%206%EA%B0%9C%EC%9B%94%20%EC%97%B0%EC%9E%A5",
    "news_title": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장",
    "news_source": "MBC 뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12UC0xaEVFWjhSMTZuNDBWRThDVWVvNElSd2NLZXo3aER0MFk4RTJJUkxOZ1hkVHRtOG1PV2EtOUZZblJwMDh5WktIU0pCMGhrb0xOLWNEU0RhN3owUmhEQm9tMEUwdFRWTDktNUFrSXIwU1ItZkHSAXZBVV95cUxPNk5PZzJOSWFyMzJwN21fTy0tWkM0U05wSEJVYW51RnhXWVBRMGYzT0pKcU5ybWJoUUcxVFQ1OTRveWdjdGRrVjg3VFp2WDJsWDlPUVFfazYtZUpBSkpvblNyaHZXR043TXRrQTFRX2JnNUkwV2pR?oc=5"
   },
   {
-   "rank": 2,
-   "keyword": "[속보]만취한 30대, 새벽 산후조리원 들어가",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%5B%EC%86%8D%EB%B3%B4%5D%EB%A7%8C%EC%B7%A8%ED%95%9C%2030%EB%8C%80%2C%20%EC%83%88%EB%B2%BD%20%EC%82%B0%ED%9B%84%EC%A1%B0%EB%A6%AC%EC%9B%90%20%EB%93%A4%EC%96%B4%EA%B0%80",
-   "news_title": "[속보]만취한 30대, 새벽 산후조리원 들어가 산모들 추행",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/021/0002841111?ntype=RANKING"
-  },
-  {
-   "rank": 3,
-   "keyword": "서대문구 빌라 화재 구속",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EB%B9%8C%EB%9D%BC%20%ED%99%94%EC%9E%AC%20%EA%B5%AC%EC%86%8D",
-   "news_title": "7명 다친 ‘서대문구 빌라 화재’ 불낸 20대 구속 심사",
-   "news_source": "KBS 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Ca2xNT184a01pdHozSmZQeERWQm03Qk5ab0tuaXRlNFdNSHFudG1rYmtjMHprSm12cE50RHMwcUd1UzVLeDY3WVJ4OXhGaDN1S1E4aVFjUDRhc0E?oc=5"
-  },
-  {
-   "rank": 4,
-   "keyword": "전용기",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EC%9A%A9%EA%B8%B0",
-   "news_title": "“아, 저한테 전용기 있는데요”... 조용하던 봉사자, 버핏 아내였다",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/023/0004016155?ntype=RANKING"
-  },
-  {
-   "rank": 5,
-   "keyword": "[속보] 대법, '국회 위증' 임성근 무죄",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%5B%EC%86%8D%EB%B3%B4%5D%20%EB%8C%80%EB%B2%95%2C%20%27%EA%B5%AD%ED%9A%8C%20%EC%9C%84%EC%A6%9D%27%20%EC%9E%84%EC%84%B1%EA%B7%BC%20%EB%AC%B4%EC%A3%84",
-   "news_title": "[속보] 대법, '국회 위증' 임성근 무죄 취지 파기환송",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IdjdnaDQzT05uZ2lqY3VRYWtram1GeGs5Y1l2dkY3amNTeUs4a0FjaGtsY2NZM0Z6eTRIRVNabTFXVEJtYVh5UVRpWHRwUkk4dXdlSkVsUjhEc2PSAWBBVV95cUxPTnN6QzBxYldyWVp6QTFjTk5OTnh0SHBQQzZEUWUtR2l2SW9YOVNZZGRUTEhQcEF6MkhycHRvSGlhekFVTnFPb0tsaUtQUE53YThNczNIeGlFcDhaYU5jQk0?oc=5"
-  },
-  {
-   "rank": 6,
-   "keyword": "대학생들 “민주당, 조희대 탄핵 기각 시 어떤",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%99%EC%83%9D%EB%93%A4%20%E2%80%9C%EB%AF%BC%EC%A3%BC%EB%8B%B9%2C%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B8%B0%EA%B0%81%20%EC%8B%9C%20%EC%96%B4%EB%96%A4",
-   "news_title": "대학생들 “민주당, 조희대 탄핵 기각 시 어떤 정치적 책임 질건지 약속하라”",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xZnMzc2pwOGp5SmhXaERwYVpSZVZ2YWpVZzBmVlpYTXo0Zl9XM0dKVENlUnh2dld0OUZNVXRvV1hPV0hlZzNTaGpjcmN3c0RqMDhFdUwyZVg1Z9IBX0FVX3lxTE5BeU56MkxMcmpIRlpZSmljLXpiektGWDViVXVWZEdPQW5ObHdCVGZ3YjlkeTJCNkxSaFJzV3E0QlFMaTk3MEZIbWNodXExM2txbjdWQ1FZOWQ5Yk02M3Zj?oc=5"
-  },
-  {
    "rank": 7,
-   "keyword": "AI로 시진핑 \"입모양\" 대화 예측ㄷㄷ 36",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=AI%EB%A1%9C%20%EC%8B%9C%EC%A7%84%ED%95%91%20%22%EC%9E%85%EB%AA%A8%EC%96%91%22%20%EB%8C%80%ED%99%94%20%EC%98%88%EC%B8%A1%E3%84%B7%E3%84%B7%2036",
-   "news_title": "AI로 시진핑 \"입모양\" 대화 예측ㄷㄷ 36",
-   "news_source": "뽐뿌",
-   "news_url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10228904"
+   "keyword": "겨울철 한파 및 빙판 주의",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%EC%B2%A0%20%ED%95%9C%ED%8C%8C%20%EB%B0%8F%20%EB%B9%99%ED%8C%90%20%EC%A3%BC%EC%9D%98",
+   "news_title": "아침 기온 5∼10도 ‘뚝’…금요일 출근길 영하권 ‘빙판 주의’",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ocTktWTI4bWoySDZvOFN0SmVmR2lrdXdhRUlUMHRXaV9xT21LRktfMlA1ZkJ0a3hmUXhLTGpYLUdNNWM4YlI4SzZ4LUdaTUI5T3FrRVlUSkh6NXh6TnlPT0ZVTk1HU3p6WC1CV3VmTVFBZw?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "李 지지율 취임 후 최저 31%…국힘 33%",
+   "keyword": "평택 위험물 창고 붕괴",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%E6%9D%8E%20%EC%A7%80%EC%A7%80%EC%9C%A8%20%EC%B7%A8%EC%9E%84%20%ED%9B%84%20%EC%B5%9C%EC%A0%80%2031%25%E2%80%A6%EA%B5%AD%ED%9E%98%2033%25",
-   "news_title": "李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽]",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLWFMZTdGYnM5MklrQ2RISjFqNTdkX1RRUDAxenRSd0sxcHVfRC00bEVGU1RGcW91dlRBUGlmR3N5RExaUHNCYXJVLUQyem55S0ItWTYwWTF5M3VZb2lUSDhSNWhvX3JEaFRoN2c0SmFGQ1RsdjYxSGg4ZzJHSm9DZmVPeEtNdw?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%8F%89%ED%83%9D%20%EC%9C%84%ED%97%98%EB%AC%BC%20%EC%B0%BD%EA%B3%A0%20%EB%B6%95%EA%B4%B4",
+   "news_title": "평택 위험물 창고 붕괴사고, 고립자 2명 모두 숨진 채 발견",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MMEdhWnBsUUptdmZZcTNGWWs4blA4YVdCMURCYnd4TGNQMDdCbDI3cFJBRmFzN3hjTlZLNHo5NjBJXzc0VThwcGFnNjgyVThsSEtqcHdxRV82TG1OMFJHNWJSa25hY2s?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "어제 뜬 [그알] 어느 캥거루족",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EC%A0%9C%20%EB%9C%AC%20%5B%EA%B7%B8%EC%95%8C%5D%20%EC%96%B4%EB%8A%90%20%EC%BA%A5%EA%B1%B0%EB%A3%A8%EC%A1%B1",
-   "news_title": "어제 뜬 [그알] 어느 캥거루족 이야기(쉬었음청년).jpg (스압) +추가",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4438816679"
+   "keyword": "코스피 5150선 마감",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%205150%EC%84%A0%20%EB%A7%88%EA%B0%90",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
   },
   {
    "rank": 10,
-   "keyword": "\"제발 사라지지 마\" 주문 폭주…폐업 앞두고",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%22%EC%A0%9C%EB%B0%9C%20%EC%82%AC%EB%9D%BC%EC%A7%80%EC%A7%80%20%EB%A7%88%22%20%EC%A3%BC%EB%AC%B8%20%ED%8F%AD%EC%A3%BC%E2%80%A6%ED%8F%90%EC%97%85%20%EC%95%9E%EB%91%90%EA%B3%A0",
-   "news_title": "\"제발 사라지지 마\" 주문 폭주…폐업 앞두고 '기적'",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/055/0001411422?ntype=RANKING"
+   "keyword": "쌍둥이자리 유성우 관측",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%8C%8D%EB%91%A5%EC%9D%B4%EC%9E%90%EB%A6%AC%20%EC%9C%A0%EC%84%B1%EC%9A%B0%20%EA%B4%80%EC%B8%A1",
+   "news_title": "오늘 밤하늘에 ‘별빛이 내린다’···시간당 최대 150개 ‘별똥별 낙하쇼’ 쌍둥이자리 유성우 발생",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qX2lmMXZaSHItSk92emdVanpDdUh2bHpDQWxZZHkyZnk4NUtLSmRMQ0dkM2hNMHN1MzhOZUNrWVFSZUtTSFNUY1N0VDVwdXBranVNMmdTcDVsZ9IBX0FVX3lxTFBuOUFIQzJiOEFscXM4b0hvbk84MVNlUUIxQzBxUVFqdmxUamk3cTVQYVBFSW9zOEJEM0w2UE1hZTdiWjhDNVg1enlLek4tZ1NHclZHYUlXV3cwQ002LTJZ?oc=5"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 7,
+   "title": "와들와들 전 세계의 TV채널을 볼 수 있는 사이트.JPG",
+   "category": "IT",
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490804&_dcbest=1&page=1"
+  },
+  {
+   "rank": 8,
+   "title": "특부이 AI 몇년 쓰니까 인생에 심각한 하자 생김",
+   "category": "IT",
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490826&_dcbest=1&page=1"
+  }
+ ],
  "counts": {
   "deals": 24,
   "trends": 10,
-  "community": 0
+  "community": 2
  },
- "digest": "51d50db92a9643fdee521a9f32ec2af1fd4546c0096508c99d85f193c0c42921"
+ "digest": "6704ab4fa6c1ba9f21f86dde56cf9a5fb84ebc0d24068f60156a78ccc613f6c0"
 }
