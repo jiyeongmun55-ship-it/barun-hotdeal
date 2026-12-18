@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T03:49:00+09:00",
- "updated_label": "12월 19일 03:49",
+ "updated_at": "2026-12-19T04:45:32+09:00",
+ "updated_label": "12월 19일 04:45",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -451,108 +451,115 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "대법원장 탄핵 대학가",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EB%8C%80%ED%95%99%EA%B0%80",
-   "news_title": "서울대, ‘조희대 탄핵 규탄’ 학생총회 초읽기…소집 위한 인원 기준 충족",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNQzFhTWNBRmRuN01qRWJjbkxvdW1qMldhU0VJQVN1TUwzd0NRLTl5T2FvX2drSDZ5LU00YUJIQVhtZGdTZUFZTUlNWjZnME53THQ0b2l0YXp6U1lyVDFyUXJDNE9vQ3g3b09mZnQ3ZTIzZw?oc=5"
-  },
-  {
-   "rank": 2,
-   "keyword": "제미나이 헬륨",
+   "keyword": "앤트로픽 주가 부자",
    "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4%20%ED%97%AC%EB%A5%A8",
-   "news_title": "구글, 경량 AI '제미나이 헬륨' 공개…코딩 비용 최대 30% 절감",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261219003500091"
-  },
-  {
-   "rank": 3,
-   "keyword": "앤트로픽 주가",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%EC%A3%BC%EA%B0%80",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%EC%A3%BC%EA%B0%80%20%EB%B6%80%EC%9E%90",
    "news_title": "앤트로픽 공동 창업자, 미 자수성가 여성 부자 1위…순자산 약 44조",
    "news_source": "한겨레",
    "news_url": "https://www.hani.co.kr/arti/international/international_general/1292700.html"
   },
   {
-   "rank": 4,
-   "keyword": "이재명 대통령 미국",
+   "rank": 2,
+   "keyword": "조희대 탄핵 규탄 학생총회",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EB%AF%B8%EA%B5%AD",
-   "news_title": "다시 마이애미 돌아온 李대통령...靑 \"트럼프와 골프회동, 계획 없다\"",
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C",
+   "news_title": "서울대, ‘조희대 탄핵 규탄’ 학생총회 초읽기…소집 위한 인원 기준 충족",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNQzFhTWNBRmRuN01qRWJjbkxvdW1qMldhU0VJQVN1TUwzd0NRLTl5T2FvX2drSDZ5LU00YUJIQVhtZGdTZUFZTUlNWjZnME53THQ0b2l0YXp6U1lyVDFyUXJDNE9vQ3g3b09mZnQ3ZTIzZw?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "산후조리원 성추행 사건",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%82%B0%ED%9B%84%EC%A1%B0%EB%A6%AC%EC%9B%90%20%EC%84%B1%EC%B6%94%ED%96%89%20%EC%82%AC%EA%B1%B4",
+   "news_title": "한밤중 산후조리원 침입해 잠든 산모들 추행…30대 입건",
    "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWkFxaU8zVXJHN1lXdFZCVWZDUGtqaTJJRGNzNDhleG1EWUtVNnd0WG1semhtMmNMNy1sbWpMcjBaUGQ3Q0VGSll6OGUyVEhOdmlUcU9rWm1rNlBUT2tYZHNVVnRDT0dlVXU1aEhsd3hIYWFObmZjYWRrTkdqQjItMlhTZWJQTTR5QmN2bVl3c3A?oc=5"
+   "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVFfUkhCckwtcmRzSUpyYnBMUWExTzlkcWZMbkItRUZlSTkzQjZUR0VMcUtHYmh1TXdISFZ5WGtUb2s1cHVaZTlMVkVhZUU1T1NMUm9NeHdFOVlnZ2tMTndPWlBMOVVpSWtvVm0wVWkzb1RTQl9tZXRpaGtfZ3dlMGpPM0c0Zw?oc=5"
+  },
+  {
+   "rank": 4,
+   "keyword": "베스티 공중파 1위",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%B2%A0%EC%8A%A4%ED%8B%B0%20%EA%B3%B5%EC%A4%91%ED%8C%8C%201%EC%9C%84",
+   "news_title": "베스티 기어코 공중파1위 했네요",
+   "news_source": "클리앙",
+   "news_url": "https://www.clien.net/service/board/park/19310771?od=T31&po=0&category=0&groupCd="
   },
   {
    "rank": 5,
-   "keyword": "아파트 낙찰 실수",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%ED%8C%8C%ED%8A%B8%20%EB%82%99%EC%B0%B0%20%EC%8B%A4%EC%88%98",
-   "news_title": "4억 쓰려다 41억?…6억짜리 김포 아파트 ‘황당 낙찰’, 무슨 일",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/018/0006427684?ntype=RANKING"
+   "keyword": "이서진 장한나 논란",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%84%9C%EC%A7%84%20%EC%9E%A5%ED%95%9C%EB%82%98%20%EB%85%BC%EB%9E%80",
+   "news_title": "이서진, 간부회의서 들락날락..‘예술의전당 사장’ 장한나 “그러면 안돼” (‘비서진’)",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM3RKTU9ncW1JQTFPVl8tdVEyNWVmakVwZ2tvdnh3UnQ2MUhIbGpoN1h3V2JSMzVRa3EtZ0J0SFY2cFBKUUQwNGxOTDllUlhIODRlSDE0R18zSk0zcERBVzg0V2hsYVJ5VGlJZ1QwaU9INFZjMjExYnY0V1JrME1CeFJlNnNfZFBLX0VoOHVUQQ?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "정은채 김충재 결별",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%9D%80%EC%B1%84%20%EA%B9%80%EC%B6%A9%EC%9E%AC%20%EA%B2%B0%EB%B3%84",
-   "news_title": "정은채·김충재, 3년 연애 끝에 결별···“서로의 앞날 응원”",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MdjJkUW1DanZaZXBtd3pCc2NVajlGYXh6emRtWXNTVGVTbThZN1VpSXFyUVhRNDNjNEg2S3J2azlaX1F3Z25DSVF5OF93WEc3cDRtblBtanJFd9IBX0FVX3lxTE9NMWU5ZzBPS0hiak5yZWVrQ2lvampkS2FvZm9xMGpWcTdJbUc1VXQ2M2hKcnFvUkhQRFZKbU1HbWRHOWZqVFZoNk9HdEdOU3JtYzRjQnRNeVhEX1NuUnVJ?oc=5"
+   "keyword": "한국은행 지방이전 반대",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%8C%80",
+   "news_title": "'지방 이전 반대' 한은 직원들 청와대 앞 집회‥\"한은 책무를 정부가 방해\"",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zY2NXVkcxMzV4TXRpSWxUQjBWbUZoalM1dVhCeG42Q3JLaXViOGZNOFU1VnF5M0lKQ1VBdG41V251VmlaX19XbWtfSE5sNzR1a2hQLVl0MGpEaU1NRnRmM1hMSjJiZnloZ19Uam1GTEl5MmhLd3fSAXZBVV95cUxPTDUtMGlGQmdlN0ktTHRYUGRrZHFCY3FyRzE4cjBLNjlYTWpwajlWOTREVnl2R29RaHRqRWxVejF5T1hPSE4xVEMybzF3MG4teU54WFktR3ZqbWR3UURYVXBObU5FNkd6NVNIblVObER6dTVxNW5R?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "성심당 딸기시루",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%EC%8B%AC%EB%8B%B9%20%EB%94%B8%EA%B8%B0%EC%8B%9C%EB%A3%A8",
-   "news_title": "4만원대 성심당 딸기시루, 출시 전 ‘수고비 5만원’ 구매대행 등장",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/018/0006427855?ntype=RANKING"
+   "keyword": "대통령 지지율 하락",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%20%ED%95%98%EB%9D%BD",
+   "news_title": "이 대통령 지지율 31%, 3주새 10%P 하락…총선 야당 당선 기대 54%[한국갤럽]",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBleFkya2gyUXhyX1plT0V6Q3FKdGw4NTRuMzN0Y1ExY0JNY1drcS1zdmpDbVVlS1R3SGppcTVBWDlJQTdiUjVzdlQxWDROUlJ4X2I1MHl4UEpDUdIBX0FVX3lxTE54TzVpT1RQaEtLTTdKcVQ2dDk3dXNvYnVDTFR4VWpUdEdBNXJTUnhxTGU1NkhqWnp0Tk43T2hOZUhZTi1VMlhMejZPaGxMdFl4WExuRzNpQVI0N1A5Nmdn?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "이준호 압구정 건물",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A4%80%ED%98%B8%20%EC%95%95%EA%B5%AC%EC%A0%95%20%EA%B1%B4%EB%AC%BC",
-   "news_title": "이준호, 175억 압구정 건물 허물고 새로 짓는다",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/018/0006427848?ntype=RANKING"
+   "keyword": "일본 독도 영유권 주장",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EB%8F%85%EB%8F%84%20%EC%98%81%EC%9C%A0%EA%B6%8C%20%EC%A3%BC%EC%9E%A5",
+   "news_title": "일본, ‘비핵 3원칙’ 예외 명문화 무산…군사력 강화는 가속",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0lZSTFuWTIwNW8tODQwZGxaRXp6OElYb3VGM1NGVVZlNE5JM2JZZDJJcEozbXFSVm5UdUl1aDJsWHcwZHBIOFltUEFCOVFhQ3Y4ZFlIWlFacmRJa05SZ0JPSWZVTUNLaDNqYUF6Rnd3MXlEY3pqYkdKeV9zMFRiaUlR?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "조선일보 1만명 구독",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%EC%84%A0%EC%9D%BC%EB%B3%B4%201%EB%A7%8C%EB%AA%85%20%EA%B5%AC%EB%8F%85",
-   "news_title": "1년 안에 갚을 돈만 8500억…'닥치고 AI' 외치더니 결국",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/015/0005367494?ntype=RANKING"
+   "keyword": "겨울철 강추위 빙판 주의",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%EC%B2%A0%20%EA%B0%95%EC%B6%94%EC%9C%84%20%EB%B9%99%ED%8C%90%20%EC%A3%BC%EC%9D%98",
+   "news_title": "아침 기온 5∼10도 ‘뚝’…금요일 출근길 영하권 ‘빙판 주의’",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ocTktWTI4bWoySDZvOFN0SmVmR2lrdXdhRUlUMHRXaV9xT21LRktfMlA1ZkJ0a3hmUXhLTGpYLUdNNWM4YlI4SzZ4LUdaTUI5T3FrRVlUSkh6NXh6TnlPT0ZVTk1HU3p6WC1CV3VmTVFBZw?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "에픽게임즈 무료 게임",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%90%ED%94%BD%EA%B2%8C%EC%9E%84%EC%A6%88%20%EB%AC%B4%EB%A3%8C%20%EA%B2%8C%EC%9E%84",
-   "news_title": "[에픽게임즈] 플레이트업! (무료/무료) 5",
-   "news_source": "뽐뿌",
-   "news_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757548"
+   "keyword": "호르무즈 해협 상선 피격",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%98%B8%EB%A5%B4%EB%AC%B4%EC%A6%88%20%ED%95%B4%ED%98%91%20%EC%83%81%EC%84%A0%20%ED%94%BC%EA%B2%A9",
+   "news_title": "이란전 발발 후 호르무즈 일대 상선 피격 최소 200건…선원 27명 사망",
+   "news_source": "뉴스1",
+   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yT1EwcTdXZjgtTS1SR0oxdGRxemNFWjZtTnhFTHFROFRfV09BYk9nSTA2QzB5WTVERFdaZHlqTDdiZzB0QWt1eWZBTVZEcWR0cGVFYWRQdkdYRndaa2xLd2Nn?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 10,
-   "title": "화로 42도 2년숙성 소주 득템 정보",
-   "category": "생활",
+   "rank": 12,
+   "title": "마이크론 완전 X새끼네요",
+   "category": "IT",
    "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757517"
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=469029"
+  },
+  {
+   "rank": 13,
+   "title": "아파트 러닝단체 지원금 논란",
+   "category": "생활",
+   "source": "보배드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056396&vdate="
   }
  ],
  "counts": {
   "deals": 23,
   "trends": 10,
-  "community": 1
+  "community": 2
  },
- "digest": "ecada260dea588c3fe8b6d9ed40bc0b866e6dd2a27de2b2671f7d249762d841e"
+ "digest": "5f6f3b46e7afe095df82ffe452346d25280a26b0f8dcf9da707304a993c5a92d"
 }
