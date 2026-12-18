@@ -94,6 +94,38 @@ GitHub 에서 `toss.json` 을 열고 연필(✏️) 아이콘으로 고친 뒤 �
 - 상품 사이에 쉼표(`,`)를 빠뜨리면 파일 전체가 읽히지 않아 직접 넣은 상품이 모두 사라집니다. 저장 전에 모양을 확인하세요.
 - 토스 탭에는 이 상품들과, 위 `links.json` 으로 짝지은 쿠팡 핫딜 상품이 함께 나옵니다.
 
+## 토스 쉐어링크 자동 발급 (Open API)
+
+`scripts/toss_link.py` 가 쉐어링크 Open API 로 내 쉐어링크를 발급해 `toss.json` 에 넣어 줍니다.
+**내 PC 에서** 실행하세요. API 는 등록한 IP 에서만 불리는데 GitHub Actions 는 IP 가 매번 바뀌어 쓸 수 없습니다.
+상품 조회 API 는 별도 인증이 필요해(현재 신청 불가) 쓰지 않으므로, 상품 이름과 가격은 직접 적습니다.
+
+1. 쉐어링크 크리에이터 어드민(sharelink.toss.im) → 연동 → API 키 발급에서
+   Access Key·Secret Key·회원 연동 ID 를 확인하고, 내 PC 의 공인 IP 를 허용 IP 로 등록합니다.
+2. 저장소 맨 위에 `.toss.env` 파일을 만듭니다. `.gitignore` 에 들어 있어 GitHub 에 올라가지 않습니다.
+
+   ```
+   TOSS_ACCESS_KEY=내 Access Key
+   TOSS_SECRET_KEY=내 Secret Key
+   TOSS_PUBLISHER_ID=내 회원 연동 ID
+   ```
+
+3. 실행합니다.
+
+   ```bash
+   python3 scripts/toss_link.py check
+   python3 scripts/toss_link.py add --item-id 1234567890 --title "상품 이름" --price 12900 --orig-price 19900
+   python3 scripts/toss_link.py remove --item-id 1234567890
+   ```
+
+   - `--item-id` 는 토스쇼핑 상품 옵션 번호(tacaItemId)입니다. 그룹 번호만 알면 `--group-id` 를 씁니다.
+   - 같은 상품 번호로 다시 `add` 하면 새로 추가하지 않고 내용을 바꿉니다.
+4. 바뀐 `toss.json` 을 커밋·푸시하면 몇 분 뒤 토스 탭에 나옵니다.
+
+- 키는 이 저장소(공개)나 채팅 어디에도 붙여 넣지 마세요. 키가 샜다면 토스에 재발급을 요청하세요.
+- 쉐어링크 Open API 문서는 가격을 목록으로 보여주는 커머스형 웹사이트를 허용하지 않는다고 안내합니다.
+  이 페이지는 공개 주소라는 점을 알고 쓰세요.
+
 ## 쿠팡 파트너스 고지
 
 쿠팡 파트너스 활동의 일환으로 수수료를 받는 페이지이므로, 페이지 상단과 하단에 아래 문구를

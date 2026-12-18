@@ -3,3 +3,5 @@ data.json.tmp
 __pycache__/
 *.pyc
 *.tmp
+.toss.env
+.toss_token.json
