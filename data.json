@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T20:41:58+09:00",
- "updated_label": "12월 18일 20:41",
+ "updated_at": "2026-12-18T21:53:11+09:00",
+ "updated_label": "12월 18일 21:53",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -451,100 +451,122 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "kbs",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=kbs",
-   "news_title": "[한갤] kbs 가요대축제 17-18 사녹 후기(베스티, 키오프 feat 이즈나 미야오 권은비)",
-   "news_source": "디시인사이드",
-   "news_url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490871&_dcbest=1&page=1"
+   "keyword": "KBS 가요대축제",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=KBS%20%EA%B0%80%EC%9A%94%EB%8C%80%EC%B6%95%EC%A0%9C",
+   "news_title": "가요대축제",
+   "news_source": "X 트렌드",
+   "news_url": "https://twitter.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%B6%95%EC%A0%9C"
   },
   {
    "rank": 2,
-   "keyword": "장동혁, 한동훈 겨냥",
+   "keyword": "산후조리원 침입 추행범",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%8F%99%ED%98%81%2C%20%ED%95%9C%EB%8F%99%ED%9B%88%20%EA%B2%A8%EB%83%A5",
-   "news_title": "장동혁 “‘당게 사건’ 동일 IP에 한동훈 가족 외 3명 더 팀으로 움직여…글 쓴 한동훈은 70년대생”",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96eEc2b3JHWWpqMjVHc0tKam5ibldlY204bVFHdEZDakhKMzNVZHdCQmUyZ09XNmdzd2NkeWxFQk13NExoeGtKY2J2UDhzdGxfV3BIV0dwNjhqQdIBX0FVX3lxTE9kUDl0dnMzRkhSVHp2OHQ1NnlhUnlUMENva1JXaGRnOXRBTVBieHhMdTN5Y2tSOEVQZjhmQTVEaWxReS1tN2p0d2N3Q0dsLWZEUkY2cjZxdS1WQzNZWkxB?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%82%B0%ED%9B%84%EC%A1%B0%EB%A6%AC%EC%9B%90%20%EC%B9%A8%EC%9E%85%20%EC%B6%94%ED%96%89%EB%B2%94",
+   "news_title": "양산서 술취해 산후조리원 들어가 산모들 추행한 30대 입건",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/001/0016507601?ntype=RANKING"
   },
   {
    "rank": 3,
-   "keyword": "판사들 대법원장 탄핵 유감",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8C%90%EC%82%AC%EB%93%A4%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EC%9C%A0%EA%B0%90",
-   "news_title": "서울 법원 2곳 판사회의…“조희대 탄핵 유감” 입장 잇달아 내놔",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/society/society_general/1292692.html"
-  },
-  {
-   "rank": 4,
-   "keyword": "선관위 특검 구속영장",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%A0%EA%B4%80%EC%9C%84%20%ED%8A%B9%EA%B2%80%20%EA%B5%AC%EC%86%8D%EC%98%81%EC%9E%A5",
-   "news_title": "선관위 특검, ‘선거장비 납품 비리’ 혐의 직원 2명 구속영장 청구",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/society/society_general/1292694.html"
-  },
-  {
-   "rank": 5,
-   "keyword": "여친이 짜왔다는 크리스마스 계획 논란 45",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%B9%9C%EC%9D%B4%20%EC%A7%9C%EC%99%94%EB%8B%A4%EB%8A%94%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EA%B3%84%ED%9A%8D%20%EB%85%BC%EB%9E%80%2045",
-   "news_title": "여친이 짜왔다는 크리스마스 계획 논란 45",
-   "news_source": "뽐뿌",
-   "news_url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10229453"
-  },
-  {
-   "rank": 6,
-   "keyword": "이 대통령 지지율 31%, 3주새 10%P",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%2031%25%2C%203%EC%A3%BC%EC%83%88%2010%25P",
-   "news_title": "이 대통령 지지율 31%, 3주새 10%P 하락…총선 야당 당선 기대 54%[한국갤럽]",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBleFkya2gyUXhyX1plT0V6Q3FKdGw4NTRuMzN0Y1ExY0JNY1drcS1zdmpDbVVlS1R3SGppcTVBWDlJQTdiUjVzdlQxWDROUlJ4X2I1MHl4UEpDUdIBX0FVX3lxTE54TzVpT1RQaEtLTTdKcVQ2dDk3dXNvYnVDTFR4VWpUdEdBNXJTUnhxTGU1NkhqWnp0Tk43T2hOZUhZTi1VMlhMejZPaGxMdFl4WExuRzNpQVI0N1A5Nmdn?oc=5"
-  },
-  {
-   "rank": 7,
-   "keyword": "박동원",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%95%EB%8F%99%EC%9B%90",
-   "news_title": "박동원",
-   "news_source": "Chosunbiz",
-   "news_url": "https://biz.chosun.com/sports/baseball/2026/12/18/GM3DQZJUGRSWKYTFGZQTENRQGY/"
-  },
-  {
-   "rank": 8,
-   "keyword": "천천히 강렬하게",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C",
-   "news_title": "천천히 강렬하게",
-   "news_source": "매일경제",
-   "news_url": "https://www.mk.co.kr/news/hot-issues/12235493"
-  },
-  {
-   "rank": 9,
-   "keyword": "파주 임금 전액 융자 추진",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8C%8C%EC%A3%BC%20%EC%9E%84%EA%B8%88%20%EC%A0%84%EC%95%A1%20%EC%9C%B5%EC%9E%90%20%EC%B6%94%EC%A7%84",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
-  },
-  {
-   "rank": 10,
-   "keyword": "평창 선자령서 130ｍ 굴러떨어진 등산객",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8F%89%EC%B0%BD%20%EC%84%A0%EC%9E%90%EB%A0%B9%EC%84%9C%20130%EF%BD%8D%20%EA%B5%B4%EB%9F%AC%EB%96%A8%EC%96%B4%EC%A7%84%20%EB%93%B1%EC%82%B0%EA%B0%9D",
+   "keyword": "평창 선자령 조난 구조",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%ED%8F%89%EC%B0%BD%20%EC%84%A0%EC%9E%90%EB%A0%B9%20%EC%A1%B0%EB%82%9C%20%EA%B5%AC%EC%A1%B0",
    "news_title": "평창 선자령서 130ｍ 굴러떨어진 등산객 8시간 만에 구조",
    "news_source": "연합뉴스TV",
    "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45WWVIN2F1VExtZVlKZ29kN0tNTWRSbHcwQlhjd2FqQTFnSVBDM25OVnRCSmhhRWFiOHJQSU1FODE5Q3JMUzg3UHNXTjNuR09NbGdUeFFqcms1NHRNSzdIQmwwazM4OTQ?oc=5"
+  },
+  {
+   "rank": 4,
+   "keyword": "일본 독도 영유권 주장",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EB%8F%85%EB%8F%84%20%EC%98%81%EC%9C%A0%EA%B6%8C%20%EC%A3%BC%EC%9E%A5",
+   "news_title": "“독도 일본 땅” 일, 안보전략서 또 주장…정부 “즉각 철회 촉구”",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Qd0pIQzhockVSS1M2c19Tb1RpcFRwSlVjV0t6c055eGFnR2FyQzNmMkhDc3VmclUtQm1Hd1YwUE9oMUFsai1zUG85QmRTbzREd0gyTW85UEhMdDV1SV9sYjRQS3VkTHNHMUpXMVJONk9IcWFH?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "엔비디아 대항마 반도체",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EB%8C%80%ED%95%AD%EB%A7%88%20%EB%B0%98%EB%8F%84%EC%B2%B4",
+   "news_title": "엔비디아 3분의 1 가격이라니…'무서운 반격' 시작됐다",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/015/0005367485?ntype=RANKING"
+  },
+  {
+   "rank": 6,
+   "keyword": "피아니스트 조성진 인종차별",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%94%BC%EC%95%84%EB%8B%88%EC%8A%A4%ED%8A%B8%20%EC%A1%B0%EC%84%B1%EC%A7%84%20%EC%9D%B8%EC%A2%85%EC%B0%A8%EB%B3%84",
+   "news_title": "피아니스트 조성진, 인종차별 경험 고백···“독일 공항, 짐 수색 싫으면 집에 있으라더라”",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Nb2RpMkViUDduRWZyRnVPQ1B6TkZkWEp2TTRJaFM2bnJlblJSb0Z5N2FXX1pXS2RrSFpNcVExTG1hYk9Pb2xLWG1Jb3FOSEUyZFBLOXl2bE9GQdIBX0FVX3lxTE9jLUNqc0tBMzdUOVlETWlOUUZjNHFLWjExVzdOeTdIQTNOUGk2OVAxeVFSRF90Q0dkXzZZNzlEU05vV2tsc1hIckh1R190Z05oMlNud0NsZlNPWVRIVkY0?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "아동학대 스쿼트 강요",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EB%8F%99%ED%95%99%EB%8C%80%20%EC%8A%A4%EC%BF%BC%ED%8A%B8%20%EA%B0%95%EC%9A%94",
+   "news_title": "13세 여학생에 \"스쿼트 250회 실시\"…걷지도 못한 채 병원행",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/015/0005367526?ntype=RANKING"
+  },
+  {
+   "rank": 8,
+   "keyword": "쌍둥이자리 유성우 낙하쇼",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%8C%8D%EB%91%A5%EC%9D%B4%EC%9E%90%EB%A6%AC%20%EC%9C%A0%EC%84%B1%EC%9A%B0%20%EB%82%99%ED%95%98%EC%87%BC",
+   "news_title": "오늘 밤하늘에 ‘별빛이 내린다’···시간당 최대 150개 ‘별똥별 낙하쇼’ 쌍둥이자리 유성우 발생",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qX2lmMXZaSHItSk92emdVanpDdUh2bHpDQWxZZHkyZnk4NUtLSmRMQ0dkM2hNMHN1MzhOZUNrWVFSZUtTSFNUY1N0VDVwdXBranVNMmdTcDVsZ9IBX0FVX3lxTFBuOUFIQzJiOEFscXM4b0hvbk84MVNlUUIxQzBxUVFqdmxUamk3cTVQYVBFSW9zOEJEM0w2UE1hZTdiWjhDNVg1enlLek4tZ1NHclZHYUlXV3cwQ002LTJZ?oc=5"
+  },
+  {
+   "rank": 9,
+   "keyword": "차승원 주방 개념 일침",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%B0%A8%EC%8A%B9%EC%9B%90%20%EC%A3%BC%EB%B0%A9%20%EA%B0%9C%EB%85%90%20%EC%9D%BC%EC%B9%A8",
+   "news_title": "차승원, '차주부·차줌마' 불쾌→시대착오적…\"주방 일은 아주머니 개념, 별로\"",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4438911292"
+  },
+  {
+   "rank": 10,
+   "keyword": "한미 정상회담 마러라고",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EB%A7%88%EB%9F%AC%EB%9D%BC%EA%B3%A0",
+   "news_title": "이 대통령, 페루 떠나 다시 마러라고로…\"한미동맹 황금기 여는 전기되길\"",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PZWZGa1JaQlNsckl6VmFCTTc1NXVUajIzb3c4Q3dKV1pNZ1ktTDlIUko0bVFOdHZTOThkamhUMTVLWXJNRThrMXBHSTRlRDVSeU5SQUJ2RkxfTU1wb0F3R0FJMm51dFU?oc=5"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 3,
+   "title": "자취 5년차 생활비 42만원 방어 절약 팁",
+   "category": "생활",
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4438995640"
+  },
+  {
+   "rank": 7,
+   "title": "카쫀쿠 끝나고 지피티 pro 100 쓰는데 답답",
+   "category": "IT",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19310660?od=T31&po=0&category=0&groupCd="
+  },
+  {
+   "rank": 8,
+   "title": "출퇴근 신도림역 vs 사당역 어디가 더 막히나",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612180120701733&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  }
+ ],
  "counts": {
   "deals": 23,
   "trends": 10,
-  "community": 0
+  "community": 3
  },
- "digest": "9eeb3c675d13297b4a9b500cef3b2a20c76dbd535836f04d1c46170aa5f3d6cc"
+ "digest": "0e05d022a509231231204685cccae24eb3d555097d08d0959b8b4e7263d80bab"
 }
