@@ -300,9 +300,10 @@
     var deals = pool();
     var chips = [
       { key: "all", label: "전체" },
-      { key: "rocket", label: "🚚 로켓배송" },
       { key: "big", label: "🔥 60% 이상" }
     ];
+    // 로켓배송은 쿠팡 전용이라 핫딜 탭에서만 보여준다
+    if (state.tab !== "toss") chips.splice(1, 0, { key: "rocket", label: "🚚 로켓배송" });
     if (deals.some(function (deal) { return deal.is_low; })) {
       chips.splice(1, 0, { key: "low", label: "📉 최저가" });
     }
@@ -374,7 +375,7 @@
     var url = isToss ? tossUrl(deal) : dealUrl(deal);
     var tags = [];
     if (deal.is_low) tags.push('<span class="tag tag--low">📉 ' + esc(lowLabel(deal)) + "</span>");
-    if (deal.rocket) tags.push('<span class="tag tag--rocket">로켓배송</span>');
+    if (deal.rocket && !isToss) tags.push('<span class="tag tag--rocket">로켓배송</span>');
     if (deal.category) tags.push('<span class="tag tag--cat">' + esc(deal.category) + "</span>");
 
     var priceBits = ['<span class="price__now">' + esc(deal.price) + "</span>"];

@@ -194,6 +194,12 @@ body {
   color: var(--card);
 }
 
+@media (max-width: 420px) {
+  /* 탭 4개가 아이폰 폭 안에 들어가도록 */
+  .tabs__row { gap: 0; }
+  .tab { padding: 8px 6px; font-size: 13px; }
+}
+
 .tab__n { color: var(--ink-3); font-weight: 600; }
 .tab.is-on .tab__n { color: inherit; opacity: .7; }
 

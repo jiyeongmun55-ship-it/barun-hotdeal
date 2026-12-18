@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+"""손으로 고치는 links.json · toss.json 이 사이트에서 제대로 읽히는지 검사한다.
+
+문제가 있으면 무엇을 고쳐야 하는지 한국어로 적고 실패(종료 코드 1)로 끝난다.
+GitHub Actions(.github/workflows/check-json.yml)가 두 파일이 바뀔 때마다 돌린다.
+
+사용법:  python3 scripts/check_json.py
+"""
+
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HTTPS = re.compile(r"^https://", re.I)
+
+
+def load(name, problems):
+    path = os.path.join(ROOT, name)
+    if not os.path.exists(path):
+        return None
+    try:
+        with open(path, encoding="utf-8") as handle:
+            return json.load(handle)
+    except ValueError as err:
+        line = getattr(err, "lineno", "?")
+        problems.append(
+            "%s %s번째 줄 근처를 읽지 못했습니다 (%s). 빠진 쉼표(,)·따옴표(\")·괄호가 없는지 확인해 주세요. "
+            "이대로면 이 파일의 내용이 사이트에 하나도 나오지 않습니다." % (name, line, err.msg)
+        )
+        return None
+
+
+def price_ok(value):
+    if isinstance(value, bool):
+        return False
+    if isinstance(value, (int, float)):
+        return value > 0
+    digits = re.sub(r"[^0-9]", "", str(value or ""))
+    return bool(digits) and int(digits) > 0
+
+
+def check_links(data, problems):
+    if not isinstance(data, dict):
+        problems.append("links.json 은 { } 로 감싼 모양이어야 합니다.")
+        return
+    links = data.get("links", {})
+    if not isinstance(links, dict):
+        problems.append('links.json 의 "links" 는 { "상품번호": "링크" } 모양이어야 합니다.')
+    else:
+        for key, value in links.items():
+            if key.startswith("_"):
+                continue
+            if not isinstance(value, str) or not HTTPS.match(value):
+                problems.append('links.json "links" 의 %s: 링크가 https:// 로 시작하지 않습니다.' % key)
+    toss = data.get("toss", {})
+    if not isinstance(toss, dict):
+        problems.append('links.json 의 "toss" 는 { "상품번호": "링크" } 모양이어야 합니다.')
+    else:
+        for key, value in toss.items():
+            if key.startswith("_"):
+                continue
+            if not isinstance(value, str) or not HTTPS.match(value):
+                problems.append(
+                    'links.json "toss" 의 %s: 링크가 https:// 로 시작하지 않아 토스 버튼이 나오지 않습니다.' % key
+                )
+
+
+def check_toss(data, problems):
+    if not isinstance(data, dict) or not isinstance(data.get("items"), list):
+        problems.append('toss.json 에는 "items": [ ... ] 목록이 있어야 합니다.')
+        return 0
+    count = 0
+    for index, item in enumerate(data["items"], 1):
+        label = "toss.json %d번째 상품" % index
+        if not isinstance(item, dict):
+            problems.append("%s: { } 로 감싼 모양이 아닙니다." % label)
+            continue
+        title = str(item.get("title") or "").strip()
+        if title:
+            label += "(%s)" % title
+        missing = []
+        if not title:
+            missing.append("title(상품 이름)")
+        if not price_ok(item.get("price")):
+            missing.append("price(가격)")
+        link = item.get("link")
+        if not isinstance(link, str) or not HTTPS.match(link.strip()):
+            missing.append("link(https:// 로 시작하는 쉐어링크)")
+        if missing:
+            problems.append("%s: %s 이(가) 없거나 잘못돼 화면에 나오지 않습니다." % (label, ", ".join(missing)))
+            continue
+        orig = item.get("orig_price")
+        if orig not in (None, "") and not price_ok(orig):
+            problems.append("%s: orig_price(정가)를 숫자로 적어 주세요." % label)
+        checked = item.get("checked")
+        if checked not in (None, "") and not re.match(r"^\d{4}-\d{1,2}-\d{1,2}", str(checked)):
+            problems.append('%s: checked 는 "2026-12-18" 모양으로 적어 주세요.' % label)
+        count += 1
+    return count
+
+
+def main():
+    problems = []
+    links = load("links.json", problems)
+    if links is not None:
+        check_links(links, problems)
+    toss = load("toss.json", problems)
+    shown = check_toss(toss, problems) if toss is not None else 0
+
+    if problems:
+        print("고칠 곳이 %d군데 있습니다:" % len(problems))
+        for problem in problems:
+            print(" - " + problem)
+        return 1
+    print("links.json · toss.json 이상 없음 (toss.json 상품 %d개가 토스 탭에 나옵니다)" % shown)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

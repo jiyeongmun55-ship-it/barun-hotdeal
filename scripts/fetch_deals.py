@@ -234,6 +234,9 @@ def parse_page(doc: str):
 
 # ---------------------------------------------------------- price history ---
 # 상품별 가격 기록. 가격이 바뀔 때만 한 줄씩 쌓는다(같은 가격이면 그대로).
+STALE_HOURS = 12      # 원본 내용이 이 시간 넘게 그대로면 실패로 알린다
+MIN_DEALS = 5         # 상품이 이보다 적으면 원본 구조가 바뀐 것으로 본다
+
 LOW_WINDOW_DAYS = 30   # "최근 N일 최저가"의 최대 기간
 LOW_MIN_DAYS = 3       # 기록이 이 기간보다 짧으면 최저가로 표시하지 않는다
 KEEP_DAYS = 60         # 목록에서 사라진 상품은 이 기간이 지나면 기록을 지운다
@@ -311,6 +314,19 @@ def mark_lowest(deals, history: dict, now: datetime) -> None:
 
 
 # ------------------------------------------------------------------ build ---
+def sanity_problem(deals) -> str:
+    """수집 결과가 이상하면 이유를, 괜찮으면 빈 문자열을 돌려준다."""
+    if len(deals) < MIN_DEALS:
+        return "상품이 %d건뿐입니다(최소 %d건)" % (len(deals), MIN_DEALS)
+    no_price = sum(1 for deal in deals if not deal.get("price_num"))
+    if no_price * 2 > len(deals):
+        return "상품 %d건 중 %d건의 가격을 읽지 못했습니다" % (len(deals), no_price)
+    no_id = sum(1 for deal in deals if not deal.get("product_id"))
+    if no_id:
+        return "상품번호가 없는 상품이 %d건 있습니다" % no_id
+    return ""
+
+
 def digest_of(deals, trends, community) -> str:
     payload = {
         "deals": [[d["product_id"], d["title"], d["price"], d["discount"],
@@ -385,6 +401,12 @@ def main() -> int:
         print("수집 실패: %s: %s" % (type(exc).__name__, exc), file=sys.stderr)
         return 1
 
+    problem = sanity_problem(deals)
+    if problem:
+        # 파일을 쓰지 않고 실패로 끝낸다 → GitHub Actions 가 실패로 표시하고 메일을 보낸다
+        print("수집 이상: %s. 원본 페이지 구조가 바뀌었는지 확인해 주세요." % problem, file=sys.stderr)
+        return 1
+
     now = datetime.now(KST)
     history = load_history(args.history)
     update_history(history, deals, now)
@@ -396,14 +418,25 @@ def main() -> int:
     digest = digest_of(deals, trends, community)
 
     previous_digest = None
+    previous_updated = None
     try:
         with open(args.out, encoding="utf-8") as handle:
-            previous_digest = json.load(handle).get("digest")
+            previous = json.load(handle)
+        previous_digest = previous.get("digest")
+        previous_updated = _parse_time(previous.get("updated_at") or "")
     except (OSError, ValueError):
         pass
 
     if previous_digest == digest and not args.force:
         print("변경 없음 (%d건, 링크 %d개)" % (len(deals), len(links)))
+        if (previous_updated and previous_updated.tzinfo
+                and now - previous_updated > timedelta(hours=STALE_HOURS)):
+            hours = int((now - previous_updated).total_seconds() // 3600)
+            print(
+                "원본 내용이 %d시간째 그대로입니다. 원본 페이지 갱신이 멈췄는지 확인해 주세요." % hours,
+                file=sys.stderr,
+            )
+            return 1
         return 0
 
     payload["digest"] = digest
