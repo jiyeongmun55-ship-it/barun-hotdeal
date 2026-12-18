@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T04:45:32+09:00",
- "updated_label": "12월 19일 04:45",
+ "updated_at": "2026-12-19T05:38:09+09:00",
+ "updated_label": "12월 19일 05:38",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -451,33 +451,24 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "앤트로픽 주가 부자",
+   "keyword": "앤트로픽 AI 주가",
    "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%EC%A3%BC%EA%B0%80%20%EB%B6%80%EC%9E%90",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20AI%20%EC%A3%BC%EA%B0%80",
    "news_title": "앤트로픽 공동 창업자, 미 자수성가 여성 부자 1위…순자산 약 44조",
    "news_source": "한겨레",
    "news_url": "https://www.hani.co.kr/arti/international/international_general/1292700.html"
   },
   {
    "rank": 2,
-   "keyword": "조희대 탄핵 규탄 학생총회",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C",
-   "news_title": "서울대, ‘조희대 탄핵 규탄’ 학생총회 초읽기…소집 위한 인원 기준 충족",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNQzFhTWNBRmRuN01qRWJjbkxvdW1qMldhU0VJQVN1TUwzd0NRLTl5T2FvX2drSDZ5LU00YUJIQVhtZGdTZUFZTUlNWjZnME53THQ0b2l0YXp6U1lyVDFyUXJDNE9vQ3g3b09mZnQ3ZTIzZw?oc=5"
+   "keyword": "어벤져스 둠스데이",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4",
+   "news_title": "둠스데이",
+   "news_source": "X 트렌드",
+   "news_url": "https://twitter.com/search?q=%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4"
   },
   {
    "rank": 3,
-   "keyword": "산후조리원 성추행 사건",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%82%B0%ED%9B%84%EC%A1%B0%EB%A6%AC%EC%9B%90%20%EC%84%B1%EC%B6%94%ED%96%89%20%EC%82%AC%EA%B1%B4",
-   "news_title": "한밤중 산후조리원 침입해 잠든 산모들 추행…30대 입건",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbVFfUkhCckwtcmRzSUpyYnBMUWExTzlkcWZMbkItRUZlSTkzQjZUR0VMcUtHYmh1TXdISFZ5WGtUb2s1cHVaZTlMVkVhZUU1T1NMUm9NeHdFOVlnZ2tMTndPWlBMOVVpSWtvVm0wVWkzb1RTQl9tZXRpaGtfZ3dlMGpPM0c0Zw?oc=5"
-  },
-  {
-   "rank": 4,
    "keyword": "베스티 공중파 1위",
    "category": "연예",
    "link": "https://search.naver.com/search.naver?query=%EB%B2%A0%EC%8A%A4%ED%8B%B0%20%EA%B3%B5%EC%A4%91%ED%8C%8C%201%EC%9C%84",
@@ -486,80 +477,82 @@
    "news_url": "https://www.clien.net/service/board/park/19310771?od=T31&po=0&category=0&groupCd="
   },
   {
+   "rank": 4,
+   "keyword": "주말 한파 눈 예보",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%EB%A7%90%20%ED%95%9C%ED%8C%8C%20%EB%88%88%20%EC%98%88%EB%B3%B4",
+   "news_title": "\"포근했던 12월 끝\"...주말 체감 -10℃, 일요일엔 눈",
+   "news_source": "YTN",
+   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1paGRTdFZwN2t3b0Z3NDV0enVxZlEwbFhJYnlQQjFQd2V1RlpNYW5rbWtDY1BJeGFNbWZ6Qkp6ekZJaDNwZWJLTzBRc2VpelRiYVhReGpwYkdfWEdfY3c?oc=5"
+  },
+  {
    "rank": 5,
-   "keyword": "이서진 장한나 논란",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%84%9C%EC%A7%84%20%EC%9E%A5%ED%95%9C%EB%82%98%20%EB%85%BC%EB%9E%80",
-   "news_title": "이서진, 간부회의서 들락날락..‘예술의전당 사장’ 장한나 “그러면 안돼” (‘비서진’)",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM3RKTU9ncW1JQTFPVl8tdVEyNWVmakVwZ2tvdnh3UnQ2MUhIbGpoN1h3V2JSMzVRa3EtZ0J0SFY2cFBKUUQwNGxOTDllUlhIODRlSDE0R18zSk0zcERBVzg0V2hsYVJ5VGlJZ1QwaU9INFZjMjExYnY0V1JrME1CeFJlNnNfZFBLX0VoOHVUQQ?oc=5"
+   "keyword": "지방 부동산 및 경매",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%EB%B0%A9%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EB%B0%8F%20%EA%B2%BD%EB%A7%A4",
+   "news_title": "6.9억 김포아파트 41억 낙찰…\"0 하나 더 써서 차 한 대 날릴 판\"",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/008/0005457515?ntype=RANKING"
   },
   {
    "rank": 6,
-   "keyword": "한국은행 지방이전 반대",
+   "keyword": "한국은행 지방 이전 반대",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%8C%80",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%8C%80",
    "news_title": "'지방 이전 반대' 한은 직원들 청와대 앞 집회‥\"한은 책무를 정부가 방해\"",
    "news_source": "MBC 뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zY2NXVkcxMzV4TXRpSWxUQjBWbUZoalM1dVhCeG42Q3JLaXViOGZNOFU1VnF5M0lKQ1VBdG41V251VmlaX19XbWtfSE5sNzR1a2hQLVl0MGpEaU1NRnRmM1hMSjJiZnloZ19Uam1GTEl5MmhLd3fSAXZBVV95cUxPTDUtMGlGQmdlN0ktTHRYUGRrZHFCY3FyRzE4cjBLNjlYTWpwajlWOTREVnl2R29RaHRqRWxVejF5T1hPSE4xVEMybzF3MG4teU54WFktR3ZqbWR3UURYVXBObU5FNkd6NVNIblVObER6dTVxNW5R?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "대통령 지지율 하락",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%20%ED%95%98%EB%9D%BD",
-   "news_title": "이 대통령 지지율 31%, 3주새 10%P 하락…총선 야당 당선 기대 54%[한국갤럽]",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBleFkya2gyUXhyX1plT0V6Q3FKdGw4NTRuMzN0Y1ExY0JNY1drcS1zdmpDbVVlS1R3SGppcTVBWDlJQTdiUjVzdlQxWDROUlJ4X2I1MHl4UEpDUdIBX0FVX3lxTE54TzVpT1RQaEtLTTdKcVQ2dDk3dXNvYnVDTFR4VWpUdEdBNXJTUnhxTGU1NkhqWnp0Tk43T2hOZUhZTi1VMlhMejZPaGxMdFl4WExuRzNpQVI0N1A5Nmdn?oc=5"
+   "keyword": "한미 정상회담 트럼프",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%ED%8A%B8%EB%9F%BC%ED%94%84",
+   "news_title": "한미, ‘핵잠-마스가’ 구체화 주목… “트럼프 확실한 답변이 관건”",
+   "news_source": "동아일보",
+   "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YMndiUjhfZDBCTkNDc3Bzdm9fQ1kxdXB1OHM1VVludTNvNkFRblBiSUd5MXZTTGJPQzd3Wldya2VqbEh0b3RERUpQWThmb2N3M2N2MEoyT0tORmt6VDJRVFU2dkxkN2pDamNzR1U1RW94RTROZjE00gFmQVVfeXFMTlN1ZFR4QTh5MFNlM3dHczJfX2JpMFVZMnpvWTdlLUd5c0NpZ0tJRHBpWHVCRURGdXBqZDJKbEtSRnVUV3hIeEhXSjJqNjU2bktZa2RILTFpZElCVXB6MjlfWkNQODNn?oc=5"
   },
   {
    "rank": 8,
    "keyword": "일본 독도 영유권 주장",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EB%8F%85%EB%8F%84%20%EC%98%81%EC%9C%A0%EA%B6%8C%20%EC%A3%BC%EC%9E%A5",
-   "news_title": "일본, ‘비핵 3원칙’ 예외 명문화 무산…군사력 강화는 가속",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0lZSTFuWTIwNW8tODQwZGxaRXp6OElYb3VGM1NGVVZlNE5JM2JZZDJJcEozbXFSVm5UdUl1aDJsWHcwZHBIOFltUEFCOVFhQ3Y4ZFlIWlFacmRJa05SZ0JPSWZVTUNLaDNqYUF6Rnd3MXlEY3pqYkdKeV9zMFRiaUlR?oc=5"
+   "news_title": "日, 개정 안보 3문서에서도 독도 영유권 억지 주장 되풀이",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83MHVxNndGZjlHeERYemYwdFdidnA2S2pBU2w2Nm03YmVHOFBhcGkyVUpFcWRiRHVaVGFDdmg3X3dFQ21iRU0wakxqaDM2Q05ta21oSEJzX3VlRW9jUnF6RlZKWWd3bWw1YkdiM0ZpY2swNTlaZEHSAXZBVV95cUxQMmRQenl4amNBbW1VMXBodGRvQ3Nvc1BaNHpGZHZpVEhvR3BPY2ZpUzM1Y3dkVktRSFRLbXdsdGlOeng1dDg5bEg1MEJhMXo3dTdvcVpXV2JRTmpfb3k1XzlYZWlpb0s2NnVKcEtIQUJFQXBQSGJ3?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "겨울철 강추위 빙판 주의",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%EC%B2%A0%20%EA%B0%95%EC%B6%94%EC%9C%84%20%EB%B9%99%ED%8C%90%20%EC%A3%BC%EC%9D%98",
-   "news_title": "아침 기온 5∼10도 ‘뚝’…금요일 출근길 영하권 ‘빙판 주의’",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ocTktWTI4bWoySDZvOFN0SmVmR2lrdXdhRUlUMHRXaV9xT21LRktfMlA1ZkJ0a3hmUXhLTGpYLUdNNWM4YlI4SzZ4LUdaTUI5T3FrRVlUSkh6NXh6TnlPT0ZVTk1HU3p6WC1CV3VmTVFBZw?oc=5"
-  },
-  {
-   "rank": 10,
    "keyword": "호르무즈 해협 상선 피격",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%ED%98%B8%EB%A5%B4%EB%AC%B4%EC%A6%88%20%ED%95%B4%ED%98%91%20%EC%83%81%EC%84%A0%20%ED%94%BC%EA%B2%A9",
    "news_title": "이란전 발발 후 호르무즈 일대 상선 피격 최소 200건…선원 27명 사망",
    "news_source": "뉴스1",
    "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yT1EwcTdXZjgtTS1SR0oxdGRxemNFWjZtTnhFTHFROFRfV09BYk9nSTA2QzB5WTVERFdaZHlqTDdiZzB0QWt1eWZBTVZEcWR0cGVFYWRQdkdYRndaa2xLd2Nn?oc=5"
+  },
+  {
+   "rank": 10,
+   "keyword": "황인범 활약",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%ED%99%A9%EC%9D%B8%EB%B2%94%20%ED%99%9C%EC%95%BD",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
   }
  ],
  "community": [
   {
-   "rank": 12,
-   "title": "마이크론 완전 X새끼네요",
-   "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=stock&no=469029"
-  },
-  {
-   "rank": 13,
-   "title": "아파트 러닝단체 지원금 논란",
+   "rank": 7,
+   "title": "앱테크로 돈 버는 거 은근 쏠쏠하네요",
    "category": "생활",
-   "source": "보배드림",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056396&vdate="
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19310781?od=T31&po=0&category=0&groupCd="
   }
  ],
  "counts": {
   "deals": 23,
   "trends": 10,
-  "community": 2
+  "community": 1
  },
- "digest": "5f6f3b46e7afe095df82ffe452346d25280a26b0f8dcf9da707304a993c5a92d"
+ "digest": "978fb069404014ceb2220b4c01a3c7ecde599db2be2eafcfdfc94e553bccc2b0"
 }
