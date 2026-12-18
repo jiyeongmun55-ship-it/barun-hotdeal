@@ -1,9 +1,104 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T07:36:33+09:00",
- "updated_label": "12월 19일 07:36",
+ "updated_at": "2026-12-19T08:30:59+09:00",
+ "updated_label": "12월 19일 08:30",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
+  {
+   "product_id": "8394671274",
+   "title": "Hanil 온열 찜질기 블랙 라지 HP-4085B, 라지(85 x 40 cm)",
+   "category": "생활·주방",
+   "unit": "",
+   "discount": "73.3%",
+   "discount_num": 73.3,
+   "price_label": "와우 회원가",
+   "price": "55,450원",
+   "price_num": 55450,
+   "orig_price": "207,300원",
+   "orig_num": 207300,
+   "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 55450,
+   "coupang_url": "https://www.coupang.com/vp/products/8394671274",
+   "own_link": false
+  },
+  {
+   "product_id": "8703450709",
+   "title": "비트리 시즌2 부드럽게 휘어지는 냉동실 냉장고 정리용기 30p 세트 그린, 30개, 1세트",
+   "category": "가전·디지털",
+   "unit": "1,603원/1개당",
+   "discount": "61.5%",
+   "discount_num": 61.5,
+   "price_label": "와우 회원가",
+   "price": "48,100원",
+   "price_num": 48100,
+   "orig_price": "125,000원",
+   "orig_num": 125000,
+   "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 48100,
+   "coupang_url": "https://www.coupang.com/vp/products/8703450709",
+   "own_link": false
+  },
+  {
+   "product_id": "9411369136",
+   "title": "보쉬 충전 전동 드릴 드라이버 1B GSR 120-LI, 1개",
+   "category": "가전·디지털",
+   "unit": "",
+   "discount": "57.6%",
+   "discount_num": 57.6,
+   "price_label": "와우 회원가",
+   "price": "79,210원",
+   "price_num": 79210,
+   "orig_price": "187,000원",
+   "orig_num": 187000,
+   "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 79210,
+   "coupang_url": "https://www.coupang.com/vp/products/9411369136",
+   "own_link": false
+  },
+  {
+   "product_id": "8906922724",
+   "title": "필립스 Ringo 레트로 40mm 센추리 블루투스 헤드폰, 블랙, TAH2000",
+   "category": "생활·주방",
+   "unit": "",
+   "discount": "56.5%",
+   "discount_num": 56.5,
+   "price_label": "와우 회원가",
+   "price": "23,900원",
+   "price_num": 23900,
+   "orig_price": "54,900원",
+   "orig_num": 54900,
+   "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 23900,
+   "coupang_url": "https://www.coupang.com/vp/products/8906922724",
+   "own_link": false
+  },
+  {
+   "product_id": "9080662139",
+   "title": "조아트 크리스마스트리 지네전구 + 탑별 + 벨벳뽕리본 + 원터치트리 세트, 앰버웜",
+   "category": "계절·방한",
+   "unit": "",
+   "discount": "55.3%",
+   "discount_num": 55.3,
+   "price_label": "와우 회원가",
+   "price": "84,430원",
+   "price_num": 84430,
+   "orig_price": "189,000원",
+   "orig_num": 189000,
+   "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 84430,
+   "coupang_url": "https://www.coupang.com/vp/products/9080662139",
+   "own_link": false
+  },
   {
    "product_id": "9009839092",
    "title": "이디야커피연구소 아이스 아메리카노, 1L, 6개",
@@ -272,6 +367,7 @@
   }
  ],
  "categories": [
+  "가전·디지털",
   "계절·방한",
   "뷰티·패션",
   "생활·주방",
@@ -280,108 +376,115 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "한국은행 지방이전 반발",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%B0%9C",
-   "news_title": "‘한은 지방 이전’ 두고 여권·한은 정면 충돌…재경부·국토부 차관 “한은 과해”, 한은 29년 만의 장외 집회",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Tb3U1RV9TNDJjRURONC1wbzZPZEhVSE1aZ3ljc1I1LW5VN2FicjlRcVhETG5JWmpPQkNqclNic0FmSTBScmJRQTlSX3ExUGV5bUdDbENQSVY3d9IBX0FVX3lxTFBEa0h1c3RaWHI5RDVpTjZpd0NUM09tWlR0VDluekVEc0cyM25oUkV5S3F1M2duV1FpenZwRU4zZjhPajlVTWMyNk5Sb19nUnRURWFXdHVNYlhPZDE2QmNr?oc=5"
-  },
-  {
-   "rank": 2,
-   "keyword": "아침 영하권 한파",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%B9%A8%20%EC%98%81%ED%95%98%EA%B6%8C%20%ED%95%9C%ED%8C%8C",
-   "news_title": "아침 기온 5∼10도 ‘뚝’…금요일 출근길 영하권 ‘빙판 주의’",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ocTktWTI4bWoySDZvOFN0SmVmR2lrdXdhRUlUMHRXaV9xT21LRktfMlA1ZkJ0a3hmUXhLTGpYLUdNNWM4YlI4SzZ4LUdaTUI5T3FrRVlUSkh6NXh6TnlPT0ZVTk1HU3p6WC1CV3VmTVFBZw?oc=5"
-  },
-  {
-   "rank": 3,
-   "keyword": "트럼프 주한미군 철수",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%A3%BC%ED%95%9C%EB%AF%B8%EA%B5%B0%20%EC%B2%A0%EC%88%98",
-   "news_title": "트럼프, 李대통령에 주한미군 철수 압박…\"韓, 상응하는 대가 지불해야\"(종합2보)",
-   "news_source": "연합인포맥스",
-   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TQWFUYlFjV0hNdmRzVE1RcmRyaGIyM21pRzhoLUxVYkJKSlkzLTBmd3hIVkN3ZkJoSXlzX3ZnYUgtNGZTcUd2LTdsNHAzQW9wZ3phQmN3RTNfOExMMHlsZVBVY3B4TXd0R0tsUTdVUDI?oc=5"
-  },
-  {
-   "rank": 4,
-   "keyword": "서울대 연세대 학생총회",
+   "keyword": "한미 정상회담 개최",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EB%8C%80%20%EC%97%B0%EC%84%B8%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C",
-   "news_title": "서울대·연대, 학생총회 소집 요건 충족… 대학가 ‘대법원장 탄핵 규탄’ 확산",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/366/0001212682?ntype=RANKING"
-  },
-  {
-   "rank": 5,
-   "keyword": "한미정상회담 개최",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EA%B0%9C%EC%B5%9C",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EA%B0%9C%EC%B5%9C",
    "news_title": "한미정상회담 곧 시작…안보 현안 집중 논의 전망",
    "news_source": "연합뉴스TV",
    "news_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91cEt5NWxwZkhZRXJBaGd6WGdFempGQmk0X2s2TjJneXlqQkM2WGpETThDdWpwSjJBV2JDOXFKN3dDa3JBdWZCc3ktckdhdVNZM1BjOGRUcXdOTklMZFo1MVB1NkhiQQ?oc=5"
   },
   {
-   "rank": 6,
-   "keyword": "마이크론 실적 호조",
+   "rank": 2,
+   "keyword": "고려대학교 시국선언",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90%20%EC%8B%9C%EA%B5%AD%EC%84%A0%EC%96%B8",
+   "news_title": "서울대도 ‘탄핵 규탄’ 학생총회 소집 연서명…로스쿨 학생들은 시국선언",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHTW95U29RbFFoQ2VnUUFVV1dPMzVKSWYyWVFKbUstRmotMjQzNW4zeEZlWHBTLWg4RnRqbFJBeUhKcVF1dmhteHRSdzJWNTU1RUhMcFZFWVhjZElFU3VIcjVTdm14ZEJLTDRacDg0dWl4dw?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "하정우 결혼 소감",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%98%EC%A0%95%EC%9A%B0%20%EA%B2%B0%ED%98%BC%20%EC%86%8C%EA%B0%90",
+   "news_title": "“할많하않” 유부초밥 사진 올렸다…‘새신랑’ 하정우다운 결혼 소감",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/025/0003573627?ntype=RANKING"
+  },
+  {
+   "rank": 4,
+   "keyword": "한국은행 지방 이전 반발",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%8B%A4%EC%A0%81%20%ED%98%B8%EC%A1%B0",
-   "news_title": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%B0%9C",
+   "news_title": "'지방 이전 반대' 한은 직원들 청와대 앞 집회‥\"한은 책무를 정부가 방해\"",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zY2NXVkcxMzV4TXRpSWxUQjBWbUZoalM1dVhCeG42Q3JLaXViOGZNOFU1VnF5M0lKQ1VBdG41V251VmlaX19XbWtfSE5sNzR1a2hQLVl0MGpEaU1NRnRmM1hMSjJiZnloZ19Uam1GTEl5MmhLd3fSAXZBVV95cUxPTDUtMGlGQmdlN0ktTHRYUGRrZHFCY3FyRzE4cjBLNjlYTWpwajlWOTREVnl2R29RaHRqRWxVejF5T1hPSE4xVEMybzF3MG4teU54WFktR3ZqbWR3UURYVXBObU5FNkd6NVNIblVObER6dTVxNW5R?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "뉴욕증시 랠리 지속",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%89%B4%EC%9A%95%EC%A6%9D%EC%8B%9C%20%EB%9E%A0%EB%A6%AC%20%EC%A7%80%EC%86%8D",
+   "news_title": "[뉴욕증시] 반도체 주춤해도 랠리는 계속…3대 지수 사흘째 동반↑",
    "news_source": "연합인포맥스",
-   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QZjNVeTNqRTFZZVZlVEVlNGYtVmRhSFAzUmNnU2twOTJKOTloYWk4VlU1NjBPSlhZQU5Dc081clh0LTFVVS1JZkcwZEd6NUIyNnFwd1Y3TUxHMkFKc09OdGVUdnFsbjExUEtmcE5GVVY?oc=5"
+   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vb0l6YTBZcFRKMU9rZXE2QzlETEttZGpqSThYUHBkZU82bTdkTlNjQWRpZG0zc01GQUNpSmRYXzcwbWVTZUdTV1VsTWtENi00OTNYcG9UVk1ZQmw4ZkhfLXRwc1NIajBReVpWc0pqaV8?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "바이낸스 해킹 배후",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%94%EC%9D%B4%EB%82%B8%EC%8A%A4%20%ED%95%B4%ED%82%B9%20%EB%B0%B0%ED%9B%84",
+   "news_title": "바이낸스 8.5조원 해킹 뒤엔 北위장회사…가짜 블록체인스타트업",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261219017200091"
   },
   {
    "rank": 7,
-   "keyword": "삼성전자 외국인 보유율",
+   "keyword": "일본 금리 인상",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%B3%B4%EC%9C%A0%EC%9C%A8",
-   "news_title": "‘2009년 이후 무려 17년 만’ 외국인 계속 주식 팔더니…삼성전자 보유율 ‘45.61%’ 급락 [투자360]",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EA%B8%88%EB%A6%AC%20%EC%9D%B8%EC%83%81",
+   "news_title": "일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/016/0002739107?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/052/0002448984?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "서울 빌라 화재 구속",
+   "keyword": "일본 핵잠수함 도입",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EB%B9%8C%EB%9D%BC%20%ED%99%94%EC%9E%AC%20%EA%B5%AC%EC%86%8D",
-   "news_title": "“집안서 담배” 서대문 빌라 화재 20대 여성 구속심사…불법 용도변경 확인도",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/021/0002841144?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%ED%95%B5%EC%9E%A0%EC%88%98%ED%95%A8%20%EB%8F%84%EC%9E%85",
+   "news_title": "[속보] 日, 핵추진잠수함 도입 검토 공식화…안보 3문서 개정",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MZFpXcjdTR2stLXJJck56NW5SUjJlOHlkdlNQLXBZLUx3YlVNaTR2Mmw3Wkw1SnFnblBLWE82ME04SUFYM0RyaXE5TXNVT0tkbGVKYzVoOVdTeDjSAWBBVV95cUxNcnVuSm50YnBFV1NoeTFPUEhsaXcyNmk3S3pMUldZbEctenZzQVVTTExMZGthYjV0cm1GTFJ1dk1ld3VGcG9YSkJHSGwyUTBxcS13WWI0TUdHRlRLTTg1X1E?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "설현 달걀 150알",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%A4%ED%98%84%20%EB%8B%AC%EA%B1%80%20150%EC%95%8C",
-   "news_title": "31세 설현, “달걀 150알 먹느라 두 판씩, 세 판씩 주문”…매일 2알씩 먹인 실험 결과는 [그들의 건강美학]",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/016/0002739097?ntype=RANKING"
+   "keyword": "충북 구제역 발생",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%B6%A9%EB%B6%81%20%EA%B5%AC%EC%A0%9C%EC%97%AD%20%EB%B0%9C%EC%83%9D",
+   "news_title": "충북서 3년 7개월 만에 구제역 발생…차단 방역 주력",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42djJvQktDdEZoRFlRbGttaElnN1BnalE0Mk4yZnNFbnktU29ibHJDaDlGbk5xUEFUakFSdUh5YzBCOUt4czFrdVRvczZIM0FWYXEwSTlvbGVfRW81SG9kTFQzYnJiUQ?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "일본 독도 영유권 억지",
+   "keyword": "모욕죄 폐지 청원",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EB%8F%85%EB%8F%84%20%EC%98%81%EC%9C%A0%EA%B6%8C%20%EC%96%B5%EC%A7%80",
-   "news_title": "국방부 \"日 독도 영유권 부당 주장, 단호 대응\"",
-   "news_source": "이데일리",
-   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YaVZNYjRCU0lOZFNtSG82YVhyb1l6Szcxdk1aZmNlQ3RGN29JTWtDTnZvRENtZEpjU21WWFRRWGUwbzZNX293OVFHcGF6U0V2WklOUG5LRmVuVnd6ODNqOHNGTzdvZUVpZWhZ?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%AA%A8%EC%9A%95%EC%A3%84%20%ED%8F%90%EC%A7%80%20%EC%B2%AD%EC%9B%90",
+   "news_title": "[백갤] 2026.12.19 00:00 모욕죄 폐지 청원 동의 현황(21,060명)",
+   "news_source": "디시인사이드",
+   "news_url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491172&_dcbest=1&page=1"
   }
  ],
  "community": [
   {
-   "rank": 6,
-   "title": "강릉 맛집 한곳 강력하게 추천함",
+   "rank": 7,
+   "title": "폐업 준비 중 들어온 눈물겨운 주문",
    "category": "생활",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491164&_dcbest=1&page=1"
+   "source": "보배드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056398&vdate="
+  },
+  {
+   "rank": 9,
+   "title": "자취 5년차의 피땀눈물 생활비 42만원 방어 백과사전",
+   "category": "생활",
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4438995640"
   }
  ],
  "counts": {
-  "deals": 14,
+  "deals": 19,
   "trends": 10,
-  "community": 1
+  "community": 2
  },
- "digest": "a51b9d3162be3c292eaa1d6b413a860d846dec24db294f590d56c90e5aa6df2a"
+ "digest": "32d4758586f0cd424008ed9fcef2595e25125b94f7675e5437ddf85ed353617b"
 }
