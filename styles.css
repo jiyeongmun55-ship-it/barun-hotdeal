@@ -426,6 +426,14 @@ body {
 }
 .copy--post { width: 100%; margin-top: 8px; }
 
+.card__alt { margin-top: 8px; }
+.buy--toss { width: 100%; background: #3182f6; }
+.alt-note {
+  margin: 6px 2px 0;
+  color: var(--ink-3);
+  font-size: 12px;
+}
+
 /* -------------------------------------------------------------- list --- */
 .list {
   list-style: none;

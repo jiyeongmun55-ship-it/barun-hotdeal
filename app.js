@@ -5,6 +5,7 @@
   var state = {
     data: null,
     links: {},
+    toss: {},
     filter: "all",
     query: "",
     sort: "discount"
@@ -95,20 +96,30 @@
 
   /* ------------------------------------------------------------- data --- */
 
+  function cleanMap(map, httpsOnly) {
+    var clean = {};
+    if (!map || typeof map !== "object") return clean;
+    Object.keys(map).forEach(function (key) {
+      if (key.charAt(0) === "_") return;
+      var value = map[key];
+      if (typeof value !== "string" || !value) return;
+      if (httpsOnly && !/^https:\/\//i.test(value)) return;
+      clean[key] = value;
+    });
+    return clean;
+  }
+
   function fetchLinks() {
     return fetch("links.json", { cache: "no-store" })
       .then(function (res) { return res.ok ? res.json() : null; })
       .then(function (json) {
-        if (!json) return {};
+        if (!json) return { coupang: {}, toss: {} };
         var links = json.links && typeof json.links === "object" ? json.links : json;
-        var clean = {};
-        Object.keys(links).forEach(function (key) {
-          if (key.charAt(0) === "_") return;
-          if (typeof links[key] === "string" && links[key]) clean[key] = links[key];
-        });
-        return clean;
+        var coupang = cleanMap(links, false);
+        delete coupang.toss;
+        return { coupang: coupang, toss: cleanMap(json.toss, true) };
       })
-      .catch(function () { return {}; });
+      .catch(function () { return { coupang: {}, toss: {} }; });
   }
 
   function fetchData() {
@@ -137,7 +148,9 @@
     Promise.all([fetchData(), fetchLinks()]).then(function (results) {
       var data = results[0];
       state.data = data;
-      state.links = results[1] || {};
+      var links = results[1] || {};
+      state.links = links.coupang || {};
+      state.toss = links.toss || {};
       applyLinks(data);
       renderAll();
     }).catch(function () {
@@ -158,10 +171,22 @@
     el.footStamp.textContent = label ? "마지막 갱신 " + label : "매시간 자동 갱신";
     el.count.textContent = deals.length ? String(deals.length) : "0";
 
+    showTossDisclosure(deals);
     buildChips(deals);
     renderDeals();
     renderTrends(data.trends || []);
     renderCommunity(data.community || []);
+  }
+
+  function tossUrl(deal) {
+    return state.toss[String(deal.product_id)] || "";
+  }
+
+  function showTossDisclosure(deals) {
+    var any = deals.some(function (deal) { return !!tossUrl(deal); });
+    Array.prototype.forEach.call(document.querySelectorAll(".disc-toss"), function (node) {
+      node.hidden = !any;
+    });
   }
 
   /* ------------------------------------------------------------ chips --- */
@@ -240,6 +265,7 @@
   function cardOf(deal) {
     var pct = String(deal.discount || "").replace("%", "").trim();
     var url = dealUrl(deal);
+    var toss = tossUrl(deal);
     var tags = [];
     if (deal.is_low) tags.push('<span class="tag tag--low">📉 ' + esc(lowLabel(deal)) + "</span>");
     if (deal.rocket) tags.push('<span class="tag tag--rocket">로켓배송</span>');
@@ -269,6 +295,13 @@
           "쿠팡에서 보기</a>" +
         '<button type="button" class="copy" data-url="' + esc(url) + '">링크 복사</button>' +
       "</div>" +
+      (toss
+        ? '<div class="card__alt">' +
+            '<a class="buy buy--toss" href="' + esc(toss) + '" target="_blank" rel="noopener noreferrer sponsored">' +
+              "토스쇼핑에서 보기</a>" +
+            '<p class="alt-note">토스쇼핑 가격은 위 쿠팡 가격과 다를 수 있어요. 토스에서 확인해 주세요.</p>' +
+          "</div>"
+        : "") +
       (deal.is_low
         ? '<button type="button" class="copy copy--post" data-post="' + esc(deal.product_id) + '">스레드 글 복사</button>'
         : "") +
