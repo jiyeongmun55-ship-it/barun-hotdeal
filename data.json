@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T18:09:27+09:00",
- "updated_label": "12월 18일 18:09",
+ "updated_at": "2026-12-18T18:48:24+09:00",
+ "updated_label": "12월 18일 18:48",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -21,25 +21,6 @@
    "low_days": 0,
    "low_price_num": 6900,
    "coupang_url": "https://www.coupang.com/vp/products/7030556771",
-   "own_link": false
-  },
-  {
-   "product_id": "202612181797525217402",
-   "title": "라뽐므 노르빅 극세사 겨울 소파패드",
-   "category": "생활·주방",
-   "unit": "",
-   "discount": "74.7%",
-   "discount_num": 74.7,
-   "price_label": "와우 회원가",
-   "price": "14,360원",
-   "price_num": 14360,
-   "orig_price": "56,700원",
-   "orig_num": 56700,
-   "rocket": false,
-   "is_low": false,
-   "low_days": 0,
-   "low_price_num": 14360,
-   "coupang_url": "https://www.coupang.com/vp/products/202612181797525217402",
    "own_link": false
   },
   {
@@ -470,122 +451,129 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "한국은행 지방 이전 논란",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
-   "news_title": "한은 직원들 연차 쓰고 청와대 집회···총재·부서장 이어 팀·부장까지 “지방 이전 추진 중단을”",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kbWdtRjJQTl94QnNZdDBMUnoxR2k2eERrSnViZkpOZEhhYTNvdmRZS0NRUWZiMkdmWmV2OWM3Qjh0QVRVdlhfN3AxREZjeFNoVGlwcVFiNXpTd9IBX0FVX3lxTFB5UjdtNVZ4N1JZV0ZUQ080MjdGNERRRDZlZEViLWM4eFl3X2djSDN6VE41X083MktLNmhfczVzSDhNam4weWZwVTBnblFtaVdMMUFfYWg2LUJ0Z2h5WHNv?oc=5"
+   "keyword": "고려대 탄핵 규탄",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84",
+   "news_title": "민주당 앞에서 曺 탄핵 부당 쏟아낸 대학생들 \"40년 전 민주주의 외쳤던 분들 맞나\"",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3dxLU5kdlotcGNhOVBzcFEyNTVqZ3AwLTFUZWZGLWNQekV6TUgzdXB5MEQzaUYwR1dzRHlPVVdRVkJvTnlZTWVHNmoxYUkzUXB6Y2Nnd0V5SlpGOVpYemVuVzdzVjFKaXpHM2V0eloyTnRQOGVWVFdJaEtGQk9KSFdkbnpvejdtNWtSM292MWQ?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "토지거래허가구역 6개월 연장",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80%EA%B5%AC%EC%97%AD%206%EA%B0%9C%EC%9B%94%20%EC%97%B0%EC%9E%A5",
-   "news_title": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12UC0xaEVFWjhSMTZuNDBWRThDVWVvNElSd2NLZXo3aER0MFk4RTJJUkxOZ1hkVHRtOG1PV2EtOUZZblJwMDh5WktIU0pCMGhrb0xOLWNEU0RhN3owUmhEQm9tMEUwdFRWTDktNUFrSXIwU1ItZkHSAXZBVV95cUxPNk5PZzJOSWFyMzJwN21fTy0tWkM0U05wSEJVYW51RnhXWVBRMGYzT0pKcU5ybWJoUUcxVFQ1OTRveWdjdGRrVjg3VFp2WDJsWDlPUVFfazYtZUpBSkpvblNyaHZXR043TXRrQTFRX2JnNUkwV2pR?oc=5"
+   "keyword": "일본 독도 영유권 주장",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EB%8F%85%EB%8F%84%20%EC%98%81%EC%9C%A0%EA%B6%8C%20%EC%A3%BC%EC%9E%A5",
+   "news_title": "[속보] 국방부, 日 '독도 영유권' 주장에 주한 방위주재관 초치",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261218162000504"
   },
   {
    "rank": 3,
-   "keyword": "일본 안보3문서 개정",
+   "keyword": "대통령 지지율 하락",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EC%95%88%EB%B3%B43%EB%AC%B8%EC%84%9C%20%EA%B0%9C%EC%A0%95",
-   "news_title": "일, 핵잠 도입 검토 공식화…방위 지출 GDP 3%로",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYeHhvYW9sb1hIT1JQVDdTVDV0QjBjRWpQT3dXaFoySUt2UG9ZLU5pNnRjYnluMzFwQXlmZDk1bDIxb000aW43SFlka1pWVWo1cXRIc2YxQV9NU0RjNmJkSlBvdkVpY28?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%20%ED%95%98%EB%9D%BD",
+   "news_title": "[속보]李 부정평가 61%…긍정은 31% 그쳐 ‘더블스코어’ 벌어져",
+   "news_source": "동아일보",
+   "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyZExiMzhSblBPZXRZbjhXeVBucXhjM1BoZV9RVU45NjVGSmd2Zm9pd0g5WGotNS16NmxEb3p3Yl9zY2VodXQ4cFRyQy1nbHh4ZkRyRElPUmZILURweGRMenBhdFVDOXUyQXBlM3U2OGRqWnR1c2xr0gFmQVVfeXFMUGlZTzRmZ3JMa191WVhmUF84Smp5SVd2R2tGT1kxdDlOcEc3aEpXTm5JNTdnWURBOThTTkZCdnRKc1U4Z0ZXNkplOFpOSkNiSVhuSWlFRGNCNkxZUTY3emhGY1FVbWNR?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "산후조리원 침입 추행 사건",
+   "keyword": "서대문구 빌라 화재",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%82%B0%ED%9B%84%EC%A1%B0%EB%A6%AC%EC%9B%90%20%EC%B9%A8%EC%9E%85%20%EC%B6%94%ED%96%89%20%EC%82%AC%EA%B1%B4",
-   "news_title": "새벽에 산후조리원 침입해 산모들 추행 30대 입건",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EB%B9%8C%EB%9D%BC%20%ED%99%94%EC%9E%AC",
+   "news_title": "집에서 피운 담배에 7명 부상…서대문구 빌라 화재 20대 여성 구속",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/666/0000137316?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/008/0005457400?ntype=RANKING"
   },
   {
    "rank": 5,
-   "keyword": "일본은행 기준금리 인상",
+   "keyword": "한국은행 지방 이전 반대",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%EC%9D%80%ED%96%89%20%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC%20%EC%9D%B8%EC%83%81",
-   "news_title": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상",
-   "news_source": "한국무역협회-KITA.NET",
-   "news_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdFpxbHFnTE40cGlHNnpJSy1BWk9xdXdRVnJWOXVhNFJTMUlKN0o5WHhqUDlNTEVHQWluS3RmZzdzWTFaZk40NnNYTE43T1M3MlBXSzVsY0FDSzdMNG80TVk2RTNfMWVORDB1YWhWemVxSjlwV1dqT3J5LTVRczlVYjBqWWVBNWROWjlVVnBDUjBkelJtRjduS09GOWlGbU1uZUhHNjY4Mlk3U0pTOW9ieVBoYmtVWnpYYk9nd2todkFtTlFfSkpzTXdjaHdKMkNUalBYMDNB?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%8C%80",
+   "news_title": "'지방 이전 반대' 한은 직원들 청와대 앞 집회‥\"한은 책무를 정부가 방해\"",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zY2NXVkcxMzV4TXRpSWxUQjBWbUZoalM1dVhCeG42Q3JLaXViOGZNOFU1VnF5M0lKQ1VBdG41V251VmlaX19XbWtfSE5sNzR1a2hQLVl0MGpEaU1NRnRmM1hMSjJiZnloZ19Uam1GTEl5MmhLd3fSAXZBVV95cUxPTDUtMGlGQmdlN0ktTHRYUGRrZHFCY3FyRzE4cjBLNjlYTWpwajlWOTREVnl2R29RaHRqRWxVejF5T1hPSE4xVEMybzF3MG4teU54WFktR3ZqbWR3UURYVXBObU5FNkd6NVNIblVObER6dTVxNW5R?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "주말 한파와 폭설 비상",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%EB%A7%90%20%ED%95%9C%ED%8C%8C%EC%99%80%20%ED%8F%AD%EC%84%A4%20%EB%B9%84%EC%83%81",
-   "news_title": "아침 기온 5∼10도 ‘뚝’…금요일 출근길 영하권 ‘빙판 주의’",
+   "keyword": "일본 기준금리 인상",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC%20%EC%9D%B8%EC%83%81",
+   "news_title": "일본, 안보 3문서에 ‘비핵 3원칙’ 예외 명문화 무산…군사력 강화는 가속",
    "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ocTktWTI4bWoySDZvOFN0SmVmR2lrdXdhRUlUMHRXaV9xT21LRktfMlA1ZkJ0a3hmUXhLTGpYLUdNNWM4YlI4SzZ4LUdaTUI5T3FrRVlUSkh6NXh6TnlPT0ZVTk1HU3p6WC1CV3VmTVFBZw?oc=5"
+   "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0lZSTFuWTIwNW8tODQwZGxaRXp6OElYb3VGM1NGVVZlNE5JM2JZZDJJcEozbXFSVm5UdUl1aDJsWHcwZHBIOFltUEFCOVFhQ3Y4ZFlIWlFacmRJa05SZ0JPSWZVTUNLaDNqYUF6Rnd3MXlEY3pqYkdKeV9zMFRiaUlR?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "골 때리는 그녀들",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A8%20%EB%95%8C%EB%A6%AC%EB%8A%94%20%EA%B7%B8%EB%85%80%EB%93%A4",
-   "news_title": "골 때리는 그녀들",
-   "news_source": "조선일보",
-   "news_url": "https://www.chosun.com/entertainments/broadcast/2026/12/18/GUZTGMTFGAYGMYJTMU2TAZJXGY/"
+   "keyword": "박창진 아시아나 비하 비판",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%95%EC%B0%BD%EC%A7%84%20%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%20%EB%B9%84%ED%95%98%20%EB%B9%84%ED%8C%90",
+   "news_title": "\"땅콩회항 떠올라\"…박창진 전 사무장, '찐댄' '망시' 조롱 비판",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/437/0000526291?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "미스터트롯4 방영",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%8A%A4%ED%84%B0%ED%8A%B8%EB%A1%AF4%20%EB%B0%A9%EC%98%81",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
+   "keyword": "어벤져스 둠스데이 협업",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20%ED%98%91%EC%97%85",
+   "news_title": "엔터프라이즈 렌터카, 마블 스튜디오 ‘어벤져스: 둠스데이’와 협업",
+   "news_source": "동아일보",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WVEk5aHY4N0xGMXFZQlFPVGN2QjhGNzRhMHAxa1psdzZabTJrRDFnMHZzc1FTaFlUVmcwb2M2SGhPZnQ2LWVxcXZNaVlxRFF3X3JUcHBrNmV1X2JmclhYUWhUeUVCSkcwd09SUzNua1lacjFTamfSAWZBVV95cUxNQUs4RE9nd3dqanoxZUYtaWRSbndGZll5Z3pudVhNN2wyZ1M5U1IwOEc0bkQwZmdRWU8wdkpiSlh6UFo2RzdWa2dHM0MyMThKUWdHaTRfR1ZrclZGLTVOakY5eGdPSGc?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "삼성 투수 마타 영입",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%20%ED%88%AC%EC%88%98%20%EB%A7%88%ED%83%80%20%EC%98%81%EC%9E%85",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
+   "keyword": "정은채 김충재 결별",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%9D%80%EC%B1%84%20%EA%B9%80%EC%B6%A9%EC%9E%AC%20%EA%B2%B0%EB%B3%84",
+   "news_title": "정은채·김충재, 공개 연애 3년 만에 결별…\"서로의 앞날 응원\"",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfVERJS3hsdEhWeVU2c2pLYkY1QXhWZmtib0x1YlRPSXFjbGhmWTdOUlFHZTM1SU9NS2RkLU5rTTB6UHhCM0ZrdW4yR1JxTF9ZaVM5dlB0b2hLaTVERm5UQVNCMDI0cEU?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "중국 병든 돼지고기 유통",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B5%AD%20%EB%B3%91%EB%93%A0%20%EB%8F%BC%EC%A7%80%EA%B3%A0%EA%B8%B0%20%EC%9C%A0%ED%86%B5",
-   "news_title": "[포착] “온몸에 붉은 반점, 배엔 거대한 종양” 중국서 싹 사라진 영상…도축장 ‘충격 실태’",
-   "news_source": "서울신문",
-   "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wRVlwVHd5dzdDMktzY2VpSEoxNmZIdnRqZkdvYUNUM2F5eUVQZ2NqaWdNYnBnR1VGN0pCSWlfWHZKSFZXYjBmLUZlaDdnaUllNjNkX1VqaDJzU1ZZQ2piS01LdHFqbDdlc0JvYVhfNG9UMHZVdmJF?oc=5"
+   "keyword": "쌍둥이자리 유성우",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%8C%8D%EB%91%A5%EC%9D%B4%EC%9E%90%EB%A6%AC%20%EC%9C%A0%EC%84%B1%EC%9A%B0",
+   "news_title": "오늘 밤하늘에 ‘별빛이 내린다’···시간당 최대 150개 ‘별똥별 낙하쇼’ 쌍둥이자리 유성우 발생",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qX2lmMXZaSHItSk92emdVanpDdUh2bHpDQWxZZHkyZnk4NUtLSmRMQ0dkM2hNMHN1MzhOZUNrWVFSZUtTSFNUY1N0VDVwdXBranVNMmdTcDVsZ9IBX0FVX3lxTFBuOUFIQzJiOEFscXM4b0hvbk84MVNlUUIxQzBxUVFqdmxUamk3cTVQYVBFSW9zOEJEM0w2UE1hZTdiWjhDNVg1enlLek4tZ1NHclZHYUlXV3cwQ002LTJZ?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 8,
-   "title": "와들와들 전 세계의 TV채널을 볼 수 있는 사이트.JPG",
+   "rank": 5,
+   "title": "KTX 입석? 빈자리 앉는게 당연?",
+   "category": "생활",
+   "source": "보배드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056284&vdate="
+  },
+  {
+   "rank": 7,
+   "title": "프랑스 초등학교의 급식 수준",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10229131"
+  },
+  {
+   "rank": 12,
+   "title": "갤럭시 업뎃이후 카메라 안됨",
    "category": "IT",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=490804&_dcbest=1&page=1"
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4438973605"
   },
   {
-   "rank": 10,
-   "title": "54년이 지나 자식을 찾은 이유",
+   "rank": 13,
+   "title": "오마니표 떢볶이.jpg",
    "category": "생활",
-   "source": "보배드림",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056331&vdate="
-  },
-  {
-   "rank": 15,
-   "title": "문콕 사고후 보험접수번호까지 받은 상태에서 갑자기 상대방이 ..",
-   "category": "생활",
-   "source": "보배드림",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056327&vdate="
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612180120699381&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   }
  ],
  "counts": {
-  "deals": 24,
+  "deals": 23,
   "trends": 10,
-  "community": 3
+  "community": 4
  },
- "digest": "c8bcf5d0255b567cfdbeb59375ad949c1baf38eb6c4720117108ef0484c43ad5"
+ "digest": "95c67241fcc6b7d7969083456b88bb7328ca4b743f81c860d1ec47cd71f53b21"
 }
