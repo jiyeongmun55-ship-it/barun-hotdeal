@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T09:56:55+09:00",
- "updated_label": "12월 19일 09:56",
+ "updated_at": "2026-12-19T10:54:27+09:00",
+ "updated_label": "12월 19일 10:54",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -338,115 +338,100 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "한미 정상회담 트럼프 주한미군 철수",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%A3%BC%ED%95%9C%EB%AF%B8%EA%B5%B0%20%EC%B2%A0%EC%88%98",
-   "news_title": "트럼프 “무역적자 용납 못 해”…주한미군 철수 가능성 시사",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YQWNQNmdaY0t3YS1WU0t3cDVBMnZDZ09rYzRRc2N4QjJWT0kzZWxxYkhfNlF5RFFKVVVydnEwUG00RGUxMWFuZmJGZDVFYlBNV0hSVjZaaWZVdUE2U3d5bG9oVUJmNUgwcldMM1FFbw?oc=5"
-  },
-  {
-   "rank": 2,
-   "keyword": "한국은행 지방 이전 논란",
+   "keyword": "한은 지방이전 갈등",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%9D%80%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EA%B0%88%EB%93%B1",
    "news_title": "이 대통령, 한국은행 반발에 \"지방 이전 협조하길 바라\"",
    "news_source": "MBC 뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFNlhMaGFlS2JVMWdhNm5CUHp0allfVUxCZ0FMMTU1TTM3anlrUFNjM0RjZFVNT2lhY3Jpc3dXRU9jY3lUUElvcWZ4TkJZSWJVNEplQW1QaW1jaW9NZWMyTVRLTEZqUExTQW5QbV9yakNpYW1VUnBZanFB0gF6QVVfeXFMUFRWZ0xONk53VVdsV29SM2hoZ1dTLTV5U2hQOGFKc29xR0hiN0ZzUUhVMFVUSG9Ybmp3UkpIRGE3cVp2YlNTNk9XNHJuTG44SkhJd0ZQQV9YN1VlbDFOT3RoenZSaFlQeU9wN2I5YzY4TnNUVjVpLXlyUFE?oc=5"
   },
   {
+   "rank": 2,
+   "keyword": "트럼프 주한미군 철수",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%A3%BC%ED%95%9C%EB%AF%B8%EA%B5%B0%20%EC%B2%A0%EC%88%98",
+   "news_title": "트럼프 “무역적자 용납 못 해”…주한미군 철수 가능성 시사",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YQWNQNmdaY0t3YS1WU0t3cDVBMnZDZ09rYzRRc2N4QjJWT0kzZWxxYkhfNlF5RFFKVVVydnEwUG00RGUxMWFuZmJGZDVFYlBNV0hSVjZaaWZVdUE2U3d5bG9oVUJmNUgwcldMM1FFbw?oc=5"
+  },
+  {
    "rank": 3,
-   "keyword": "함양울산고속도로 개통",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%A8%EC%96%91%EC%9A%B8%EC%82%B0%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C%20%EA%B0%9C%ED%86%B5",
-   "news_title": "함양울산고속도로",
-   "news_source": "대한경제",
-   "news_url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612111039248350915"
+   "keyword": "고려대 광장 대자보",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20%EA%B4%91%EC%9E%A5%20%EB%8C%80%EC%9E%90%EB%B3%B4",
+   "news_title": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZldHRU1lRzlNak45aFh6WnB1UVhuQktaTlctSmRLWmkwblFRblJkRE90Ny01U0ZMSVd2cVphM1N4MHUwSjJDUHZmZl9aWkJZVE5mcUNDdTZhV0pIVm51WnR2RkVEdG8zOGhwamJucC1xYWlib0kwRjJuVlAteUNTclZaWFJLNXd2MUNIZDFaVnc?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "쌍둥이자리 유성우 우주 쇼",
+   "keyword": "류효영 이태성 직진",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%A5%98%ED%9A%A8%EC%98%81%20%EC%9D%B4%ED%83%9C%EC%84%B1%20%EC%A7%81%EC%A7%84",
+   "news_title": "고백도 입맞춤도 먼저…류효영, 이태성 향한 ‘직진’ 안 멈췄다",
+   "news_source": "매일경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JNUhReGdjR183TUxRdmNmdDJoUU1rS0FYYkgxLTF3dXNSMWctOXBybF8tbjhtSjlITTNxTEt2c3M0NGNoWnd3eUthWEVXWDlmT3gzREh5VQ?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "핑계고 시상식 라인업",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%91%EA%B3%84%EA%B3%A0%20%EC%8B%9C%EC%83%81%EC%8B%9D%20%EB%9D%BC%EC%9D%B8%EC%97%85",
+   "news_title": "제 4회 핑계고 시상식 라인업.jpg",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4439373021"
+  },
+  {
+   "rank": 6,
+   "keyword": "김민재 뮌헨 승리",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AF%BC%EC%9E%AC%20%EB%AE%8C%ED%97%A8%20%EC%8A%B9%EB%A6%AC",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
+  },
+  {
+   "rank": 7,
+   "keyword": "주말 전국 한파 비",
    "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%8C%8D%EB%91%A5%EC%9D%B4%EC%9E%90%EB%A6%AC%20%EC%9C%A0%EC%84%B1%EC%9A%B0%20%EC%9A%B0%EC%A3%BC%20%EC%87%BC",
+   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%EB%A7%90%20%EC%A0%84%EA%B5%AD%20%ED%95%9C%ED%8C%8C%20%EB%B9%84",
+   "news_title": "주말 내내 추위···일요일 수도권 제외 전국 곳곳 비·눈",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10akY4cl85R280dmFwOWl6WFREaU1IWkdKMmY2dm9falVFSjQ0emgwOGUzeWo0c0RGYldRRnF1OWtXOVBRYzQxY0FDNTNXRWhiSlZUMmpDSFJEQdIBX0FVX3lxTE4zNkpka0NjRnBOaFFDSnprR19JMUI0TXBVM1h6SFNjU1kzZnYwc0N3WmN2RXlxY1dCR2dhMmVPQVdTSmVud2xPR0NmUUpqTlhtMFFaT1N4bFFjR0RKUlE4?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "지민 브랜평판 1위",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%EB%AF%BC%20%EB%B8%8C%EB%9E%9C%ED%8F%89%ED%8C%90%201%EC%9C%84",
+   "news_title": "#우리지민또1위했네",
+   "news_source": "X 트렌드",
+   "news_url": "https://twitter.com/search?q=%23%EC%9A%B0%EB%A6%AC%EC%A7%80%EB%AF%BC%EB%98%901%EC%9C%84%ED%96%88%EB%84%A4"
+  },
+  {
+   "rank": 9,
+   "keyword": "쌍둥이자리 유성우",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%8C%8D%EB%91%A5%EC%9D%B4%EC%9E%90%EB%A6%AC%20%EC%9C%A0%EC%84%B1%EC%9A%B0",
    "news_title": "오늘 밤하늘에 ‘별빛이 내린다’···시간당 최대 150개 ‘별똥별 낙하쇼’ 쌍둥이자리 유성우 발생",
    "news_source": "경향신문",
    "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qX2lmMXZaSHItSk92emdVanpDdUh2bHpDQWxZZHkyZnk4NUtLSmRMQ0dkM2hNMHN1MzhOZUNrWVFSZUtTSFNUY1N0VDVwdXBranVNMmdTcDVsZ9IBX0FVX3lxTFBuOUFIQzJiOEFscXM4b0hvbk84MVNlUUIxQzBxUVFqdmxUamk3cTVQYVBFSW9zOEJEM0w2UE1hZTdiWjhDNVg1enlLek4tZ1NHclZHYUlXV3cwQ002LTJZ?oc=5"
   },
   {
-   "rank": 5,
-   "keyword": "전국 영하권 한파 추위",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B5%AD%20%EC%98%81%ED%95%98%EA%B6%8C%20%ED%95%9C%ED%8C%8C%20%EC%B6%94%EC%9C%84",
-   "news_title": "아침 기온 5∼10도 ‘뚝’…금요일 출근길 영하권 ‘빙판 주의’",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ocTktWTI4bWoySDZvOFN0SmVmR2lrdXdhRUlUMHRXaV9xT21LRktfMlA1ZkJ0a3hmUXhLTGpYLUdNNWM4YlI4SzZ4LUdaTUI5T3FrRVlUSkh6NXh6TnlPT0ZVTk1HU3p6WC1CV3VmTVFBZw?oc=5"
-  },
-  {
-   "rank": 6,
-   "keyword": "2025 KBS 연예대상",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=2025%20KBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81",
-   "news_title": "2025 kbs 연예대상",
-   "news_source": "매일경제",
-   "news_url": "https://www.mk.co.kr/news/broadcasting-service/12237447"
-  },
-  {
-   "rank": 7,
-   "keyword": "이현중 활약상",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%ED%98%84%EC%A4%91%20%ED%99%9C%EC%95%BD%EC%83%81",
-   "news_title": "이현중",
-   "news_source": "제민일보",
-   "news_url": "https://www.jemin.com/news/articleView.html?idxno=853119"
-  },
-  {
-   "rank": 8,
-   "keyword": "한국배구연맹 V리그",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EB%B0%B0%EA%B5%AC%EC%97%B0%EB%A7%B9%20V%EB%A6%AC%EA%B7%B8",
-   "news_title": "한국배구연맹",
-   "news_source": "Naver Blog",
-   "news_url": "https://blog.naver.com/mcstkorea/224509809877?fromRss=true&trackingCode=rss"
-  },
-  {
-   "rank": 9,
-   "keyword": "한미약품 경영 이슈",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%EC%95%BD%ED%92%88%20%EA%B2%BD%EC%98%81%20%EC%9D%B4%EC%8A%88",
-   "news_title": "한미약품",
-   "news_source": "동아일보",
-   "news_url": "https://www.donga.com/news/Economy/article/all/20261218/135226161/1"
-  },
-  {
    "rank": 10,
-   "keyword": "드라마 굿파트너 시즌2",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%93%9C%EB%9D%BC%EB%A7%88%20%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88%20%EC%8B%9C%EC%A6%8C2",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
+   "keyword": "일본 핵잠수함 추진",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%ED%95%B5%EC%9E%A0%EC%88%98%ED%95%A8%20%EC%B6%94%EC%A7%84",
+   "news_title": "[속보] 日, 핵추진잠수함 도입 검토 공식화…안보 3문서 개정",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MZFpXcjdTR2stLXJJck56NW5SUjJlOHlkdlNQLXBZLUx3YlVNaTR2Mmw3Wkw1SnFnblBLWE82ME04SUFYM0RyaXE5TXNVT0tkbGVKYzVoOVdTeDjSAWBBVV95cUxNcnVuSm50YnBFV1NoeTFPUEhsaXcyNmk3S3pMUldZbEctenZzQVVTTExMZGthYjV0cm1GTFJ1dk1ld3VGcG9YSkJHSGwyUTBxcS13WWI0TUdHRlRLTTg1X1E?oc=5"
   }
  ],
- "community": [
-  {
-   "rank": 9,
-   "title": "싼타페 옵션 근황.jpg",
-   "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985279"
-  },
-  {
-   "rank": 12,
-   "title": "거래처에서 AI로 전화가 왔습니다",
-   "category": "IT",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19310830?od=T31&po=0&category=0&groupCd="
-  }
- ],
+ "community": [],
  "counts": {
   "deals": 17,
   "trends": 10,
-  "community": 2
+  "community": 0
  },
- "digest": "7afaaca63fe40b87087c9fffbc2fdfe42eba489c660a329a97c41375def1da4d"
+ "digest": "4bcbcc3af72c0fc12b4aecc02e00bb37ba3df0351a874f17ee5bf0bde25ced3b"
 }
