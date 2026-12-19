@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T12:42:24+09:00",
- "updated_label": "12월 19일 12:42",
+ "updated_at": "2026-12-19T13:41:41+09:00",
+ "updated_label": "12월 19일 13:41",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -338,100 +338,122 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "어벤져스 둠스데이 흥행",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20%ED%9D%A5%ED%96%89",
-   "news_title": "'어벤져스: 둠스데이' 개봉 4일 차 200만 돌파…올해 최단 기록",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261219038000005"
-  },
-  {
-   "rank": 2,
-   "keyword": "대전 숙박시설 화재 사상자",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EC%A0%84%20%EC%88%99%EB%B0%95%EC%8B%9C%EC%84%A4%20%ED%99%94%EC%9E%AC%20%EC%82%AC%EC%83%81%EC%9E%90",
-   "news_title": "6층 규모 대전 숙박시설 불…소방 \"1명 심정지·5명 중상\"(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMkZnUVhUZHB1OVI5bzdRcmI0Vmo4X3FSS2lZVEVvQlZkVnd6YmVUT0czQjAwYUYzMnhSMmV1bERVRWR6RFlYTE9INFAxMS1hbVliUFVvT09Rd1HSAWBBVV95cUxNM0NyRjNxazBFeDYyRHctbXV5VDlzRHJMcTFfZDlaTkFsQmFYUVNqNXI0VXZFUC1wTkdoMW8yM1lUVGhBS2RiZHVad0dYVFNteUlsaGxKZ3FfeGdRdFhvb00?oc=5"
-  },
-  {
-   "rank": 3,
-   "keyword": "한미 정상회담 개최",
+   "keyword": "한미 정상회담 트럼프",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EA%B0%9C%EC%B5%9C",
-   "news_title": "[속보] 李대통령, 트럼프에 북미대화 당부…트럼프, 北과 대화의지 확인",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261219037900001"
-  },
-  {
-   "rank": 4,
-   "keyword": "주한미군 철수 트럼프 압박",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%ED%95%9C%EB%AF%B8%EA%B5%B0%20%EC%B2%A0%EC%88%98%20%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%95%95%EB%B0%95",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%ED%8A%B8%EB%9F%BC%ED%94%84",
    "news_title": "돈 안 주면 ‘미군 철수’ 도돌이표…작심하고 나온 트럼프",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lZXpuc3EyMDc4UC16eUVoZ2FDUTdBRmpESG5FMUgxRnA5Q0RfWnVNYU1VMjFZbXpoLUZWcVRWWUVsM2JtdV9RTGVXcnJ3Vk1ramdteTJuSzNyaC1lV0NqUTUyM2RkSFFIR1VobXNFOA?oc=5"
   },
   {
-   "rank": 5,
-   "keyword": "강금실·홍익표 장관 임명",
+   "rank": 2,
+   "keyword": "고려대 학생총회",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%95%EA%B8%88%EC%8B%A4%C2%B7%ED%99%8D%EC%9D%B5%ED%91%9C%20%EC%9E%A5%EA%B4%80%20%EC%9E%84%EB%AA%85",
-   "news_title": "[속보] 이 대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HcE5JeFU2UENONENUa3h0bktJN3E3R215TzZLWDFweTQ3TXJkaHlocmIzUklJN0Z2clJSaS1kZEdqSUJnNVJQMkFrTmRvakVQZFBPalVmUmZaZW9DRTJ5UWYtNzZJdUVvbkstQktlNHNPQkZsR21sZnR30gF6QVVfeXFMTzdsc01sNmF6b01ySVlWallIQldpd0lsaFRlX082dkhHSjZPd3gxTHhsRU9Sa01fMjRVOHFmYW44YWQtNF81cXZJdEpJSktOT0g4YTNGcWRoX2piSGY5Rkx2NUtaX3dpYUl3TzQ0aVIxbFJaYWprRFJ3S0E?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C",
+   "news_title": "2200명 앞 외친 ‘자유·정의·진리’... 고대생들 9시간, 고개 숙인 정치",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUtnXzFfdFFiM3pzYU9VNS16THpSMGIwME9kQXZ2TnU0SkRELTRSUXZpTGJZcU1lbXlpeWRtYzNzQWpwbEJLSk4tV2Y0SXZXZkJQa0NNNDJka2NvdXh4U09fU2NzNVlKTmxYdjY4MG5CZFNqZUpRZVNzYXNSOWpHSk5MRzZfR1E?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "대전 숙박시설 화재",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EC%A0%84%20%EC%88%99%EB%B0%95%EC%8B%9C%EC%84%A4%20%ED%99%94%EC%9E%AC",
+   "news_title": "대전 모텔서 전열기 발화 추정 불…의식불명 1명 등 7명 병원 이송(종합2보)",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEdXVSRFJjdm9FeG4yeWRRRUFiSXZ0S2RMS3NqNVNidFoxM2ZWcnVBQnFLOGdGSmJpMlpSX0JwUFRFUk12MXc3ZzJpbmM5Nzh3NlVEbzNqZy1nZEnSAWBBVV95cUxPVmR0ZDBzQTAyNUhOZllrQlpYN01CSExuaGxQQ05rQ01FM09fQmJmRjFrT1RoWEo2cFAwVEFrOEJNSjBjVmpWb2FCMUc4SEtZenN0TGQ0SWw4SHlGZC1NVU8?oc=5"
+  },
+  {
+   "rank": 4,
+   "keyword": "지방 아파트 집값",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%EB%B0%A9%20%EC%95%84%ED%8C%8C%ED%8A%B8%20%EC%A7%91%EA%B0%92",
+   "news_title": "“운명 이렇게 갈릴 수가”…김구라 탄식한 분당·일산 집값 격차",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/025/0003573709?ntype=RANKING"
+  },
+  {
+   "rank": 5,
+   "keyword": "하정우 차정원 결혼",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%98%EC%A0%95%EC%9A%B0%20%EC%B0%A8%EC%A0%95%EC%9B%90%20%EA%B2%B0%ED%98%BC",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
   },
   {
    "rank": 6,
-   "keyword": "한국은행 지방 이전 논란",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
-   "news_title": "재경부도 '이전 반발' 한은에 경고…\"공적기관 책임있는 자세 필요\"",
-   "news_source": "연합인포맥스",
-   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12R05VUFdpRC1QeUlsS3V3NTVtOEl5ek0yeDgzNWRCY2FQOERtTHV4QkxWUWtEczVwZ0taNGJMeExCS0R0NUpBN2o3dW9pZHJrMTJLejdPaVJkYlhRb2pMckNoVHpTWWdzc050Z1pleDQ?oc=5"
+   "keyword": "북한 노동당 전원회의",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%B6%81%ED%95%9C%20%EB%85%B8%EB%8F%99%EB%8B%B9%20%EC%A0%84%EC%9B%90%ED%9A%8C%EC%9D%98",
+   "news_title": "북, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900543&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 7,
-   "keyword": "경주 고대 무사 갑옷 발견",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EA%B2%BD%EC%A3%BC%20%EA%B3%A0%EB%8C%80%20%EB%AC%B4%EC%82%AC%20%EA%B0%91%EC%98%B7%20%EB%B0%9C%EA%B2%AC",
-   "news_title": "경주 주유소 바닥 깨니, 1700년 전 고대 무사의 갑옷무덤이…",
+   "keyword": "서울 주차비 논란",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EC%A3%BC%EC%B0%A8%EB%B9%84%20%EB%85%BC%EB%9E%80",
+   "news_title": "\"4시간 주차에 33만원? 한국은 양반이네\"…주차비 대폭 올린다는 파리",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/028/0002837604?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/277/0005858565?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "북한 노동당 전원회의 개최",
+   "keyword": "경부고속도로 추돌사고",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%B6%81%ED%95%9C%20%EB%85%B8%EB%8F%99%EB%8B%B9%20%EC%A0%84%EC%9B%90%ED%9A%8C%EC%9D%98%20%EA%B0%9C%EC%B5%9C",
-   "news_title": "북한, 유엔총회 인권결의안에 “적대시 정책 합리화가 목적인 모략문서”",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkOVNfa0o0TVRHRzllb2R0dktVUmRtVVFnZl9Ua3pYcVFCUHN3SmRQQ2NuUm56Sk1zMkF0SkthWVBZeThiNm9XWWFlMEcyNWtObk5XcXZqbTMxQdIBX0FVX3lxTE9mZVB3SjQ4X2xzTi15RWZwa3VzMllHaEZBbmRLZFkxTGl5X252Mk1CWmo0RlRRd2xmVHpZcDZzTHp4ai1jclViZy1jdkdpcG9IMGtZcGl6anFIeFJfVEhr?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EA%B2%BD%EB%B6%80%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C%20%EC%B6%94%EB%8F%8C%EC%82%AC%EA%B3%A0",
+   "news_title": "경부고속도로 북대구IC 인근서 차량 10대 추돌…21명 부상",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/area/yeongnam/1292731.html"
   },
   {
    "rank": 9,
-   "keyword": "주말 전국 비와 추위",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%EB%A7%90%20%EC%A0%84%EA%B5%AD%20%EB%B9%84%EC%99%80%20%EC%B6%94%EC%9C%84",
-   "news_title": "주말 내내 추위···일요일 수도권 제외 전국 곳곳 비·눈",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10akY4cl85R280dmFwOWl6WFREaU1IWkdKMmY2dm9falVFSjQ0emgwOGUzeWo0c0RGYldRRnF1OWtXOVBRYzQxY0FDNTNXRWhiSlZUMmpDSFJEQdIBX0FVX3lxTE4zNkpka0NjRnBOaFFDSnprR19JMUI0TXBVM1h6SFNjU1kzZnYwc0N3WmN2RXlxY1dCR2dhMmVPQVdTSmVud2xPR0NmUUpqTlhtMFFaT1N4bFFjR0RKUlE4?oc=5"
+   "keyword": "대구 상공 비행체",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EA%B5%AC%20%EC%83%81%EA%B3%B5%20%EB%B9%84%ED%96%89%EC%B2%B4",
+   "news_title": "\"UFO 아니야?\" 대구 상공에 뜬 정체불명 비행체…스텔스기 추측 확산",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/277/0005858580?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "쌍둥이자리 유성우 우주 쇼",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%8C%8D%EB%91%A5%EC%9D%B4%EC%9E%90%EB%A6%AC%20%EC%9C%A0%EC%84%B1%EC%9A%B0%20%EC%9A%B0%EC%A3%BC%20%EC%87%BC",
-   "news_title": "오늘 밤하늘에 ‘별빛이 내린다’···시간당 최대 150개 ‘별똥별 낙하쇼’ 쌍둥이자리 유성우 발생",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qX2lmMXZaSHItSk92emdVanpDdUh2bHpDQWxZZHkyZnk4NUtLSmRMQ0dkM2hNMHN1MzhOZUNrWVFSZUtTSFNUY1N0VDVwdXBranVNMmdTcDVsZ9IBX0FVX3lxTFBuOUFIQzJiOEFscXM4b0hvbk84MVNlUUIxQzBxUVFqdmxUamk3cTVQYVBFSW9zOEJEM0w2UE1hZTdiWjhDNVg1enlLek4tZ1NHclZHYUlXV3cwQ002LTJZ?oc=5"
+   "keyword": "스페이스X 로켓 회수",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%20%EB%A1%9C%EC%BC%93%20%ED%9A%8C%EC%88%98",
+   "news_title": "스페이스X, 로켓 1·2단 회수에 재도전…\"기업가치 평가 핵심\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261219040200075"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 2,
+   "title": "인도커리나 탄두리치킨 시켜먹을만 한가요???",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612190120707676&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 11,
+   "title": "피클 ai사용자하시는 분들은 조심하셔야겠네요",
+   "category": "IT",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19310937?od=T31&po=0&category=0&groupCd="
+  },
+  {
+   "rank": 12,
+   "title": "국내 항공사 이코노미 좌석 간격 9",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=tour&no=116546"
+  }
+ ],
  "counts": {
   "deals": 17,
   "trends": 10,
-  "community": 0
+  "community": 3
  },
- "digest": "9bc67e4a1b6222dc46f09c555e221518e1f7751cb9a13a9ae673f712437e4df0"
+ "digest": "197182754db6ccf9aeb62bd7c740277e123ec8b36d613626e82a2640ff4d268b"
 }
