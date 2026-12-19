@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T13:41:41+09:00",
- "updated_label": "12월 19일 13:41",
+ "updated_at": "2026-12-19T14:38:29+09:00",
+ "updated_label": "12월 19일 14:38",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -338,122 +338,115 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "한미 정상회담 트럼프",
+   "keyword": "한미정상회담 트럼프 주한미군",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%ED%8A%B8%EB%9F%BC%ED%94%84",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%A3%BC%ED%95%9C%EB%AF%B8%EA%B5%B0",
    "news_title": "돈 안 주면 ‘미군 철수’ 도돌이표…작심하고 나온 트럼프",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lZXpuc3EyMDc4UC16eUVoZ2FDUTdBRmpESG5FMUgxRnA5Q0RfWnVNYU1VMjFZbXpoLUZWcVRWWUVsM2JtdV9RTGVXcnJ3Vk1ramdteTJuSzNyaC1lV0NqUTUyM2RkSFFIR1VobXNFOA?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "고려대 학생총회",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C",
-   "news_title": "2200명 앞 외친 ‘자유·정의·진리’... 고대생들 9시간, 고개 숙인 정치",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUtnXzFfdFFiM3pzYU9VNS16THpSMGIwME9kQXZ2TnU0SkRELTRSUXZpTGJZcU1lbXlpeWRtYzNzQWpwbEJLSk4tV2Y0SXZXZkJQa0NNNDJka2NvdXh4U09fU2NzNVlKTmxYdjY4MG5CZFNqZUpRZVNzYXNSOWpHSk5MRzZfR1E?oc=5"
+   "keyword": "어벤져스 둠스데이 200만",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20200%EB%A7%8C",
+   "news_title": "‘둠스데이’ 개봉 4일차 200만 돌파…올해 최단 기록",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/culture/movie/1292736.html"
   },
   {
    "rank": 3,
-   "keyword": "대전 숙박시설 화재",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EC%A0%84%20%EC%88%99%EB%B0%95%EC%8B%9C%EC%84%A4%20%ED%99%94%EC%9E%AC",
-   "news_title": "대전 모텔서 전열기 발화 추정 불…의식불명 1명 등 7명 병원 이송(종합2보)",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEdXVSRFJjdm9FeG4yeWRRRUFiSXZ0S2RMS3NqNVNidFoxM2ZWcnVBQnFLOGdGSmJpMlpSX0JwUFRFUk12MXc3ZzJpbmM5Nzh3NlVEbzNqZy1nZEnSAWBBVV95cUxPVmR0ZDBzQTAyNUhOZllrQlpYN01CSExuaGxQQ05rQ01FM09fQmJmRjFrT1RoWEo2cFAwVEFrOEJNSjBjVmpWb2FCMUc4SEtZenN0TGQ0SWw4SHlGZC1NVU8?oc=5"
+   "keyword": "한국은행 지방 이전 반발",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%B0%9C",
+   "news_title": "이 대통령, 한국은행 반발에 \"공공기관 이전, 백년지대계 위해 불가피\"",
+   "news_source": "YTN",
+   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85Tmd5RkNPVEdBcVZsc215bWtJeWZiTW90aFY4RWtBNzUzUlNPS1ZTS1hUN1ZXUFhSMmNJLWZ2d1F3bzNCOXVlcUNLZ080bmhGWF95TmtnQ1Y0bVVkSmdYT0hlcTk5M3dka2lwV3Q5dw?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "지방 아파트 집값",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%EB%B0%A9%20%EC%95%84%ED%8C%8C%ED%8A%B8%20%EC%A7%91%EA%B0%92",
-   "news_title": "“운명 이렇게 갈릴 수가”…김구라 탄식한 분당·일산 집값 격차",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/025/0003573709?ntype=RANKING"
+   "keyword": "서울대 텝스 개인정보 유출",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EB%8C%80%20%ED%85%9D%EC%8A%A4%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
+   "news_title": "서울대 텝스 홈페이지 해킹으로 개인정보 유출…“피해 규모 확인 중”",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/society/society_general/1292737.html"
   },
   {
    "rank": 5,
-   "keyword": "하정우 차정원 결혼",
+   "keyword": "서대문 담뱃불 화재",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EB%8C%80%EB%AC%B8%20%EB%8B%B4%EB%B1%83%EB%B6%88%20%ED%99%94%EC%9E%AC",
+   "news_title": "서울 서대문구 '담뱃불 화재' 심정지 20대 여성 숨져",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfNmZEMS1FRVk0OHp1MWhpMm01bjExT3h3dVJRMHN6bXhjbTlsYk1VaVV1Tjlncjc1eGIwVF9YWUwwaXhDVnZRNWxZM0FMSk4tZDMtZEVrMEM4bmV1WVF2Mk91Wm9MeHcxTjJ2dzk1VWI4NFo0UkF3NNIBeEFVX3lxTE9XRG5CbzlMVUFWbTRFN09uNkkwOTlBYkpubUdNTG1kRjYtUWZKM3V0QlZxMmowcmpORDJyalNEYW1kMHRJdzdxU0l6YkR1UHRMMXB2Zm93UXdJYlpNeEJRTHpOdDFza2h5RWt0RTQyMXhkSm5nUFNGcQ?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "리센느 원 팬사인회 불참",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%98%EC%A0%95%EC%9A%B0%20%EC%B0%A8%EC%A0%95%EC%9B%90%20%EA%B2%B0%ED%98%BC",
+   "link": "https://search.naver.com/search.naver?query=%EB%A6%AC%EC%84%BC%EB%8A%90%20%EC%9B%90%20%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C%20%EB%B6%88%EC%B0%B8",
    "news_title": "",
    "news_source": "",
    "news_url": ""
   },
   {
-   "rank": 6,
-   "keyword": "북한 노동당 전원회의",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%B6%81%ED%95%9C%20%EB%85%B8%EB%8F%99%EB%8B%B9%20%EC%A0%84%EC%9B%90%ED%9A%8C%EC%9D%98",
-   "news_title": "북, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의",
-   "news_source": "SBS",
-   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900543&plink=RSSLINK&cooper=RSSREADER"
-  },
-  {
    "rank": 7,
-   "keyword": "서울 주차비 논란",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EC%A3%BC%EC%B0%A8%EB%B9%84%20%EB%85%BC%EB%9E%80",
-   "news_title": "\"4시간 주차에 33만원? 한국은 양반이네\"…주차비 대폭 올린다는 파리",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/277/0005858565?ntype=RANKING"
+   "keyword": "나성범 정동윤 프로야구",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EB%82%98%EC%84%B1%EB%B2%94%20%EC%A0%95%EB%8F%99%EC%9C%A4%20%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC",
+   "news_title": "나성범",
+   "news_source": "엑스포츠뉴스",
+   "news_url": "https://www.xportsnews.com/article/2229841"
   },
   {
    "rank": 8,
-   "keyword": "경부고속도로 추돌사고",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B2%BD%EB%B6%80%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C%20%EC%B6%94%EB%8F%8C%EC%82%AC%EA%B3%A0",
-   "news_title": "경부고속도로 북대구IC 인근서 차량 10대 추돌…21명 부상",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/area/yeongnam/1292731.html"
+   "keyword": "배두나 차승원 영화 근황",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%B0%EB%91%90%EB%82%98%20%EC%B0%A8%EC%8A%B9%EC%9B%90%20%EC%98%81%ED%99%94%20%EA%B7%BC%ED%99%A9",
+   "news_title": "배두나",
+   "news_source": "씨네21",
+   "news_url": "https://cine21.com/news/view/?mag_id=111510"
   },
   {
    "rank": 9,
-   "keyword": "대구 상공 비행체",
+   "keyword": "일본 홋카이도 규모 7.4 강진",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EA%B5%AC%20%EC%83%81%EA%B3%B5%20%EB%B9%84%ED%96%89%EC%B2%B4",
-   "news_title": "\"UFO 아니야?\" 대구 상공에 뜬 정체불명 비행체…스텔스기 추측 확산",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%ED%99%8B%EC%B9%B4%EC%9D%B4%EB%8F%84%20%EA%B7%9C%EB%AA%A8%207.4%20%EA%B0%95%EC%A7%84",
+   "news_title": "日 홋카이도 규모 7.4 강진…“더 큰 지진 발생 가능성 커졌다”",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/277/0005858580?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/081/0003710464?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "스페이스X 로켓 회수",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%20%EB%A1%9C%EC%BC%93%20%ED%9A%8C%EC%88%98",
-   "news_title": "스페이스X, 로켓 1·2단 회수에 재도전…\"기업가치 평가 핵심\"",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261219040200075"
+   "keyword": "전국 영하권 한파 추위",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B5%AD%20%EC%98%81%ED%95%98%EA%B6%8C%20%ED%95%9C%ED%8C%8C%20%EC%B6%94%EC%9C%84",
+   "news_title": "하루 새 기온 7~9도 ‘뚝’…전국 영하권 추위",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZS2RwVms2dlFvMTduY0dkaFI2Q2Jlcm91VnRnTWtpSDRaQU1kSmJud1A2UWhtZzJwS2k4Yk5KYU5IcFN1ZEZwVkFieHJqQjRNTzhnZnFLVWNkdTdya2pnM2VTa3p2bjhJRGpUMA?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 2,
-   "title": "인도커리나 탄두리치킨 시켜먹을만 한가요???",
+   "rank": 8,
+   "title": "헐... 마끼다 리튬 이온 배터리는 내구성이 넘사긴하네여",
    "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612190120707676&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 11,
-   "title": "피클 ai사용자하시는 분들은 조심하셔야겠네요",
-   "category": "IT",
    "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19310937?od=T31&po=0&category=0&groupCd="
+   "url": "https://www.clien.net/service/board/park/19310975?od=T31&po=0&category=0&groupCd="
   },
   {
-   "rank": 12,
-   "title": "국내 항공사 이코노미 좌석 간격 9",
+   "rank": 10,
+   "title": "집에서 만든 짜장면과 양장피 냉동 탕수육",
    "category": "생활",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=tour&no=116546"
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491307&_dcbest=1&page=1"
   }
  ],
  "counts": {
   "deals": 17,
   "trends": 10,
-  "community": 3
+  "community": 2
  },
- "digest": "197182754db6ccf9aeb62bd7c740277e123ec8b36d613626e82a2640ff4d268b"
+ "digest": "7e5acb5403d4b4f88d093fca45614fbfc6494dd9eded45faf78d5bbb53934847"
 }
