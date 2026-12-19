@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T01:39:03+09:00",
- "updated_label": "12월 20일 01:39",
+ "updated_at": "2026-12-20T02:31:01+09:00",
+ "updated_label": "12월 20일 02:31",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -357,33 +357,69 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "종로 금은방 1억 절도",
+   "keyword": "종로 금은방 절도범 검거",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A2%85%EB%A1%9C%20%EA%B8%88%EC%9D%80%EB%B0%A9%201%EC%96%B5%20%EC%A0%88%EB%8F%84",
-   "news_title": "종로 금은방서 1억원어치 훔친 50대 체포…도주중 흉기 위협까지",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsd0s5SXNiRG9ySVZ6YktodFNGcEw0aU5tSlBEWHRIczVqX3hPZ3BHVzE2MUI2RDRsc0xEVlZ2QkhHZWd0Y0RDRXpDNDBtNkdDbXcxMUhCRzZLV3PSAWBBVV95cUxQeUY1S29zUjZRNWd6WW9paVZFbkpTUWFJam1fOTllbXRONEs5NERjNFdqODlKYi1sV09US3kyTWZRMlF6a2tJekdENGR6V0hXNGY1d19UTmtnbFFrQTQ2SWI?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%A2%85%EB%A1%9C%20%EA%B8%88%EC%9D%80%EB%B0%A9%20%EC%A0%88%EB%8F%84%EB%B2%94%20%EA%B2%80%EA%B1%B0",
+   "news_title": "서울 종로 금은방 턴 50대 남성…경찰, 구속영장 신청",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVR1hpUzd3SXRYRFRENmRqS0xYMGFvckZfOFNINmZtb0JlUkRTV0w5VktSUE84VnhrbW1tMHVDMmZ6VFZPSFBiNGpyampoNlluSUh5VTRqVW05NXB0LVNGZGpjUXU2amc?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "한은 노동조합 지방 이전 반대",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%9D%80%20%EB%85%B8%EB%8F%99%EC%A1%B0%ED%95%A9%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%8C%80",
-   "news_title": "한국은행 노조 \"대통령이 SNS로 지방 이전 발표한 것인가\"",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6dnBnNXBQb1dxYXVUeFRoTVNhU0ZIRHNHczBxdjkzeTNpYk5Td0ZuZkswenZXUFF3VTVJLU5zdjc2VGVac2loUk1henJ3R1VBMmRVMWpxNlRocnBmeGgydC1ZWTh4NWk4cVZ2ZktYWHRCaVRIelHSAXZBVV95cUxOSjc1Q2JzMzN5SFgzTGNZNU9mcTQxT2ZRd1JCd1JZOHo2R0hCdjVsN28tdW82djlERmZyeGVkRmFFR2xuTzBjenlZdFd2RUhnQ3JUamludHhZdUN6dWNsV3Nfb3JUQlpPbG9GTmtCSjdiWW5TbWtn?oc=5"
+   "keyword": "겨울 한파 서울 영하 6도",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%20%ED%95%9C%ED%8C%8C%20%EC%84%9C%EC%9A%B8%20%EC%98%81%ED%95%98%206%EB%8F%84",
+   "news_title": "내일 더 춥다, 서울 아침 영하 6도…강원·경북에는 눈·비",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqX2NpZFAydUFJVzhFeG5nSVA1WjZrVXhFWnc2dUM1LVhia040LTVOWnJTdUZzNmtIVE1XTVNIWTF0NHRHRFhFWnBuYXctQXFsNUZXMEh6YWU0bHNwOVR3TmlXTXAzZ0NWeFE?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "백종원 미국 푸드트럭",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%B1%EC%A2%85%EC%9B%90%20%EB%AF%B8%EA%B5%AD%20%ED%91%B8%EB%93%9C%ED%8A%B8%EB%9F%AD",
-   "news_title": "백종원, 美서 뭐하나 했더니...피자 푸드트럭서 '열일'",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/215/0001276813?ntype=RANKING"
+   "keyword": "한미정상회담 무역적자 압박",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EB%AC%B4%EC%97%AD%EC%A0%81%EC%9E%90%20%EC%95%95%EB%B0%95",
+   "news_title": "핵잠·전작권 ‘속도’ 공감했지만, 트럼프, ‘무역적자’ 새 청구서 내밀었다",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rbmM5SE44Mkd0WHh1cGVHV0VRUklQREZxSTJPNmkxd1dka3B6eWhuMnNZT3Bzd3pBelh3U3ZHeWUzN3RJTFh4dEJrTkU0VUc1dkJMUThEZUlGLTk3OEhKWXdaVkV4MU1mUzNn?oc=5"
   },
   {
    "rank": 4,
+   "keyword": "프랑스 부부관계 의무 폐지",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%ED%94%84%EB%9E%91%EC%8A%A4%20%EB%B6%80%EB%B6%80%EA%B4%80%EA%B3%84%20%EC%9D%98%EB%AC%B4%20%ED%8F%90%EC%A7%80",
+   "news_title": "프랑스, 부부간 성관계 의무 없앴다…민법 개정안 통과",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/028/0002837624?ntype=RANKING"
+  },
+  {
+   "rank": 5,
+   "keyword": "야구선수 일베 논란",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%BC%EA%B5%AC%EC%84%A0%EC%88%98%20%EC%9D%BC%EB%B2%A0%20%EB%85%BC%EB%9E%80",
+   "news_title": "핫게 전라도 혐오 릴스에 좋아요 누른 야구선수",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4439678579"
+  },
+  {
+   "rank": 6,
+   "keyword": "이란 호르무즈 유조선 폭발",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EB%9E%80%20%ED%98%B8%EB%A5%B4%EB%AC%B4%EC%A6%88%20%EC%9C%A0%EC%A1%B0%EC%84%A0%20%ED%8F%AD%EB%B0%9C",
+   "news_title": "이란 혁명수비대 \"호르무즈서 하루 새 유조선 4척 폭발\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jY1p6NVAxTlNhMzVldC1SZVM4dWdkTVZkbTFoZkdsNkF3N19fTjZfTXRueEVNZDJOZjM0S0tFOFMxXzBnVjFiQ1FzRUlQd0pXLTJqR25TMElNUVXSAWBBVV95cUxQX1Ixcnl5MWtMT1lSOTV5eHQ2QzFXNWo2ekxKT1FONjBOZnFIbWtxWmpsajRJQWRhRWV5VEVEMXFZWXB5QWlmcUJ3Q0F4VUszVFpYM0R0TmVWQ1JJLXBoQVI?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "티모시 샬라메 소신발언",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%8B%B0%EB%AA%A8%EC%8B%9C%20%EC%83%AC%EB%9D%BC%EB%A9%94%20%EC%86%8C%EC%8B%A0%EB%B0%9C%EC%96%B8",
+   "news_title": "화제되고 있는 티모시 샬라메 소신발언...twt",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4439647443"
+  },
+  {
+   "rank": 8,
    "keyword": "엄지성 2경기 연속 골",
    "category": "스포츠",
    "link": "https://search.naver.com/search.naver?query=%EC%97%84%EC%A7%80%EC%84%B1%202%EA%B2%BD%EA%B8%B0%20%EC%97%B0%EC%86%8D%20%EA%B3%A8",
@@ -392,87 +428,29 @@
    "news_url": "https://www.yna.co.kr/view/AKR20261219061800007"
   },
   {
-   "rank": 5,
-   "keyword": "프랑스 부부 성관계 의무 폐지",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%94%84%EB%9E%91%EC%8A%A4%20%EB%B6%80%EB%B6%80%20%EC%84%B1%EA%B4%80%EA%B3%84%20%EC%9D%98%EB%AC%B4%20%ED%8F%90%EC%A7%80",
-   "news_title": "프랑스, 부부간 성관계 의무 없앴다…민법 개정안 통과",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/028/0002837624?ntype=RANKING"
-  },
-  {
-   "rank": 6,
-   "keyword": "트럼프 무역적자 압박",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%AC%B4%EC%97%AD%EC%A0%81%EC%9E%90%20%EC%95%95%EB%B0%95",
-   "news_title": "트럼프 이번엔 ‘무역적자 해소’ 압박…전문가 “결과 없이 각자 할 얘기만”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52X1ZhMXlyYlFUOGdEdnZULWRYSlhUVUU4c1lubGliLWtDcVFOckVIZGdNQmdxTFY4bThlcVFyVTVKWUg1VXhHRFFwSWN2UTRCTkZTLU9jallpR2IxRFEyRURwRFN0SDhWbi1JcVVIaDR5VF92?oc=5"
-  },
-  {
-   "rank": 7,
-   "keyword": "르세라핌 쿄세라돔 콘서트",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%A5%B4%EC%84%B8%EB%9D%BC%ED%95%8C%20%EC%BF%84%EC%84%B8%EB%9D%BC%EB%8F%94%20%EC%BD%98%EC%84%9C%ED%8A%B8",
-   "news_title": "오늘 일본 쿄세라돔 콘서트에서 3층 닫았다는 르세라핌",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4439783329"
-  },
-  {
-   "rank": 8,
-   "keyword": "서울 아침 영하 6도 한파",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EC%95%84%EC%B9%A8%20%EC%98%81%ED%95%98%206%EB%8F%84%20%ED%95%9C%ED%8C%8C",
-   "news_title": "내일 더 춥다, 서울 아침 영하 6도…강원·경북에는 눈·비",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqX2NpZFAydUFJVzhFeG5nSVA1WjZrVXhFWnc2dUM1LVhia040LTVOWnJTdUZzNmtIVE1XTVNIWTF0NHRHRFhFWnBuYXctQXFsNUZXMEh6YWU0bHNwOVR3TmlXTXAzZ0NWeFE?oc=5"
-  },
-  {
    "rank": 9,
-   "keyword": "조국 민주당 국민배당 비판",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%EA%B5%AD%20%EB%AF%BC%EC%A3%BC%EB%8B%B9%20%EA%B5%AD%EB%AF%BC%EB%B0%B0%EB%8B%B9%20%EB%B9%84%ED%8C%90",
-   "news_title": "조국 “100만원 준다고 민주당 안 찍는다”…‘김민석 국민배당’ 비판",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/028/0002837630?ntype=RANKING"
+   "keyword": "한국은행 지방 이전 반대",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%8C%80",
+   "news_title": "한국은행 노조 \"대통령이 SNS로 지방 이전 발표한 것인가\"",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6dnBnNXBQb1dxYXVUeFRoTVNhU0ZIRHNHczBxdjkzeTNpYk5Td0ZuZkswenZXUFF3VTVJLU5zdjc2VGVac2loUk1henJ3R1VBMmRVMWpxNlRocnBmeGgydC1ZWTh4NWk4cVZ2ZktYWHRCaVRIelHSAXZBVV95cUxOSjc1Q2JzMzN5SFgzTGNZNU9mcTQxT2ZRd1JCd1JZOHo2R0hCdjVsN28tdW82djlERmZyeGVkRmFFR2xuTzBjenlZdFd2RUhnQ3JUamludHhZdUN6dWNsV3Nfb3JUQlpPbG9GTmtCSjdiWW5TbWtn?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "어벤져스 둠스데이 흥행",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20%ED%9D%A5%ED%96%89",
-   "news_title": "‘어벤져스: 둠스데이’ 200만 관객 돌파…‘왕사남’보다 빠르다",
-   "news_source": "MBC",
-   "news_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wZHNMMHhzcDBab21YSHNOZmwxYVhjSzE5NF93UWNwTVJsR2ExNlVtVkt6blNPTUxhRTUxQlN6UUJPQ2d6eXRXdDF6blE?oc=5"
+   "keyword": "대구 아파트 나시남",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EA%B5%AC%20%EC%95%84%ED%8C%8C%ED%8A%B8%20%EB%82%98%EC%8B%9C%EB%82%A8",
+   "news_title": "대구 아파트 나시남 레전드 ㄷ 41",
+   "news_source": "뽐뿌",
+   "news_url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=799352"
   }
  ],
- "community": [
-  {
-   "rank": 6,
-   "title": "[실갤] 이 겜은 여캐가 없습니까?",
-   "category": "IT",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491609&_dcbest=1&page=1"
-  },
-  {
-   "rank": 9,
-   "title": "역이민이나 국적회복하는 이유는 거의 병원때문인듯",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612200120715260&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=naver.com"
-  },
-  {
-   "rank": 11,
-   "title": "어느 중소기업의 5500원 식단 수준",
-   "category": "생활",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230697"
-  }
- ],
+ "community": [],
  "counts": {
   "deals": 18,
   "trends": 10,
-  "community": 3
+  "community": 0
  },
- "digest": "386336317418fd114f234bf30a3f53428ecb928bba1d5e591e1a06aec262eb2d"
+ "digest": "2a1ad98d59ce5ef1bde94d531f579eb0b24d273511ab92bc1b5860a9959c9770"
 }
