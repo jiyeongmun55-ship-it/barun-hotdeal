@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T16:49:09+09:00",
- "updated_label": "12월 19일 16:49",
+ "updated_at": "2026-12-19T17:41:14+09:00",
+ "updated_label": "12월 19일 17:41",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -37,7 +37,7 @@
    "orig_num": 16990,
    "rocket": false,
    "is_low": false,
-   "low_days": 0,
+   "low_days": 1,
    "low_price_num": 6900,
    "coupang_url": "https://www.coupang.com/vp/products/7030556771",
    "own_link": false
@@ -357,108 +357,129 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "프로농구 KBL 순위",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%ED%94%84%EB%A1%9C%EB%86%8D%EA%B5%AC%20KBL%20%EC%88%9C%EC%9C%84",
-   "news_title": "'4명 두 자릿수 득점' 현대캐피탈, KB손보 꺾고 1위 탈환",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261219050800007"
+   "keyword": "트럼프 주한미군 발언",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%A3%BC%ED%95%9C%EB%AF%B8%EA%B5%B0%20%EB%B0%9C%EC%96%B8",
+   "news_title": "트럼프 \"주한미군 철수할 수도\"…이 대통령 \"국방비 증액\"",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900683&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 2,
-   "keyword": "재키 량 추모",
+   "keyword": "앤트로픽 AI 전망",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20AI%20%EC%A0%84%EB%A7%9D",
+   "news_title": "[특갤] 룬붕이 “엔트로픽이 젠슨황 쿠데타 배후”",
+   "news_source": "디시인사이드",
+   "news_url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491428&_dcbest=1&page=1"
+  },
+  {
+   "rank": 3,
+   "keyword": "BTS 재키량 추모",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%AC%ED%82%A4%20%EB%9F%89%20%EC%B6%94%EB%AA%A8",
+   "link": "https://search.naver.com/search.naver?query=BTS%20%EC%9E%AC%ED%82%A4%EB%9F%89%20%EC%B6%94%EB%AA%A8",
    "news_title": "美총격사망 한국계 교사…재키량 사건 맞물려 아시아계 연대확산",
    "news_source": "연합뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uSUZmQmladlRaWTRWXzRRNWU0VUV2NDdJZUZKNjljOGNiTUM0QmRiOHNyUUtTX3kzS1NDV0tNQTYtbF8zXzhuRE05YnVEaVgyb3habU1zd0ZPS1nSAWBBVV95cUxPX2pFQ0FESWFXMk5tSENCeGZjLXNvQ3dadVFpZXNGaE5CVWl3NUd1Vmh1R2tINEJaMXlncTZVNm4zcGpaU28yZXptQlAzaDhNTHZ6ZURXV1VmRDFwMjd1anM?oc=5"
   },
   {
-   "rank": 3,
-   "keyword": "연세대 편입 부정행위",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%B0%EC%84%B8%EB%8C%80%20%ED%8E%B8%EC%9E%85%20%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84",
-   "news_title": "연세대 편입시험 부정행위 의심 사례 적발…20대 2명 경찰 조사",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/001/0016509058?ntype=RANKING"
-  },
-  {
    "rank": 4,
-   "keyword": "국민의힘 탄핵 반대 행진",
+   "keyword": "중국 메르스 확진",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B5%AD%EB%AF%BC%EC%9D%98%ED%9E%98%20%ED%83%84%ED%95%B5%20%EB%B0%98%EB%8C%80%20%ED%96%89%EC%A7%84",
-   "news_title": "대구서 국회까지 360㎞…대법원장 탄핵 반대 행진 시작",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lS0JObGNFWS1CNWM2RHgtdS1lREFKczhCQUs5NjNrWUxCX0JFSlZSbVFCNHpFeHd3TzNZSU1fM2N3WmtfOXRLQ2RXOTZvNE5uS2RDNHo4MWV1NmtIRkZZbUNNejA5TGc?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B5%AD%20%EB%A9%94%EB%A5%B4%EC%8A%A4%20%ED%99%95%EC%A7%84",
+   "news_title": "11년 전 공포에 떨었었는데 “한국인은 잊지 못해”…中서 다시 발생한 ‘메르스’",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/011/0004694584?ntype=RANKING"
   },
   {
    "rank": 5,
-   "keyword": "고대생 9시간 시위",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%8C%80%EC%83%9D%209%EC%8B%9C%EA%B0%84%20%EC%8B%9C%EC%9C%84",
-   "news_title": "2200명이 외친 ‘자유·정의·진리’... 고대생들 9시간, 고개 숙인 정치",
+   "keyword": "비트코인 평가 손실",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%20%ED%8F%89%EA%B0%80%20%EC%86%90%EC%8B%A4",
+   "news_title": "비트코인 평가 손실 538조원… 4년 전 폭락장 때 두 배",
    "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUtnXzFfdFFiM3pzYU9VNS16THpSMGIwME9kQXZ2TnU0SkRELTRSUXZpTGJZcU1lbXlpeWRtYzNzQWpwbEJLSk4tV2Y0SXZXZkJQa0NNNDJka2NvdXh4U09fU2NzNVlKTmxYdjY4MG5CZFNqZUpRZVNzYXNSOWpHSk5MRzZfR1E?oc=5"
+   "news_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcXhlc2hmWGVZaXYtaEEtMnRQcXhXX1FTd1VhNG5TWTZlQzA5WC04Mmo4ZUVEcWp5eXM4QmtZcHhlai1OS045bjh5VXZoRzl4cDdIdUk1bEEzQTJwQjZteVFPXzhqWmo0V0dBZHdEWTA5MHp6U216RVRmaHhtclh5TWJPeDFSY1p4SE40QVpR?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "어벤져스 둠스데이",
+   "keyword": "이정재 피부 염증",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4",
-   "news_title": "'어벤져스: 둠스데이', 극명한 호불호·쿠키 영상 차별 논란에도 나흘 만에 200만 돌파",
-   "news_source": "www.hidomin.com",
-   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOWWwtSkpQcGZFeldMdmJiLUxrd2pMbTBGemRQQnppZVZoY3BRZmdqakdjUWFnd1ZPX3E3d3kzUW1vbG1tRHlSRFdjdEllSHBFNHg2M0pXWjBvNU5DT2VvU1E3NFpJZWV2S2c?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A0%95%EC%9E%AC%20%ED%94%BC%EB%B6%80%20%EC%97%BC%EC%A6%9D",
+   "news_title": "이정재, 울긋불긋 피부 상태 '충격'…\"염증으로 얼굴 붓기도\"",
+   "news_source": "머니투데이",
+   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84RFJoLVZfcDctdFVRUzZvOHRLT3JDZ2p6MkhvX2NBdU9kNFFTYnRhemp2Zm0tUG5rRFFXOUU5cHlPRTB5V1J6bWpMdkdGcEUyd3g1aDRWNjdITFpEZU40SmdNVlAwTjRySFg0cGFMa2doNG_SAXhBVV95cUxNaHIyQ2VJUEhaLV9tNzhCWEpsT3pNalNkZzdZWmpzVFkzNFZkT0xmeW5HczNUOFVQTGhLbWE1dmhxSmREUEFNa1JpWFFYQzZ0TGhoOHN0SGhIbk11Q0lKOGs1ZFNDZjh1V1AxZG1hVzR3X011SlduWWk?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "겨울의 선물 영케이",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%EC%9D%98%20%EC%84%A0%EB%AC%BC%20%EC%98%81%EC%BC%80%EC%9D%B4",
-   "news_title": "#Our_Winter_YoungK",
-   "news_source": "X 트렌드",
-   "news_url": "https://twitter.com/search?q=%23Our_Winter_YoungK"
+   "keyword": "한미정상회담 개최",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EA%B0%9C%EC%B5%9C",
+   "news_title": "트럼프, ‘무역적자’ 제기에…이 대통령 ‘에너지 구매·반도체 투자’",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xcFFNaVlSZW9SNEhXZGJIT2F4Z3Z4cEM2ZG90c2JUcHZtTWwtQ1lkN0VOWEN4OTRENFlrcXRmTy1NU1VkWWJTdzNqWW9FVExmT0VpVkJrXy1Zd000bTRIcHZKRm5tMWN4c0Z3?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "한준호 SNS 비공개",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%A4%80%ED%98%B8%20SNS%20%EB%B9%84%EA%B3%B5%EA%B0%9C",
-   "news_title": "한준호, 블로그·유튜브 이어 페이스북·인스타 비공개 전환(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261219038151530"
+   "keyword": "전국 영하권 추위",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B5%AD%20%EC%98%81%ED%95%98%EA%B6%8C%20%EC%B6%94%EC%9C%84",
+   "news_title": "하루 새 기온 7~9도 ‘뚝’…전국 영하권 추위",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZS2RwVms2dlFvMTduY0dkaFI2Q2Jlcm91VnRnTWtpSDRaQU1kSmJud1A2UWhtZzJwS2k4Yk5KYU5IcFN1ZEZwVkFieHJqQjRNTzhnZnFLVWNkdTdya2pnM2VTa3p2bjhJRGpUMA?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "한미 정상회담",
+   "keyword": "프랑스 부부법 개정",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4",
-   "news_title": "골프 대신 ‘라이브러리 바’…한미, 트럼프 사적 공간서 ‘즉흥 회담’",
+   "link": "https://search.naver.com/search.naver?query=%ED%94%84%EB%9E%91%EC%8A%A4%20%EB%B6%80%EB%B6%80%EB%B2%95%20%EA%B0%9C%EC%A0%95",
+   "news_title": "프랑스, 부부간 성관계 의무 없앴다…민법 개정안 통과",
    "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uVjgxblpuVXhqZzZvcGFGVGhsaHgtTVkxdmNwanliRy11RWtyLVdjZW91WGRsZG5XOVFCSThzellhUFJYSEFzbGs5Um1EZmtXMVVWbFNpMG9zczBzVzl3NUtVN3ZobUxzX0Vn?oc=5"
+   "news_url": "https://www.hani.co.kr/arti/international/europe/1292744.html"
   },
   {
    "rank": 10,
-   "keyword": "주말 한파와 눈비",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%EB%A7%90%20%ED%95%9C%ED%8C%8C%EC%99%80%20%EB%88%88%EB%B9%84",
-   "news_title": "주말 내내 추위···일요일 수도권 제외 전국 곳곳 비·눈",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10akY4cl85R280dmFwOWl6WFREaU1IWkdKMmY2dm9falVFSjQ0emgwOGUzeWo0c0RGYldRRnF1OWtXOVBRYzQxY0FDNTNXRWhiSlZUMmpDSFJEQdIBX0FVX3lxTE4zNkpka0NjRnBOaFFDSnprR19JMUI0TXBVM1h6SFNjU1kzZnYwc0N3WmN2RXlxY1dCR2dhMmVPQVdTSmVud2xPR0NmUUpqTlhtMFFaT1N4bFFjR0RKUlE4?oc=5"
+   "keyword": "한국 U18 축구",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%20U18%20%EC%B6%95%EA%B5%AC",
+   "news_title": "한국 U-18 축구, 수적 열세에도 코스타리카 꺾고 SBS컵 2연승",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261219053500007"
   }
  ],
  "community": [
   {
-   "rank": 8,
-   "title": "82년생 아빠가 내일 딸 시집 보냅니다",
+   "rank": 9,
+   "title": "45살에 드디어 취업했습니다",
    "category": "생활",
-   "source": "보배드림",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056501&vdate="
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19311042?od=T31&po=0&category=0&groupCd="
+  },
+  {
+   "rank": 10,
+   "title": "국내 항공사 이코노미 좌석 간격 실태",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=tour&no=116546"
+  },
+  {
+   "rank": 13,
+   "title": "요즘 빵집 자동 계산 시스템 근황",
+   "category": "IT",
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2765548"
+  },
+  {
+   "rank": 16,
+   "title": "세상에서 가장 사랑스러운 여자",
+   "category": "생활",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19311053?od=T31&po=0&category=0&groupCd="
   }
  ],
  "counts": {
   "deals": 18,
   "trends": 10,
-  "community": 1
+  "community": 4
  },
- "digest": "b3cea2e332ed8a48aadf53ac11499f84d079625528ffaa77d7bded4980785a94"
+ "digest": "e50ac0707611edde644a2ec68a23d40337b97282f326676cd00f9c3ca283e05d"
 }
