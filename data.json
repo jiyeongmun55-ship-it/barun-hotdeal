@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T21:47:08+09:00",
- "updated_label": "12월 19일 21:47",
+ "updated_at": "2026-12-19T23:36:15+09:00",
+ "updated_label": "12월 19일 23:36",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -366,120 +366,127 @@
   },
   {
    "rank": 2,
-   "keyword": "한국은행 지방이전 반대",
+   "keyword": "주말 한파와 눈비",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%EB%A7%90%20%ED%95%9C%ED%8C%8C%EC%99%80%20%EB%88%88%EB%B9%84",
+   "news_title": "[날씨] 주말 체감 -10℃ 영하권 추위...내일은 곳곳 눈비",
+   "news_source": "YTN",
+   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04YVlFZHdONmNxVUI2eW5UcGJRMjQ0SGl1SFpNNE9rU3B4bC1nQVFOMkRiZVoxSU9zaTlVaWhmWGZETFFKOE52SmJMdmlTSWtQeUgxSVhSVHdWVGRSRkE?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "한미 정상회담",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4",
+   "news_title": "한·미 정상회담에 여당 “핵잠·원자력·조선 등 경제·안보 협력 구체화”",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mSDVpRTZReVowc201VDBILWNOS2tCVDQxTTl6S043cUtudVVQQW9lN21oOFBXTXFEQ1ZtUDBXald1MVdZWjdoejlhLS1EeE4xQ2xTbW9jaXdwdw?oc=5"
+  },
+  {
+   "rank": 4,
+   "keyword": "윤봉길 의사 낙서 테러",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9C%A4%EB%B4%89%EA%B8%B8%20%EC%9D%98%EC%82%AC%20%EB%82%99%EC%84%9C%20%ED%85%8C%EB%9F%AC",
+   "news_title": "일본 내 윤봉길 의사 암장지에 '살인범' 낙서‥보훈부 \"경위 파악 중\"",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zd2RyRlF4MFlybWpDUUpibDJqckc1emJpS2g0UjZPcmxMVnpIcU5HR1E0RW0xbVJTMF95QjdjbXR1QUtybzUxbF9ZRkdRVXQ1dWVXQ0NITW1sUTA2eEZ0M1o1R1IycmtXQTFVYWJuWDNNRW5jMEgxSkJ30gF6QVVfeXFMTklWbjFFMGpQOWNSbmNaOEVvZWRBOF9uN0d6Nk5aVzMzUTkxM1NoSmVHY2pmeGJNb2YxTnFLNEk1cHQ1YlNsRVJ2NnBhRktyTzFLQThZS0dvNnpBVmNuZXEyWFBteHNXcEdOd0VlWXp5Vk1aQll5b2JhU1E?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "트럼프 주한미군 압박",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%A3%BC%ED%95%9C%EB%AF%B8%EA%B5%B0%20%EC%95%95%EB%B0%95",
+   "news_title": "트럼프, 미중 무역휴전 연장 여부에 \"中에 몇 가지 요구\"",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pb3ZrZVllRnMzVHZ0NXpMX2RXbl9hNmlTZU1nbWxXZ2prcmw2dlFxVFRJMVFpU0RwTXkzc29EYkFBZkY4eG5XeU9IQ05HdUo3b1RZNXd2Y0NYQW0tWjE4dk5QMmh4ZHM?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "한국은행 지방 이전",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%8C%80",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84",
    "news_title": "한국은행 노조 \"대통령이 SNS로 지방 이전 발표한 것인가\"",
    "news_source": "MBC 뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6dnBnNXBQb1dxYXVUeFRoTVNhU0ZIRHNHczBxdjkzeTNpYk5Td0ZuZkswenZXUFF3VTVJLU5zdjc2VGVac2loUk1henJ3R1VBMmRVMWpxNlRocnBmeGgydC1ZWTh4NWk4cVZ2ZktYWHRCaVRIelHSAXZBVV95cUxOSjc1Q2JzMzN5SFgzTGNZNU9mcTQxT2ZRd1JCd1JZOHo2R0hCdjVsN28tdW82djlERmZyeGVkRmFFR2xuTzBjenlZdFd2RUhnQ3JUamludHhZdUN6dWNsV3Nfb3JUQlpPbG9GTmtCSjdiWW5TbWtn?oc=5"
   },
   {
-   "rank": 3,
+   "rank": 7,
    "keyword": "로또 1255회 당첨",
    "category": "생활",
    "link": "https://search.naver.com/search.naver?query=%EB%A1%9C%EB%98%90%201255%ED%9A%8C%20%EB%8B%B9%EC%B2%A8",
-   "news_title": "[속보]로또 1255회 당첨번호 ‘4·14·16·23·31·45’…보너스 ‘27’",
+   "news_title": "로또 1등 14명 20억씩 ‘잭팟’…당첨 번호 ‘4, 14, 16, 23, 31, 45’",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/018/0006428054?ntype=RANKING"
-  },
-  {
-   "rank": 4,
-   "keyword": "방탄소년단 재키량 추모",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%A9%ED%83%84%EC%86%8C%EB%85%84%EB%8B%A8%20%EC%9E%AC%ED%82%A4%EB%9F%89%20%EC%B6%94%EB%AA%A8",
-   "news_title": "BTS “무분별 폭력 희생 안 돼”…‘뉴욕 지하철 사망’ 재키 량 추모",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MRjl1SWJBdmtvZ0ttYlRRel93VEdmTUhUcmkyTEx6RDRlQW5waDNyNU1IZUtuS0JrcWlQaVQxVGdValVmXzY0U042Ukl0OVhTU3hXSk8ybGVMd094cEFidGlsaDdOVFJVVEtXLUZ0SlNWUQ?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "종로 금은방 절도 사건",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A2%85%EB%A1%9C%20%EA%B8%88%EC%9D%80%EB%B0%A9%20%EC%A0%88%EB%8F%84%20%EC%82%AC%EA%B1%B4",
-   "news_title": "[단독] 새벽 금은방 털고 시민 위협...체포 당시 CCTV 확보",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/052/0002449224?ntype=RANKING"
-  },
-  {
-   "rank": 6,
-   "keyword": "신도림 오피스텔 화재",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%8B%A0%EB%8F%84%EB%A6%BC%20%EC%98%A4%ED%94%BC%EC%8A%A4%ED%85%94%20%ED%99%94%EC%9E%AC",
-   "news_title": "서울 신도림동 오피스텔 1층 상가서 불…50분만에 꺼져(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261219057651004"
-  },
-  {
-   "rank": 7,
-   "keyword": "전국 영하권 강추위",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B5%AD%20%EC%98%81%ED%95%98%EA%B6%8C%20%EA%B0%95%EC%B6%94%EC%9C%84",
-   "news_title": "하루 새 기온 7~9도 ‘뚝’…전국 영하권 추위",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZS2RwVms2dlFvMTduY0dkaFI2Q2Jlcm91VnRnTWtpSDRaQU1kSmJud1A2UWhtZzJwS2k4Yk5KYU5IcFN1ZEZwVkFieHJqQjRNTzhnZnFLVWNkdTdya2pnM2VTa3p2bjhJRGpUMA?oc=5"
+   "news_url": "https://n.news.naver.com/article/011/0004694609?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "고대생 쓰레기 안 남긴 집회",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%8C%80%EC%83%9D%20%EC%93%B0%EB%A0%88%EA%B8%B0%20%EC%95%88%20%EB%82%A8%EA%B8%B4%20%EC%A7%91%ED%9A%8C",
-   "news_title": "새벽 3시 보여준 민주주의, 쓰레기 한점 남기지 않았다",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYXFtN1E5QklPb3hEWFBnbGxiM3Q3SUJybkQxWVhBU29WRXlKRFJOXzByUEZEX1dqNjk4R091UHBaUFZud1dqY3BZVDNBNDBZd2NVdHlraG1Sc252OVltXzRqVE9xWThXampQQS1BX0JPVFhEMUVsa1RNVzJfVHVwNWFZSmFEVjNJOGxFTzRmbzU?oc=5"
+   "keyword": "메르스 재확산 우려",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EB%A9%94%EB%A5%B4%EC%8A%A4%20%EC%9E%AC%ED%99%95%EC%82%B0%20%EC%9A%B0%EB%A0%A4",
+   "news_title": "11년 전 공포에 떨었었는데 “한국인은 잊지 못해”…中서 다시 발생한 ‘메르스’",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/011/0004694584?ntype=RANKING"
   },
   {
    "rank": 9,
-   "keyword": "권오을 관련 이슈",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B6%8C%EC%98%A4%EC%9D%84%20%EA%B4%80%EB%A0%A8%20%EC%9D%B4%EC%8A%88",
-   "news_title": "권오을",
-   "news_source": "뉴스1",
-   "news_url": "https://www.news1.kr/photos/8271967"
+   "keyword": "이정재 울긋불긋 사진",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A0%95%EC%9E%AC%20%EC%9A%B8%EA%B8%8B%EB%B6%88%EA%B8%8B%20%EC%82%AC%EC%A7%84",
+   "news_title": "“이정재 피부 왜 저래?” ‘울긋불긋’ 퉁퉁 부은 사진 유출?…“참담한 심정” 고백, 무슨 일",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/011/0004694602?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "조수미 특집 방송",
+   "keyword": "정형돈 지드래곤 번호 삭제",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%EC%88%98%EB%AF%B8%20%ED%8A%B9%EC%A7%91%20%EB%B0%A9%EC%86%A1",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%95%ED%98%95%EB%8F%88%20%EC%A7%80%EB%93%9C%EB%9E%98%EA%B3%A4%20%EB%B2%88%ED%98%B8%20%EC%82%AD%EC%A0%9C",
+   "news_title": "GD 전화번호 지워버린 정형돈",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4439600267"
   }
  ],
  "community": [
   {
-   "rank": 2,
-   "title": "새벽에 손가락으로 아이 똥 팠던 썰",
-   "category": "생활",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19311150?od=T31&po=0&category=0&groupCd="
-  },
-  {
    "rank": 5,
-   "title": "신혼여행 예산 2천만원 일본 간다고 꼽주는 사람",
-   "category": "생활",
-   "source": "더쿠",
-   "url": "https://theqoo.net/hot/4439609289"
+   "title": "당근에서 모키보 사왔습니다",
+   "category": "IT",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19311194?od=T31&po=0&category=0&groupCd="
   },
   {
-   "rank": 9,
+   "rank": 6,
    "title": "어느 중소기업의 5500원 식단 수준",
    "category": "생활",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10230697"
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2765643"
   },
   {
-   "rank": 13,
-   "title": "ai 애니메이션도 발전속도가 진짜 미쳤네요",
+   "rank": 11,
+   "title": "GTA6 그래픽은 쩌네요",
    "category": "IT",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612190120712938&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19311209?od=T31&po=0&category=0&groupCd="
+  },
+  {
+   "rank": 12,
+   "title": "스피커 노이즈 chatgpt가 잡아줬습니다",
+   "category": "IT",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19311201?od=T31&po=0&category=0&groupCd="
+  },
+  {
+   "rank": 14,
+   "title": "클로드 약관 존나 빡빡함",
+   "category": "IT",
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491522&_dcbest=1&page=1"
   }
  ],
  "counts": {
   "deals": 18,
   "trends": 10,
-  "community": 4
+  "community": 5
  },
- "digest": "4e40e8b06f36a2d377eae462c78e9f1e45c90bcca4fb4ea7f4cdcc8aed8082c6"
+ "digest": "10f0a4806f8e11d190c0b5baf9237d55f7ea7637e3fe8d06393be4ae10bbc3ed"
 }
