@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T06:48:58+09:00",
- "updated_label": "12월 21일 06:48",
+ "updated_at": "2026-12-21T07:46:27+09:00",
+ "updated_label": "12월 21일 07:46",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -394,115 +394,108 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "조희대 대법원장 탄핵 심판",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EC%8B%AC%ED%8C%90",
-   "news_title": "전국대학 총학 “23일 총궐기 집회…신촌서 국회로 행진”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkVVlKX0JPcFZtMGJzbFlVOWROanFjWk0xQlVvUlVqZXlZd0lJYklhOTBhU29kcWFZRVV0c2V1Y1BpbmJqU1JkalJWSEtuVWEta1duSFU3SjNJOUJPU29EQXJCVU1lRVFheW5sM2l0M3c3dw?oc=5"
+   "keyword": "AI 윤리 및 해킹 위협",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=AI%20%EC%9C%A4%EB%A6%AC%20%EB%B0%8F%20%ED%95%B4%ED%82%B9%20%EC%9C%84%ED%98%91",
+   "news_title": "“AI가 나를 평가? 인간 기본권 침해” 첫 신고…AI 반발 본격화",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/005/0001892370?ntype=RANKING"
   },
   {
    "rank": 2,
-   "keyword": "리센느 안원잘부 장기휴방",
+   "keyword": "대통령 지지율 하락",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%20%ED%95%98%EB%9D%BD",
+   "news_title": "귀국 앞둔 이 대통령…31% ‘최저 지지율’ 난제 풀어야",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuZXJpeDR1WFpTVWhJQm1RT1VfeGlrdGRZdDJDdVptWUhxVWVvSVR1S3hyTzRoZ29nZ2tNeXlGNHgwSjNFSU5md0hNRmk2Vnp6Mm40Vi1pT2I0UHN2b0REVWYzbGxyMHk3S0JISk1naG1YY1pP?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "리센느 안원잘부 휴방",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%A6%AC%EC%84%BC%EB%8A%90%20%EC%95%88%EC%9B%90%EC%9E%98%EB%B6%80%20%EC%9E%A5%EA%B8%B0%ED%9C%B4%EB%B0%A9",
+   "link": "https://search.naver.com/search.naver?query=%EB%A6%AC%EC%84%BC%EB%8A%90%20%EC%95%88%EC%9B%90%EC%9E%98%EB%B6%80%20%ED%9C%B4%EB%B0%A9",
    "news_title": "[안원잘부] 리센느 원이와의 대화 (스압)",
    "news_source": "더쿠",
    "news_url": "https://theqoo.net/hot/4440454663"
   },
   {
-   "rank": 3,
-   "keyword": "한국은행 지방 이전 논란",
+   "rank": 4,
+   "keyword": "레알마드리드 축구 경기",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EB%A0%88%EC%95%8C%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C%20%EC%B6%95%EA%B5%AC%20%EA%B2%BD%EA%B8%B0",
+   "news_title": "로베르트 레반도프스키",
+   "news_source": "스포츠경향",
+   "news_url": "https://sports.khan.co.kr/article/202612191141003"
+  },
+  {
+   "rank": 5,
+   "keyword": "공공기관 지방 이전",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84",
    "news_title": "한은 지방이전 철회 촉구하는 노조원들",
    "news_source": "뉴스핌",
    "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05NHI5dTlkeVZ3YmtrQkwxeWR5SW80MEJGYkdoRVpRZHNMSUd6eEJEeWpYZm9yNkJvLXV2Q3poelZSMm1rb0h3UmFKQ3NhNFJUSXB1TDdjYkdvdw?oc=5"
   },
   {
-   "rank": 4,
-   "keyword": "장혁 문무 연개소문 시청률",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%98%81%20%EB%AC%B8%EB%AC%B4%20%EC%97%B0%EA%B0%9C%EC%86%8C%EB%AC%B8%20%EC%8B%9C%EC%B2%AD%EB%A5%A0",
-   "news_title": "[문무] 다이아 대신 천하를 바치는 남자 어떤데?",
-   "news_source": "엠팍",
-   "news_url": "https://mlbpark.donga.com/mp/b.php?id=202612210120730950&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 5,
-   "keyword": "롯데리아 불법촬영 사건",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%EB%B6%88%EB%B2%95%EC%B4%AC%EC%98%81%20%EC%82%AC%EA%B1%B4",
-   "news_title": "롯데리아 탈의실서 7년간 여성 알바생 불법촬영…30대 매니저 수사",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/018/0006428336?ntype=RANKING"
-  },
-  {
    "rank": 6,
-   "keyword": "트럼프 청구서 외교 압박",
+   "keyword": "트럼프 무역적자 압박",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%B2%AD%EA%B5%AC%EC%84%9C%20%EC%99%B8%EA%B5%90%20%EC%95%95%EB%B0%95",
-   "news_title": "트럼프, 안보 현안 올려놓고 ‘청구서 외교’",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Jb1VIVWxOOUs2ei1tUXRVVjNEUnJ2UnhXSUJiNFJLSnNYbjBYTmdKQ3BLTm9VTGxwV3hSY0I0dWVGUkNEZ19LNkh2Y2NVMWhkdnpzUkZpSVB5d9IBX0FVX3lxTE1GaW1zd1NGM2ZvNExLckVfdmtvUkNRMjZhcnhoa3ZVMHNEckNuLUV5X3NudUpoa3R6R3FoeVJMMmxIMWR1WE11bjR3MkZkVGlEbndCY3NseEYwWE1FZTFn?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%AC%B4%EC%97%AD%EC%A0%81%EC%9E%90%20%EC%95%95%EB%B0%95",
+   "news_title": "대미투자 ‘선물보따리’에도…트럼프 “무역적자” 6차례나 언급",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iSjloWHVrNGFJRFc3Rm5JSE5xTTcxYjFtUkJqQnQweTFoOVNockg0NzY4VHNrMzBKbzhfS21QSzFrMTFtUzdMNnhGZUZITno3cUNtalVJdXgtQ0tITWRtN3VPNmlYR0c3NWxBMnRKQndUZw?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "반도체 초과세수 국민소득 대책",
+   "keyword": "토지거래허가구역 연장",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%B4%88%EA%B3%BC%EC%84%B8%EC%88%98%20%EA%B5%AD%EB%AF%BC%EC%86%8C%EB%93%9D%20%EB%8C%80%EC%B1%85",
-   "news_title": "김민석 \"반도체 초과세수 활용해 국민소득 늘릴 특단 대책 필요\"",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wWFdtS1lmMk05cjJMWVFER1RxTll1TVQ3S2J3Rm9qUnZLRVNzWjdZRFdfTVZDRnBTcU44Um03cmk5dEpYMGNwajJYTEcxcGlvNTZQOHBsd0YxS3IzaC1iUThDZjZlWkZBVkF4YWxEa3F2TE1JSUFNUXJB0gF6QVVfeXFMUDkzdllYd2J1cm51SkJLdnRsSlZEdGg3NGVyaGswNzNyY0NSeThEMGdzWjBUcUs1ZW9sVnc2UUtxc3ljU0h6WFlXM2wwd1BmZUtjWjR3TkE1WDd2RnpIcldvSmdycm5zTmVuQUdVVjBGLU9PQzFEWE5Ucnc?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80%EA%B5%AC%EC%97%AD%20%EC%97%B0%EC%9E%A5",
+   "news_title": "'집값 잡기' 토허제 연장… 전세난 키우나",
+   "news_source": "머니투데이",
+   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OVzlHUWJnSXlqWmtXZEYxdTljZHp5U01XOXFqSFZ0angxYkp0SjJtTzNPQzE1VDh0MWRvTl9Sb0dBM2lnd1RCcWNPMWJNdHYwZVpYSktUVjJ5emJ1QmppeGVkYk4tOGxiRXfSAW9BVV95cUxORmxBdkNsR3NHOUxON1ZKRnJCV3daOXByakV3aVB2eW4xSm1TNGl3dDZHMi1DQXI1V1FtbHE3WHVpOHhWZ2NVOWtXSkx5bDJBSHIxTDlCRVV1OFdaZmRldlVoVUoxbmNWbFZoQ2pyOEU?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "핑계고 시상식 송혜교 신인상",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%91%EA%B3%84%EA%B3%A0%20%EC%8B%9C%EC%83%81%EC%8B%9D%20%EC%86%A1%ED%98%9C%EA%B5%90%20%EC%8B%A0%EC%9D%B8%EC%83%81",
-   "news_title": "송혜교, ‘핑계고’ 시상식서 신인상 \"데뷔 30주년에 받아\"",
-   "news_source": "JTBC",
-   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuVTROTUpjYmlEZXd3VnVFazY2TFpRbnRXZ0VRYm5UdGE2NG5fVy1iSzdDZ3lNMDFWNGxmb190NU1VTUdwTWs4ZXRfNVIzOEFCWS04dA?oc=5"
+   "keyword": "대법원장 탄핵 궐기",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EA%B6%90%EA%B8%B0",
+   "news_title": "대학 총학 연합 \"23일 탄핵규탄 총궐기 행진\"",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeGVNLVpnUFB6Z3ZZc2c4Ujc5ek4zUGdDN0ZFck5ZcllqQUlPQk1nNUZicWV0cXVhb0lFMUN5UWcyQlhSVmhxa1lnenRaV2pGQ1JOS1Zib2lJM19xNEpUNXVNMlFmSGJGUENUcTMxMHFNT0JQQ3ZTVFVfOEk5SklTVVd1QzhRWkU4V3dsSmtxM28?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "아르텍스 보안 도구 해킹",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EB%A5%B4%ED%85%8D%EC%8A%A4%20%EB%B3%B4%EC%95%88%20%EB%8F%84%EA%B5%AC%20%ED%95%B4%ED%82%B9",
-   "news_title": "WSJ “보안 점검용 AI도구 ’아르텍스’ 전세계 해킹 주무기로“",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WVElxWWQySW1wdk1yckNyMlFrLXVWczhiSi1jRURSNzJZYk5iUUgtT3dtbjN0WDBETm8tblRtNWR0dE44Mlc4UEs2WFZaSjdIdkRxaWxoYk5YaVoyZ1FwR2ctU3QzeVE?oc=5"
+   "keyword": "홋카이도 야생곰 출몰",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%99%8B%EC%B9%B4%EC%9D%B4%EB%8F%84%20%EC%95%BC%EC%83%9D%EA%B3%B0%20%EC%B6%9C%EB%AA%B0",
+   "news_title": "충격적인) 일본 홋카이도 곰 근황 ㄷㄷ.jpg 6",
+   "news_source": "뽐뿌",
+   "news_url": "https://www.ppomppu.co.kr/zboard/view.php?id=tour&no=116563"
   },
   {
    "rank": 10,
-   "keyword": "배터리 구독 전기차 3천만원대",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%B0%ED%84%B0%EB%A6%AC%20%EA%B5%AC%EB%8F%85%20%EC%A0%84%EA%B8%B0%EC%B0%A8%203%EC%B2%9C%EB%A7%8C%EC%9B%90%EB%8C%80",
-   "news_title": "배터리 구독으로 전기차 3천만원대 되면 사실 거예요. 42",
-   "news_source": "뽐뿌",
-   "news_url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985420"
+   "keyword": "핑계고 시상식 이성민 주지훈",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%91%EA%B3%84%EA%B3%A0%20%EC%8B%9C%EC%83%81%EC%8B%9D%20%EC%9D%B4%EC%84%B1%EB%AF%BC%20%EC%A3%BC%EC%A7%80%ED%9B%88",
+   "news_title": "규현 라이브 본 이성민·주지훈·김남길 현타왔다..“배우가 제일 쓸데없어” (‘핑계고 시상식’)",
+   "news_source": "Chosunbiz",
+   "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWjFPMEtLVTI2NG12eGlKQjBGdUp3dlBjYmtXcE5UR3g4X3ltaFgtQi1OUEdhUU43VXA0V0d3TTlMRjZTeXJzY2JLc2t0aE5RNEMtRy1tUDdtMWFXMzRLV1hJLWkwNWs3RGFOZGlsajdQS2QtT2c3dGxHM2ZxMnNYaENuck5tdlVlSy1PLTl4dmU2N0nSAacBQVVfeXFMT0JJekpSSjJ5VFV3bENCbG1OQW12QWY3TGdOQWdoeFhzUThGcjc0emE3dTdnVWVGWWV2ckQ2NnIydzRBRVVYVlJibmlOSnpKdVRmRkI3LXVFTzRabktnRFRzM2Z6VWtabGJQNkNucTBOTmY1cEdpUXNuVWlFX1NIQncyZlRsdmRPOXVyVUFlYThudG84ZXJmNHA0MjVqUGk3S1BsV1ZuSDA?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 9,
-   "title": "다낭 가장좋았던거",
+   "rank": 6,
+   "title": "왜 있는지 모르는 진짜 사악한 암 질환",
    "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612210120731010&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 11,
-   "title": "40초 이상 숨 참아야 건강한 폐 38",
-   "category": "생활",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=28754"
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4440449088"
   }
  ],
  "counts": {
   "deals": 20,
   "trends": 10,
-  "community": 2
+  "community": 1
  },
- "digest": "800f4503d8ae807c5cd44f0eca7c175e065c71191dfbdc216f7feadd656194b8"
+ "digest": "0879c27f746ea3f21ab5af024d858e9c6911093841c301cfa165ed9dc3f5ae97"
 }
