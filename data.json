@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T15:52:50+09:00",
- "updated_label": "12월 20일 15:52",
+ "updated_at": "2026-12-20T16:51:03+09:00",
+ "updated_label": "12월 20일 16:51",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -366,6 +366,25 @@
    "own_link": false
   },
   {
+   "product_id": "8967329426",
+   "title": "아비브 어성초 카밍 터치 스팟 패드 150ml x 80p + 리필 150ml x 80p 세트, 80매입, 1세트",
+   "category": "생활·주방",
+   "unit": "",
+   "discount": "52.8%",
+   "discount_num": 52.8,
+   "price_label": "와우 회원가",
+   "price": "18,900원",
+   "price_num": 18900,
+   "orig_price": "40,000원",
+   "orig_num": 40000,
+   "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 18900,
+   "coupang_url": "https://www.coupang.com/vp/products/8967329426",
+   "own_link": false
+  },
+  {
    "product_id": "7074592247",
    "title": "알텐바흐 인덕션 헥사 통5중 프라이팬 세트 3개, 혼합색상, 프라이팬 22cm + 프라이팬 30cm + 궁중팬 30cm, 1개",
    "category": "생활·주방",
@@ -395,129 +414,108 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "트럼프 행정부 정책",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%ED%96%89%EC%A0%95%EB%B6%80%20%EC%A0%95%EC%B1%85",
-   "news_title": "'900억달러' 콕 집었지만…트럼프 청구서에서 빠진 5가지",
-   "news_source": "한국경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4UFpqU2RQRHJmcXh6V3h1N2oybEtjQy0wOGVtZ0RHeVVJRENIRm1vZURtY2FEekNsYTFMc2tUVjZuRnB3X0dCZngxR0JsZXN5SXlidDFIX2ltQQ?oc=5"
+   "keyword": "중산층 생활비 시위",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%82%B0%EC%B8%B5%20%EC%83%9D%ED%99%9C%EB%B9%84%20%EC%8B%9C%EC%9C%84",
+   "news_title": "[르포] \"휴가 갈 돈도 없어 거리로\"…성탄방학 첫날 파리 '생활비 시위'(종합)",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOT3dYZmdLMGt6V0pBZFI1UF80V1I2YmotLVBnQlV1T1VIQi1EMHF5M0lVRXJCZVlxak10ZExEaW5jejlfRkJGNHphaU1ITlhpRFh6UFRIWTRiMGfSAWBBVV95cUxQUjBXaW41R0E2Yms1amdfRV9kSFUwY3VNM0JKT2lFRjlxc0FkZkRzZTFLc1A5WGZJRDZMVE5hZmFIdFc2MXBVWVVhSDlhNkdpRWJVSy1jemZWbjR0Q0dDT3k?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "핑계고 시상식",
+   "keyword": "핑계고 시상식 수상",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%91%EA%B3%84%EA%B3%A0%20%EC%8B%9C%EC%83%81%EC%8B%9D",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%91%EA%B3%84%EA%B3%A0%20%EC%8B%9C%EC%83%81%EC%8B%9D%20%EC%88%98%EC%83%81",
    "news_title": "유재석 무대 뛰쳐나갔다..심은경 A2O 'NEON' 충격적 축하무대 '발칵'(핑계고 시상식)",
-   "news_source": "미주중앙일보",
-   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pS0pDYTVYU3MxYmNIdDNmR2FoUlN6TFVaa3lRRjIyUmdiaTMtS09ydTdXTnNXR2M5allPMVdFbTlsNnM4ZGM4U3NSZGVVdlZPWUFDR29qRzFXRU5jbUlzSDZ3?oc=5"
+   "news_source": "Chosunbiz",
+   "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOGI1REQxTnBiZmpjWGZ0ZS1tR3Q1bFZNeHZKUXlKbEJ5UVN0SkZta1o1U29BLXFNNlVyRUhuZUZINnpZX1FfV3ZQdmh6ZVFNZXpCc25zVFRGdnNnSlgtYmNXbm12a00xTGpuRzRLQUJ0YlgxTFFleU5VSFI0N2dSSVpTUm5NZkkxTjNJa0p4QmVfelHSAacBQVVfeXFMUEdDZDFSNGp2VHlhd09DLTc2VlQyVWxuUjB3eTFwTGFpRkw2MXQwRGdyMFNScU1lRE9tSEhDYzNJMExsWWpfcklYbnpiNmNmOV9jMVpNOEFKdERJeFdxOTZyb1U4NGw1UzB2cDE0M2Q0Y05qbGtNSmplWW1ldDRRTG5pZm1tb0QxNTh5THRTSzBSV1lsdXJiRnJBbEx4OF81ZVlFbTlWTHc?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "강원 영동 폭설",
+   "keyword": "지방 이전 갈등",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EA%B0%88%EB%93%B1",
+   "news_title": "이 대통령, ‘한은 이전 반대’ 국힘에 “집권까지 했던 당인데 국민 생각 좀”",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oRkcwVjc5aU5fMUJJMjBNS3YycFpFbzFZVVdHUEVpNEdMdFludHlmRmdtcU9GUS1mLTE2anpCS0NUQ2dVaU9tODZUOXVxOUNkMVYwVUpNbzktWXNGZm5ibU5yMGo3VERQLW5BbTN6M0VSTFZY?oc=5"
+  },
+  {
+   "rank": 4,
+   "keyword": "어벤져스 둠스데이 흥행",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20%ED%9D%A5%ED%96%89",
+   "news_title": "역대 최저 평점·쿠키 차별 논란에도 올해 최단 200만 돌파한 ‘어벤져스: 둠스데이’",
+   "news_source": "문화일보",
+   "news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iVzQwZE5NYV9McmJLcHlrSHZORHN2Y3JaTlNWRmtiUnh0ai1QMkRWNFpnQ0JYV0hTRTNMY2MzOHpZOE04YWhJVE1VbE9iMGhk?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "조문 성폭행 미수",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%EB%AC%B8%20%EC%84%B1%ED%8F%AD%ED%96%89%20%EB%AF%B8%EC%88%98",
+   "news_title": "남편상 조문한다더니…'미망인 성폭행 시도' 남성 집행유예",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/422/0000938075?ntype=RANKING"
+  },
+  {
+   "rank": 6,
+   "keyword": "프로농구 가스공사 연승",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%ED%94%84%EB%A1%9C%EB%86%8D%EA%B5%AC%20%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC%20%EC%97%B0%EC%8A%B9",
+   "news_title": "김민규 22점·이주영 7어시스트…프로농구 가스공사 5연승 질주",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261220039300007"
+  },
+  {
+   "rank": 7,
+   "keyword": "대법원장 탄핵 심판",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EC%8B%AC%ED%8C%90",
+   "news_title": "[속보] 김민석 “조희대 탄핵은 대한민국 민주주의 성장통…대학생 의견 무겁게 경청”",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WVRjZEcwT202d3p3SEFGRzg1QVEyV2NuNHFTMEV4YWVZeURNUENRN2Z2R0VWYWdJZzUyRms0WHgxOVNzVENrNlc2QjN3R0pxM0VhMFJITVZ0QdIBX0FVX3lxTE5GcU1sbFZnY1dlX09BenV5cjdDV0hBZVdZSWdKVUlqR0tINEY2cnlUR0N1WkRKNE9aUkk1MU16MG1WTWh2OUo0dFBTaEFtbUhGVVVwblFxakgyQmNUTm1J?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "강원 산지 폭설",
    "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%95%EC%9B%90%20%EC%98%81%EB%8F%99%20%ED%8F%AD%EC%84%A4",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%95%EC%9B%90%20%EC%82%B0%EC%A7%80%20%ED%8F%AD%EC%84%A4",
    "news_title": "눈 위에 또 눈…강원 산지에 내일까지 최대 30㎝ 더",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jTTZqMWVsNnlMOWp6ZGs0UHMwOGxGZlhuMmlHYkd0LUV2bUFNTVBJeHI4ZDdGMmJJVmthWEpTMlQxSGthSjdZWTIyU3AxRWVQMUJ1SjJPd3NvbmQ2YTBXcWVabWlNSTIwb0JpM2lyODllQQ?oc=5"
   },
   {
-   "rank": 4,
-   "keyword": "중산층 경제난 비명",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%82%B0%EC%B8%B5%20%EA%B2%BD%EC%A0%9C%EB%82%9C%20%EB%B9%84%EB%AA%85",
-   "news_title": "그 많던 분식집 폐업, 폐업...\"김밥은 편의점, 떡볶이는 카페로\"",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/008/0005457700?ntype=RANKING"
-  },
-  {
-   "rank": 5,
-   "keyword": "조희대 탄핵 심판",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EC%8B%AC%ED%8C%90",
-   "news_title": "[속보] 김민석 “조희대 탄핵은 민주주의 성장통…당 어려움 무겁게 인식”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKWG5lNEhmeUctM2o0UlNsOW1Gb2pfUzkwamtJTmlzUzVqazc2OVhXdThCOUFFV0x1ZnpmcjFVQVUzdFJxYmZXWVBXR3hfbE05T2FxdjVDSFExUnNIR2lYQVpfVDRGc2VQaDA5cXdoYXQzX3gt?oc=5"
-  },
-  {
-   "rank": 6,
-   "keyword": "실손보험료 내년 인상",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%8B%A4%EC%86%90%EB%B3%B4%ED%97%98%EB%A3%8C%20%EB%82%B4%EB%85%84%20%EC%9D%B8%EC%83%81",
-   "news_title": "내년에도 실손보험료 8∼9% 오른다…자동차보험도 인상 추진",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/economy/finance/1292798.html"
-  },
-  {
-   "rank": 7,
-   "keyword": "전현무 연말 무대 논란",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%ED%98%84%EB%AC%B4%20%EC%97%B0%EB%A7%90%20%EB%AC%B4%EB%8C%80%20%EB%85%BC%EB%9E%80",
-   "news_title": "유튜브,트위터 등에서 반응 개 안좋은 베스티 무대 나온 전현무",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4440052942"
-  },
-  {
-   "rank": 8,
-   "keyword": "서울 아파트값 하락세",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EC%95%84%ED%8C%8C%ED%8A%B8%EA%B0%92%20%ED%95%98%EB%9D%BD%EC%84%B8",
-   "news_title": "토허구역 연장에 전월세 시장 불안…세입자 주거비 부담 커져",
-   "news_source": "산경투데이",
-   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WOV95aEE2alZvTE9yY0pMaHVTWF81QkdrbnJ0ZHF6SDQwU0RWQnZpS2I2UmJJQ0pGT1NfZjNiOWdGN0lnbW5oNEJoT3ZadHlXdmtESGJBTUQxQjlibE84U0xJSldhTDFwUDdzSlpWc0PSAXRBVV95cUxQVmwwZjNOaVNfM01lbXdoMHhfUVF3cVFSZlUzMG1qNllLVDA4M2gtQXNHY1hwQms4MUV2NTFVT2R6eERVTVA0ZVFsOEkzVVlXbUU2bXJkNlNVeFhwaDByN2IwS1piMGw1eHhXYUhWbjBpRjJkZQ?oc=5"
-  },
-  {
    "rank": 9,
-   "keyword": "한국은행 지방 이전 논란",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
-   "news_title": "이 대통령 \"한은, 대구나 세종에서 독립 업무 안 되는 것 아냐\"",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91NGQ5aUxMbFNGb3Zwb2xyRElOdVl6WmJEMGxNVERoVlZjd3RBSTh3bHJ1VG52QWJwYjVmSDEydEt0S1BLQlhXNFdEMS0wWXJQc1Z6MEpBUFE0MlAwWEJtY0J1MzlTSHNNOEJPM0pQbkRMNVZuRTdOS1JB0gF6QVVfeXFMTkIycWRYVlc4VUM1T0poYmpPcmdnOXF3MHBpZW1RVGxjZmhRMzNoeDhNNEZtVmkzdlJqdDJSYmtpcFhaZU15U1ZfYW1zdm5zOVh5R1BEdWlXcjJOX1BxTktnSHBWZlpNRDAyTHl0Nmtkc3pVX2JOcjExSVE?oc=5"
+   "keyword": "오세훈 대법원장 탄핵 반대",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%98%A4%EC%84%B8%ED%9B%88%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EB%B0%98%EB%8C%80",
+   "news_title": "또 ‘탄핵 반대’ 시위 나선 오세훈···“대통령은 ‘공소취소는 없다’ 약속하라”",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5MmI2ZHZ6Y2RvYXpYSElfQnNlcUJWUWlNOElNUFB6TFNmOWloSnk5WHRIaVlNdndDSWxhQkY3cXlieUI1ZHgzS2kydXZlR0k1anctTkh4Q1hZUdIBX0FVX3lxTE1td2RyQm9kTGVzTEpvUGhsbzJXYlljSU5OSEljWlV3NDRxWmkzWlVJb2drOWpzejhmd1hFYUVaYnpHOTlrc3ZqbjRuMllwM0hMM3N5QzBSam9nVURWeGdz?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "스위치2 젤다의 전설",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%8A%A4%EC%9C%84%EC%B9%982%20%EC%A0%A4%EB%8B%A4%EC%9D%98%20%EC%A0%84%EC%84%A4",
-   "news_title": "IO Interactive, 007: First Light 후속작 제작 확인",
-   "news_source": "스페셜타임스",
-   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3Y1JVZ2pXVVBYTUowZzBfYUUzazZsMVVBY3hsVG1yZjhod2QzejhGeUdEUnVSY05BNk1scE5EUGZDZ3llYno5U2N1ZkZ1eGYyWlpFMDV2MWZKRU5KRUxFTjFGUHZRSHR3b1loVGNLSFU2bEU?oc=5"
+   "keyword": "트럼프 한미회담 외교",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%ED%95%9C%EB%AF%B8%ED%9A%8C%EB%8B%B4%20%EC%99%B8%EA%B5%90",
+   "news_title": "트럼프 사교공간 ‘라이브러리 바’ 함께 앉은 한·미 정상…한국 기자 질문에 “아주 인상적”",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fYm84N0pGSmxXYV9aN0dKV1ZPWmlpQUtNRzh0Uk5uWmpvWlM5R2tJZ2pWcXJTN0Nrdm56NDhsaFowUnI3bFhTYWVDOTNCLUZTcFBNdW11S210Z9IBX0FVX3lxTFBNZ04yQ25xNHd0Y2tfYUpzeFRmYzFNbG5TWkJza1drV3V1WUNMS1poLThfX2ZobVNJdC0xbHZ1bHpVaUR3U3ZlYXpYMVpvQnZPN1YyZjVxcF92UzlaM0k0?oc=5"
   }
  ],
  "community": [
   {
    "rank": 7,
-   "title": "친구랑 다녀온 20대 마지막 일본 여행 (오사카)",
-   "category": "생활",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=491974&_dcbest=1&page=1"
-  },
-  {
-   "rank": 9,
-   "title": "꽃빵 + 유용한 사이트 50개",
+   "title": "OpenCode PDF 편집기 엄청 빠르네요",
    "category": "IT",
-   "source": "인벤",
-   "url": "https://www.inven.co.kr/board/webzine/2097/2765664"
-  },
-  {
-   "rank": 12,
-   "title": "방어랑 한잔합니다",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612200120722262&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 15,
-   "title": "차내에 스마트키가 있는데 차가 잠겼네요",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612200120722325&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19311507?od=T31&po=0&category=0&groupCd="
   }
  ],
  "counts": {
-  "deals": 20,
+  "deals": 21,
   "trends": 10,
-  "community": 4
+  "community": 1
  },
- "digest": "a49ca49c1e97762e0eab472e64c51c6f5b6fa99a998deeee257e4ed1173493b6"
+ "digest": "f97bc2dde9acca7d8c642d4d0f0f6630090d6d496abdff3859aa0ff29d8e1740"
 }
