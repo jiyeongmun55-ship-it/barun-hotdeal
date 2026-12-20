@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T02:52:12+09:00",
- "updated_label": "12월 21일 02:52",
+ "updated_at": "2026-12-21T03:48:04+09:00",
+ "updated_label": "12월 21일 03:48",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -65,15 +65,15 @@
    "product_id": "9066311058",
    "title": "NICESUN 대용량 스마트 가습기 UV 살균 자동 습도 조절 2 in 1 디퓨저 겸용 가정용/사무실용 가습기 8L, 화이트, H10",
    "category": "가전·디지털",
-   "unit": "711원/100ml당",
-   "discount": "78.9%",
-   "discount_num": 78.9,
+   "unit": "741원/100ml당",
+   "discount": "78.0%",
+   "discount_num": 78.0,
    "price_label": "와우 회원가",
-   "price": "56,900원",
-   "price_num": 56900,
+   "price": "59,300원",
+   "price_num": 59300,
    "orig_price": "269,900원",
    "orig_num": 269900,
-   "rocket": true,
+   "rocket": false,
    "is_low": false,
    "low_days": 0,
    "low_price_num": 56900,
@@ -394,69 +394,78 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "리센느 안원잘부 논란",
+   "keyword": "맨유 아스널 축구 경기",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EB%A7%A8%EC%9C%A0%20%EC%95%84%EC%8A%A4%EB%84%90%20%EC%B6%95%EA%B5%AC%20%EA%B2%BD%EA%B8%B0",
+   "news_title": "맨유",
+   "news_source": "인터풋볼",
+   "news_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701087"
+  },
+  {
+   "rank": 2,
+   "keyword": "리센느 장기휴방 논란",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%A6%AC%EC%84%BC%EB%8A%90%20%EC%95%88%EC%9B%90%EC%9E%98%EB%B6%80%20%EB%85%BC%EB%9E%80",
+   "link": "https://search.naver.com/search.naver?query=%EB%A6%AC%EC%84%BC%EB%8A%90%20%EC%9E%A5%EA%B8%B0%ED%9C%B4%EB%B0%A9%20%EB%85%BC%EB%9E%80",
    "news_title": "[안원잘부] 리센느 원이와의 대화 (스압)",
    "news_source": "더쿠",
    "news_url": "https://theqoo.net/hot/4440454663"
   },
   {
-   "rank": 2,
-   "keyword": "김민석 민주당 발언",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AF%BC%EC%84%9D%20%EB%AF%BC%EC%A3%BC%EB%8B%B9%20%EB%B0%9C%EC%96%B8",
-   "news_title": "김민석, 기강 잡아보지만…당내선 “자기중심적” “여론 설득 어려워”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xZFBWaUt5OVhPTWppbVN0eXFyUlZzMEh4Sk41ZXRYcTFheUZZYjJBQ0JHZi11OEJJQjNxelZTSmNOLXBPV090eUpMZzRfZWdFYkktSWIxRjRfazlNUUdRYU5jV294VXdMWlVxZ2pRdTVxT2c0?oc=5"
-  },
-  {
    "rank": 3,
-   "keyword": "아스널 맨유 경기",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%8A%A4%EB%84%90%20%EB%A7%A8%EC%9C%A0%20%EA%B2%BD%EA%B8%B0",
-   "news_title": "arsenal đấu với man utd",
-   "news_source": "yeuthethao.net.vn",
-   "news_url": "https://yeuthethao.net.vn/pochettino-bay-to-ve-rashford-va-hang-thu-mu-truoc-tran-arsenal-d907055.html"
-  },
-  {
-   "rank": 4,
-   "keyword": "겨울 한파 폭설 대비",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%20%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4%20%EB%8C%80%EB%B9%84",
-   "news_title": "\"내일 영하 8도\" 뒤늦게 찾아온 겨울… 화이트 크리스마스는 '글쎄'",
-   "news_source": "한국일보",
-   "news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93Zi1iRG1PaGdKWjJMN3R6a2hlbVYzaF9qdmtlSHdWZnpMSUhoRGdmUS0ybHNMaDVpdDByNjZJN3dxaWltaDdGNUZMUEF4bFNBYVVCVWh4WU9ZYm5iS3dfaHlfc1dwOW1tMTBoaDJn0gFzQVVfeXFMTng3UHZlcnZYS2oweE03NG1XS1dqeEhjVlFUZ28zNXlZdXRYZFcxWk03V2pWcEpjLVVld3p3dzB3V05faFJOems3azY1N1Roa1g3blJ0Q2pyQlhKdWttVjJHRUY5a0lnaW5BdnNOMGdad3pDWQ?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "조희대 대법원장 탄핵",
+   "keyword": "미국 트럼프 행정부 정책",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5",
-   "news_title": "고대 학생총회가 불붙인 ‘조희대 탄핵 규탄’…전국 대학가 확산",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LcjVGdE92N2tHZGRNcFN3SW12TFhZakJCcEVxRTU2ZzZtRUR5VlM4NFctUjNmWTcxVUMwS1RhR3Zld2RpQmxuME4yNVFNS1k5bVVyUFl3QUxaTE5rd1Z1YVk1cTZSSDJKdTJ0MG5abk1DZw?oc=5"
-  },
-  {
-   "rank": 6,
-   "keyword": "개인정보 유출 사고",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%EC%82%AC%EA%B3%A0",
-   "news_title": "국가직무능력표준·직무능력은행 회원 8만여명 휴대전화번호 등 유출",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/society/labor/1292866.html"
-  },
-  {
-   "rank": 7,
-   "keyword": "트럼프 청구서 외교",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%B2%AD%EA%B5%AC%EC%84%9C%20%EC%99%B8%EA%B5%90",
+   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%ED%8A%B8%EB%9F%BC%ED%94%84%20%ED%96%89%EC%A0%95%EB%B6%80%20%EC%A0%95%EC%B1%85",
    "news_title": "트럼프, 안보 현안 올려놓고 ‘청구서 외교’",
    "news_source": "경향신문",
    "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Jb1VIVWxOOUs2ei1tUXRVVjNEUnJ2UnhXSUJiNFJLSnNYbjBYTmdKQ3BLTm9VTGxwV3hSY0I0dWVGUkNEZ19LNkh2Y2NVMWhkdnpzUkZpSVB5d9IBX0FVX3lxTE1GaW1zd1NGM2ZvNExLckVfdmtvUkNRMjZhcnhoa3ZVMHNEckNuLUV5X3NudUpoa3R6R3FoeVJMMmxIMWR1WE11bjR3MkZkVGlEbndCY3NseEYwWE1FZTFn?oc=5"
   },
   {
+   "rank": 4,
+   "keyword": "대법원장 탄핵 정국",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EC%A0%95%EA%B5%AD",
+   "news_title": "전국대학 총학 “23일 총궐기 집회…신촌서 국회로 행진”",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkVVlKX0JPcFZtMGJzbFlVOWROanFjWk0xQlVvUlVqZXlZd0lJYklhOTBhU29kcWFZRVV0c2V1Y1BpbmJqU1JkalJWSEtuVWEta1duSFU3SjNJOUJPU29EQXJCVU1lRVFheW5sM2l0M3c3dw?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "롯데리아 탈의실 불법촬영",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%ED%83%88%EC%9D%98%EC%8B%A4%20%EB%B6%88%EB%B2%95%EC%B4%AC%EC%98%81",
+   "news_title": "롯데리아 女알바 탈의실서 7년간 몰카 의혹…점주는 알고도 덮었다?",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/009/0005780405?ntype=RANKING"
+  },
+  {
+   "rank": 6,
+   "keyword": "비대면 진료 정식 시행",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EB%B9%84%EB%8C%80%EB%A9%B4%20%EC%A7%84%EB%A3%8C%20%EC%A0%95%EC%8B%9D%20%EC%8B%9C%ED%96%89",
+   "news_title": "[Q&A] 비만치료제·항우울제도 비대면 처방 되나요?",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxVlRLXzVySDV2RVh0VngxZ3kxSldOZTc0TXRIWHIxQXdCVzNNcTRRNHVtSjZsdWtNQ2lkUFFMa0U0NnBlNVI1YmVsVzEzakxwNklmNkVlaFB2aVduRTFMa3dSd1JZQQ?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "핑계고 시상식 화제",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%91%EA%B3%84%EA%B3%A0%20%EC%8B%9C%EC%83%81%EC%8B%9D%20%ED%99%94%EC%A0%9C",
+   "news_title": "규현 라이브 본 이성민·주지훈·김남길 현타왔다..“배우가 제일 쓸데없어” (‘핑계고 시상식’)",
+   "news_source": "미주중앙일보",
+   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83MGZfSElzSUZhQk40MGdfbnA0MUlqMUpqWkgtbmhvVUd3RjlTQ0ZYRnZFQnVVTHFjbl9xa0J2akY0WHkzb2hySlJlTUlsdkFvTDZrTWdWeHpIc0d3N19IQy1R?oc=5"
+  },
+  {
    "rank": 8,
+   "keyword": "신민아 30억 왕관 이슈",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%8B%A0%EB%AF%BC%EC%95%84%2030%EC%96%B5%20%EC%99%95%EA%B4%80%20%EC%9D%B4%EC%8A%88",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
+  },
+  {
+   "rank": 9,
    "keyword": "한국은행 지방 이전 논란",
    "category": "경제",
    "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
@@ -465,29 +474,28 @@
    "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05NHI5dTlkeVZ3YmtrQkwxeWR5SW80MEJGYkdoRVpRZHNMSUd6eEJEeWpYZm9yNkJvLXV2Q3poelZSMm1rb0h3UmFKQ3NhNFJUSXB1TDdjYkdvdw?oc=5"
   },
   {
-   "rank": 9,
-   "keyword": "반도체 수출 통제",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%20%ED%86%B5%EC%A0%9C",
-   "news_title": "美, 용산 전자상가도 반도체 수출 통제 대상에 올려",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSTdpSXJ4aHJCZDZDLXlES2JWT2JvUW5remR3OE4yQ056bUJtQjl2MGtGUGRPTkRHdE9ZVnY1Q0RfaXpKc3lhTHZvbDJ3LW9jVUV3N3VsSExFc3dVM0R5VXM5MDB6UTNiaVhmRjhqY0VoQXhrTFhVT2RPM3VEaWJaM0dnMA?oc=5"
-  },
-  {
    "rank": 10,
-   "keyword": "신민아 30억 왕관",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%8B%A0%EB%AF%BC%EC%95%84%2030%EC%96%B5%20%EC%99%95%EA%B4%80",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
+   "keyword": "국가기관 개인정보 유출",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EA%B5%AD%EA%B0%80%EA%B8%B0%EA%B4%80%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
+   "news_title": "국가직무능력표준·직무능력은행 회원 8만여명 휴대전화번호 등 유출",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/society/labor/1292866.html"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 8,
+   "title": "사이가 나이가 들면 맛집이 많이 사라질것같아",
+   "category": "생활",
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4440332742"
+  }
+ ],
  "counts": {
   "deals": 20,
   "trends": 10,
-  "community": 0
+  "community": 1
  },
- "digest": "fb5e598fa28c0e23ad94f57a9f654323ef7420ddcffd2b7884449b0e4b1dd777"
+ "digest": "f3856df3da590ac311b4fec7d4cd0e8135c0a5e90ceacd6747aaa5bc1f23f186"
 }
