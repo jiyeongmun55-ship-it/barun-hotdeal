@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T21:50:23+09:00",
- "updated_label": "12월 20일 21:50",
+ "updated_at": "2026-12-20T22:55:29+09:00",
+ "updated_label": "12월 20일 22:55",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -394,78 +394,51 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "리센느 장기 휴식",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%A6%AC%EC%84%BC%EB%8A%90%20%EC%9E%A5%EA%B8%B0%20%ED%9C%B4%EC%8B%9D",
-   "news_title": "#리센느_천일간_온세상을물들여",
-   "news_source": "X 트렌드",
-   "news_url": "https://twitter.com/search?q=%23%EB%A6%AC%EC%84%BC%EB%8A%90_%EC%B2%9C%EC%9D%BC%EA%B0%84_%EC%98%A8%EC%84%B8%EC%83%81%EC%9D%84%EB%AC%BC%EB%93%A4%EC%97%AC"
+   "keyword": "산업인력공단 개인정보 유출",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%82%B0%EC%97%85%EC%9D%B8%EB%A0%A5%EA%B3%B5%EB%8B%A8%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
+   "news_title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261220054800530"
   },
   {
    "rank": 2,
-   "keyword": "부산 첫눈 폭설",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EB%B6%80%EC%82%B0%20%EC%B2%AB%EB%88%88%20%ED%8F%AD%EC%84%A4",
-   "news_title": "월요일 아침 영하 8도...동지부터 추위 누그러져",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQODRJQml4cjZBVWFFckk4Vk16SEV5Q3o3YlFzb19RNThIVXo3aGpUX2g4YkFKb3g2RzI1ZGxpM1lPUEVEUTdKR2Y2QWxZQnNzcEhHdzN0Z3pfSklCYTFnQk1aeGNIOWp5Z1hza092NHZwcVZudFQtSnJ0cUpPYWVmeUhBR2JjN1A1UmxYMDRsdjRFZmVvbEhv?oc=5"
+   "keyword": "장나라 200억 기부",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%82%98%EB%9D%BC%20200%EC%96%B5%20%EA%B8%B0%EB%B6%80",
+   "news_title": "200억 기부한 장나라, 주담대로 산 ‘10억 아파트’ 전액 상환..23년 걸렸다 [Oh!쎈 이슈]",
+   "news_source": "Chosunbiz",
+   "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXlfUm5yWnppLVJWNXBfVFFXUFR4bi13cTBPR2F3ckt0djFxcm5PWWw3NlNneDFZLW5iRGw0ZkxQWmFYejRqY2FPZk9CSEZSVUhHZzA2Y25RNWt1UTcxMDZHeFFPRnRBb1J3R01QSGpQbWVLTHBfSVUtenZoWEt5bkxiQVk3QXpFTGUtQXV5VmdPQ2_SAacBQVVfeXFMUDBMZ0VnUU5lNkh0OEc1a19hRk1EN3g1QkVHbUNIQUtrUGlRbk1mQWRYeHRFeF93b3lMZmNZRjkxUWR5TWQ5ZVlYVEtSTHUxUHo2eDVsbHI3dEdXTFZ4RlN6anVFQWZWbWIwbkY2NE93UUpCNUFBSWtjLWROa1pVcGJEZ2xBVFRadUN0dExsUkx0bkIyQUNLVHRBUDlqejFPeS1ZNndVa3M?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "한국은행 지방 이전",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84",
-   "news_title": "국힘, 한국은행 지방 이전에 \"나라 경제 건 도박\" \"자해 행위\"",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZGJKWklQcXVEcVhOejQxRmVoa1dUaHRBaC16REFGWXJVY3Bzb0dDRWFtRHIzRXppQ1p2S18wUklVZE04OFI4YlBWY1RBaTVNdmJlV3ZxcTQtSzZYWUtobzA1SF9PM1ZvLTBLOE5yaWdySEFEOFFSbDh0TG5CMjQtR2s4TER6dw?oc=5"
+   "keyword": "중고거래 흉기 폭행",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B3%A0%EA%B1%B0%EB%9E%98%20%ED%9D%89%EA%B8%B0%20%ED%8F%AD%ED%96%89",
+   "news_title": "중고거래서 여성 폭행…전자발찌 찬 40대 남성 숨진 채 발견",
+   "news_source": "한국경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2SXhhOEhqTkFnUlZBeko2OHZMaFA1d0VZbF93cHN2TE9kOHI3U1JGZEVIaXhDUVQtNTd3enlvaVR2UmdiVGxnRlhIcVhLTFh6WEJIaTZmUFdzZw?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "정년연장 상생방안",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%95%EB%85%84%EC%97%B0%EC%9E%A5%20%EC%83%81%EC%83%9D%EB%B0%A9%EC%95%88",
-   "news_title": "당정, 정년연장 대책 논의…청년 일자리·비정규직 등 지원 방안도 마련",
-   "news_source": "KBC광주방송",
-   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXQzFBVlFFODljdVFidGp2eGtyQ3FJcnNxOU9VSmdjQmVFbzlZLUJwWVczdDdiTzAzQVlqWERXV3ZTODRKX2Rid2dEMWhSa294eEpkZUNQOW9ZZnJtYm5rdEpB?oc=5"
+   "keyword": "고은아 월세 도난",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EC%9D%80%EC%95%84%20%EC%9B%94%EC%84%B8%20%EB%8F%84%EB%82%9C",
+   "news_title": "고은아 월세 훔쳐간 친한 언니",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4440184418"
   },
   {
    "rank": 5,
-   "keyword": "보성 오봉산 산불",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EB%B3%B4%EC%84%B1%20%EC%98%A4%EB%B4%89%EC%82%B0%20%EC%82%B0%EB%B6%88",
-   "news_title": "보성 오봉산서 산불…당국 진화 중",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261220055000054"
+   "keyword": "한국은행 지방 이전",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84",
+   "news_title": "李대통령 \"한은, 대구나 세종서 독립적 업무 안 되는 것 아냐\"(종합)",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/001/0016510196?ntype=RANKING"
   },
   {
    "rank": 6,
-   "keyword": "조희대 대법원장 탄핵",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5",
-   "news_title": "현직 때 “행정·사법부 견제 수단” 탄핵소추권 인정한 조희대 대리인, 어떤 논리 펼까···21일 답변서 제출",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SX0x1ZFM5YXRyT0IyX3pEaTM3NHVKcVg5MmR3MEFoaGhhVG50dTFSMXlJZUc0YzY4VEd4TFBrY0FPWkJVeG0yM0lTdHFnS2xVa1VYVDVZVEtGUdIBX0FVX3lxTFA4WDBwX3FSTDl1dEtmQlY3dG9CbmpCdDhBbzVDYlp4ZkFKRTF2b1NkZmhmbVhBSnZ3ZEsxY0l6U0kyV2t4YkJTMlFKalZtT1I5X2piSzd3WEM4ZENkQ1dr?oc=5"
-  },
-  {
-   "rank": 7,
-   "keyword": "트럼프 무역 압박",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%AC%B4%EC%97%AD%20%EC%95%95%EB%B0%95",
-   "news_title": "“반도체 잘 팔아 죄송합니다?”···대미투자 집행에도 무역수지 압박나선 미국",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjOFRiWDF1UDZIbEwzTzZBSFRocnR3ZVZvTTFNQlhSRDJkZlY2OEpxODJ1Um5XSm5hb2J3WmtUc2hvWTk0ZnZYeTNKSnk5V2RYOGRxRDhxWElDZ9IBX0FVX3lxTFBtc1FpcGI1VGdmRjUtYVVVOWQ2T3JONWdvbzA4ME5jc1pma1hpUXlaUkhadlJyMkphY19QNEZ0ZXZUdG1lRENaTGNBb1ZnbnVYNzVpZ1BDUFJaSzdWWjZJ?oc=5"
-  },
-  {
-   "rank": 8,
-   "keyword": "한미 정상회담",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4",
-   "news_title": "한-미 정상회담 마친 이 대통령, 플로리다 습지 공원 산책…순방 마무리",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ObE5DZXZhQk9tMjRULUktM01YaWItdi1SMWs1TnUzb3BnOGc0UGw4b1pDc2ctWnM4QWJPNENBcVpTOXJESGk0VW1VanZEckNkZkdYbUY1Tzh0dDYxSTRKbEdaMlAxdTN6RGNZLVRsOUFyTzVV?oc=5"
-  },
-  {
-   "rank": 9,
    "keyword": "롯데리아 불법촬영",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%EB%B6%88%EB%B2%95%EC%B4%AC%EC%98%81",
@@ -474,28 +447,62 @@
    "news_url": "https://www.yna.co.kr/view/AKR20261220054600004"
   },
   {
-   "rank": 10,
-   "keyword": "한수원 개인정보 유출",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%88%98%EC%9B%90%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
-   "news_title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
+   "rank": 7,
+   "keyword": "정년연장 상생고용 대책",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%95%EB%85%84%EC%97%B0%EC%9E%A5%20%EC%83%81%EC%83%9D%EA%B3%A0%EC%9A%A9%20%EB%8C%80%EC%B1%85",
+   "news_title": "당정 “정년연장, 청년·고령층 상생고용 지원책 마련…전월세 안정 대책 강구”",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nbTN5aWZGSjYwV0Y4SW5WbHUya0dVZ0VVR05RNWhJYnNtTFh5OHgxNzdJT2FCUGttdnBYX3YzclFYa3pLclF4TnU1NGpkQmVzejg3dUNIeUotMWM?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "량현량하 량하 결혼",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%9F%89%ED%98%84%EB%9F%89%ED%95%98%20%EB%9F%89%ED%95%98%20%EA%B2%B0%ED%98%BC",
+   "news_title": "'량현량하' 량하, 모델 김희와 내년 1월 결혼 30",
+   "news_source": "뽐뿌",
+   "news_url": "https://www.ppomppu.co.kr/zboard/view.php?id=news_broadcast&no=440559"
+  },
+  {
+   "rank": 9,
+   "keyword": "부산 폭설 교통 마비",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EB%B6%80%EC%82%B0%20%ED%8F%AD%EC%84%A4%20%EA%B5%90%ED%86%B5%20%EB%A7%88%EB%B9%84",
+   "news_title": "경주 토함산에 12㎝ 눈…대구경북 곳곳 도로통제·차량고립 발생(종합)",
    "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261220054800530"
+   "news_url": "https://www.yna.co.kr/view/AKR20261220048551053"
+  },
+  {
+   "rank": 10,
+   "keyword": "성심당 팝업 대학 열풍",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%EC%8B%AC%EB%8B%B9%20%ED%8C%9D%EC%97%85%20%EB%8C%80%ED%95%99%20%EC%97%B4%ED%92%8D",
+   "news_title": "의대도 반도체과도 아닌데 “경쟁률 무려 120대 1”…수험생들 몰려간 이유가 ‘성심당’",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/011/0004694719?ntype=RANKING"
   }
  ],
  "community": [
   {
-   "rank": 1,
-   "title": "ㅇㅎ) 꽃빵 + 유용한 사이트 50개",
-   "category": "IT",
-   "source": "인벤",
-   "url": "https://www.inven.co.kr/board/webzine/2097/2765664"
+   "rank": 8,
+   "title": "나이 차 21살 국제 결혼 부부의 삶",
+   "category": "생활",
+   "source": "보배드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056739&vdate="
+  },
+  {
+   "rank": 12,
+   "title": "전기자전거와 사고 발생했습니다",
+   "category": "생활",
+   "source": "보배드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056724&vdate="
   }
  ],
  "counts": {
   "deals": 20,
   "trends": 10,
-  "community": 1
+  "community": 2
  },
- "digest": "175de5dd71b109559fcc661e7316d724d4b8b24805488a5142d670b618d745d9"
+ "digest": "d96b5111796a4437e1b27c7f565c1b2da25e4f740ea3d39460c02ee5aab43c12"
 }
