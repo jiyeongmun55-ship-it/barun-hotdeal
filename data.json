@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T09:54:07+09:00",
- "updated_label": "12월 20일 09:54",
+ "updated_at": "2026-12-20T10:48:02+09:00",
+ "updated_label": "12월 20일 10:48",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -395,100 +395,108 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "앤트로픽 시총 2조달러",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%EC%8B%9C%EC%B4%9D%202%EC%A1%B0%EB%8B%AC%EB%9F%AC",
-   "news_title": "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑",
-   "news_source": "조세금융신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vVkVmVFhNNlZvVkl0X0VVSkJSdG1LT0RLbTNYNjVNajUzcVVHUmo0ZnpOTGlfTmpDblVzRDhpYmxwV0JONElkV29XY1F5X2pDWlVrUzhYM1QxNmhvc0lPYU9VVQ?oc=5"
+   "keyword": "키움 히어로즈 김호령 영입",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%ED%82%A4%EC%9B%80%20%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88%20%EA%B9%80%ED%98%B8%EB%A0%B9%20%EC%98%81%EC%9E%85",
+   "news_title": "프로야구 키움, FA 외야수 김호령과 4년 총액 55억원에 계약",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261220019300007"
   },
   {
    "rank": 2,
-   "keyword": "트럼프 방한 및 한미 외교",
+   "keyword": "서울 집값 최대 낙폭",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EC%A7%91%EA%B0%92%20%EC%B5%9C%EB%8C%80%20%EB%82%99%ED%8F%AD",
+   "news_title": "1~2년간 미친 듯 오르더니…44개월만에 ‘최대 낙폭’ 서울 집값, 주목할 점은",
+   "news_source": "매일경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tUk9GQlgtRDBUVVdFUEhlWHgxYjlBdDFJZkdYODU4TkliaFZlYUtrYUdRV2RXUmduZHBpYl9rTHRTY05BckFxcS0yRzdCS1lxX01mZGk2SnQ?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "세르비아 공장 폭발 러시아 배후설",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%B0%A9%ED%95%9C%20%EB%B0%8F%20%ED%95%9C%EB%AF%B8%20%EC%99%B8%EA%B5%90",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%B8%EB%A5%B4%EB%B9%84%EC%95%84%20%EA%B3%B5%EC%9E%A5%20%ED%8F%AD%EB%B0%9C%20%EB%9F%AC%EC%8B%9C%EC%95%84%20%EB%B0%B0%ED%9B%84%EC%84%A4",
+   "news_title": "美, 세르비아 공장 폭발 배후로 러시아 지목… 우크라이나 무기 지원 보복 정황",
+   "news_source": "Chosunbiz",
+   "news_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT2NkdnktaTdtcmFGNExiRTRQSE1EdU5mNWo1cGZKcnNmcGxVQU5OTlZwUHVPLWJCUVRqOGJNckRlV1FOaTBlaDJIRXJpUE14eFZ2ekhrcmYzS0lEb2dmVXNfWlBFczNyNnRrdHE5T2ZoY21BVTVqZWVwVnRrd3BfOXFvd01CaVlQZVNzc0dBdUNTTVpESmE1OEhDaUNsZ9IBsgFBVV95cUxPZmhuc0x3T2dhQk92a1Y2UlRkbF9paDBVLWtROTJXaXVNMVRYbXJkM0dLT2xoNzRSNk8xd3VLT2daOFgzUlFLRmdlUVdlZl9PUHB2LUxoVm5ibkQwb1lHZGxlOVkwWmRnYmR1V1poRkxOd256MzZqaEItcUZpZmNWTmhNNDFYQjAzREpYSWtTQlZwejFrRFJ0ZGU1MHQzMjFiTWpfaEoxVmw1OXJSZ0RzWnNn?oc=5"
+  },
+  {
+   "rank": 4,
+   "keyword": "정년연장 수혜 대상 확대",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%95%EB%85%84%EC%97%B0%EC%9E%A5%20%EC%88%98%ED%98%9C%20%EB%8C%80%EC%83%81%20%ED%99%95%EB%8C%80",
+   "news_title": "정년연장 첫 수혜 대상 11만명, 10년 뒤엔 60만명 넘긴다",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/001/0016509294?ntype=RANKING"
+  },
+  {
+   "rank": 5,
+   "keyword": "트럼프 주한미군 철수 발언",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%A3%BC%ED%95%9C%EB%AF%B8%EA%B5%B0%20%EC%B2%A0%EC%88%98%20%EB%B0%9C%EC%96%B8",
    "news_title": "“트럼프, 극단적 거래주의로 회귀…전작권 전환에도 대가 요구할 수도”",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSUmtkRXFVb0NVb2lfQWNQeVp6djFxb2lPbEtVUG1ZdDBOTDVWdlZmTzZpLU9fMzBVcDQ4TzZ4Zl9FbXNLdmhVZ1FKby0yR3laN3p6UjVqTS1PbGh1WWtCVkRFaDhTSXVsR3RleGthbw?oc=5"
   },
   {
-   "rank": 3,
-   "keyword": "전국 한파 및 폭설 주의",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B5%AD%20%ED%95%9C%ED%8C%8C%20%EB%B0%8F%20%ED%8F%AD%EC%84%A4%20%EC%A3%BC%EC%9D%98",
-   "news_title": "내일 더 춥다, 서울 아침 영하 6도…강원·경북에는 눈·비",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqX2NpZFAydUFJVzhFeG5nSVA1WjZrVXhFWnc2dUM1LVhia040LTVOWnJTdUZzNmtIVE1XTVNIWTF0NHRHRFhFWnBuYXctQXFsNUZXMEh6YWU0bHNwOVR3TmlXTXAzZ0NWeFE?oc=5"
-  },
-  {
-   "rank": 4,
-   "keyword": "대법원장 탄핵 정국",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EC%A0%95%EA%B5%AD",
-   "news_title": "[일요진단 라이브] 대법원장 탄핵…헌법학자 판단은?",
-   "news_source": "KBS 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBybDRISm5EMUxDT1M4cnNGemZneHN4YXdJUXFpbldjZ3ZlTUwtWjM0ck5lUnE3YUl4eGx3VnRGMGk3bjdmYzVyT2p4SUVmZm4zUkcwYzRRS2R2Ym8?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "농심 대동 회생절차",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%86%8D%EC%8B%AC%20%EB%8C%80%EB%8F%99%20%ED%9A%8C%EC%83%9D%EC%A0%88%EC%B0%A8",
-   "news_title": "“알짜 중 알짜로 소문난 기업이었는데”...‘농슬라’ 대동, 회생절차 신청",
-   "news_source": "매일경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5WFlqUDBqXzFvT0Q1MnFoeGJJZng3TGg3XzhtQzRrSk9ocmZQemZ0RzNVQm5lMzF3ZExxajVKRUw4akxqRlQ1S2R6OFJvRDlMUjVSZ1VB?oc=5"
-  },
-  {
    "rank": 6,
-   "keyword": "대전 숙박업소 화재 사고",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EC%A0%84%20%EC%88%99%EB%B0%95%EC%97%85%EC%86%8C%20%ED%99%94%EC%9E%AC%20%EC%82%AC%EA%B3%A0",
-   "news_title": "[속보]대전 숙박업소 화재로 32명 부상···30대 여성 의식불명",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbzhpUkpXbW5FaFBBOHJRYlNuM2ZBRkFHenJDTWRWak9aNHJQZHZvNENZREx1QVFjdmcxSExMekJqaldUa3Nyd1RQT29xZjlycUVwcnBCRDVBQdIBX0FVX3lxTE1SQXBhbTFic0pQYnEzN3hRRlIyNnotMG5zbVpSWjFUZVhkZzJSbzMyYzJybW5ISVFXaXZJcnZOOTZBNnBYLTBCQ05pbUF1eVZZY01TbDFzYS1WU1kxczRv?oc=5"
+   "keyword": "이재명 대통령 기자간담회",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EA%B8%B0%EC%9E%90%EA%B0%84%EB%8B%B4%ED%9A%8C",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
   },
   {
    "rank": 7,
-   "keyword": "손흥민 동료 홀란 기록",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%86%90%ED%9D%A5%EB%AF%BC%20%EB%8F%99%EB%A3%8C%20%ED%99%80%EB%9E%80%20%EA%B8%B0%EB%A1%9D",
-   "news_title": "맨시티 홀란, EPL 입성 이후 상대한 26개 구단에 모두 '골맛'",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261220015800007"
+   "keyword": "한국은행 지방이전 갈등",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EA%B0%88%EB%93%B1",
+   "news_title": "한국은행 노조 \"대통령이 SNS로 지방 이전 발표한 것인가\"",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6dnBnNXBQb1dxYXVUeFRoTVNhU0ZIRHNHczBxdjkzeTNpYk5Td0ZuZkswenZXUFF3VTVJLU5zdjc2VGVac2loUk1henJ3R1VBMmRVMWpxNlRocnBmeGgydC1ZWTh4NWk4cVZ2ZktYWHRCaVRIelHSAXZBVV95cUxOSjc1Q2JzMzN5SFgzTGNZNU9mcTQxT2ZRd1JCd1JZOHo2R0hCdjVsN28tdW82djlERmZyeGVkRmFFR2xuTzBjenlZdFd2RUhnQ3JUamludHhZdUN6dWNsV3Nfb3JUQlpPbG9GTmtCSjdiWW5TbWtn?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "스완지시티 엄지성 연속골",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%8A%A4%EC%99%84%EC%A7%80%EC%8B%9C%ED%8B%B0%20%EC%97%84%EC%A7%80%EC%84%B1%20%EC%97%B0%EC%86%8D%EA%B3%A8",
-   "news_title": "스완지시티 엄지성, 2경기 연속골…시즌 공격포인트 ‘두 자릿수’",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/sports/soccer/1292762.html"
+   "keyword": "K라면 미국 시장 질주",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=K%EB%9D%BC%EB%A9%B4%20%EB%AF%B8%EA%B5%AD%20%EC%8B%9C%EC%9E%A5%20%EC%A7%88%EC%A3%BC",
+   "news_title": "'일본의 굴욕' 한때 잘나가더니 한국한테 다 뺏기겠네…美서 무섭게 질주하는 K라면",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/277/0005858620?ntype=RANKING"
   },
   {
    "rank": 9,
-   "keyword": "쌍둥이자리 유성우",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%8C%8D%EB%91%A5%EC%9D%B4%EC%9E%90%EB%A6%AC%20%EC%9C%A0%EC%84%B1%EC%9A%B0",
-   "news_title": "오늘 밤하늘에 ‘별빛이 내린다’···시간당 최대 150개 ‘별똥별 낙하쇼’ 쌍둥이자리 유성우 발생",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qX2lmMXZaSHItSk92emdVanpDdUh2bHpDQWxZZHkyZnk4NUtLSmRMQ0dkM2hNMHN1MzhOZUNrWVFSZUtTSFNUY1N0VDVwdXBranVNMmdTcDVsZ9IBX0FVX3lxTFBuOUFIQzJiOEFscXM4b0hvbk84MVNlUUIxQzBxUVFqdmxUamk3cTVQYVBFSW9zOEJEM0w2UE1hZTdiWjhDNVg1enlLek4tZ1NHclZHYUlXV3cwQ002LTJZ?oc=5"
+   "keyword": "실손보험료 및 자동차보험 인상",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%8B%A4%EC%86%90%EB%B3%B4%ED%97%98%EB%A3%8C%20%EB%B0%8F%20%EC%9E%90%EB%8F%99%EC%B0%A8%EB%B3%B4%ED%97%98%20%EC%9D%B8%EC%83%81",
+   "news_title": "내년 실손보험료 8∼9% 오를 듯…자동차보험도 인상 추진",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/001/0016509375?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "이정재 화장품 사업 고백",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A0%95%EC%9E%AC%20%ED%99%94%EC%9E%A5%ED%92%88%20%EC%82%AC%EC%97%85%20%EA%B3%A0%EB%B0%B1",
-   "news_title": "‘화장품 사업’ 이정재 “참담했다”…뒤집어진 피부 공개",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/016/0002739289?ntype=RANKING"
+   "keyword": "쌍둥이자리 유성우 낙하쇼",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%8C%8D%EB%91%A5%EC%9D%B4%EC%9E%90%EB%A6%AC%20%EC%9C%A0%EC%84%B1%EC%9A%B0%20%EB%82%99%ED%95%98%EC%87%BC",
+   "news_title": "오늘 밤하늘에 ‘별빛이 내린다’···시간당 최대 150개 ‘별똥별 낙하쇼’ 쌍둥이자리 유성우 발생",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qX2lmMXZaSHItSk92emdVanpDdUh2bHpDQWxZZHkyZnk4NUtLSmRMQ0dkM2hNMHN1MzhOZUNrWVFSZUtTSFNUY1N0VDVwdXBranVNMmdTcDVsZ9IBX0FVX3lxTFBuOUFIQzJiOEFscXM4b0hvbk84MVNlUUIxQzBxUVFqdmxUamk3cTVQYVBFSW9zOEJEM0w2UE1hZTdiWjhDNVg1enlLek4tZ1NHclZHYUlXV3cwQ002LTJZ?oc=5"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 8,
+   "title": "미역국이 진짜 맛있는 이유",
+   "category": "생활",
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2765575"
+  }
+ ],
  "counts": {
   "deals": 20,
   "trends": 10,
-  "community": 0
+  "community": 1
  },
- "digest": "d230c2b6dc6ae91c3ea964a7817ddfff38e2db1127d4ed0589299c6f056691a4"
+ "digest": "a8a32176e861935e91fbbf6b03cb18d323354b5df19b31ac6d00d67b98961055"
 }
