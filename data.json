@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T18:37:14+09:00",
- "updated_label": "12월 20일 18:37",
+ "updated_at": "2026-12-20T19:36:05+09:00",
+ "updated_label": "12월 20일 19:36",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -394,129 +394,108 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "한국은행 지방 이전 논란",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
-   "news_title": "임광현 “한은 등 공공기관 이전은 시대적 소명, 흔들림없이 추진”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIeDEwNmxaQjR2MjBCeG9RRl9FLU5zXzBPcWVQdmVEakZ2VzRYZ2lMb3pUYkU0bzFpZUFxUnZsLXdtSzI4a0Q3QUdMRlRoS1pWZ1hWNHVuMUFTY2Z6aHdleEg4bWhaNUg5NUNYaUNRaWhTUUhH?oc=5"
+   "keyword": "프로농구 경기 결과",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%ED%94%84%EB%A1%9C%EB%86%8D%EA%B5%AC%20%EA%B2%BD%EA%B8%B0%20%EA%B2%B0%EA%B3%BC",
+   "news_title": "[프로농구 서울전적] 삼성 82-76 kt",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261220047500007"
   },
   {
    "rank": 2,
-   "keyword": "실업급여 수급자 고령화",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%8B%A4%EC%97%85%EA%B8%89%EC%97%AC%20%EC%88%98%EA%B8%89%EC%9E%90%20%EA%B3%A0%EB%A0%B9%ED%99%94",
-   "news_title": "실업급여 받는 3명 중 1명은 '60세 이상'",
-   "news_source": "한국일보",
-   "news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjRm8xTXBXZnMzYkdqQmhzb0xtc2VCVUZhbmoyMVR1Y0dCTXc5aGNfM1phM3pMQUxUQlFxeU5CUmtONUZNZmlSbmxTYko0YUtkemh0YTVWd2RpU3lNcDltR0pJenB0aXh6a1NyR0xn0gFzQVVfeXFMUGdPUGltMTZNY0N3b2xQY2xfb2ZiLWRqbGxpaVJhNFo0QzJ0X0pWN282b3hNelhIRGJkZFhGVHNOQUc4VldOT00xRWhkdFlGdU5lYW9mQUZxcllSTlJvczhxY3lDQ2g2NldWNVZ3QnI5WXhvdw?oc=5"
+   "keyword": "강원도 산불 진화 배우",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%95%EC%9B%90%EB%8F%84%20%EC%82%B0%EB%B6%88%20%EC%A7%84%ED%99%94%20%EB%B0%B0%EC%9A%B0",
+   "news_title": "‘이 남자 누구길래’ 산불 진화 나선 배우…강원도 영상 70만뷰 터졌다",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/016/0002739455?ntype=RANKING"
   },
   {
    "rank": 3,
-   "keyword": "조문객 성폭행 미수 사건",
+   "keyword": "조문객 미망인 성폭행 시도",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%EB%AC%B8%EA%B0%9D%20%EC%84%B1%ED%8F%AD%ED%96%89%20%EB%AF%B8%EC%88%98%20%EC%82%AC%EA%B1%B4",
-   "news_title": "남편 잃고 슬퍼하는 지인 아내 덮친 조문객…집유 5년",
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%EB%AC%B8%EA%B0%9D%20%EB%AF%B8%EB%A7%9D%EC%9D%B8%20%EC%84%B1%ED%8F%AD%ED%96%89%20%EC%8B%9C%EB%8F%84",
+   "news_title": "남편 잃은 여성 조문한다며 찾아가 성폭행 시도 남성 집행유예",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/016/0002739372?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/001/0016509442?ntype=RANKING"
   },
   {
    "rank": 4,
-   "keyword": "홋카이도 규모 7.2 지진",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%99%8B%EC%B9%B4%EC%9D%B4%EB%8F%84%20%EA%B7%9C%EB%AA%A8%207.2%20%EC%A7%80%EC%A7%84",
-   "news_title": "규모 7.4 지진 뒤 ‘8의 그림자’…대규모 후발지진 가능성에 일본 초긴장",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/international/international_general/1292825.html"
+   "keyword": "지드래곤 핑계고 수상",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%EB%93%9C%EB%9E%98%EA%B3%A4%20%ED%95%91%EA%B3%84%EA%B3%A0%20%EC%88%98%EC%83%81",
+   "news_title": "제 4회 핑계고 시상식 우수상 지드래곤 수상소감 👏👏👏",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4439962282"
   },
   {
    "rank": 5,
-   "keyword": "조희대 대법원장 탄핵",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5",
-   "news_title": "조희대 측 21일 탄핵심판 답변서 제출…헌재가 인정한 적 없는 ‘탄핵소추권 남용’ 최대 쟁점 되나",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SX0x1ZFM5YXRyT0IyX3pEaTM3NHVKcVg5MmR3MEFoaGhhVG50dTFSMXlJZUc0YzY4VEd4TFBrY0FPWkJVeG0yM0lTdHFnS2xVa1VYVDVZVEtGUdIBX0FVX3lxTFA4WDBwX3FSTDl1dEtmQlY3dG9CbmpCdDhBbzVDYlp4ZkFKRTF2b1NkZmhmbVhBSnZ3ZEsxY0l6U0kyV2t4YkJTMlFKalZtT1I5X2piSzd3WEM4ZENkQ1dr?oc=5"
+   "keyword": "한국은행 지방 이전 논란",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
+   "news_title": "이 대통령 \"한은, 대구나 세종에서 독립 업무 안 되는 것 아냐\"",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/214/0001543281?ntype=RANKING"
   },
   {
    "rank": 6,
-   "keyword": "비트코인 시세",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%20%EC%8B%9C%EC%84%B8",
-   "news_title": "비트코인",
-   "news_source": "조선일보",
-   "news_url": "https://www.chosun.com/economy/economy_general/2026/12/19/GDJ4CZJFCFDBJORRGT27UI2PNI/"
+   "keyword": "경북 대설특보 발령",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EA%B2%BD%EB%B6%81%20%EB%8C%80%EC%84%A4%ED%8A%B9%EB%B3%B4%20%EB%B0%9C%EB%A0%B9",
+   "news_title": "경북 칠곡에 대설주의보…포항 등 3곳 대설주의보 유지",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261220048600527"
   },
   {
    "rank": 7,
-   "keyword": "쌍둥이자리 유성우 낙하쇼",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%8C%8D%EB%91%A5%EC%9D%B4%EC%9E%90%EB%A6%AC%20%EC%9C%A0%EC%84%B1%EC%9A%B0%20%EB%82%99%ED%95%98%EC%87%BC",
-   "news_title": "오늘 밤하늘에 ‘별빛이 내린다’···시간당 최대 150개 ‘별똥별 낙하쇼’ 쌍둥이자리 유성우 발생",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qX2lmMXZaSHItSk92emdVanpDdUh2bHpDQWxZZHkyZnk4NUtLSmRMQ0dkM2hNMHN1MzhOZUNrWVFSZUtTSFNUY1N0VDVwdXBranVNMmdTcDVsZ9IBX0FVX3lxTFBuOUFIQzJiOEFscXM4b0hvbk84MVNlUUIxQzBxUVFqdmxUamk3cTVQYVBFSW9zOEJEM0w2UE1hZTdiWjhDNVg1enlLek4tZ1NHclZHYUlXV3cwQ002LTJZ?oc=5"
+   "keyword": "중고거래 흉기 위협",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B3%A0%EA%B1%B0%EB%9E%98%20%ED%9D%89%EA%B8%B0%20%EC%9C%84%ED%98%91",
+   "news_title": "중고거래 중 갑자기 흉기 위협·폭행‥도주한 용의자 숨진 채 발견",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/214/0001543310?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "어벤져스 둠스데이",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4",
-   "news_title": "역대 최저 평점·쿠키 차별 논란에도 올해 최단 200만 돌파한 ‘어벤져스: 둠스데이’",
-   "news_source": "문화일보",
-   "news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iVzQwZE5NYV9McmJLcHlrSHZORHN2Y3JaTlNWRmtiUnh0ai1QMkRWNFpnQ0JYV0hTRTNMY2MzOHpZOE04YWhJVE1VbE9iMGhk?oc=5"
+   "keyword": "AI 시대 보안 위협",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=AI%20%EC%8B%9C%EB%8C%80%20%EB%B3%B4%EC%95%88%20%EC%9C%84%ED%98%91",
+   "news_title": "파쇄 문서 20분 만에 복원, 손동작 보고 휴대폰 비번 뚫어…AI에 위태로운 보안, 국내 대기업도 해킹 10배 늘어",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/032/0003490068?ntype=RANKING"
   },
   {
    "rank": 9,
-   "keyword": "이마트 닭정육 특가 할인",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EB%8B%AD%EC%A0%95%EC%9C%A1%20%ED%8A%B9%EA%B0%80%20%ED%95%A0%EC%9D%B8",
-   "news_title": "[G마켓] 순살 닭다리살 닭정육 2kg (17,920원/무료) 13",
-   "news_source": "뽐뿌",
-   "news_url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757746"
+   "keyword": "나이키 운동화 제왕 몰락",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%82%98%EC%9D%B4%ED%82%A4%20%EC%9A%B4%EB%8F%99%ED%99%94%20%EC%A0%9C%EC%99%95%20%EB%AA%B0%EB%9D%BD",
+   "news_title": "“요즘 누가 나이키 신나요” 이런 사람 많더니…운동화 제왕의 몰락, 어디까지 [종목Pick]",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/016/0002739291?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "핑계고 시상식 수상자",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%91%EA%B3%84%EA%B3%A0%20%EC%8B%9C%EC%83%81%EC%8B%9D%20%EC%88%98%EC%83%81%EC%9E%90",
-   "news_title": "핑계고 대상 받은 🎉 <윤경호> 🎉",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4439989012"
+   "keyword": "설악산 탐방로 개방",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%A4%EC%95%85%EC%82%B0%20%ED%83%90%EB%B0%A9%EB%A1%9C%20%EA%B0%9C%EB%B0%A9",
+   "news_title": "[현장in] '드디어 열렸다' 탐방로 빗장 풀고 겨울 장관 드러낸 설악산",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/001/0016509898?ntype=RANKING"
   }
  ],
  "community": [
   {
-   "rank": 6,
-   "title": "유심칩 없이 통신사 뚫린 해킹 사건",
-   "category": "IT",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492014&_dcbest=1&page=1"
-  },
-  {
-   "rank": 7,
-   "title": "내일 이사인데 사다리차 공간 확보 안 한 이웃",
+   "rank": 11,
+   "title": "이삭토스트 이순채님 사람들이 잘 모르는 점",
    "category": "생활",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19311550?od=T31&po=0&category=0&groupCd="
-  },
-  {
-   "rank": 13,
-   "title": "PC가 자꾸 재부팅되는 미치겠는 현상 해결법",
-   "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=computer&no=705904"
-  },
-  {
-   "rank": 14,
-   "title": "전기자전거와 교통사고 나서 조언 구합니다",
-   "category": "생활",
-   "source": "보배드림",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056724&vdate="
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2765661"
   }
  ],
  "counts": {
   "deals": 20,
   "trends": 10,
-  "community": 4
+  "community": 1
  },
- "digest": "7032c74f6ea77e1002d3267aab4edc253daa07236549529b791df0c5099dc6d5"
+ "digest": "6140b95d73432537c6631b70c3aefa63b35df3ebafbdb5c65668c01ae54489b8"
 }
