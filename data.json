@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T23:50:22+09:00",
- "updated_label": "12월 20일 23:50",
+ "updated_at": "2026-12-21T00:38:59+09:00",
+ "updated_label": "12월 21일 00:38",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -394,100 +394,108 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "조희대 대법원장 탄핵",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5",
-   "news_title": "고대 학생총회가 불붙인 ‘조희대 탄핵 규탄’…전국 대학가 확산",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LcjVGdE92N2tHZGRNcFN3SW12TFhZakJCcEVxRTU2ZzZtRUR5VlM4NFctUjNmWTcxVUMwS1RhR3Zld2RpQmxuME4yNVFNS1k5bVVyUFl3QUxaTE5rd1Z1YVk1cTZSSDJKdTJ0MG5abk1DZw?oc=5"
+   "keyword": "리센느 유튜브 휴방",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%A6%AC%EC%84%BC%EB%8A%90%20%EC%9C%A0%ED%8A%9C%EB%B8%8C%20%ED%9C%B4%EB%B0%A9",
+   "news_title": "장기휴방 공지에 리센느 안원잘부 채널 댓글 현황",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4440408485"
   },
   {
    "rank": 2,
-   "keyword": "영남 대설특보",
+   "keyword": "한국은행 지방 이전 논의",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EC%9D%98",
+   "news_title": "\"이제 와서 나만 빼고?\"…이 대통령, 한은 이전 방침 재확인",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/437/0000526480?ntype=RANKING"
+  },
+  {
+   "rank": 3,
+   "keyword": "산업인력공단 개인정보 유출",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%82%B0%EC%97%85%EC%9D%B8%EB%A0%A5%EA%B3%B5%EB%8B%A8%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
+   "news_title": "국가직무능력표준·직무능력은행 회원 8만여명 휴대전화번호 등 유출",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/society/labor/1292866.html"
+  },
+  {
+   "rank": 4,
+   "keyword": "롯데리아 탈의실 불법촬영",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%ED%83%88%EC%9D%98%EC%8B%A4%20%EB%B6%88%EB%B2%95%EC%B4%AC%EC%98%81",
+   "news_title": "롯데리아 女알바 탈의실서 7년간 몰카 의혹…점주는 알고도 덮었다?",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/009/0005780405?ntype=RANKING"
+  },
+  {
+   "rank": 5,
+   "keyword": "대구 경북 대설특보",
    "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%98%81%EB%82%A8%20%EB%8C%80%EC%84%A4%ED%8A%B9%EB%B3%B4",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EA%B5%AC%20%EA%B2%BD%EB%B6%81%20%EB%8C%80%EC%84%A4%ED%8A%B9%EB%B3%B4",
    "news_title": "눈 드문 영남에 대설특보…출근길 눈길 주의",
    "news_source": "KBS 뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUlpmSzhFdlpFNDM5Y05pYWprU3Y0TkJlX2tzcnlxR0VWZjBqbExVOVBZNldkM1ZDMzBMbXdRTTBURDdEdHdSTUd1MEJYM1ZsUnpKN3RCMS03U1U?oc=5"
   },
   {
-   "rank": 3,
-   "keyword": "한국은행 지방 이전",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84",
-   "news_title": "한은 지방이전 철회 촉구하는 노조원들",
-   "news_source": "뉴스핌",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05NHI5dTlkeVZ3YmtrQkwxeWR5SW80MEJGYkdoRVpRZHNMSUd6eEJEeWpYZm9yNkJvLXV2Q3poelZSMm1rb0h3UmFKQ3NhNFJUSXB1TDdjYkdvdw?oc=5"
-  },
-  {
-   "rank": 4,
-   "keyword": "리센느 장기 휴방",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%A6%AC%EC%84%BC%EB%8A%90%20%EC%9E%A5%EA%B8%B0%20%ED%9C%B4%EB%B0%A9",
-   "news_title": "#리센느_천일간_온세상을물들여",
-   "news_source": "X 트렌드",
-   "news_url": "https://twitter.com/search?q=%23%EB%A6%AC%EC%84%BC%EB%8A%90_%EC%B2%9C%EC%9D%BC%EA%B0%84_%EC%98%A8%EC%84%B8%EC%83%81%EC%9D%84%EB%AC%BC%EB%93%A4%EC%97%AC"
-  },
-  {
-   "rank": 5,
-   "keyword": "정년연장 방안 논의",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%95%EB%85%84%EC%97%B0%EC%9E%A5%20%EB%B0%A9%EC%95%88%20%EB%85%BC%EC%9D%98",
-   "news_title": "당정, 정년연장 대책 논의…청년 일자리·비정규직 등 지원 방안도 마련",
-   "news_source": "KBC광주방송",
-   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXQzFBVlFFODljdVFidGp2eGtyQ3FJcnNxOU9VSmdjQmVFbzlZLUJwWVczdDdiTzAzQVlqWERXV3ZTODRKX2Rid2dEMWhSa294eEpkZUNQOW9ZZnJtYm5rdEpB?oc=5"
-  },
-  {
    "rank": 6,
-   "keyword": "GTA 6 정보 공개",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=GTA%206%20%EC%A0%95%EB%B3%B4%20%EA%B3%B5%EA%B0%9C",
-   "news_title": "니코 벨릭이 GTA IV 이후 18년 만에 GTA VI로 돌아옵니다.",
-   "news_source": "GameGPU",
-   "news_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzRVYmpBb29TRlNMUkJmV0N2THZHajU1RG5CVnZWb1pJMzVNSnVjOHE4cnA1dnlFa1Bvc20xUThUci1WdUg3ejJaOUs3bFdUZXZWWDltNEV5MHp3RHpXZHpLX3ZfX3QyRkNwdVhENmhRX29sTC1veXN0XzhKV3hROUpLdVdMZFRPM2xqTnFtMzZ3b2xRdHpSTWJ5RGJNU0Fq?oc=5"
+   "keyword": "김윤식 팬미팅 난투극",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%9C%A4%EC%8B%9D%20%ED%8C%AC%EB%AF%B8%ED%8C%85%20%EB%82%9C%ED%88%AC%EA%B7%B9",
+   "news_title": "김윤식 첫 팬미팅 '난투극' 얼룩…\"안전 우려 상황 잇따라\"",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/079/0004222145?ntype=RANKING"
   },
   {
    "rank": 7,
-   "keyword": "트럼프 무역적자 압박",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%AC%B4%EC%97%AD%EC%A0%81%EC%9E%90%20%EC%95%95%EB%B0%95",
-   "news_title": "대미투자 ‘선물보따리’에도…트럼프 “무역적자” 6차례나 언급",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iSjloWHVrNGFJRFc3Rm5JSE5xTTcxYjFtUkJqQnQweTFoOVNockg0NzY4VHNrMzBKbzhfS21QSzFrMTFtUzdMNnhGZUZITno3cUNtalVJdXgtQ0tITWRtN3VPNmlYR0c3NWxBMnRKQndUZw?oc=5"
+   "keyword": "남편 장례식 성폭행 시도",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%82%A8%ED%8E%B8%20%EC%9E%A5%EB%A1%80%EC%8B%9D%20%EC%84%B1%ED%8F%AD%ED%96%89%20%EC%8B%9C%EB%8F%84",
+   "news_title": "남편 장례 뒤 찾아온 지인…미망인 성폭행 시도",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/437/0000526486?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "고은아 월세 도난",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EC%9D%80%EC%95%84%20%EC%9B%94%EC%84%B8%20%EB%8F%84%EB%82%9C",
-   "news_title": "고은아 월세 훔쳐간 친한 언니",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4440184418"
+   "keyword": "연세대 AI 커닝 의혹",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%B0%EC%84%B8%EB%8C%80%20AI%20%EC%BB%A4%EB%8B%9D%20%EC%9D%98%ED%98%B9",
+   "news_title": "“중간고사 1·2등이 기말에는 나란히 꼴찌”…연세대서 무슨 일이?",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/009/0005780179?ntype=RANKING"
   },
   {
    "rank": 9,
-   "keyword": "산업인력공단 개인정보 유출",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%82%B0%EC%97%85%EC%9D%B8%EB%A0%A5%EA%B3%B5%EB%8B%A8%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
-   "news_title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261220054800530"
+   "keyword": "미국 관타나모 해병대 파견",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EA%B4%80%ED%83%80%EB%82%98%EB%AA%A8%20%ED%95%B4%EB%B3%91%EB%8C%80%20%ED%8C%8C%EA%B2%AC",
+   "news_title": "美, 경제 제재 속 관타나모 해병대 파견… 쿠바 \"침공하면 지상 지옥\"",
+   "news_source": "한국일보",
+   "news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aOFdYTENMM2xaUk5jMzJQVEVqUUVheF9LM2hHM2ZLZTZwcGJ4c0hZSkNXamFqbGFKaFAzVUEyUy04ZVRTd3JVOF9YY3psaXNPNjdSVW9iaEoxcWlXMEhDTkNBeVc3NG1SYjUxdU9B0gFzQVVfeXFMTXVkS3BONVY0M0RZRm52T2lHU216Q0ltWWFQdGhwWWwwNW1VdkYyeUx2VlNIdVBneVBfQklzd1M2cWZGajhNWUotY0YtQWpCTjcyWF9kbUJsNHdLTkkwVURzaF9GUzdwXzc2YXo0QnlmRU1MMA?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "롯데리아 불법촬영 은폐",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%EB%B6%88%EB%B2%95%EC%B4%AC%EC%98%81%20%EC%9D%80%ED%8F%90",
-   "news_title": "[단독] 롯데리아 여성 탈의실서 7년간 불법 촬영…점주는 은폐, 본사는 손 놔",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4440263898"
+   "keyword": "쌍둥이자리 유성우",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%8C%8D%EB%91%A5%EC%9D%B4%EC%9E%90%EB%A6%AC%20%EC%9C%A0%EC%84%B1%EC%9A%B0",
+   "news_title": "오늘 밤하늘에 ‘별빛이 내린다’···시간당 최대 150개 ‘별똥별 낙하쇼’ 쌍둥이자리 유성우 발생",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qX2lmMXZaSHItSk92emdVanpDdUh2bHpDQWxZZHkyZnk4NUtLSmRMQ0dkM2hNMHN1MzhOZUNrWVFSZUtTSFNUY1N0VDVwdXBranVNMmdTcDVsZ9IBX0FVX3lxTFBuOUFIQzJiOEFscXM4b0hvbk84MVNlUUIxQzBxUVFqdmxUamk3cTVQYVBFSW9zOEJEM0w2UE1hZTdiWjhDNVg1enlLek4tZ1NHclZHYUlXV3cwQ002LTJZ?oc=5"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 9,
+   "title": "트리 장식 택시",
+   "category": "생활",
+   "source": "보배드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1056750&vdate="
+  }
+ ],
  "counts": {
   "deals": 20,
   "trends": 10,
-  "community": 0
+  "community": 1
  },
- "digest": "febb42ac6a70437019aff5c6aeda4af761512182e0d973568e9cdc41034920cd"
+ "digest": "3b5f1c183c6815e3604223077326a4f1ef3f62bb8feae6b0ac091abbf32a4372"
 }
