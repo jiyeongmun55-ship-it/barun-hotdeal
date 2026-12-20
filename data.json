@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T16:51:03+09:00",
- "updated_label": "12월 20일 16:51",
+ "updated_at": "2026-12-20T17:44:19+09:00",
+ "updated_label": "12월 20일 17:44",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -37,7 +37,7 @@
    "orig_num": 16990,
    "rocket": false,
    "is_low": false,
-   "low_days": 1,
+   "low_days": 2,
    "low_price_num": 6900,
    "coupang_url": "https://www.coupang.com/vp/products/7030556771",
    "own_link": false
@@ -414,102 +414,102 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "중산층 생활비 시위",
+   "keyword": "비트코인 폭락 및 물린 돈",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%82%B0%EC%B8%B5%20%EC%83%9D%ED%99%9C%EB%B9%84%20%EC%8B%9C%EC%9C%84",
-   "news_title": "[르포] \"휴가 갈 돈도 없어 거리로\"…성탄방학 첫날 파리 '생활비 시위'(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOT3dYZmdLMGt6V0pBZFI1UF80V1I2YmotLVBnQlV1T1VIQi1EMHF5M0lVRXJCZVlxak10ZExEaW5jejlfRkJGNHphaU1ITlhpRFh6UFRIWTRiMGfSAWBBVV95cUxQUjBXaW41R0E2Yms1amdfRV9kSFUwY3VNM0JKT2lFRjlxc0FkZkRzZTFLc1A5WGZJRDZMVE5hZmFIdFc2MXBVWVVhSDlhNkdpRWJVSy1jemZWbjR0Q0dDT3k?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%20%ED%8F%AD%EB%9D%BD%20%EB%B0%8F%20%EB%AC%BC%EB%A6%B0%20%EB%8F%88",
+   "news_title": "버티면 어떻게든 되겠지?…비트코인, 버티다 물린돈 '538조' 최악 “악재 더 남았다”",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/030/0003498727?ntype=RANKING"
   },
   {
    "rank": 2,
-   "keyword": "핑계고 시상식 수상",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%91%EA%B3%84%EA%B3%A0%20%EC%8B%9C%EC%83%81%EC%8B%9D%20%EC%88%98%EC%83%81",
-   "news_title": "유재석 무대 뛰쳐나갔다..심은경 A2O 'NEON' 충격적 축하무대 '발칵'(핑계고 시상식)",
-   "news_source": "Chosunbiz",
-   "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOGI1REQxTnBiZmpjWGZ0ZS1tR3Q1bFZNeHZKUXlKbEJ5UVN0SkZta1o1U29BLXFNNlVyRUhuZUZINnpZX1FfV3ZQdmh6ZVFNZXpCc25zVFRGdnNnSlgtYmNXbm12a00xTGpuRzRLQUJ0YlgxTFFleU5VSFI0N2dSSVpTUm5NZkkxTjNJa0p4QmVfelHSAacBQVVfeXFMUEdDZDFSNGp2VHlhd09DLTc2VlQyVWxuUjB3eTFwTGFpRkw2MXQwRGdyMFNScU1lRE9tSEhDYzNJMExsWWpfcklYbnpiNmNmOV9jMVpNOEFKdERJeFdxOTZyb1U4NGw1UzB2cDE0M2Q0Y05qbGtNSmplWW1ldDRRTG5pZm1tb0QxNTh5THRTSzBSV1lsdXJiRnJBbEx4OF81ZVlFbTlWTHc?oc=5"
+   "keyword": "가스공사 정관장 상대로 5연승",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC%20%EC%A0%95%EA%B4%80%EC%9E%A5%20%EC%83%81%EB%8C%80%EB%A1%9C%205%EC%97%B0%EC%8A%B9",
+   "news_title": "\"경험 쌓이면 더 좋아질 것\"…젊은 피 활약에 웃는 가스공사",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261220043600007"
   },
   {
    "rank": 3,
-   "keyword": "지방 이전 갈등",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EA%B0%88%EB%93%B1",
-   "news_title": "이 대통령, ‘한은 이전 반대’ 국힘에 “집권까지 했던 당인데 국민 생각 좀”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oRkcwVjc5aU5fMUJJMjBNS3YycFpFbzFZVVdHUEVpNEdMdFludHlmRmdtcU9GUS1mLTE2anpCS0NUQ2dVaU9tODZUOXVxOUNkMVYwVUpNbzktWXNGZm5ibU5yMGo3VERQLW5BbTN6M0VSTFZY?oc=5"
+   "keyword": "조문 성폭행 시도 남성 집유",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%EB%AC%B8%20%EC%84%B1%ED%8F%AD%ED%96%89%20%EC%8B%9C%EB%8F%84%20%EB%82%A8%EC%84%B1%20%EC%A7%91%EC%9C%A0",
+   "news_title": "조문하러 찾아가 성폭행 시도…남편 잃은 여성 다치게 한 남성 '집유'",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/079/0004222090?ntype=RANKING"
   },
   {
    "rank": 4,
-   "keyword": "어벤져스 둠스데이 흥행",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20%ED%9D%A5%ED%96%89",
-   "news_title": "역대 최저 평점·쿠키 차별 논란에도 올해 최단 200만 돌파한 ‘어벤져스: 둠스데이’",
-   "news_source": "문화일보",
-   "news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iVzQwZE5NYV9McmJLcHlrSHZORHN2Y3JaTlNWRmtiUnh0ai1QMkRWNFpnQ0JYV0hTRTNMY2MzOHpZOE04YWhJVE1VbE9iMGhk?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "조문 성폭행 미수",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%EB%AC%B8%20%EC%84%B1%ED%8F%AD%ED%96%89%20%EB%AF%B8%EC%88%98",
-   "news_title": "남편상 조문한다더니…'미망인 성폭행 시도' 남성 집행유예",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/422/0000938075?ntype=RANKING"
-  },
-  {
-   "rank": 6,
-   "keyword": "프로농구 가스공사 연승",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%ED%94%84%EB%A1%9C%EB%86%8D%EA%B5%AC%20%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC%20%EC%97%B0%EC%8A%B9",
-   "news_title": "김민규 22점·이주영 7어시스트…프로농구 가스공사 5연승 질주",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261220039300007"
-  },
-  {
-   "rank": 7,
-   "keyword": "대법원장 탄핵 심판",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EC%8B%AC%ED%8C%90",
-   "news_title": "[속보] 김민석 “조희대 탄핵은 대한민국 민주주의 성장통…대학생 의견 무겁게 경청”",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WVRjZEcwT202d3p3SEFGRzg1QVEyV2NuNHFTMEV4YWVZeURNUENRN2Z2R0VWYWdJZzUyRms0WHgxOVNzVENrNlc2QjN3R0pxM0VhMFJITVZ0QdIBX0FVX3lxTE5GcU1sbFZnY1dlX09BenV5cjdDV0hBZVdZSWdKVUlqR0tINEY2cnlUR0N1WkRKNE9aUkk1MU16MG1WTWh2OUo0dFBTaEFtbUhGVVVwblFxakgyQmNUTm1J?oc=5"
-  },
-  {
-   "rank": 8,
-   "keyword": "강원 산지 폭설",
+   "keyword": "강원 산지 폭설 주의",
    "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%95%EC%9B%90%20%EC%82%B0%EC%A7%80%20%ED%8F%AD%EC%84%A4",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%95%EC%9B%90%20%EC%82%B0%EC%A7%80%20%ED%8F%AD%EC%84%A4%20%EC%A3%BC%EC%9D%98",
    "news_title": "눈 위에 또 눈…강원 산지에 내일까지 최대 30㎝ 더",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jTTZqMWVsNnlMOWp6ZGs0UHMwOGxGZlhuMmlHYkd0LUV2bUFNTVBJeHI4ZDdGMmJJVmthWEpTMlQxSGthSjdZWTIyU3AxRWVQMUJ1SjJPd3NvbmQ2YTBXcWVabWlNSTIwb0JpM2lyODllQQ?oc=5"
   },
   {
-   "rank": 9,
-   "keyword": "오세훈 대법원장 탄핵 반대",
+   "rank": 5,
+   "keyword": "실업급여 수급자 고령화",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%8B%A4%EC%97%85%EA%B8%89%EC%97%AC%20%EC%88%98%EA%B8%89%EC%9E%90%20%EA%B3%A0%EB%A0%B9%ED%99%94",
+   "news_title": "\"답 없는 실업급여를 어찌할꼬\"…수급자 3명 중 1명 60세 이상",
+   "news_source": "한국경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiY1VUejdvV2l3VTVVWkk3Mk5xdzQzeXVGbHVRMTBMdEVWZUFKVkJZWnhLWlZRdDQ0a0tWSkxYTHdXdVNOMzJMZnRzUnY1Mm1vZXZCSzFHSFQ0dw?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "일본 홋카이도 지진",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%98%A4%EC%84%B8%ED%9B%88%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EB%B0%98%EB%8C%80",
-   "news_title": "또 ‘탄핵 반대’ 시위 나선 오세훈···“대통령은 ‘공소취소는 없다’ 약속하라”",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5MmI2ZHZ6Y2RvYXpYSElfQnNlcUJWUWlNOElNUFB6TFNmOWloSnk5WHRIaVlNdndDSWxhQkY3cXlieUI1ZHgzS2kydXZlR0k1anctTkh4Q1hZUdIBX0FVX3lxTE1td2RyQm9kTGVzTEpvUGhsbzJXYlljSU5OSEljWlV3NDRxWmkzWlVJb2drOWpzejhmd1hFYUVaYnpHOTlrc3ZqbjRuMllwM0hMM3N5QzBSam9nVURWeGdz?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%ED%99%8B%EC%B9%B4%EC%9D%B4%EB%8F%84%20%EC%A7%80%EC%A7%84",
+   "news_title": "규모 8 이상 후발 지진 확률 평소 10배…긴장하는 일본 홋카이도",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/international/international_general/1292825.html"
+  },
+  {
+   "rank": 7,
+   "keyword": "GS건설 도시정비 최대 수주",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=GS%EA%B1%B4%EC%84%A4%20%EB%8F%84%EC%8B%9C%EC%A0%95%EB%B9%84%20%EC%B5%9C%EB%8C%80%20%EC%88%98%EC%A3%BC",
+   "news_title": "GS건설, 올해 도시정비 수주 11조원 돌파…창사 이래 최대",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261220042700003"
+  },
+  {
+   "rank": 8,
+   "keyword": "겨울철 숏패딩 건강 주의보",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%EC%B2%A0%20%EC%88%8F%ED%8C%A8%EB%94%A9%20%EA%B1%B4%EA%B0%95%20%EC%A3%BC%EC%9D%98%EB%B3%B4",
+   "news_title": "유행이라고 따라 샀다가 병원행…“허리 다 나간다” 올 겨울 ‘숏패딩 주의보’, 왜?",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/011/0004694618?ntype=RANKING"
+  },
+  {
+   "rank": 9,
+   "keyword": "대만 여배우 한국 레이저 시술",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%A7%8C%20%EC%97%AC%EB%B0%B0%EC%9A%B0%20%ED%95%9C%EA%B5%AD%20%EB%A0%88%EC%9D%B4%EC%A0%80%20%EC%8B%9C%EC%88%A0",
+   "news_title": "한국서 레이저 시술 받고 얼굴 퉁퉁 부었다는 대만 여배우…2주뒤 반전 결론",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/030/0003498771?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "트럼프 한미회담 외교",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%ED%95%9C%EB%AF%B8%ED%9A%8C%EB%8B%B4%20%EC%99%B8%EA%B5%90",
-   "news_title": "트럼프 사교공간 ‘라이브러리 바’ 함께 앉은 한·미 정상…한국 기자 질문에 “아주 인상적”",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fYm84N0pGSmxXYV9aN0dKV1ZPWmlpQUtNRzh0Uk5uWmpvWlM5R2tJZ2pWcXJTN0Nrdm56NDhsaFowUnI3bFhTYWVDOTNCLUZTcFBNdW11S210Z9IBX0FVX3lxTFBNZ04yQ25xNHd0Y2tfYUpzeFRmYzFNbG5TWkJza1drV3V1WUNMS1poLThfX2ZobVNJdC0xbHZ1bHpVaUR3U3ZlYXpYMVpvQnZPN1YyZjVxcF92UzlaM0k0?oc=5"
+   "keyword": "실손보험 및 자동차보험 인상",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%8B%A4%EC%86%90%EB%B3%B4%ED%97%98%20%EB%B0%8F%20%EC%9E%90%EB%8F%99%EC%B0%A8%EB%B3%B4%ED%97%98%20%EC%9D%B8%EC%83%81",
+   "news_title": "내년 실손보험료 8~9%↑…차보험도 인상 추진",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/422/0000938125?ntype=RANKING"
   }
  ],
  "community": [
   {
-   "rank": 7,
-   "title": "OpenCode PDF 편집기 엄청 빠르네요",
-   "category": "IT",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19311507?od=T31&po=0&category=0&groupCd="
+   "rank": 14,
+   "title": "여자 165cm 55kg면 마른건가요?",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612200120723735&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   }
  ],
  "counts": {
@@ -517,5 +517,5 @@
   "trends": 10,
   "community": 1
  },
- "digest": "f97bc2dde9acca7d8c642d4d0f0f6630090d6d496abdff3859aa0ff29d8e1740"
+ "digest": "2a7a6121bf361e787dd1c1a066a0d436c49ee62450ad61698b743b2a893b484c"
 }
