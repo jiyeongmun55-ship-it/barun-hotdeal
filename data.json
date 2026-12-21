@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T03:50:39+09:00",
- "updated_label": "12월 22일 03:50",
+ "updated_at": "2026-12-22T04:45:56+09:00",
+ "updated_label": "12월 22일 04:45",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -718,6 +718,15 @@
  "trends": [
   {
    "rank": 1,
+   "keyword": "조희대 대법원장 탄핵",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5",
+   "news_title": "‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5"
+  },
+  {
+   "rank": 2,
    "keyword": "최민희 당원권 정지",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%EB%AF%BC%ED%9D%AC%20%EB%8B%B9%EC%9B%90%EA%B6%8C%20%EC%A0%95%EC%A7%80",
@@ -726,92 +735,91 @@
    "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBelVvZ1BVbjJFSWVTc294QUw3bUc0S1ZjckFQYjBYMmlBVDhXOG9GUUE4YXhtMDlNdmVDYmFKXzFPVDJ6ZnZJVXJVRnhCdDBrenJBQkVzSTdRQdIBX0FVX3lxTE56alpYSDlzYzRiaEFzNExfWTE3Ni1CVEFMdGF4TWFJUUZBa2J6WDVLRUpObVZOcVRxd1phS19vWXgxWkh2Q3RhYnNYY0NTaWxwNWNoUWhZaDFJR3FjdEJ3?oc=5"
   },
   {
-   "rank": 2,
-   "keyword": "중앙대 부산대 학생총회",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%95%99%EB%8C%80%20%EB%B6%80%EC%82%B0%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C",
-   "news_title": "“대통령 동문이 만드는 韓, 부끄러워”…李모교 중앙대, 탄핵규탄 결의",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/020/0003771409?ntype=RANKING"
-  },
-  {
    "rank": 3,
-   "keyword": "고려대 AI 부정행위",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20AI%20%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84",
-   "news_title": "고려대 기말고사 ‘함정 문제’에 120명 걸렸다…AI 부정행위 자백",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/020/0003771405?ntype=RANKING"
+   "keyword": "글로벌 해킹 및 보안 위협",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EA%B8%80%EB%A1%9C%EB%B2%8C%20%ED%95%B4%ED%82%B9%20%EB%B0%8F%20%EB%B3%B4%EC%95%88%20%EC%9C%84%ED%98%91",
+   "news_title": "\"해커 끝까지 추적\"…범정부 '해커 무력화 협의체' 발족",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903459&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 4,
-   "keyword": "김규하 합참의장",
+   "keyword": "김규하 합참의장 임명",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EA%B7%9C%ED%95%98%20%ED%95%A9%EC%B0%B8%EC%9D%98%EC%9E%A5",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EA%B7%9C%ED%95%98%20%ED%95%A9%EC%B0%B8%EC%9D%98%EC%9E%A5%20%EC%9E%84%EB%AA%85",
    "news_title": "이 대통령, 김규하 합참의장 임명안 재가",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50Nk02aF9HUDdVeEpQaUJVeXpmV29uVmhNTUJJMEZKcDd5UzNkekE1SEpMMU1TTzlNR2U2ZzJSbThIUG45SEVqTG5PNUZ5VnZiRlJPLTVsWFFjMGdES19OR0FlWEh0bnJPcUtr?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "조희대 탄핵 심판",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EC%8B%AC%ED%8C%90",
-   "news_title": "‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5"
-  },
-  {
-   "rank": 6,
-   "keyword": "허경환 결혼 임신",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0",
-   "news_title": "허경환, 혼전임신-결혼 깜짝 발표…“설레고 벅차”",
-   "news_source": "동아일보",
-   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WU0VYT2R2bGZRbDFmUlFJc1g1cm1UcG9KanBaRWVpWGtXNnZMVUs5d0hoQnZMbWp2MnRDV3VkX0l4QUprdWE4TVR4SXZYaFFnTVh0TWd6S3p6SjNuUm5xV1g4ZW5IcnM0RnZ3QTJNdm56cGkyRVHSAWZBVV95cUxPUFZUXzd1QnUwWHA5WGJPWHByRmxBUmlsS0k1bkxsZU5YZlRfTjJCQ2FQeXVFOXdPRnVwOFR6NHg1S1lVMDBreGdzXzZwSVNXTzB0VTBPaC0tb2hVQzByYVBoYmlCRFE?oc=5"
-  },
-  {
-   "rank": 7,
-   "keyword": "성심당 임산부 꼼수",
+   "keyword": "겨울 한파 및 대설 특보",
    "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%EC%8B%AC%EB%8B%B9%20%EC%9E%84%EC%82%B0%EB%B6%80%20%EA%BC%BC%EC%88%98",
-   "news_title": "\"3만원 줄 테니 같이 들어가자\"…'임산부 패스' 꼼수 판치자 성심당 결국 결단",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/277/0005859278?ntype=RANKING"
-  },
-  {
-   "rank": 8,
-   "keyword": "성탄절 강력 한파",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%EA%B0%95%EB%A0%A5%20%ED%95%9C%ED%8C%8C",
+   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%20%ED%95%9C%ED%8C%8C%20%EB%B0%8F%20%EB%8C%80%EC%84%A4%20%ED%8A%B9%EB%B3%B4",
    "news_title": "온탕·냉탕 오가는 날씨...성탄절 밤부터 강력 한파·서해안 눈",
    "news_source": "YTN",
    "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmd0gxTU9ubW9lS0Iyd0RLQWRzZzA5eTk0bGhGQjNWMmllSlVNcjh6dUxVSEwtSkNEemlILXVHSGF5bHdicVl2ZGdkcUhHZXYyR3pZbHFtaWhzN3ZnVUE?oc=5"
   },
   {
+   "rank": 6,
+   "keyword": "증시 산타랠리 기대감",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%A6%9D%EC%8B%9C%20%EC%82%B0%ED%83%80%EB%9E%A0%EB%A6%AC%20%EA%B8%B0%EB%8C%80%EA%B0%90",
+   "news_title": "삼전 4% 뛰고 현대차 15% 급등…코스피 5300 코앞, 산타랠리 시작됐나",
+   "news_source": "머니투데이",
+   "news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kSDY1VkVRNnBCOHk3LXNDdW9QSTV5c19RY1F1aWs3aXB5cHc5T1dCamU1QzNOTUFFeDJib1BoSkxMdkVXY0UtZEpsaWNIYU94NHEwZG1ibnVsSGQwVnE2UHdnMmlRbElj0gFuQVVfeXFMTVRueDVzUUg1cU9OLW5KeUYwcEM4b3k3TGR6Y004dXZIV1Ayb2tORFZyRHVzTXA3MkFyR3BxWmsxNzVNUThHeUVuanM5b0sxb0lWXzlVRHVJeWpyd0thRGI4ZzZXOWR1Y09paUN2aFE?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "LG 5연승 질주",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=LG%205%EC%97%B0%EC%8A%B9%20%EC%A7%88%EC%A3%BC",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
+  },
+  {
+   "rank": 8,
+   "keyword": "박군 한영 시험관 중단",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%95%EA%B5%B0%20%ED%95%9C%EC%98%81%20%EC%8B%9C%ED%97%98%EA%B4%80%20%EC%A4%91%EB%8B%A8",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
+  },
+  {
    "rank": 9,
-   "keyword": "아옳이 택갈이 의혹",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%98%B3%EC%9D%B4%20%ED%83%9D%EA%B0%88%EC%9D%B4%20%EC%9D%98%ED%98%B9",
-   "news_title": "최대 90% 할인이라더니 '택갈이 의혹'…아옳이 \"오해 커져 정리 중\"",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/277/0005859281?ntype=RANKING"
+   "keyword": "AI 반도체 수출 통제",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=AI%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%20%ED%86%B5%EC%A0%9C",
+   "news_title": "미 상원, 중 겨냥 첨단 AI반도체 수출통제법 통과…“엔비디아 신뢰 못해”",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWl6OF9ocWllMWZBZXJuLVFjU0xQWndWa0ZrY1d3aWFkTzM0N29pU0pPNUNqdW5oSkJ6TzJaVjc3QUpTbGFZM20tdU4zY2R5cjg5NUhQaDRIbWFUNVZ5Z0FUbU43UWZPUGpSdkFhQmRkRXRQY0V0WDd4c3RwVzN6eWpB?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "우회전 집중 단속",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%9A%B0%ED%9A%8C%EC%A0%84%20%EC%A7%91%EC%A4%91%20%EB%8B%A8%EC%86%8D",
-   "news_title": "교차로 우회전 집중 단속… 빨간불에 안 멈추면 범칙금 6만원",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnFsdXlDY2djY3BQdzI1Zi1Wa3ZfZUYxOVpjdms4bU1iWEV6SkFwQlM5ajRvVTdEVFBGOGxJai1CaGpqM1pyT0FkU2U2eHo2NjIyYlBLYXdNRUpmQVB4cURhTFVsdGRGajIwXzlpM0YzS2liUmR3Vlh2Q3cwT1ktQkU0YzdRNFJqWGNPSmpON20?oc=5"
+   "keyword": "가자지구 유엔 구호창고 폭격",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%9E%90%EC%A7%80%EA%B5%AC%20%EC%9C%A0%EC%97%94%20%EA%B5%AC%ED%98%B8%EC%B0%BD%EA%B3%A0%20%ED%8F%AD%EA%B2%A9",
+   "news_title": "가자 유엔 구호기구 창고에 이스라엘군 폭격…어린이 등 3명 사망",
+   "news_source": "뉴스1",
+   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MUVRkYXFUV1FaQU8tSW9JQ05zVWdhMW90aHgxR0RiZWJHMlM5RjJELUJ4SXlsRTRLSDR3WjlxZW5jSHBOWVVuRmIxcEdwVU8xemZVbDR0T01NVDFMdUZjaXV3?oc=5"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 7,
+   "title": "배달오토바이 진입금지 아파트는 이해가 안가요",
+   "category": "생활",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19312464?od=T31&po=0&category=0&groupCd="
+  }
+ ],
  "counts": {
   "deals": 37,
   "trends": 10,
-  "community": 0
+  "community": 1
  },
- "digest": "ed67f8d36ddbff14ce413f027be60d2d9fbc1cfa7438b1d23eaa822326752c67"
+ "digest": "8cda00560ee37013d6dd421c536315262cd211f13e0fa1940145e924c389c298"
 }
