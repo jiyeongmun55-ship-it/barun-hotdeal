@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T05:42:33+09:00",
- "updated_label": "12월 22일 05:42",
+ "updated_at": "2026-12-22T06:42:28+09:00",
+ "updated_label": "12월 22일 06:42",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -718,42 +718,69 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "대학가 대법원장 탄핵",
+   "keyword": "대법원장 탄핵소추",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%99%EA%B0%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5",
-   "news_title": "‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94",
+   "news_title": "연세대 학생총회도 개의…조희대 탄핵 입장 논의",
    "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5"
+   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xTjZOanEzN0p2Zl9qWjNJOGpELVhHcFNXZUFmVHVxcFhRSmpWSkZ0TkM5aDlhYUZJQWRXTzhiT2hNbjQ0ck9zWlAzbHZ6eW42VUttcDlGZlM0ekZZVy1GVGJ0LUExYkJaRi1VZWNSY2Fxd0dY?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "선택적 모병제 도입",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%A0%ED%83%9D%EC%A0%81%20%EB%AA%A8%EB%B3%91%EC%A0%9C%20%EB%8F%84%EC%9E%85",
-   "news_title": "내년부터 '선택 모병제' 추진…\"3년 복무 최대 1억원\"",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/422/0000938551?ntype=RANKING"
-  },
-  {
-   "rank": 3,
-   "keyword": "앤트로픽 클로드 신모델",
+   "keyword": "클로드 5.6 출시",
    "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%ED%81%B4%EB%A1%9C%EB%93%9C%20%EC%8B%A0%EB%AA%A8%EB%8D%B8",
+   "link": "https://search.naver.com/search.naver?query=%ED%81%B4%EB%A1%9C%EB%93%9C%205.6%20%EC%B6%9C%EC%8B%9C",
    "news_title": "앤트로픽, '클로드 헌법' 개정·신규 모델 5.6 동시 공개",
    "news_source": "연합인포맥스",
    "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zVTR3eFdkMTVGWmoyYkQ1b01ad0JYb3FYSkF3WjVQZ01mN2I1TXhxQ1BFYXExbGhJZmRLeHp4WE9CMHdIYi04a2xmc0QzVWRJZlloNjJKNUpobDVId2E0UjBGZzg4U2hkUmNuZFpEYmE?oc=5"
   },
   {
-   "rank": 4,
-   "keyword": "김규하 합참의장 임명",
+   "rank": 3,
+   "keyword": "연세대 학생총회",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EA%B7%9C%ED%95%98%20%ED%95%A9%EC%B0%B8%EC%9D%98%EC%9E%A5%20%EC%9E%84%EB%AA%85",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%B0%EC%84%B8%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C",
+   "news_title": "연세대 학생총회도 개의…조희대 탄핵 입장 논의",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xTjZOanEzN0p2Zl9qWjNJOGpELVhHcFNXZUFmVHVxcFhRSmpWSkZ0TkM5aDlhYUZJQWRXTzhiT2hNbjQ0ck9zWlAzbHZ6eW42VUttcDlGZlM0ekZZVy1GVGJ0LUExYkJaRi1VZWNSY2Fxd0dY?oc=5"
+  },
+  {
+   "rank": 4,
+   "keyword": "중앙대 학생총회",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%95%99%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C",
+   "news_title": "13년만 중앙대 학생총회서 '조희대 탄핵소추' 규탄 결의안 가결",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/214/0001543575?ntype=RANKING"
+  },
+  {
+   "rank": 5,
+   "keyword": "32세 코인 억만장자",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=32%EC%84%B8%20%EC%BD%94%EC%9D%B8%20%EC%96%B5%EB%A7%8C%EC%9E%A5%EC%9E%90",
+   "news_title": "유언장 없이 '1조4700억 덩그러니'…32세 코인 억만장자 사망에 이복자매·동료 총출동",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/277/0005859316?ntype=RANKING"
+  },
+  {
+   "rank": 6,
+   "keyword": "해남 배추 루머",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%82%A8%20%EB%B0%B0%EC%B6%94%20%EB%A3%A8%EB%A8%B8",
+   "news_title": "배추 서리로 인해 인생이 망가진 사람들",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4441131512"
+  },
+  {
+   "rank": 7,
+   "keyword": "김규하 합참의장",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EA%B7%9C%ED%95%98%20%ED%95%A9%EC%B0%B8%EC%9D%98%EC%9E%A5",
    "news_title": "이 대통령, 김규하 합참의장 임명안 재가",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50Nk02aF9HUDdVeEpQaUJVeXpmV29uVmhNTUJJMEZKcDd5UzNkekE1SEpMMU1TTzlNR2U2ZzJSbThIUG45SEVqTG5PNUZ5VnZiRlJPLTVsWFFjMGdES19OR0FlWEh0bnJPcUtr?oc=5"
   },
   {
-   "rank": 5,
+   "rank": 8,
    "keyword": "최민희 당원권 정지",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%EB%AF%BC%ED%9D%AC%20%EB%8B%B9%EC%9B%90%EA%B6%8C%20%EC%A0%95%EC%A7%80",
@@ -762,71 +789,58 @@
    "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBelVvZ1BVbjJFSWVTc294QUw3bUc0S1ZjckFQYjBYMmlBVDhXOG9GUUE4YXhtMDlNdmVDYmFKXzFPVDJ6ZnZJVXJVRnhCdDBrenJBQkVzSTdRQdIBX0FVX3lxTE56alpYSDlzYzRiaEFzNExfWTE3Ni1CVEFMdGF4TWFJUUZBa2J6WDVLRUpObVZOcVRxd1phS19vWXgxWkh2Q3RhYnNYY0NTaWxwNWNoUWhZaDFJR3FjdEJ3?oc=5"
   },
   {
-   "rank": 6,
-   "keyword": "고려대 AI 부정시험",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20AI%20%EB%B6%80%EC%A0%95%EC%8B%9C%ED%97%98",
-   "news_title": "시험범위 없던 문제 냈더니…고려대 AI커닝 최소 120명 적발",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/001/0016512490?ntype=RANKING"
-  },
-  {
-   "rank": 7,
-   "keyword": "유재석 반찬가게 선행",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%EC%9E%AC%EC%84%9D%20%EB%B0%98%EC%B0%AC%EA%B0%80%EA%B2%8C%20%EC%84%A0%ED%96%89",
-   "news_title": "“매주 50만원어치 주문”…유재석, 망할 뻔한 반찬가게 살린 사연",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/025/0003574182?ntype=RANKING"
-  },
-  {
-   "rank": 8,
-   "keyword": "코스피 산타랠리",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%82%B0%ED%83%80%EB%9E%A0%EB%A6%AC",
-   "news_title": "삼전 4% 뛰고 현대차 15% 급등…코스피 5300 코앞, 산타랠리 시작됐나",
-   "news_source": "머니투데이",
-   "news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kSDY1VkVRNnBCOHk3LXNDdW9QSTV5c19RY1F1aWs3aXB5cHc5T1dCamU1QzNOTUFFeDJib1BoSkxMdkVXY0UtZEpsaWNIYU94NHEwZG1ibnVsSGQwVnE2UHdnMmlRbElj0gFuQVVfeXFMTVRueDVzUUg1cU9OLW5KeUYwcEM4b3k3TGR6Y004dXZIV1Ayb2tORFZyRHVzTXA3MkFyR3BxWmsxNzVNUThHeUVuanM5b0sxb0lWXzlVRHVJeWpyd0thRGI4ZzZXOWR1Y09paUN2aFE?oc=5"
-  },
-  {
    "rank": 9,
-   "keyword": "크림대교 철도 중단",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%A6%BC%EB%8C%80%EA%B5%90%20%EC%B2%A0%EB%8F%84%20%EC%A4%91%EB%8B%A8",
-   "news_title": "우크라이나 공격으로 크림대교 철도 운행 전면 중단",
-   "news_source": "VOA 한국어 홈페이지",
-   "news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56Z3lsUHVvSm83TDd2cTlQVkFMWnZXRVZCNUdCRF9vWjhmbjF6eFM0M1dwYXZ6VFFtTGtRRlpmZ1Y0eTRDSWI4TVhaQ0h2UjV2SjNyWjBUVnc0SjF3eWU1ZjBBNG8wZ19l0gFrQVVfeXFMTzNnZVdlN0xMZ0tCblhmSnpuWDNRdVVDTzBXYmhMLWVtZk9xSHU1VHBteVFMa0JZcTQwV29PQW1qeDIwZ0lZb2ZCX0JIX0IwT0ZwNHdPRVdPS2dlQlNmdkpvUW9UdzlLZWg1VkU?oc=5"
+   "keyword": "허경환 결혼 임신",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0",
+   "news_title": "귀 빨개진 허경환...한 달 전 '결혼·임신' 들켰다? 무속인 예언 '소름'",
+   "news_source": "머니투데이",
+   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc0lrMUQtVnNiTTFxZlo0SkFVN0t3WndQN2duVkd5b0JQNVVLVTlLeWRLYlhlcEQ2QXUycmpwblBWN1d4RTY4WTF4VHlUUFBtb0dYU2YxNnZ0bFJjM1FiUW0xbExkQ3lvT0xGOFVfYy0zVlnSAXhBVV95cUxPR0F3Ull3em1yWFFKNHpmbVJsYjF3VVBWaW1qNTZKVExnUjdjSzZpWlBLQXFDZXhMcG9CTzdHRk5OS1FYQmlkaFZvVWJDUGZTMTd5WlRkUVM4V1JvYkJnRUFEUzlpY3kzZjZpM2VnN1RtV1pRNXBPR3k?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "트럼프 주한미군 철수",
+   "keyword": "롯데리아 몰카 사건",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%A3%BC%ED%95%9C%EB%AF%B8%EA%B5%B0%20%EC%B2%A0%EC%88%98",
-   "news_title": "“트럼프 ‘주한미군 철수’ 카드, 대중 견제 전략과 모순”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5waXZLS2lPV2J5YXhFV3k5UjZiSUYxU2NuTzU0N1FvWnEtU3hIdHE0Y29sTjhXZFF1U2VQbkpNTVpsc2txMXZtZ0F4T1NoUFpVUXNXVzk3VEM3Q2hjbWlvRkNxVkwwRE1EcGk5Y3paYXdXdjUt?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84%20%EB%AA%B0%EC%B9%B4%20%EC%82%AC%EA%B1%B4",
+   "news_title": "\"롯데리아 탈의실에 7년째 '몰래' 카메라\"‥들키고도 1년 더 '근무'?",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/214/0001543547?ntype=RANKING"
   }
  ],
  "community": [
   {
-   "rank": 8,
-   "title": "2-30만원대로 크리스마스 선물 뭐가 괜찮을까요",
+   "rank": 5,
+   "title": "찢어지게 가난했던 여중생의 눈물겨운 사연",
    "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612220120751527&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2766056"
   },
   {
-   "rank": 14,
-   "title": "2027 현대 산타페 차키 누르면 켜지는 전구들 ㄷㄷ.gif",
+   "rank": 6,
+   "title": "나이 환갑에 자신이 ADHD인것을 알게된 사람",
+   "category": "생활",
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2766049"
+  },
+  {
+   "rank": 7,
+   "title": "중국이 어떻게 5090을 가지고있는걸까 결과뜸",
    "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985495"
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2766151"
+  },
+  {
+   "rank": 8,
+   "title": "정처없이 150마일 정도 드라이브했습니다",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612220120751632&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   }
  ],
  "counts": {
   "deals": 37,
   "trends": 10,
-  "community": 2
+  "community": 4
  },
- "digest": "ed8a8ada8bf88fc0d7f8f5ee7a21d67013e383b1fbf0c17830ed524d54e215a5"
+ "digest": "2166c5472d18a7c350eb7c1425861a322a91b31ef25c2083c0bf39fd2a5060b9"
 }
