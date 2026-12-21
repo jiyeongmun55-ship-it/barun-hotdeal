@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T04:45:56+09:00",
- "updated_label": "12월 22일 04:45",
+ "updated_at": "2026-12-22T05:42:33+09:00",
+ "updated_label": "12월 22일 05:42",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -718,30 +718,30 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "조희대 대법원장 탄핵",
+   "keyword": "대학가 대법원장 탄핵",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%99%EA%B0%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5",
    "news_title": "‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "최민희 당원권 정지",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%EB%AF%BC%ED%9D%AC%20%EB%8B%B9%EC%9B%90%EA%B6%8C%20%EC%A0%95%EC%A7%80",
-   "news_title": "[속보]최민희 ‘당원권 정지 2년’ 확정···다음 총선, 민주당 후보 출마 못해",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBelVvZ1BVbjJFSWVTc294QUw3bUc0S1ZjckFQYjBYMmlBVDhXOG9GUUE4YXhtMDlNdmVDYmFKXzFPVDJ6ZnZJVXJVRnhCdDBrenJBQkVzSTdRQdIBX0FVX3lxTE56alpYSDlzYzRiaEFzNExfWTE3Ni1CVEFMdGF4TWFJUUZBa2J6WDVLRUpObVZOcVRxd1phS19vWXgxWkh2Q3RhYnNYY0NTaWxwNWNoUWhZaDFJR3FjdEJ3?oc=5"
+   "keyword": "선택적 모병제 도입",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%A0%ED%83%9D%EC%A0%81%20%EB%AA%A8%EB%B3%91%EC%A0%9C%20%EB%8F%84%EC%9E%85",
+   "news_title": "내년부터 '선택 모병제' 추진…\"3년 복무 최대 1억원\"",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/422/0000938551?ntype=RANKING"
   },
   {
    "rank": 3,
-   "keyword": "글로벌 해킹 및 보안 위협",
+   "keyword": "앤트로픽 클로드 신모델",
    "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EA%B8%80%EB%A1%9C%EB%B2%8C%20%ED%95%B4%ED%82%B9%20%EB%B0%8F%20%EB%B3%B4%EC%95%88%20%EC%9C%84%ED%98%91",
-   "news_title": "\"해커 끝까지 추적\"…범정부 '해커 무력화 협의체' 발족",
-   "news_source": "SBS",
-   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903459&plink=RSSLINK&cooper=RSSREADER"
+   "link": "https://search.naver.com/search.naver?query=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%ED%81%B4%EB%A1%9C%EB%93%9C%20%EC%8B%A0%EB%AA%A8%EB%8D%B8",
+   "news_title": "앤트로픽, '클로드 헌법' 개정·신규 모델 5.6 동시 공개",
+   "news_source": "연합인포맥스",
+   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zVTR3eFdkMTVGWmoyYkQ1b01ad0JYb3FYSkF3WjVQZ01mN2I1TXhxQ1BFYXExbGhJZmRLeHp4WE9CMHdIYi04a2xmc0QzVWRJZlloNjJKNUpobDVId2E0UjBGZzg4U2hkUmNuZFpEYmE?oc=5"
   },
   {
    "rank": 4,
@@ -754,72 +754,79 @@
   },
   {
    "rank": 5,
-   "keyword": "겨울 한파 및 대설 특보",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%20%ED%95%9C%ED%8C%8C%20%EB%B0%8F%20%EB%8C%80%EC%84%A4%20%ED%8A%B9%EB%B3%B4",
-   "news_title": "온탕·냉탕 오가는 날씨...성탄절 밤부터 강력 한파·서해안 눈",
-   "news_source": "YTN",
-   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmd0gxTU9ubW9lS0Iyd0RLQWRzZzA5eTk0bGhGQjNWMmllSlVNcjh6dUxVSEwtSkNEemlILXVHSGF5bHdicVl2ZGdkcUhHZXYyR3pZbHFtaWhzN3ZnVUE?oc=5"
+   "keyword": "최민희 당원권 정지",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%EB%AF%BC%ED%9D%AC%20%EB%8B%B9%EC%9B%90%EA%B6%8C%20%EC%A0%95%EC%A7%80",
+   "news_title": "최민희 ‘당원권 정지 2년’ 확정···정청래 “나도 표적, 대비하고 있다”",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBelVvZ1BVbjJFSWVTc294QUw3bUc0S1ZjckFQYjBYMmlBVDhXOG9GUUE4YXhtMDlNdmVDYmFKXzFPVDJ6ZnZJVXJVRnhCdDBrenJBQkVzSTdRQdIBX0FVX3lxTE56alpYSDlzYzRiaEFzNExfWTE3Ni1CVEFMdGF4TWFJUUZBa2J6WDVLRUpObVZOcVRxd1phS19vWXgxWkh2Q3RhYnNYY0NTaWxwNWNoUWhZaDFJR3FjdEJ3?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "증시 산타랠리 기대감",
+   "keyword": "고려대 AI 부정시험",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20AI%20%EB%B6%80%EC%A0%95%EC%8B%9C%ED%97%98",
+   "news_title": "시험범위 없던 문제 냈더니…고려대 AI커닝 최소 120명 적발",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/001/0016512490?ntype=RANKING"
+  },
+  {
+   "rank": 7,
+   "keyword": "유재석 반찬가게 선행",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%EC%9E%AC%EC%84%9D%20%EB%B0%98%EC%B0%AC%EA%B0%80%EA%B2%8C%20%EC%84%A0%ED%96%89",
+   "news_title": "“매주 50만원어치 주문”…유재석, 망할 뻔한 반찬가게 살린 사연",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/025/0003574182?ntype=RANKING"
+  },
+  {
+   "rank": 8,
+   "keyword": "코스피 산타랠리",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%A6%9D%EC%8B%9C%20%EC%82%B0%ED%83%80%EB%9E%A0%EB%A6%AC%20%EA%B8%B0%EB%8C%80%EA%B0%90",
+   "link": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%82%B0%ED%83%80%EB%9E%A0%EB%A6%AC",
    "news_title": "삼전 4% 뛰고 현대차 15% 급등…코스피 5300 코앞, 산타랠리 시작됐나",
    "news_source": "머니투데이",
    "news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kSDY1VkVRNnBCOHk3LXNDdW9QSTV5c19RY1F1aWs3aXB5cHc5T1dCamU1QzNOTUFFeDJib1BoSkxMdkVXY0UtZEpsaWNIYU94NHEwZG1ibnVsSGQwVnE2UHdnMmlRbElj0gFuQVVfeXFMTVRueDVzUUg1cU9OLW5KeUYwcEM4b3k3TGR6Y004dXZIV1Ayb2tORFZyRHVzTXA3MkFyR3BxWmsxNzVNUThHeUVuanM5b0sxb0lWXzlVRHVJeWpyd0thRGI4ZzZXOWR1Y09paUN2aFE?oc=5"
   },
   {
-   "rank": 7,
-   "keyword": "LG 5연승 질주",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=LG%205%EC%97%B0%EC%8A%B9%20%EC%A7%88%EC%A3%BC",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
-  },
-  {
-   "rank": 8,
-   "keyword": "박군 한영 시험관 중단",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%95%EA%B5%B0%20%ED%95%9C%EC%98%81%20%EC%8B%9C%ED%97%98%EA%B4%80%20%EC%A4%91%EB%8B%A8",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
-  },
-  {
    "rank": 9,
-   "keyword": "AI 반도체 수출 통제",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=AI%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%20%ED%86%B5%EC%A0%9C",
-   "news_title": "미 상원, 중 겨냥 첨단 AI반도체 수출통제법 통과…“엔비디아 신뢰 못해”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWl6OF9ocWllMWZBZXJuLVFjU0xQWndWa0ZrY1d3aWFkTzM0N29pU0pPNUNqdW5oSkJ6TzJaVjc3QUpTbGFZM20tdU4zY2R5cjg5NUhQaDRIbWFUNVZ5Z0FUbU43UWZPUGpSdkFhQmRkRXRQY0V0WDd4c3RwVzN6eWpB?oc=5"
+   "keyword": "크림대교 철도 중단",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%A6%BC%EB%8C%80%EA%B5%90%20%EC%B2%A0%EB%8F%84%20%EC%A4%91%EB%8B%A8",
+   "news_title": "우크라이나 공격으로 크림대교 철도 운행 전면 중단",
+   "news_source": "VOA 한국어 홈페이지",
+   "news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56Z3lsUHVvSm83TDd2cTlQVkFMWnZXRVZCNUdCRF9vWjhmbjF6eFM0M1dwYXZ6VFFtTGtRRlpmZ1Y0eTRDSWI4TVhaQ0h2UjV2SjNyWjBUVnc0SjF3eWU1ZjBBNG8wZ19l0gFrQVVfeXFMTzNnZVdlN0xMZ0tCblhmSnpuWDNRdVVDTzBXYmhMLWVtZk9xSHU1VHBteVFMa0JZcTQwV29PQW1qeDIwZ0lZb2ZCX0JIX0IwT0ZwNHdPRVdPS2dlQlNmdkpvUW9UdzlLZWg1VkU?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "가자지구 유엔 구호창고 폭격",
+   "keyword": "트럼프 주한미군 철수",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%9E%90%EC%A7%80%EA%B5%AC%20%EC%9C%A0%EC%97%94%20%EA%B5%AC%ED%98%B8%EC%B0%BD%EA%B3%A0%20%ED%8F%AD%EA%B2%A9",
-   "news_title": "가자 유엔 구호기구 창고에 이스라엘군 폭격…어린이 등 3명 사망",
-   "news_source": "뉴스1",
-   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MUVRkYXFUV1FaQU8tSW9JQ05zVWdhMW90aHgxR0RiZWJHMlM5RjJELUJ4SXlsRTRLSDR3WjlxZW5jSHBOWVVuRmIxcEdwVU8xemZVbDR0T01NVDFMdUZjaXV3?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%A3%BC%ED%95%9C%EB%AF%B8%EA%B5%B0%20%EC%B2%A0%EC%88%98",
+   "news_title": "“트럼프 ‘주한미군 철수’ 카드, 대중 견제 전략과 모순”",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5waXZLS2lPV2J5YXhFV3k5UjZiSUYxU2NuTzU0N1FvWnEtU3hIdHE0Y29sTjhXZFF1U2VQbkpNTVpsc2txMXZtZ0F4T1NoUFpVUXNXVzk3VEM3Q2hjbWlvRkNxVkwwRE1EcGk5Y3paYXdXdjUt?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 7,
-   "title": "배달오토바이 진입금지 아파트는 이해가 안가요",
+   "rank": 8,
+   "title": "2-30만원대로 크리스마스 선물 뭐가 괜찮을까요",
    "category": "생활",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19312464?od=T31&po=0&category=0&groupCd="
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612220120751527&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 14,
+   "title": "2027 현대 산타페 차키 누르면 켜지는 전구들 ㄷㄷ.gif",
+   "category": "IT",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985495"
   }
  ],
  "counts": {
   "deals": 37,
   "trends": 10,
-  "community": 1
+  "community": 2
  },
- "digest": "8cda00560ee37013d6dd421c536315262cd211f13e0fa1940145e924c389c298"
+ "digest": "ed8a8ada8bf88fc0d7f8f5ee7a21d67013e383b1fbf0c17830ed524d54e215a5"
 }
