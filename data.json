@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T21:58:47+09:00",
- "updated_label": "12월 21일 21:58",
+ "updated_at": "2026-12-21T23:02:12+09:00",
+ "updated_label": "12월 21일 23:02",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -718,6 +718,33 @@
  "trends": [
   {
    "rank": 1,
+   "keyword": "선택적 모병제 도입",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%A0%ED%83%9D%EC%A0%81%20%EB%AA%A8%EB%B3%91%EC%A0%9C%20%EB%8F%84%EC%9E%85",
+   "news_title": "“3년 군복무 하면 1억원 모은다”···선택적 모병제 내년부터 추진",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zaEJSR3IzbHRVUFdkUS1Fa2lPMW9TTURWVWdscUFFdlMzMTRMcVlhMkNmMEpVUzF0TkpzWlFPMHNvZ25kMkFfdzN3YzNlNWdlMzYwTnNkV2o5d9IBX0FVX3lxTE80RHJNMGp5RmRCWUJHenFOLU1RbG9PNVdjTW9TUkVzQUI2STh4aDd3NzVwUjNWcWZJdGtWTDZsU1dvNlpkM1RaTHQ4dUptdlJlbkt1MjBVMnNlYlZDQlU0?oc=5"
+  },
+  {
+   "rank": 2,
+   "keyword": "허경환 결혼 임신",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0",
+   "news_title": "허경환, 혼전임신-결혼 깜짝 발표…“설레고 벅차”",
+   "news_source": "동아일보",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WU0VYT2R2bGZRbDFmUlFJc1g1cm1UcG9KanBaRWVpWGtXNnZMVUs5d0hoQnZMbWp2MnRDV3VkX0l4QUprdWE4TVR4SXZYaFFnTVh0TWd6S3p6SjNuUm5xV1g4ZW5IcnM0RnZ3QTJNdm56cGkyRVHSAWZBVV95cUxPUFZUXzd1QnUwWHA5WGJPWHByRmxBUmlsS0k1bkxsZU5YZlRfTjJCQ2FQeXVFOXdPRnVwOFR6NHg1S1lVMDBreGdzXzZwSVNXTzB0VTBPaC0tb2hVQzByYVBoYmlCRFE?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "우회전 레미콘 사고",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%9A%B0%ED%9A%8C%EC%A0%84%20%EB%A0%88%EB%AF%B8%EC%BD%98%20%EC%82%AC%EA%B3%A0",
+   "news_title": "'우회전 집중단속' 첫날부터...레미콘 치인 10대 참변",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/052/0002450015?ntype=RANKING"
+  },
+  {
+   "rank": 4,
    "keyword": "최민희 당원권 정지",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%EB%AF%BC%ED%9D%AC%20%EB%8B%B9%EC%9B%90%EA%B6%8C%20%EC%A0%95%EC%A7%80",
@@ -726,100 +753,80 @@
    "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mRW02SkhWV1RIUFFDTXpJVkloR0Nld2pDcFdsbmtXSG1lMzl4OTNEODdOOThhMER1NmgxbjJvU0VFR1RzLWhjNEVVZmhhV3pqbWNzN244dGtxUm1LZkpJbGdNRmZDNThwNWctbWpoTW4xbEli?oc=5"
   },
   {
-   "rank": 2,
-   "keyword": "허경환 결혼 혼전임신",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%ED%98%BC%EC%A0%84%EC%9E%84%EC%8B%A0",
-   "news_title": "허경환, 혼전임신-결혼 깜짝 발표…“설레고 벅차”",
-   "news_source": "동아일보",
-   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WU0VYT2R2bGZRbDFmUlFJc1g1cm1UcG9KanBaRWVpWGtXNnZMVUs5d0hoQnZMbWp2MnRDV3VkX0l4QUprdWE4TVR4SXZYaFFnTVh0TWd6S3p6SjNuUm5xV1g4ZW5IcnM0RnZ3QTJNdm56cGkyRVHSAWZBVV95cUxPUFZUXzd1QnUwWHA5WGJPWHByRmxBUmlsS0k1bkxsZU5YZlRfTjJCQ2FQeXVFOXdPRnVwOFR6NHg1S1lVMDBreGdzXzZwSVNXTzB0VTBPaC0tb2hVQzByYVBoYmlCRFE?oc=5"
-  },
-  {
-   "rank": 3,
-   "keyword": "선택적 모병제 부사관",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%A0%ED%83%9D%EC%A0%81%20%EB%AA%A8%EB%B3%91%EC%A0%9C%20%EB%B6%80%EC%82%AC%EA%B4%80",
-   "news_title": "“3년 군복무 하면 1억원 모은다”···선택적 모병제 내년부터 추진",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/032/0003490327?ntype=RANKING"
-  },
-  {
-   "rank": 4,
-   "keyword": "법관회의 대법원장 탄핵 반대",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%B2%95%EA%B4%80%ED%9A%8C%EC%9D%98%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EB%B0%98%EB%8C%80",
-   "news_title": "‘근조’ 뜻하는 검은 넥타이 맨 법관대표들 “대법원장 탄핵소추 깊은 유감”…각급 법원 판사회의도 잇따라",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Nd3B4NmFPZUhSM0lWYTVaSWhXcW1xOUw3eFdhcmNoNF9wWnU1aE92M1VHTDRCb0oxcmVwSTh4V09oNFk2UW5vVlVoaENRUUV4SVU5SElNMmk1Z9IBX0FVX3lxTFBtYlh6U0JLanVUdm0tZXp6ang1S2hGTkM3N1l4S0FyeDZFbkM1UG1jeG81OXNLb1RlcWlEbGxURnZlNUVWUjFwNHpTUW9uODBNY0NEWGd5VDRsYkFZWko0?oc=5"
-  },
-  {
    "rank": 5,
-   "keyword": "삼성전자 주가 반등",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%A3%BC%EA%B0%80%20%EB%B0%98%EB%93%B1",
-   "news_title": "현대차 15% 급등에 코스피 5290 회복, AI 바이오 강세",
-   "news_source": "네이버페이 머니스토리",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zSFZrc2pHbHVUVHU0MnJwaUFMR0ZUYlJ3WDZMODI5Tlh1Vm12RVF3RTctRVZ1eVhLMDFTenNaQ2EtN2c0WEZweGJmUU5UbTI0OTZ4cTJwUnRfdw?oc=5"
+   "keyword": "중앙대 학생총회 개최",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%95%99%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%20%EA%B0%9C%EC%B5%9C",
+   "news_title": "은박 담요 덮고 기말 과제하며…중앙대 학생총회 1500명 넘겨",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WV292V0hITXlmdUMxYTdPWnY0U1NGdjdtWV9pZG5uMS1FZk91SDJzV1NxNnh0d1Z4bzhFSjVVSVNGVnd2VS00S0c1WXpUckZoQUpvVkpMX29uZm15LTg1MlZUeUtHdS1hNGdVYXZ1aFNNZw?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "고려대 AI 커닝 논란",
+   "keyword": "조희대 탄핵 소추",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20AI%20%EC%BB%A4%EB%8B%9D%20%EB%85%BC%EB%9E%80",
-   "news_title": "\"그럼 아이유는 뭐가 되냐\"…고려대 간식 후원 논란 '일파만파'",
-   "news_source": "한국경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzUEFFWGVGMkFOMWl4NHRiZkgzdWpES3ZIWUVGaU45U09CVS1GVVZHcGVSLV90VzNxMFdDWFZ0N0UyRExPY0NpR3R5WlJ4WXAtWkZWaHlHczhndw?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EC%86%8C%EC%B6%94",
+   "news_title": "서울행정법원 “재판 이유로 한 대법원장 탄핵소추에 반대”",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ydmt4ZHBWUW5WVG15a1lMa3pDNnlKRjluZmZHa0JjbjA1QzRsQzZMd011N0s0NXQ2YlVIRGJHWTg3czJTenNDUy12elp1OURKRFd4M0FtYVVxdHc?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "두산 베어스 박동원 영입",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4%20%EB%B0%95%EB%8F%99%EC%9B%90%20%EC%98%81%EC%9E%85",
-   "news_title": "[KBO] 두산베어스, FA 박동원과 4년 최대 50억 원에 계약",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4440738908"
+   "keyword": "고려대 AI 커닝 적발",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20AI%20%EC%BB%A4%EB%8B%9D%20%EC%A0%81%EB%B0%9C",
+   "news_title": "시험범위 없던 문제 냈더니…고려대 AI커닝 최소 120명 적발",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/001/0016512490?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "어벤져스 둠스데이 흥행",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20%ED%9D%A5%ED%96%89",
-   "news_title": "'어벤져스: 둠스데이' 개봉 주말 수익 3억 6,500만 달러로 북미 박스오피스 신기록 달성",
-   "news_source": "Hypebeast.KR",
-   "news_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNXNoN1pxZmc0WDN4SUhZU0NBWjV0SDVQdFRqUWRvQmJ1OGZ1ZkV1OTVwZGtmcG1WTVN5LVA2Qzl4Q3ktcV9CNDlicHBwbzU2ZVdJZTgzS1RHVVJKRURWNGVVRC1raGplRVNoYXh4YmJlWWJpYThGQXNzZzRneC05cWJ5T0dQVG5kWVc0YkJtUFFsX3NzeGVwTHRieXNSZWJOSG1yR0JMV1hOLTY4ZE8xTFpJUWZya0lqWko2dExyMFM3d1dpME1mTDZ6MEZfMXJDcl80ODdVeTYwZ0RJdWhGeURSTnM?oc=5"
+   "keyword": "병사 대출 이자 논란",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%B3%91%EC%82%AC%20%EB%8C%80%EC%B6%9C%20%EC%9D%B4%EC%9E%90%20%EB%85%BC%EB%9E%80",
+   "news_title": "軍휴가 첫날 숨진 21세 병장…“60만원 빌리고 하루 이자 22만원”",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/025/0003574121?ntype=RANKING"
   },
   {
    "rank": 9,
-   "keyword": "이재명 대통령 지지율",
+   "keyword": "대통령 지지율 하락",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8",
-   "news_title": "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터]",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93dnFYQU5GYTVTclJSQ1JScDRLb215dTE0MkdnZkU3VzkyTWx5OFd6cWV3cTRMVTF5T2dEYkZlTnFMR1dLMTVwMktnSDhGTlFQcFFIajRGR0Ntd9IBX0FVX3lxTE5jMlNEQmowaW1KaGUydlBOTmlKcVlXTTJwbThkQ2wzWjNLS2VPSDBFZ2FfVU9sSVlUaUpDWF9SeTd2TF9uMHpJNk12Znd4MVVCa2lyNEwwSjdvOVpHOWNV?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%20%ED%95%98%EB%9D%BD",
+   "news_title": "이 대통령 지지율 29.3%, 첫 20%대‥민주 31.3%·국힘 44.7% [리얼미터]",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjSzhlV0tVS3EzVkRGQk9KMW5oa0U3QnRZem1IY1NpVURGQlRrNFhXSUhPTUNmbkNYVFhfX3A4T1hmWW4ySm9zbkVJSEtLRF9SQXB3Ym1vdzA0WEJ0a1paRW9CaXNFTUJGWmsyOUh4TG8yQWkwS1lnckh30gF6QVVfeXFMT1dTYkhyY3FlYUlfRnZRTjJmSk9IYUVzSjVjaUExZnFGTWxOX2pfZ3VYLWN1REQxT1Fob05wX0dZejZad1FxRTBWcW1HRmFiZ29vQVY4elNIbVdQbDlNUFlEdVhXOERrOUhZQnNSb0lQaEVWUVExTUFaUnc?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "AI 해킹 주범 아르텍스",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=AI%20%ED%95%B4%ED%82%B9%20%EC%A3%BC%EB%B2%94%20%EC%95%84%EB%A5%B4%ED%85%8D%EC%8A%A4",
-   "news_title": "“해커 100만명 매초 문 흔들어”…한국도 뚫린 ‘AI 해킹’ 주범 아르텍스",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR2RXMDVhdFBjNWJUWHZ6ajFIMEVTMXR2b3NtVWZ0TV9MbU83Qy1fQ0hxSVZSTXFNbEZ2RWRwNElmdFY0UG9HaXJjMnNXVjFmOHZXb0RIQlR0cDRYNVdMS0o1UWlwSkhCMXlZUlRQRUhHakp3M1dwWjZyWVk3TERkd2Rn?oc=5"
+   "keyword": "성탄절 한파 폭설",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4",
+   "news_title": "‘성탄절 한파’ 온다...주말 서울 영하 10도",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZFB0ZFc4eW5WMHExclVCWm5fc09MWTg5SjhyN0NOR21ZR1k4TEM5bHdFUF9RZU1HUFluSkptYkVFaGpQNl9EX3E3eXAxNGtvQW50Qk96NWlVeDAzZ2NQbEZMR1R3WTNRRnQySngzTmJyTG1SeElta0hJLWJaZDJxWGZoaTNFQ2VUdGduUVpDaTU0UExkQXpr?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 4,
-   "title": "다이소 화장품 좋은데 ....",
+   "rank": 7,
+   "title": "운전하다가 깜빡이 벌금 납부 통지서 날아왔네",
    "category": "생활",
-   "source": "더쿠",
-   "url": "https://theqoo.net/hot/4440953195"
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612210120748176&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 10,
+   "title": "인천 송도 대형 호텔 수돗물에서 황토색 물",
+   "category": "생활",
+   "source": "보배드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1057070&vdate="
   }
  ],
  "counts": {
   "deals": 37,
   "trends": 10,
-  "community": 1
+  "community": 2
  },
- "digest": "9db2d4c3734146bf34c74ca898fc983ee514b75722d6abcae53ad9bf4f846733"
+ "digest": "d12be9a72d24fa15c3067792362213161ae2795a52c26442323052815508b7b7"
 }
