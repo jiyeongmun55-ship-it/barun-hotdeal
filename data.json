@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T01:49:15+09:00",
- "updated_label": "12월 22일 01:49",
+ "updated_at": "2026-12-22T02:43:58+09:00",
+ "updated_label": "12월 22일 02:43",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -718,100 +718,115 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "조희대 탄핵 규탄 확대",
+   "keyword": "조희대 대법원장 탄핵",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%20%ED%99%95%EB%8C%80",
-   "news_title": "[속보] ‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5",
+   "news_title": "‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "'함정 문항'에 걸렸다… 고려대 기말고사",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%27%ED%95%A8%EC%A0%95%20%EB%AC%B8%ED%95%AD%27%EC%97%90%20%EA%B1%B8%EB%A0%B8%EB%8B%A4%E2%80%A6%20%EA%B3%A0%EB%A0%A4%EB%8C%80%20%EA%B8%B0%EB%A7%90%EA%B3%A0%EC%82%AC",
-   "news_title": "'함정 문항'에 걸렸다… 고려대 기말고사 'AI커닝' 최소 164명 적발",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/469/0000972822?ntype=RANKING"
+   "keyword": "영화 둠스데이 흥행 참패",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%98%81%ED%99%94%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20%ED%9D%A5%ED%96%89%20%EC%B0%B8%ED%8C%A8",
+   "news_title": "\"춤이나 추고 끝내라\"...흥행 질주 '둠스데이'의 굴욕",
+   "news_source": "YTN",
+   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42X0kxeHFGbnNncG9Uc1czeENkNmN0QXpZeFhGYXdTajRlMEhyRnUzOUg3Z1c4RDY3RUZocVZuMkIzQmRPRHhuZks4eUtYazVCZEl6c3Rqb0djdENHb3c?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "[속보] 전국 법관 “조희대 대법원장",
+   "keyword": "김규하 합참의장 임명",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%5B%EC%86%8D%EB%B3%B4%5D%20%EC%A0%84%EA%B5%AD%20%EB%B2%95%EA%B4%80%20%E2%80%9C%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5",
-   "news_title": "[속보] 전국 법관 “조희대 대법원장 탄핵소추·직무정지 깊은 우려와 유감”",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/087/0001239489?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EA%B7%9C%ED%95%98%20%ED%95%A9%EC%B0%B8%EC%9D%98%EC%9E%A5%20%EC%9E%84%EB%AA%85",
+   "news_title": "이 대통령, 김규하 합참의장 임명안 재가",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50Nk02aF9HUDdVeEpQaUJVeXpmV29uVmhNTUJJMEZKcDd5UzNkekE1SEpMMU1TTzlNR2U2ZzJSbThIUG45SEVqTG5PNUZ5VnZiRlJPLTVsWFFjMGdES19OR0FlWEh0bnJPcUtr?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "“고대도 하는데 우리도 당연히”…연세대",
+   "keyword": "최민희 당원권 정지",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%E2%80%9C%EA%B3%A0%EB%8C%80%EB%8F%84%20%ED%95%98%EB%8A%94%EB%8D%B0%20%EC%9A%B0%EB%A6%AC%EB%8F%84%20%EB%8B%B9%EC%97%B0%ED%9E%88%E2%80%9D%E2%80%A6%EC%97%B0%EC%84%B8%EB%8C%80",
-   "news_title": "“고대도 하는데 우리도 당연히”…연세대, 자정부터 학생총회",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/025/0003574200?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%EB%AF%BC%ED%9D%AC%20%EB%8B%B9%EC%9B%90%EA%B6%8C%20%EC%A0%95%EC%A7%80",
+   "news_title": "최민희 ‘당원권 정지 2년’ 확정···정청래 “나도 표적, 대비하고 있다”",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBelVvZ1BVbjJFSWVTc294QUw3bUc0S1ZjckFQYjBYMmlBVDhXOG9GUUE4YXhtMDlNdmVDYmFKXzFPVDJ6ZnZJVXJVRnhCdDBrenJBQkVzSTdRQdIBX0FVX3lxTE56alpYSDlzYzRiaEFzNExfWTE3Ni1CVEFMdGF4TWFJUUZBa2J6WDVLRUpObVZOcVRxd1phS19vWXgxWkh2Q3RhYnNYY0NTaWxwNWNoUWhZaDFJR3FjdEJ3?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "최민희 당원권 2년 정지",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%EB%AF%BC%ED%9D%AC%20%EB%8B%B9%EC%9B%90%EA%B6%8C%202%EB%85%84%20%EC%A0%95%EC%A7%80",
-   "news_title": "최민희 '당원권 정지 2년' 확정…친청계 반발",
+   "keyword": "해외부근 해킹 사태",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EC%99%B8%EB%B6%80%EA%B7%BC%20%ED%95%B4%ED%82%B9%20%EC%82%AC%ED%83%9C",
+   "news_title": "\"해커 끝까지 추적\"…범정부 '해커 무력화 협의체' 발족",
    "news_source": "SBS",
-   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903593&plink=RSSLINK&cooper=RSSREADER"
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903459&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 6,
-   "keyword": "李대통령 지지율 29.3%... 주간조사서 첫",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%E6%9D%8E%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%2029.3%25...%20%EC%A3%BC%EA%B0%84%EC%A1%B0%EC%82%AC%EC%84%9C%20%EC%B2%AB",
-   "news_title": "李대통령 지지율 29.3%... 주간조사서 첫 20%대로 하락",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV291WGNHNldSdlBSWnpSZTVkMlRTQUNtVVpXTjVTQlRGNDI0Xy1PS2lVZWtYVFZ3VHlvRUo0RnlON1c5aG1WUjYyRFNWbkh5RkQxdWpxZkJ1NkVXUzdfSjBad1VXRm81dEFfTVktazZxMFIwODJaYUFCUjh6dUJZYlU5SUYzMk9KWXNn?oc=5"
+   "keyword": "고려대 AI 부정행위",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20AI%20%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84",
+   "news_title": "고려대 기말고사 ‘함정 문제’에 120명 걸렸다…AI 부정행위 자백",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/020/0003771405?ntype=RANKING"
   },
   {
    "rank": 7,
-   "keyword": "김민 오래된 오토바이 타는 이유 ㄷㄷ 22",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AF%BC%20%EC%98%A4%EB%9E%98%EB%90%9C%20%EC%98%A4%ED%86%A0%EB%B0%94%EC%9D%B4%20%ED%83%80%EB%8A%94%20%EC%9D%B4%EC%9C%A0%20%E3%84%B7%E3%84%B7%2022",
-   "news_title": "김민 오래된 오토바이 타는 이유 ㄷㄷ 22",
+   "keyword": "유재석 반찬가게 선행",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%EC%9E%AC%EC%84%9D%20%EB%B0%98%EC%B0%AC%EA%B0%80%EA%B2%8C%20%EC%84%A0%ED%96%89",
+   "news_title": "“매주 50만원어치 주문”…유재석, 망할 뻔한 반찬가게 살린 사연",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/025/0003574182?ntype=RANKING"
+  },
+  {
+   "rank": 8,
+   "keyword": "기술 부사관 도입",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EA%B8%B0%EC%88%A0%20%EB%B6%80%EC%82%AC%EA%B4%80%20%EB%8F%84%EC%9E%85",
+   "news_title": "복무 기간 2배 ‘기술 부사관’ 도입…월 400만 원 유인책 될까?",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HRXpqVE43T3dVdUNwTGllMVNncWYxbkxic1liYzEyVWhSQlNzVjh5VzJFSjVDXzZuMlRKU1NtMzNpLWRLMnhVS213MTNhdFU1cHl6M0NrY1dzblU?oc=5"
+  },
+  {
+   "rank": 9,
+   "keyword": "배우 김민 근황",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%B0%EC%9A%B0%20%EA%B9%80%EB%AF%BC%20%EA%B7%BC%ED%99%A9",
+   "news_title": "김민 오래된 오토바이 타는 이유 ㄷㄷ 23",
    "news_source": "뽐뿌",
    "news_url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=799843"
   },
   {
-   "rank": 8,
-   "keyword": "미스터 조, 48세에 계약결혼!",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%8A%A4%ED%84%B0%20%EC%A1%B0%2C%2048%EC%84%B8%EC%97%90%20%EA%B3%84%EC%95%BD%EA%B2%B0%ED%98%BC%21",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
-  },
+   "rank": 10,
+   "keyword": "허경환 결혼 임신",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0",
+   "news_title": "허경환, 혼전임신-결혼 깜짝 발표…“설레고 벅차”",
+   "news_source": "동아일보",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WU0VYT2R2bGZRbDFmUlFJc1g1cm1UcG9KanBaRWVpWGtXNnZMVUs5d0hoQnZMbWp2MnRDV3VkX0l4QUprdWE4TVR4SXZYaFFnTVh0TWd6S3p6SjNuUm5xV1g4ZW5IcnM0RnZ3QTJNdm56cGkyRVHSAWZBVV95cUxPUFZUXzd1QnUwWHA5WGJPWHByRmxBUmlsS0k1bkxsZU5YZlRfTjJCQ2FQeXVFOXdPRnVwOFR6NHg1S1lVMDBreGdzXzZwSVNXTzB0VTBPaC0tb2hVQzByYVBoYmlCRFE?oc=5"
+  }
+ ],
+ "community": [
   {
-   "rank": 9,
-   "keyword": "복무 기간 2배 ‘기술 부사관’ 도입…월",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%B3%B5%EB%AC%B4%20%EA%B8%B0%EA%B0%84%202%EB%B0%B0%20%E2%80%98%EA%B8%B0%EC%88%A0%20%EB%B6%80%EC%82%AC%EA%B4%80%E2%80%99%20%EB%8F%84%EC%9E%85%E2%80%A6%EC%9B%94",
-   "news_title": "복무 기간 2배 ‘기술 부사관’ 도입…월 400만 원 유인책 될까?",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/056/0012317583?ntype=RANKING"
+   "rank": 4,
+   "title": "씨네큐 남양주다산 영업종료",
+   "category": "생활",
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=492848&_dcbest=1&page=1"
   },
   {
    "rank": 10,
-   "keyword": "정대세 셋째 유산 소식",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%95%EB%8C%80%EC%84%B8%20%EC%85%8B%EC%A7%B8%20%EC%9C%A0%EC%82%B0%20%EC%86%8C%EC%8B%9D",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
+   "title": "2027 산타페 차키 누르면 켜지는 전구들",
+   "category": "IT",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985495"
   }
  ],
- "community": [],
  "counts": {
   "deals": 37,
   "trends": 10,
-  "community": 0
+  "community": 2
  },
- "digest": "f3344bca7a5ea63f811aaece3adc09dbd4cf6c7043596488800cb30ea6c06fee"
+ "digest": "523d2758620f9efe377ec6c733b195d2e3bafc071f358f729ed00022bf28da5e"
 }
