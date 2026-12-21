@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T11:54:39+09:00",
- "updated_label": "12월 21일 11:54",
+ "updated_at": "2026-12-21T12:56:31+09:00",
+ "updated_label": "12월 21일 12:56",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -699,69 +699,42 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "서강대교 고공시위",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EA%B0%95%EB%8C%80%EA%B5%90%20%EA%B3%A0%EA%B3%B5%EC%8B%9C%EC%9C%84",
-   "news_title": "서강대교 남단 표지판 위 신원미상 남성 고공 시위…차량 통제",
-   "news_source": "KBS 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PMzlSZmZwT19Hcmt2UnZwWlZUVHptdzRxVlp3VUF4UXhXV1QyS2lZZW5UTFUwVzRKenlUNDE1Z0hBTGw4TmV1NXVVc3RaTUlVR2cwU25KM3IwWG8?oc=5"
+   "keyword": "리센느 유튜브 논란",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%A6%AC%EC%84%BC%EB%8A%90%20%EC%9C%A0%ED%8A%9C%EB%B8%8C%20%EB%85%BC%EB%9E%80",
+   "news_title": "이지혜 딸이 왜 리센느와 합동 무대?...연예인 세습 논란 재점화",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4440599143"
   },
   {
    "rank": 2,
-   "keyword": "대법원장 탄핵",
+   "keyword": "서강대교 고공시위",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5",
-   "news_title": "조희대 측 \"오늘 헌재 답변서 제출...소추권 남용으로 각하돼야\"",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT2hyYkhwSGd4S1hXRmlwdGF2UnFudk1UVE1YZVd1UGJleENwRWF6ZUNvWllFcFFLVjdzRUVEN1pJc3Nsckl3eE9NYUtqSmlraGstME5vZmp0QU4xWG9QbEJ4aGlfUHBIV1lJV1FWZThrWUNJRDljWThGMmJNc3MzLWtsZEZsUnc?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EA%B0%95%EB%8C%80%EA%B5%90%20%EA%B3%A0%EA%B3%B5%EC%8B%9C%EC%9C%84",
+   "news_title": "서강대교 도로 표지판 위 고공시위…교통 혼잡",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1bzdZZkRKUF9XUUU0ZkFiamQ1VktiX0FOVS1RSjd6ZVI3M05VTm5QTm9wdERuV1U2VUZkbS1UWmtadERLQmk2VXRLSTlCNmZhT1BHNHJ1UnB6b1hiM0c3MUdDT1VBS1U?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "12월 수출 호조",
+   "keyword": "대통령 지지율 하락",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=12%EC%9B%94%20%EC%88%98%EC%B6%9C%20%ED%98%B8%EC%A1%B0",
-   "news_title": "12월 1∼20일 수출 789억＄...올해 수출액 1조 천3백억＄ 돌파",
-   "news_source": "YTN",
-   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01eExyVUJpSDlPRk82NnFwODg5ZW1raGZtbXAtNHJuMzFWVENHejlLREwtY2diU1k3VU5oYW9mR2xNR1M1Tzg4MDZnX2ZRSkNWVVIwVmRDMDdDVWhDYmc?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%20%ED%95%98%EB%9D%BD",
+   "news_title": "지지율 하락 책임론에 말 아낀 한준호... 장관직 수행엔 \"최선 다하겠다\"",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWjFoUlBndTVkeXkxd2tXNDF1a1MwTlppSFZUbTNzYWIwYzdnclBVUjZMMzZwY3loZVFqSnhab3NibGg0b0tOYW1WWWozSC1JLUgtNkF0VHdyMTlreGdNZFN2Y0lyS0FyUVQ4em1vdnRmanhRcHIwTk54dklOUWVEbU9WRU92emVzWmdYSm1hc1M?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "한은 이익금 서민금융",
+   "keyword": "한국은행 지방 이전",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%9D%80%20%EC%9D%B4%EC%9D%B5%EA%B8%88%20%EC%84%9C%EB%AF%BC%EA%B8%88%EC%9C%B5",
-   "news_title": "정부, 한은 이익금으로 서민금융지원 검토",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/economy/economy_general/1292900.html"
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84",
+   "news_title": "이 대통령 \"한은만 지방 이전 예외 안 돼\"…당정, 정년 연장 대비 ‘상생고용추진단’ 구성",
+   "news_source": "JTBC",
+   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qenBkdWViR0VVVkpuYmNpdkRHMlZ2UWQtSGo3SllMWlpWTFctY3c2Rko2LVY1cGg4Z1JTNUJ1V0xwRDIzQTlQX2hFclZqNjJ6TTRiQg?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "선택적 모병제 추진",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%A0%ED%83%9D%EC%A0%81%20%EB%AA%A8%EB%B3%91%EC%A0%9C%20%EC%B6%94%EC%A7%84",
-   "news_title": "당정, 선택적 모병제 도입 위해 '3년 기술부사관' 신설",
-   "news_source": "SBS",
-   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902281&plink=RSSLINK&cooper=RSSREADER"
-  },
-  {
-   "rank": 6,
-   "keyword": "대통령 지지율 20대",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%2020%EB%8C%80",
-   "news_title": "李대통령 지지율 29.3%... 주간조사서 첫 20%대로 하락",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV291WGNHNldSdlBSWnpSZTVkMlRTQUNtVVpXTjVTQlRGNDI0Xy1PS2lVZWtYVFZ3VHlvRUo0RnlON1c5aG1WUjYyRFNWbkh5RkQxdWpxZkJ1NkVXUzdfSjBad1VXRm81dEFfTVktazZxMFIwODJaYUFCUjh6dUJZYlU5SUYzMk9KWXNn?oc=5"
-  },
-  {
-   "rank": 7,
-   "keyword": "장나라 200억 기부",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%82%98%EB%9D%BC%20200%EC%96%B5%20%EA%B8%B0%EB%B6%80",
-   "news_title": "‘200억 기부’ 장나라 반전…23년 만에 집 대출 3.8억 갚았다",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/025/0003574008?ntype=RANKING"
-  },
-  {
-   "rank": 8,
    "keyword": "어벤져스 둠스데이",
    "category": "연예",
    "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4",
@@ -770,28 +743,62 @@
    "news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByMzhEZTZuQ05XbU8yMmwyVEs3LUQ2U3dWN0V0dG9nWjRNaDZ3Y21NT2huLXJPZlhBbmxVUHE1ejhTb2F1Yk1tVGxwdE1IU3IzQUZEYWo5ZjZlWFg4S1hGNFNHdzBMcTRLM2M2eVJn0gFzQVVfeXFMUEdvWEZWQWRPaWt1UEstblVXLVRsZFl2cmR4MS1BaFRqMFoybjdVR0VqZTVBdlVHVXQ1bFQ5RjFhLUx2WnpmZXZMMXFGS1NMUmh3SVhDdzdMX0NpdVJOcTFVQ0dWSV9DOVl6VnNqdHdBQi1CZw?oc=5"
   },
   {
+   "rank": 6,
+   "keyword": "휴가 첫날 숨진 병장",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%9C%B4%EA%B0%80%20%EC%B2%AB%EB%82%A0%20%EC%88%A8%EC%A7%84%20%EB%B3%91%EC%9E%A5",
+   "news_title": "휴가 첫날 숨진 육군 병장…불법 채권추심 피해 정황에 경찰 수사",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/001/0016510607?ntype=RANKING"
+  },
+  {
+   "rank": 7,
+   "keyword": "대학생 총궐기",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%99%EC%83%9D%20%EC%B4%9D%EA%B6%90%EA%B8%B0",
+   "news_title": "“민주화 쟁취한 여권이 깬 민주적 절차”…대학 총궐기가 던진 3가지 질문",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BLTZuV3lXTEFZN1NFaE56TXVDeHhTVTlGMzRZYWJLNGtLaW1lTEpxU2dfbDhGaDM1VTZLcnEtNEVwc1JRaTVUUzdwbXJZUkhWZDRXckhFcm1DS2tORXBJR3hwTlRVWDhPaTdGRWpxU2hxQQ?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "대법원장 탄핵",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5",
+   "news_title": "조희대 측 \"오늘 헌재 답변서 제출...소추권 남용으로 각하돼야\"",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT2hyYkhwSGd4S1hXRmlwdGF2UnFudk1UVE1YZVd1UGJleENwRWF6ZUNvWllFcFFLVjdzRUVEN1pJc3Nsckl3eE9NYUtqSmlraGstME5vZmp0QU4xWG9QbEJ4aGlfUHBIV1lJV1FWZThrWUNJRDljWThGMmJNc3MzLWtsZEZsUnc?oc=5"
+  },
+  {
    "rank": 9,
-   "keyword": "제네시스 GV90",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4%20GV90",
-   "news_title": "현대차",
-   "news_source": "경향신문",
-   "news_url": "https://www.khan.co.kr/article/202612210910001"
+   "keyword": "해외 도피사범 송환",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EC%99%B8%20%EB%8F%84%ED%94%BC%EC%82%AC%EB%B2%94%20%EC%86%A1%ED%99%98",
+   "news_title": "靑 \"해외도피사범 집단송환 결과 곧 보고…수익도 끝까지 환수\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261221078000001"
   },
   {
    "rank": 10,
-   "keyword": "조작기소 특검 출범",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%EC%9E%91%EA%B8%B0%EC%86%8C%20%ED%8A%B9%EA%B2%80%20%EC%B6%9C%EB%B2%94",
-   "news_title": "위헌 논란에 파견 검사 한 명도 못받고… 조작기소 특검 일단 출발",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/023/0004016533?ntype=RANKING"
+   "keyword": "구광모 신년사",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EA%B5%AC%EA%B4%91%EB%AA%A8%20%EC%8B%A0%EB%85%84%EC%82%AC",
+   "news_title": "구광모 LG회장 신년사 “AI 시대, 반드시 잡아야 할 기회”…계열사·빅테크 협력 강조",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/economy/marketing/1292916.html"
   }
  ],
  "community": [
   {
-   "rank": 5,
-   "title": "저희 아빠 잘 부탁드려요…용돈 털어 직원 15명 선물 준비한 딸",
+   "rank": 6,
+   "title": "왜 있는지 모르는 진짜 사악한 암 질환.jpg",
+   "category": "생활",
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4440449088"
+  },
+  {
+   "rank": 11,
+   "title": "우리 아빠 잘 부탁드려요…직원 15명 선물 준비",
    "category": "생활",
    "source": "보배드림",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1056870&vdate="
@@ -800,7 +807,7 @@
  "counts": {
   "deals": 36,
   "trends": 10,
-  "community": 1
+  "community": 2
  },
- "digest": "8c014b443744f8ce15826efd6f227c452247a588a890c901a1987edd434b9c7d"
+ "digest": "69465f797153a0e7eff9c409e7e985b20137e9046e08bada6db5c8714cc5dacf"
 }
