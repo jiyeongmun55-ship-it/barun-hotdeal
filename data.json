@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T12:51:38+09:00",
- "updated_label": "12월 22일 12:51",
+ "updated_at": "2026-12-22T13:52:42+09:00",
+ "updated_label": "12월 22일 13:52",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -527,15 +527,24 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "헌재 재판소원 첫 선고",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%97%8C%EC%9E%AC%20%EC%9E%AC%ED%8C%90%EC%86%8C%EC%9B%90%20%EC%B2%AB%20%EC%84%A0%EA%B3%A0",
-   "news_title": "헌재, 내일 '재판소원' 첫 선고‥제도 시행 9개월만",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IRFVPWWIwcU5ENGJ4amV0VnVoUEowTDZtWTYyQjMtUHFmM1dBUXZYYXN4OE5IeG9jRVFXcTZpbGxhZUtaWHZnenRoYkhXRHZhdWVWOW1oNEhFVmF6YndLTzkzM3NkejdFTzZnam9Ydnl0MGpKY3c0QtIBeEFVX3lxTE9uSXkzblJKVzdMbGdtdnJrYkhETWJrODFVVkd5VkRmOERudVl6dnAxTXZBc2lrc0VwdkgtdGpSbFdPNnB2VDJIc1VHSHctaUtjOXBOZXQ4cUt1MDZodEp1Skl4UkNrNTEtbktUSW9fN1FjVThLNW1BOA?oc=5"
+   "keyword": "일론 머스크 주식 증여",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%A1%A0%20%EB%A8%B8%EC%8A%A4%ED%81%AC%20%EC%A3%BC%EC%8B%9D%20%EC%A6%9D%EC%97%AC",
+   "news_title": "머스크, 성탄 선물로 주식 '4조원' 쐈는데…부모들 뜻밖의 반응",
+   "news_source": "한국경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QUUVaWjlHa0piQVV0cG1NQnVnX19FYkZEX19uSkl3amJ2QU84RDVqUHc1Y1RpRGFMTkxVV21mNnBhemRUVDVBbFczQlEtVGZnVzF2ckozbnhrQQ?oc=5"
   },
   {
    "rank": 2,
+   "keyword": "한화오션 압수수색",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EC%95%95%EC%88%98%EC%88%98%EC%83%89",
+   "news_title": "[속보] 중수청, '직원 기술유출 혐의' 한화오션 거제 본사 압수수색",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/052/0002450293?ntype=RANKING"
+  },
+  {
+   "rank": 3,
    "keyword": "에일리 최시훈 이혼",
    "category": "연예",
    "link": "https://search.naver.com/search.naver?query=%EC%97%90%EC%9D%BC%EB%A6%AC%20%EC%B5%9C%EC%8B%9C%ED%9B%88%20%EC%9D%B4%ED%98%BC",
@@ -544,98 +553,96 @@
    "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaNWJSaUx3RkdNWmgtb3NVUjlrRmVaTmFXZDNVQlc3NkNScVdZX1JyNTJ5bnJyNk9pVThEUEUxSjgzdDlaQlVOWDJtRlhfUW5MVEdvMkZza1VNMTjSAWBBVV95cUxPOFhQRmNxSVBzVEk5Q1A2Mnd1NWh3MktKWEtJUWMtVkRsdVB1RXFXbTdRRnpveEI5MlE4VEw3cGJuNlQ2SGxjQmJFY3JJY3dYaHBmbmRsLXRJbWNTMHRzNFc?oc=5"
   },
   {
-   "rank": 3,
-   "keyword": "KT 로렌젠 영입",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=KT%20%EB%A1%9C%EB%A0%8C%EC%A0%A0%20%EC%98%81%EC%9E%85",
-   "news_title": "로렌젠",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261222065900007"
-  },
-  {
    "rank": 4,
-   "keyword": "미국 대중 반도체 규제",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EB%8C%80%EC%A4%91%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B7%9C%EC%A0%9C",
-   "news_title": "'엔비디아 스캔들' 이후...미 의회, AI 반도체 수출 규제 법안 통과",
-   "news_source": "BBC",
-   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RVDhGWmRxYV9nYWxJbVJaTG5WeHpYaVBlbEJtTTFQU1cwZmF2RWloX1pvVW5iMUhzZHZLbmRFYUp0d3JzbUxaOWRyX0RNUUtTN0dNeGRadFktdVg2YUHSAWNBVV95cUxPQ0tnTm5EemRFUjVsMTZpWVNXUk81WXM2R3pNVGtqQkEyQ0J1ZlFaaE5fRm1aMnpQeXczdzlXTktscVVYS1JDQ2xQZzl6RExRSTFGZVBSS1JoTDRJcnh0ZHJoY2c?oc=5"
+   "keyword": "고려대 AI 커닝 적발",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20AI%20%EC%BB%A4%EB%8B%9D%20%EC%A0%81%EB%B0%9C",
+   "news_title": "고려대 기말고사 ’함정 문항’에 딱 걸렸다…AI 부정행위 120명 발각",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96YmZIa3dGM2pBSzdRN08xVkIwTkl2Wm9tb0QxNlZhNzd0WTBZQmQwUncteW5JMDNTc3pzYW1QLTM0OTkxN1BMZ2d5SkxxMHVVQjVtWE1rT1BUZ2JIVElwQXo4dTdrek0?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "김민석 대학생 소통",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AF%BC%EC%84%9D%20%EB%8C%80%ED%95%99%EC%83%9D%20%EC%86%8C%ED%86%B5",
-   "news_title": "대학생 총궐기 D-1…김민석 “학생들과 소통 희망”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYcWVCOENPd3E2Q0xWMUVGM2kxem1LX2dybFB5UFF1aWlQSzVHdDdmV0UzdGRCdDdManNvNjlhYXZXVFNLZFpJNkpCVkhjdGhYbFFla1Z0VFJNNjhIWDg5Si00TC02SlBnWHc?oc=5"
+   "keyword": "허경환 결혼 임신 소문",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0%20%EC%86%8C%EB%AC%B8",
+   "news_title": "귀 빨개진 허경환...한 달 전 '결혼·임신' 들켰다? 무속인 예언 '소름'",
+   "news_source": "머니투데이",
+   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc0lrMUQtVnNiTTFxZlo0SkFVN0t3WndQN2duVkd5b0JQNVVLVTlLeWRLYlhlcEQ2QXUycmpwblBWN1d4RTY4WTF4VHlUUFBtb0dYU2YxNnZ0bFJjM1FiUW0xbExkQ3lvT0xGOFVfYy0zVlnSAXhBVV95cUxPR0F3Ull3em1yWFFKNHpmbVJsYjF3VVBWaW1qNTZKVExnUjdjSzZpWlBLQXFDZXhMcG9CTzdHRk5OS1FYQmlkaFZvVWJDUGZTMTd5WlRkUVM4V1JvYkJnRUFEUzlpY3kzZjZpM2VnN1RtV1pRNXBPR3k?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "흑백요리사 시즌3 라인업",
+   "keyword": "어벤져스 둠스데이",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%9D%91%EB%B0%B1%EC%9A%94%EB%A6%AC%EC%82%AC%20%EC%8B%9C%EC%A6%8C3%20%EB%9D%BC%EC%9D%B8%EC%97%85",
-   "news_title": "[흑백요리사3] 예고편에서 공개된 흑수저, 백수저 식당",
+   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4",
+   "news_title": "<어벤져스: 둠스데이> 이제 일반관에서도 쿠키 상영",
    "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4441249480"
+   "news_url": "https://theqoo.net/hot/4441231282"
   },
   {
    "rank": 7,
-   "keyword": "디지털성범죄 대응 매뉴얼",
+   "keyword": "서울광장 스케이트장 도난",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%94%94%EC%A7%80%ED%84%B8%EC%84%B1%EB%B2%94%EC%A3%84%20%EB%8C%80%EC%9D%91%20%EB%A7%A4%EB%89%B4%EC%96%BC",
-   "news_title": "없애도 다시 생기는 불법사이트…꼬리 무는 디지털성범죄",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261222031900530"
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EA%B4%91%EC%9E%A5%20%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%8A%B8%EC%9E%A5%20%EB%8F%84%EB%82%9C",
+   "news_title": "[단독] 겉옷 벗어둔 사이 '슬쩍'...서울광장 스케이트장서 휴대전화 연쇄 도난",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/437/0000526784?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "한우값 인상 전망",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%9A%B0%EA%B0%92%20%EC%9D%B8%EC%83%81%20%EC%A0%84%EB%A7%9D",
-   "news_title": "\"여보, 당장 내려놔\"…200g 들었다가 '깜짝', 한우값 내년엔 더 오른다?",
+   "keyword": "신주쿠 강남스타일 떼춤",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%8B%A0%EC%A3%BC%EC%BF%A0%20%EA%B0%95%EB%82%A8%EC%8A%A4%ED%83%80%EC%9D%BC%20%EB%96%BC%EC%B6%A4",
+   "news_title": "日 신주쿠 횡단보도서 ‘강남스타일’ 떼춤 춘 한국 여성들…비판에 “왜 민폐냐”",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/014/0005622798?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/016/0002740279?ntype=RANKING"
   },
   {
    "rank": 9,
-   "keyword": "국부펀드 하반기 투자",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EA%B5%AD%EB%B6%80%ED%8E%80%EB%93%9C%20%ED%95%98%EB%B0%98%EA%B8%B0%20%ED%88%AC%EC%9E%90",
-   "news_title": "[2027 경제] 20조+α 국부펀드 하반기 투자 착수…서비스산업 육성",
-   "news_source": "KB Think",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZakl2cmVvNVgwNnpVYllzVlFKb216N3pPRElJbVh2TmhQaTlUb3BCall6NDJzMEVPTkxHSFZGaEx0dVgzaDFud2lzQ2xTWi1WRGFvekMyRUIyWWZ5TUpKeUhXZkVKaVNKRjdWMXJDRVJvQQ?oc=5"
+   "keyword": "아내 약물 성폭행 남편 종신형",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EB%82%B4%20%EC%95%BD%EB%AC%BC%20%EC%84%B1%ED%8F%AD%ED%96%89%20%EB%82%A8%ED%8E%B8%20%EC%A2%85%EC%8B%A0%ED%98%95",
+   "news_title": "아내 약물 성폭행한 남편 '종신형'…신원 공개한 아내에 판사 \"우리 시대의 영웅\"",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/437/0000526795?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "애플 iOS 긴급 업데이트",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%A0%ED%94%8C%20iOS%20%EA%B8%B4%EA%B8%89%20%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8",
-   "news_title": "애플, iOS 27.3.1 긴급 업데이트 배포…악성 코드 실행·네트워크 공격 취약점 수정",
-   "news_source": "케이벤치",
-   "news_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YRWZ2U3NGcFNlZmxqTndJRDdvZkppUnMxR1JHVHdHbzBXX1E0QVZUQjBYSUhkYUhvOXJiTEZGRXlkMEtzVHFNNA?oc=5"
+   "keyword": "유재석 반찬가게 선행",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%EC%9E%AC%EC%84%9D%20%EB%B0%98%EC%B0%AC%EA%B0%80%EA%B2%8C%20%EC%84%A0%ED%96%89",
+   "news_title": "유재석, 망할 뻔한 반찬가게 살렸다…매주 50만원어치 주문한 사연",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/437/0000526759?ntype=RANKING"
   }
  ],
  "community": [
   {
-   "rank": 8,
-   "title": "형님들 여자친구 생일선물 추천좀 해주십쇼",
-   "category": "생활",
+   "rank": 6,
+   "title": "지피티 최신 모델 영상 생성 능력 근황 ㄷㄷ",
+   "category": "IT",
    "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612220120755241&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612220120756162&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   },
   {
    "rank": 9,
-   "title": "대학생 아들이 '영감탱이'라는 단어를 쓰는데 혼내야할까요",
+   "title": "허리 안 좋은 분들에게 꿀팁.jpg",
    "category": "생활",
    "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612220120755205&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612220120756156&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 13,
+   "title": "연말 아내를 행복하게 만드는 소소한 팁",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=28849"
   }
  ],
  "counts": {
   "deals": 27,
   "trends": 10,
-  "community": 2
+  "community": 3
  },
- "digest": "5ce4cdabf33d2d07c8d5cdd6536881e9959ba6da1c98a0376c3ab079d27568d8"
+ "digest": "54a00e699ef667030d4bf6a8a9ba80a7f4f1c0a1f81d7ec31f35f87c28890826"
 }
