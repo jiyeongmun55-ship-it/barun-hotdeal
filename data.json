@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T06:39:12+09:00",
- "updated_label": "12월 23일 06:39",
+ "updated_at": "2026-12-23T07:41:26+09:00",
+ "updated_label": "12월 23일 07:41",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -527,108 +527,136 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "이화여대 탄핵 규탄 결의",
+   "keyword": "충남 서천 지진 발생",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%ED%99%94%EC%97%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%20%EA%B2%B0%EC%9D%98",
-   "news_title": "이화여대도 '조희대 탄핵소추 규탄' 결의안 가결…찬성률 85.2%(종합)",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4441955462"
+   "link": "https://search.naver.com/search.naver?query=%EC%B6%A9%EB%82%A8%20%EC%84%9C%EC%B2%9C%20%EC%A7%80%EC%A7%84%20%EB%B0%9C%EC%83%9D",
+   "news_title": "충남 서천서 규모 3.6 지진‥중대본 '비상 1단계' 발령",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rVmpoczd0emtPNUFzVFpzLVo1dDdVVTN3UnJEeVJDQXpGSXk0N09JSHFpdnNGcW9pMXk5YzdXOXpZRDA0eV9MUHNLenRjbUtfT0FFTV9SbXdhdk40UDVOdXdZWXJOU3ctd0Y2WTdjQnpyZUtySkp6RNIBeEFVX3lxTE5adHZub01ZbW0zN3dEamxyQU12UGF2Mkt1RlJrWUpxZXhrWF9sRjNQUDVEX1JpczlfUGtXbmdXZkVyMHlEb2lyNVgybzU2TWRhYVdMM0I5Tl9OMkxJYkFmNkx2SUhTcnNtemtiX3Mxa3l5U3plM1dpTQ?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "최시훈 에일리 이혼 발표",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%EC%8B%9C%ED%9B%88%20%EC%97%90%EC%9D%BC%EB%A6%AC%20%EC%9D%B4%ED%98%BC%20%EB%B0%9C%ED%91%9C",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
+   "keyword": "대법원장 탄핵 규탄 대학가",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%20%EB%8C%80%ED%95%99%EA%B0%80",
+   "news_title": "서강대·서울대·경희대·단국대·이대…‘대법원장 탄핵 규탄’ 결의 이어져",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/society/society_general/1293259.html"
   },
   {
    "rank": 3,
-   "keyword": "코스피 5000 전망",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%205000%20%EC%A0%84%EB%A7%9D",
-   "news_title": "코스피 5000대인데 \"5만도 간다\"…존리 대표가 내건 조건은",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/014/0005623107?ntype=RANKING"
+   "keyword": "AI 윤리 및 오류 논란",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=AI%20%EC%9C%A4%EB%A6%AC%20%EB%B0%8F%20%EC%98%A4%EB%A5%98%20%EB%85%BC%EB%9E%80",
+   "news_title": "‘사람이 만들었다’는 인증도 베끼는 AI",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iUVlBRDBNNmhQUFJ5TkNjS0lPREhxY0tuYkNMRUNHT1FCNEdwWWdHZkRSZHdiUnJROTNDVFB3Z3BJbjlVZnRzTG9VbnRKdDgxVDNxeWtrYU5qOXhtZDRnV0hva3ZXQmFCWG1J?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "황성빈 활약상",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%ED%99%A9%EC%84%B1%EB%B9%88%20%ED%99%9C%EC%95%BD%EC%83%81",
-   "news_title": "황성빈",
-   "news_source": "국제신문",
-   "news_url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261222.22013006822"
+   "keyword": "스페이스X 로켓 회수",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%20%EB%A1%9C%EC%BC%93%20%ED%9A%8C%EC%88%98",
+   "news_title": "스페이스X 로켓 1·2단 전부 회수 첫 성공‥완전 재사용 길 열었다",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56V0UwclRraS04Mm1saG5HT25DZzZqTktGMUJqR2w0OGVLMFRTcXoyNXpUXzVsMU5PLUR6RzVxbEtOcWNYSW12Yk1WOUlvbEs5UmY2eklXRk1JY0RUeVhOTW15UVV3ODRjeFI5ODZTTk1FNTYzNEHSAXZBVV95cUxOeXo5MzF3cHB6UENCOXRQazJmQ0lBNEttakdhQ1dHVlZUSFU1Mk5yVXJ6TVVpV1VoZmpMT0tTc01KYTZOczMyU0tXV2hGdTF5RWJLLS1KbzZnR29Ya3pRNF9xQm41LWM1bmtOWllkY0pMLUZ6VldR?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "서천 규모 3.6 지진",
+   "keyword": "선관위 투표록 조작 구속",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%B2%9C%20%EA%B7%9C%EB%AA%A8%203.6%20%EC%A7%80%EC%A7%84",
-   "news_title": "충남 서천 동쪽 9㎞서 규모 3.6 지진…올해 한반도 최대 규모(종합)",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/003/0014400909?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EC%84%A0%EA%B4%80%EC%9C%84%20%ED%88%AC%ED%91%9C%EB%A1%9D%20%EC%A1%B0%EC%9E%91%20%EA%B5%AC%EC%86%8D",
+   "news_title": "[속보]‘투표록 조작’ 선관위 직원 1명 구속…이번에도 2명은 기각",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RVhEaW5SVmk1SVhXMktUNE5jQ09MTy04RzdzVmR0V2ZjVzd0bnFoeUFzVVRMSEo4X05MUjU1ZUNheGsxeDVZUEY2UmNOaTEzQkxQTjZTYnVpZ9IBX0FVX3lxTE1NVTRrdS1vTGlSV1gtd2toZ3A5Sy1YYXpEOXZSYnhBYmgtTHAwSTlMQVVpT08xYmg5bGRHQ1RQcVNoZUVYZ1BHd3NJWnVMQV92aWd0WWZESjE0Wkc5MTQw?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "서울대 대법원장 탄핵 규탄",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84",
-   "news_title": "[르포] 패딩·과잠 입고 2년 만에 열린 서울대 학생총회…자정 넘어 '曺 탄핵소추 규탄' 결의(종합) [초유의 대법원장 탄핵]",
+   "keyword": "이마트 권고사직 노사 갈등",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%EA%B6%8C%EA%B3%A0%EC%82%AC%EC%A7%81%20%EB%85%B8%EC%82%AC%20%EA%B0%88%EB%93%B1",
+   "news_title": "“사원·대리급도 나가라?” “그건 아니고”…이마트, 권고사직 추진에 ‘노사 충돌’",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/014/0005623359?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/009/0005781522?ntype=RANKING"
   },
   {
    "rank": 7,
-   "keyword": "지하철 성추행 오해 민원",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%ED%95%98%EC%B2%A0%20%EC%84%B1%EC%B6%94%ED%96%89%20%EC%98%A4%ED%95%B4%20%EB%AF%BC%EC%9B%90",
-   "news_title": "“만원 지하철서 성추행범 오해 받아…남녀 열차 분리해달라” 민원",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/020/0003771689?ntype=RANKING"
+   "keyword": "한준호 국회 망신살 논란",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%A4%80%ED%98%B8%20%EA%B5%AD%ED%9A%8C%20%EB%A7%9D%EC%8B%A0%EC%82%B4%20%EB%85%BC%EB%9E%80",
+   "news_title": "국회 나온 한준호…중고생 앞에서도 아수라장",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905647&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 8,
-   "keyword": "AI 해킹 공포 대비",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=AI%20%ED%95%B4%ED%82%B9%20%EA%B3%B5%ED%8F%AC%20%EB%8C%80%EB%B9%84",
-   "news_title": "\"현금 챙기고 가족 암호 정하세요\"‥AI 해킹 공포",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/214/0001543818?ntype=RANKING"
+   "keyword": "불법 음란사이트 집중 단속",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%B6%88%EB%B2%95%20%EC%9D%8C%EB%9E%80%EC%82%AC%EC%9D%B4%ED%8A%B8%20%EC%A7%91%EC%A4%91%20%EB%8B%A8%EC%86%8D",
+   "news_title": "이거 많이 알려졌으면. 올해 관계부처 협동으로 야코뿐아니라 불법음란사이트 운영자 총41명 검거하고 76개사이트 폐쇄",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4441773582"
   },
   {
    "rank": 9,
-   "keyword": "가수 이범학 스트레일리 체납",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%88%98%20%EC%9D%B4%EB%B2%94%ED%95%99%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%BC%EB%A6%AC%20%EC%B2%B4%EB%82%A9",
-   "news_title": "가수 이범학 2.5억-前롯데투수 스트레일리 8억 체납",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/020/0003771638?ntype=RANKING"
+   "keyword": "유로화 급락 환율 위기",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%EB%A1%9C%ED%99%94%20%EA%B8%89%EB%9D%BD%20%ED%99%98%EC%9C%A8%20%EC%9C%84%EA%B8%B0",
+   "news_title": "유로화, 올해 9% 급락해 11년 만에 최대 낙폭…“내년 ‘1유로=1달러’ 붕괴 가능성”",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/international/international_general/1293258.html"
   },
   {
    "rank": 10,
-   "keyword": "아내 흉기 살해 70대",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EB%82%B4%20%ED%9D%89%EA%B8%B0%20%EC%82%B4%ED%95%B4%2070%EB%8C%80",
-   "news_title": "아내 88차례 찔러 '흉기살해' 70대 남성 \"칼은 부부관계 상징물일 뿐\"",
+   "keyword": "일본 1인당 GDP 추월",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%201%EC%9D%B8%EB%8B%B9%20GDP%20%EC%B6%94%EC%9B%94",
+   "news_title": "일본, 1인당 GDP 3년 만에 한국 추월…불과 6달러 차이",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/660/0000124180?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/437/0000526925?ntype=RANKING"
   }
  ],
  "community": [
   {
-   "rank": 6,
-   "title": "Ai로 만든 나홀로집에 전체 애니버전 ㄷㄷㄷㄷㄷ",
-   "category": "IT",
+   "rank": 4,
+   "title": "일일음주 리뷰 포케노 싱글 캐스크 세찌",
+   "category": "생활",
    "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493517&_dcbest=1&page=1"
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493543&_dcbest=1&page=1"
+  },
+  {
+   "rank": 5,
+   "title": "아이폰 듀오 하루 사용기",
+   "category": "IT",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19313258?od=T31&po=0&category=0&groupCd="
+  },
+  {
+   "rank": 7,
+   "title": "렌트카로 모델X 4일간 타봤습니다",
+   "category": "IT",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120766995&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 8,
+   "title": "출근길 7km 러닝 인증",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120766986&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 10,
+   "title": "육아휴직 쓰고 왜이리 힘들까요?",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=baby&no=54603"
   }
  ],
  "counts": {
   "deals": 27,
   "trends": 10,
-  "community": 1
+  "community": 5
  },
- "digest": "68b0aa10b35ef03c460f84936dc1c99238b3e2312447d5cb2f781ec71be3d110"
+ "digest": "5a9015b2a389536aae7688fe5722e315a6a0f437608fca18bd7b76afcac6c7df"
 }
