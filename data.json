@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T23:53:44+09:00",
- "updated_label": "12월 22일 23:53",
+ "updated_at": "2026-12-23T00:50:04+09:00",
+ "updated_label": "12월 23일 00:50",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -527,115 +527,108 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "서울대 학생총회",
+   "keyword": "서울대 서강대 학생총회",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C",
-   "news_title": "[속보] 서울대도 학생총회 개의...1642명 모였다",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNam82UXpjMDFnU0taOUN5dlVzQ21YRHFjYmNLTkR5OHB0N3VwQVIxelBEOENLYWJBSUNHcl9TNXRraHEybzdBQ2xlZ3RBTTUtQW9NMzFHQzZyTzFlZDF0d09NU3dwMC1TTnItRm5kdEdINm1sMm5xN3l3M3J3VWJKdnJzdXhJOUxLdm1sdC02TVM?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EB%8C%80%20%EC%84%9C%EA%B0%95%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C",
+   "news_title": "서울대, ‘조희대 탄핵 논의’ 학생총회 개의",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZaVdOdVVDSTZOR3h4aWo0Wjdpd1Bpa255dUZPUTJFa0tfcmw3WGtZT1ZPd1ZRX0RSZ0t5OWRjcUpjdFZFbmdsQW50LWlsSmVDSXE1aGRMR3IzVExEbnNiaWM4bjZWZTFzUnhvUlZxLUs3UQ?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "푸바오 동생들 근황",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%ED%91%B8%EB%B0%94%EC%98%A4%20%EB%8F%99%EC%83%9D%EB%93%A4%20%EA%B7%BC%ED%99%A9",
-   "news_title": "中 돌아간 '푸바오' 동생들 영상 공개…경계심 줄고 식욕 늘어",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261222185500083"
+   "keyword": "오픈AI 앤트로픽 고성능 요금",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%98%A4%ED%94%88AI%20%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%EA%B3%A0%EC%84%B1%EB%8A%A5%20%EC%9A%94%EA%B8%88",
+   "news_title": "“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/009/0005781524?ntype=RANKING"
   },
   {
    "rank": 3,
-   "keyword": "선관위 투표록 위조 구속",
+   "keyword": "충남 서천 지진 발생",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%A0%EA%B4%80%EC%9C%84%20%ED%88%AC%ED%91%9C%EB%A1%9D%20%EC%9C%84%EC%A1%B0%20%EA%B5%AC%EC%86%8D",
-   "news_title": "'투표록 위·변조' 선관위 직원 1명 구속...2명 영장 기각",
-   "news_source": "YTN",
-   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrZWlSaUJrRnBnV3lzSzhLSkRwRnVCdG5ORzdmdjlKWG9MSi1qMEI5cDlIQ0Jhcm1oZFdlSThZbXViOTc1TEQ5YUw5N181UkNNZ3R2MnZHV0wwcmtramc?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%B6%A9%EB%82%A8%20%EC%84%9C%EC%B2%9C%20%EC%A7%80%EC%A7%84%20%EB%B0%9C%EC%83%9D",
+   "news_title": "충남 서천서 밤중 규모 3.6 지진…'거의 모든 사람이 느낄 진동'(종합)",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261222186952530"
   },
   {
    "rank": 4,
-   "keyword": "우크라이나 탄도미사일 타격",
+   "keyword": "이언주 탄핵 철회 주장",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%ED%83%84%EB%8F%84%EB%AF%B8%EC%82%AC%EC%9D%BC%20%ED%83%80%EA%B2%A9",
-   "news_title": "젤렌스키 “자체 개발 탄도미사일, 러 목표물 타격 첫 성공”",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOEtJQ292M3o3aGhXRF83VEFRS2lzWTcyWlI2ZDE4S2ZMWWE2dFNlLThLdzh0Y25XZ1U2VjNyNGlsLWtOS0tmbGVvbzBjeXdSeHpVNzBlbWxyUdIBX0FVX3lxTE84RjFidTM2eGVMUjJaT29BVkNnWXBKaFZTWmljT2hfMHFUcXBVRlBVckpwaG1ydTc0THhxMGI5bzdyRFpNanllekdTYTFUMWRsWm92d25VZnlfNjhyU1M4?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%96%B8%EC%A3%BC%20%ED%83%84%ED%95%B5%20%EC%B2%A0%ED%9A%8C%20%EC%A3%BC%EC%9E%A5",
+   "news_title": "이언주, 의총서 “탄핵 철회해야”…與 강경파 “당론은 혼연일체”",
+   "news_source": "동아일보",
+   "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55dGs1YjdPUXM2NVJjbmFIUWd3Z09JYTFFSjZvTV92cUJTMXo0ZGtYSUVOay1tQnhoMXItU25RMHEzd1BhR3JXOXUyMFFETkVPUW5Mc1U1MjZiQmxqc2MxX3F2UEJjWGtkZDhlZWVtS1VvWnMtSmg00gFmQVVfeXFMUHU3dnpOamxkbGhqazNsWWFSNVpxR2o0ZU5CelF2QTBHS1hXeW50cUVWTTRDWTBta2tXTXppS0pZaVNJUDhjUnBoUm9GNk5CanpIQVh2em5EbXlaYWs1OEM5YmtiZ2hB?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "현대차 주가 폭등",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%98%84%EB%8C%80%EC%B0%A8%20%EC%A3%BC%EA%B0%80%20%ED%8F%AD%EB%93%B1",
-   "news_title": "모처럼 불 뿜은 현대차 주가…'아틀라스' 기대감 따져보니",
-   "news_source": "연합인포맥스",
-   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0T1c3c3pZQ3F2VGZseTFOeG9fcHZidDZvR24zYkxLNDI3Nnl5b01DenFPUVdCc3FwalVFbzFfMkJLYVByZmhDOGVySFBRMUhFRkdCY0hHdWRLOWJ6aFFLRXVIcDVJS2k0S1hmS015OFI?oc=5"
+   "keyword": "선관위 투표록 조작 의혹",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%A0%EA%B4%80%EC%9C%84%20%ED%88%AC%ED%91%9C%EB%A1%9D%20%EC%A1%B0%EC%9E%91%20%EC%9D%98%ED%98%B9",
+   "news_title": "‘투표록 조작’ 선관위 직원 1명 구속…2명은 기각",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdkZRWFZkZDNOeDJfemg3SkY5dVl0X1IxZ0NTMnhvaTZZNkxmd0VzZExMdU8yTDBucDFYWkplZEhRZWpkcEsyOFQ2MjdlU201SFd3SlFZSF9LT3FqMXdsMlRtblJhZC0xSVo1bXRtMkF6dXVBTVF4VGIzUkk3OVlmdDdLekdtTXM?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "겨울철 최강 한파 예고",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%EC%B2%A0%20%EC%B5%9C%EA%B0%95%20%ED%95%9C%ED%8C%8C%20%EC%98%88%EA%B3%A0",
-   "news_title": "-40도 북극 한기 내려온다…성탄절 연휴, 올겨울 최강 한파",
+   "keyword": "이승환 손배소 패소",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%8A%B9%ED%99%98%20%EC%86%90%EB%B0%B0%EC%86%8C%20%ED%8C%A8%EC%86%8C",
+   "news_title": "“이혼 당하고, 선동꾼 인생”…가수 이승환 손배소 패소",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/025/0003574371?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/005/0001892773?ntype=RANKING"
   },
   {
    "rank": 7,
-   "keyword": "에일리 신혼집 매각",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%90%EC%9D%BC%EB%A6%AC%20%EC%8B%A0%ED%98%BC%EC%A7%91%20%EB%A7%A4%EA%B0%81",
-   "news_title": "'이혼' 에일리, 최시훈과 공동명의 신혼집 나왔다…\"협의 마쳐\"",
-   "news_source": "머니투데이",
-   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYazdRTFNIQnpJazBDVEFIcHRDZnVQYkoyT1hwa0lTTDZLT1h2aG9WLVcxR2g3U213cUhNbThFR1kyRTBVcnVRQnpHb0NWOTdNQXZ4RHVEcjJCUFdzTUk2SHFoVEJTNzlNM3VHYzVSTEtOQWc?oc=5"
+   "keyword": "KB국민은행 직원 배임",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=KB%EA%B5%AD%EB%AF%BC%EC%9D%80%ED%96%89%20%EC%A7%81%EC%9B%90%20%EB%B0%B0%EC%9E%84",
+   "news_title": "KB국민은행, 한 달 만에 또 금융사고…이번엔 직원 배임 36억원 규모",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/005/0001892842?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "엑스박스 먹통 장애",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%91%EC%8A%A4%EB%B0%95%EC%8A%A4%20%EB%A8%B9%ED%86%B5%20%EC%9E%A5%EC%95%A0",
-   "news_title": "엑스박스 또 먹통…콘솔·PC·모바일 한꺼번에 막혀",
-   "news_source": "콕스뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIZ05zY3NhcGVHTFU5R3NicHl3MEdpd2RacEQ4a0JNYkpYT3BKRlc3STd3U2pXWXZqMUpZV2g0OW55SzUzaXFYcjFEaHRmWks4eDNmLVRXMHZuaVhUM2JhNnY3eVJ0dWhsbmc?oc=5"
+   "keyword": "고독한 미식가 노다 게이이치 별세",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%8F%85%ED%95%9C%20%EB%AF%B8%EC%8B%9D%EA%B0%80%20%EB%85%B8%EB%8B%A4%20%EA%B2%8C%EC%9D%B4%EC%9D%B4%EC%B9%98%20%EB%B3%84%EC%84%B8",
+   "news_title": "‘고독한 미식가’ 오프닝 연 노다 게이이치 별세…향년 83세",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/009/0005781496?ntype=RANKING"
   },
   {
    "rank": 9,
-   "keyword": "포켓몬 카드 7500만원",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%ED%8F%AC%EC%BC%93%EB%AA%AC%20%EC%B9%B4%EB%93%9C%207500%EB%A7%8C%EC%9B%90",
-   "news_title": "\"유품 정리하다 나왔다\"…25년 전 포켓몬 카드 한 상자에 7500만원",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/018/0006429550?ntype=RANKING"
+   "keyword": "국방 기술 이전 규제 완화",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B5%AD%EB%B0%A9%20%EA%B8%B0%EC%88%A0%20%EC%9D%B4%EC%A0%84%20%EA%B7%9C%EC%A0%9C%20%EC%99%84%ED%99%94",
+   "news_title": "미, 한국 등 동맹국에 ‘국방 기술 이전’ 규제 완화…내년 2월 시행",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/international/america/1293248.html"
   },
   {
    "rank": 10,
-   "keyword": "이지혜 리센느 무대 취소",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A7%80%ED%98%9C%20%EB%A6%AC%EC%84%BC%EB%8A%90%20%EB%AC%B4%EB%8C%80%20%EC%B7%A8%EC%86%8C",
-   "news_title": "8살 딸, 악플 노출 안돼\"...이지혜, 리센느와 합동 무대 취소",
-   "news_source": "인벤",
-   "news_url": "https://www.inven.co.kr/board/webzine/2097/2766572"
+   "keyword": "우유팩 분리배출 의무화",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%9A%B0%EC%9C%A0%ED%8C%A9%20%EB%B6%84%EB%A6%AC%EB%B0%B0%EC%B6%9C%20%EC%9D%98%EB%AC%B4%ED%99%94",
+   "news_title": "다음달부터 시행되는 우유팩 분리배출 의무화 155",
+   "news_source": "뽐뿌",
+   "news_url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10233396"
   }
  ],
  "community": [
   {
-   "rank": 10,
-   "title": "이게 방 정리하다 나온 게이밍 유물이라고 함...",
-   "category": "IT",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493376&_dcbest=1&page=1"
-  },
-  {
-   "rank": 11,
-   "title": "요즘 아침에 차 타기가 제일 힘드네요",
+   "rank": 7,
+   "title": "어쩌다보니 삼냥이 집사가 되었습니다",
    "category": "생활",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19313139?od=T31&po=0&category=0&groupCd="
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120765729&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   }
  ],
  "counts": {
   "deals": 27,
   "trends": 10,
-  "community": 2
+  "community": 1
  },
- "digest": "3782c2ed12aee49f68c7f06bddd2ce581f8d2b248d575d9873a932a125d9b4d5"
+ "digest": "7bdd76eff8b7e07d3b002595e5ae2525400863a2beb1e4a177ebd55d054f3a81"
 }
