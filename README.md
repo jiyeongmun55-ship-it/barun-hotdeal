@@ -26,23 +26,44 @@
 
 ## 내 쿠팡 파트너스 링크 넣는 법
 
-`links.json` 의 `links` 안에 `"상품번호": "내 제휴 링크"` 형식으로 추가하면
-그 상품의 **쿠팡에서 보기** 버튼이 내 링크로 바뀝니다. 상품번호는 `data.json` 의
-`product_id` 와 같습니다.
+`links.json` 의 `links` 에 상품번호와 내 제휴 링크를 넣으면 그 상품의 **쿠팡에서 보기** 버튼이
+내 링크로 바뀝니다. 여기에 없는 상품은 쿠팡 상품 페이지
+(`https://www.coupang.com/vp/products/{상품번호}`)로 연결되고, 수수료는 발생하지 않습니다.
 
-```json
-{
-  "links": {
-    "2310625403": "https://link.coupang.com/a/내링크",
-    "9782699655": "https://link.coupang.com/a/내링크2"
-  }
-}
-```
+**원본 상품 목록은 매일 아침 8시 반쯤 거의 통째로 바뀝니다**(2026년 12월 18~22일 기록 기준).
+그래서 링크는 아침 갱신 뒤에 그날 상품으로 만드는 편이 좋습니다.
 
-- `links.json` 에 없는 상품은 쿠팡 상품 페이지
-  (`https://www.coupang.com/vp/products/{상품번호}`)로 연결됩니다. 이 경우 수수료는 발생하지 않습니다.
-- 다른 사람의 제휴 링크(`link.coupang.com/...`)는 이 저장소에 넣지 마세요. 수수료가 그 사람에게 갑니다.
-- 상품은 매일 바뀌므로, 자주 노출되는 상품 위주로 링크를 채워 두면 됩니다.
+1. 저장소를 최신으로 받고, 어떤 상품부터 채울지 봅니다.
+
+   ```bash
+   git pull
+   python3 scripts/links_needed.py                    # 위에서 10개
+   python3 scripts/links_needed.py --form > 내링크.txt  # 빈 양식으로 저장
+   ```
+
+   지금 사이트에 나오는데 내 링크가 없는 상품만, 오래 나온 순서(같으면 할인율 순서)로 나옵니다.
+2. 쿠팡 파트너스에 로그인해 상품 주소로 링크를 만들고, `내링크.txt` 의 상품번호 뒤에 붙여 넣습니다.
+   못 만든 상품은 비워 두면 됩니다.
+
+   ```
+   1234567890 https://link.coupang.com/a/내링크
+   ```
+
+3. 넣고, 검사하고, 올립니다.
+
+   ```bash
+   python3 scripts/add_links.py 내링크.txt
+   python3 scripts/check_json.py
+   git add links.json && git commit -m "내 쿠팡 링크 추가" && git push
+   ```
+
+- 한 줄이라도 잘못되면 어느 줄이 왜 틀렸는지 알려 주고 `links.json` 은 그대로 둡니다. 일반 쿠팡 주소,
+  잘린 링크, 사이트에 나온 적 없는 상품번호, 서로 다른 상품에 똑같이 붙인 링크를 걸러 냅니다.
+- 이미 있는 링크를 바꾸려면 `--replace`, 저장하지 않고 검사만 하려면 `--dry-run` 을 붙입니다.
+- 짧은 링크(`link.coupang.com/a/...`)는 주소만 보고 누구의 링크인지, 어떤 상품인지 알 수 없습니다.
+  **내 계정에서 만든 링크인지, 상품과 짝이 맞는지** 직접 확인하세요. 다른 사람의 링크를 넣으면 수수료가 그 사람에게 갑니다.
+- 확인하려고 내 링크를 직접 누르지 마세요. 클릭 집계가 틀어집니다. 스크립트도 링크를 열지 않습니다.
+- `links.json` 을 손으로 고쳐도 됩니다. 모양은 `"links": { "상품번호": "내 제휴 링크" }` 입니다.
 
 ## 토스 쉐어링크 버튼 넣는 법
 
@@ -167,6 +188,9 @@ python3 scripts/make_icons.py           # 아이콘 PNG 다시 만들기
 | `links.json` | 상품번호 → 내 쿠팡 파트너스 링크 |
 | `price_history.json` | 상품별 가격 기록 (자동 생성, 최저가 판단용) |
 | `scripts/fetch_deals.py` | 데이터 수집 스크립트 (파이썬 표준 라이브러리만 사용) |
+| `scripts/links_needed.py` | 내 쿠팡 링크가 없는 상품을 우선순위대로 보여 줌 |
+| `scripts/add_links.py` | '상품번호 링크' 여러 줄을 `links.json` 에 넣음 |
+| `tests/` | 위 두 스크립트 시험 (`python3 -m unittest discover tests`) |
 | `icons/` | 홈 화면 아이콘 |
 | `.github/workflows/update-deals.yml` | 매시간 자동 갱신 |
 
