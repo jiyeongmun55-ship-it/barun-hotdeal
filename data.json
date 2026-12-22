@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T13:52:42+09:00",
- "updated_label": "12월 22일 13:52",
+ "updated_at": "2026-12-22T14:51:16+09:00",
+ "updated_label": "12월 22일 14:51",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -527,122 +527,100 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "일론 머스크 주식 증여",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%A1%A0%20%EB%A8%B8%EC%8A%A4%ED%81%AC%20%EC%A3%BC%EC%8B%9D%20%EC%A6%9D%EC%97%AC",
-   "news_title": "머스크, 성탄 선물로 주식 '4조원' 쐈는데…부모들 뜻밖의 반응",
-   "news_source": "한국경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QUUVaWjlHa0piQVV0cG1NQnVnX19FYkZEX19uSkl3amJ2QU84RDVqUHc1Y1RpRGFMTkxVV21mNnBhemRUVDVBbFczQlEtVGZnVzF2ckozbnhrQQ?oc=5"
-  },
-  {
-   "rank": 2,
-   "keyword": "한화오션 압수수색",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EC%95%95%EC%88%98%EC%88%98%EC%83%89",
-   "news_title": "[속보] 중수청, '직원 기술유출 혐의' 한화오션 거제 본사 압수수색",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/052/0002450293?ntype=RANKING"
-  },
-  {
-   "rank": 3,
-   "keyword": "에일리 최시훈 이혼",
+   "keyword": "에일리 이혼",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%90%EC%9D%BC%EB%A6%AC%20%EC%B5%9C%EC%8B%9C%ED%9B%88%20%EC%9D%B4%ED%98%BC",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%90%EC%9D%BC%EB%A6%AC%20%EC%9D%B4%ED%98%BC",
    "news_title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
    "news_source": "연합뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaNWJSaUx3RkdNWmgtb3NVUjlrRmVaTmFXZDNVQlc3NkNScVdZX1JyNTJ5bnJyNk9pVThEUEUxSjgzdDlaQlVOWDJtRlhfUW5MVEdvMkZza1VNMTjSAWBBVV95cUxPOFhQRmNxSVBzVEk5Q1A2Mnd1NWh3MktKWEtJUWMtVkRsdVB1RXFXbTdRRnpveEI5MlE4VEw3cGJuNlQ2SGxjQmJFY3JJY3dYaHBmbmRsLXRJbWNTMHRzNFc?oc=5"
   },
   {
+   "rank": 2,
+   "keyword": "앤트로픽 클로드 5.6",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%ED%81%B4%EB%A1%9C%EB%93%9C%205.6",
+   "news_title": "앤트로픽 ‘클로드 5.6’ 공개…성능 높이고 가격 동결",
+   "news_source": "매일경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4VzlFbDBtNktRa09KeWVCdzRPRDZidnpKTHNKR09XanRhbnBCWFpEejc3cVYyd25LTDNhb0FtOU5WSnN4a2FyRzRzSnlnUQ?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "한화오션 압수수색",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EC%95%95%EC%88%98%EC%88%98%EC%83%89",
+   "news_title": "중수청, 한화오션 압수수색…삼성중공업 기술 유출 의혹",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/society/society_general/1293121.html"
+  },
+  {
    "rank": 4,
-   "keyword": "고려대 AI 커닝 적발",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20AI%20%EC%BB%A4%EB%8B%9D%20%EC%A0%81%EB%B0%9C",
-   "news_title": "고려대 기말고사 ’함정 문항’에 딱 걸렸다…AI 부정행위 120명 발각",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96YmZIa3dGM2pBSzdRN08xVkIwTkl2Wm9tb0QxNlZhNzd0WTBZQmQwUncteW5JMDNTc3pzYW1QLTM0OTkxN1BMZ2d5SkxxMHVVQjVtWE1rT1BUZ2JIVElwQXo4dTdrek0?oc=5"
+   "keyword": "성심당 임신부 혜택",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%EC%8B%AC%EB%8B%B9%20%EC%9E%84%EC%8B%A0%EB%B6%80%20%ED%98%9C%ED%83%9D",
+   "news_title": "성심당 당분간 임신부 패스 동반자 혜택 중단",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4441384205"
   },
   {
    "rank": 5,
-   "keyword": "허경환 결혼 임신 소문",
+   "keyword": "흑백요리사 시즌3",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0%20%EC%86%8C%EB%AC%B8",
-   "news_title": "귀 빨개진 허경환...한 달 전 '결혼·임신' 들켰다? 무속인 예언 '소름'",
-   "news_source": "머니투데이",
-   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc0lrMUQtVnNiTTFxZlo0SkFVN0t3WndQN2duVkd5b0JQNVVLVTlLeWRLYlhlcEQ2QXUycmpwblBWN1d4RTY4WTF4VHlUUFBtb0dYU2YxNnZ0bFJjM1FiUW0xbExkQ3lvT0xGOFVfYy0zVlnSAXhBVV95cUxPR0F3Ull3em1yWFFKNHpmbVJsYjF3VVBWaW1qNTZKVExnUjdjSzZpWlBLQXFDZXhMcG9CTzdHRk5OS1FYQmlkaFZvVWJDUGZTMTd5WlRkUVM4V1JvYkJnRUFEUzlpY3kzZjZpM2VnN1RtV1pRNXBPR3k?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%9D%91%EB%B0%B1%EC%9A%94%EB%A6%AC%EC%82%AC%20%EC%8B%9C%EC%A6%8C3",
+   "news_title": "[흑백요리사3] 예고편에서 공개된 흑수저, 백수저 식당",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4441249480"
   },
   {
    "rank": 6,
    "keyword": "어벤져스 둠스데이",
    "category": "연예",
    "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%B2%A4%EC%A0%B8%EC%8A%A4%20%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4",
-   "news_title": "<어벤져스: 둠스데이> 이제 일반관에서도 쿠키 상영",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4441231282"
+   "news_title": "'어벤져스: 둠스데이', SCREENX·4DX 글로벌 오프닝 3300만달러…역대 최고",
+   "news_source": "뉴스핌",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvZjdEZjduajNwQnR0UEQtLVBjS1JQaFZNVkZfM2p1UU5JMHFjQjhzTTFyby1RNmc0SmNVaDBiZ3ZKMHJSNnZVV244VF85cGtZazNRNDQzazV4dw?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "서울광장 스케이트장 도난",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EA%B4%91%EC%9E%A5%20%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%8A%B8%EC%9E%A5%20%EB%8F%84%EB%82%9C",
-   "news_title": "[단독] 겉옷 벗어둔 사이 '슬쩍'...서울광장 스케이트장서 휴대전화 연쇄 도난",
+   "keyword": "겨울 최강 한파",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%20%EC%B5%9C%EA%B0%95%20%ED%95%9C%ED%8C%8C",
+   "news_title": "-40도 북극 한기 내려온다…성탄절 연휴, 올겨울 최강 한파",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/437/0000526784?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/025/0003574371?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "신주쿠 강남스타일 떼춤",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%8B%A0%EC%A3%BC%EC%BF%A0%20%EA%B0%95%EB%82%A8%EC%8A%A4%ED%83%80%EC%9D%BC%20%EB%96%BC%EC%B6%A4",
-   "news_title": "日 신주쿠 횡단보도서 ‘강남스타일’ 떼춤 춘 한국 여성들…비판에 “왜 민폐냐”",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/016/0002740279?ntype=RANKING"
+   "keyword": "고독한 미식가 성우 별세",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%8F%85%ED%95%9C%20%EB%AF%B8%EC%8B%9D%EA%B0%80%20%EC%84%B1%EC%9A%B0%20%EB%B3%84%EC%84%B8",
+   "news_title": "인기 일드 '고독한 미식가' 성우 노다 게이이치 별세",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261222114200009"
   },
   {
    "rank": 9,
-   "keyword": "아내 약물 성폭행 남편 종신형",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EB%82%B4%20%EC%95%BD%EB%AC%BC%20%EC%84%B1%ED%8F%AD%ED%96%89%20%EB%82%A8%ED%8E%B8%20%EC%A2%85%EC%8B%A0%ED%98%95",
-   "news_title": "아내 약물 성폭행한 남편 '종신형'…신원 공개한 아내에 판사 \"우리 시대의 영웅\"",
+   "keyword": "담뱃갑 경고문구 강화",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EB%8B%B4%EB%B1%83%EA%B0%91%20%EA%B2%BD%EA%B3%A0%EB%AC%B8%EA%B5%AC%20%EA%B0%95%ED%99%94",
+   "news_title": "“폐암으로 가는 길”→“흡연의 끝은 폐암”…담뱃갑 경고 문구 강화",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/437/0000526795?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/028/0002837981?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "유재석 반찬가게 선행",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%EC%9E%AC%EC%84%9D%20%EB%B0%98%EC%B0%AC%EA%B0%80%EA%B2%8C%20%EC%84%A0%ED%96%89",
-   "news_title": "유재석, 망할 뻔한 반찬가게 살렸다…매주 50만원어치 주문한 사연",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/437/0000526759?ntype=RANKING"
-  }
- ],
- "community": [
-  {
-   "rank": 6,
-   "title": "지피티 최신 모델 영상 생성 능력 근황 ㄷㄷ",
+   "keyword": "에이수스 게이밍 모니터",
    "category": "IT",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612220120756162&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 9,
-   "title": "허리 안 좋은 분들에게 꿀팁.jpg",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612220120756156&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 13,
-   "title": "연말 아내를 행복하게 만드는 소소한 팁",
-   "category": "생활",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=28849"
+   "link": "https://search.naver.com/search.naver?query=%EC%97%90%EC%9D%B4%EC%88%98%EC%8A%A4%20%EA%B2%8C%EC%9D%B4%EB%B0%8D%20%EB%AA%A8%EB%8B%88%ED%84%B0",
+   "news_title": "에이수스, CES 2027 겨냥 차세대 OLED 게이밍 모니터 라인업 공개",
+   "news_source": "뉴스와이어",
+   "news_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CN055YnpDenBMblY1dmlZS3NBOUtCdHlYTkRJNW50UGVkSGJhRXZSeHRkUzQtWXFYNlJMQ1BGbmdxTEpGeloyYy1zVk9MWXNFbWYtVTV3Sk1BSXdzdGl3?oc=5"
   }
  ],
+ "community": [],
  "counts": {
   "deals": 27,
   "trends": 10,
-  "community": 3
+  "community": 0
  },
- "digest": "54a00e699ef667030d4bf6a8a9ba80a7f4f1c0a1f81d7ec31f35f87c28890826"
+ "digest": "9711cc7829f5661172920fa54708cf04dab6c08185760af8572bef2ce02150d0"
 }
