@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T17:10:07+09:00",
- "updated_label": "12월 23일 17:10",
+ "updated_at": "2026-12-23T18:52:51+09:00",
+ "updated_label": "12월 23일 18:52",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -451,122 +451,108 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "공공기관 2차 이전",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%202%EC%B0%A8%20%EC%9D%B4%EC%A0%84",
-   "news_title": "민형배 \"공공기관 2차 이전 기대 이하 일수도…파급효과 극대화해야\"",
-   "news_source": "뉴스1",
-   "news_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4QTM0c1VuQkx4VXlKOU03SmZsS2NFNUxkLWtUU0p3ME1JbEJfdnJhd3JwWDR3V3pNMFhQZjNxWU40a3BDTkNJdTg1R0pKZjE4VDNHQ3dvME9pYnVNSlBz?oc=5"
-  },
-  {
-   "rank": 2,
    "keyword": "헌재 재판소원 첫 인용",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%ED%97%8C%EC%9E%AC%20%EC%9E%AC%ED%8C%90%EC%86%8C%EC%9B%90%20%EC%B2%AB%20%EC%9D%B8%EC%9A%A9",
-   "news_title": "[속보] 헌재, 재판소원 첫 인용... 대법 판결 무효화했다",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5"
+   "news_title": "헌재 첫 재판취소에 법원 술렁…\"빈집털이\"vs\"심리불속행 남발 제동\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261223166200004"
+  },
+  {
+   "rank": 2,
+   "keyword": "2차 공공기관 이전",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=2%EC%B0%A8%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%9D%B4%EC%A0%84",
+   "news_title": "2차 공공기관 이전 확정, 재정·의료·문화 분야 보안관제-데이터 대이동",
+   "news_source": "보안뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oU2JYV0NPb2R2X1pKUDRkNzJjQTFKd2Fnd0cyeWtCaDIyak05MWFnbjhtdGh1NGVMN2pYNGxLOVJ1d25XUkpGN3NRYm40Qlh6Z25pOC1DTGpFemFPWXRjV0pVa3FHTkxTSDRB?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "코스피 반등 전망",
+   "keyword": "AI 주식 투자 체험",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=AI%20%EC%A3%BC%EC%8B%9D%20%ED%88%AC%EC%9E%90%20%EC%B2%B4%ED%97%98",
+   "news_title": "“AI야, 나 대신 주식으로 돈 좀 벌어줘”…1000달러 맡겨봤더니",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/081/0003711562?ntype=RANKING"
+  },
+  {
+   "rank": 4,
+   "keyword": "KGM 렉스턴 PHEV",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%B0%98%EB%93%B1%20%EC%A0%84%EB%A7%9D",
+   "link": "https://search.naver.com/search.naver?query=KGM%20%EB%A0%89%EC%8A%A4%ED%84%B4%20PHEV",
+   "news_title": "KG모빌리티, 렉스턴 25년 만에 첫 전동화…4390만원부터",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/economy/car/1293401.html"
+  },
+  {
+   "rank": 5,
+   "keyword": "코스피 반등 마감",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%B0%98%EB%93%B1%20%EB%A7%88%EA%B0%90",
    "news_title": "코스피, 기관 매수에 1% 반등‥5,220선 마감",
    "news_source": "MBC 뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QaXZ3LTZWNTA0aDRPWW1lTXZyR2pEbjFnSG5XaUNyeWY0Ty1XQVF5VEdYRFZ2YVNIa25xQ0JER3VzZ0tIMEFYV3d1aTJGTlVUazdNZnVJWU5KeVMxSDdYdHQzOGx5N0VTYmxPV1gzSHlpdWRsU1HSAXZBVV95cUxPam04SklkMnBIVThvOVZWemJRRUNQanRhZmx2MFA3N3BPZGp5NmN1cURlYzBiWUpldDlsaTVkd3lvWUR3MHIzazViTGZQSGJSUndJMzhwVHZOMkVxdjRoaTZsMU9vQTMxTk1KU1E5NmFFMEZxd1dR?oc=5"
   },
   {
-   "rank": 4,
-   "keyword": "대법원장 탄핵 논란",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EB%85%BC%EB%9E%80",
-   "news_title": "조희대 쪽 “대법관 5명 증인 세우는 나라 없어” 탄핵 각하 주장",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GSWhtRWVYeVYyWG9yLVlZYWdVMl9SRlRHVWo5d09aQU9PNXNUbHVwTE1FMzRLWXZZMEViYlBKeVE3SnAwVUw3aXdDbHZpYkFrVUluVGhJOWhnWW9WbUFUR0xkUUQ0LWJrd1gzRlZSbWxXUQ?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "국민의힘 권한쟁의 각하",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B5%AD%EB%AF%BC%EC%9D%98%ED%9E%98%20%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%20%EA%B0%81%ED%95%98",
-   "news_title": "'대법관 재제청' 국힘 권한쟁의 만장일치 각하…\"국회 권한 대신 못 다퉈\"(종합)",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/421/0009361736?ntype=RANKING"
-  },
-  {
    "rank": 6,
-   "keyword": "제주 서귀포 특별재난지역 선포",
+   "keyword": "제주 특별재난지역 선포",
    "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%20%EC%84%9C%EA%B7%80%ED%8F%AC%20%ED%8A%B9%EB%B3%84%EC%9E%AC%EB%82%9C%EC%A7%80%EC%97%AD%20%EC%84%A0%ED%8F%AC",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%20%ED%8A%B9%EB%B3%84%EC%9E%AC%EB%82%9C%EC%A7%80%EC%97%AD%20%EC%84%A0%ED%8F%AC",
    "news_title": "이 대통령, 호우피해 제주 서귀포 3개 읍·면 특별재난지역 선포",
    "news_source": "SBS",
    "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906902&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 7,
-   "keyword": "한국은행 노조 지역비하 논란",
+   "keyword": "내년 실손보험료 인상",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EB%85%B8%EC%A1%B0%20%EC%A7%80%EC%97%AD%EB%B9%84%ED%95%98%20%EB%85%BC%EB%9E%80",
-   "news_title": "아래 한국은행 노조위원장 대구 세종 지역비하 글은 포도다.jpg",
-   "news_source": "에펨코리아",
-   "news_url": "https://www.fmkorea.com/best/10683962563"
+   "link": "https://search.naver.com/search.naver?query=%EB%82%B4%EB%85%84%20%EC%8B%A4%EC%86%90%EB%B3%B4%ED%97%98%EB%A3%8C%20%EC%9D%B8%EC%83%81",
+   "news_title": "내년 실손보험료 평균 9.2% 인상…5년 만에 최대폭",
+   "news_source": "연합인포맥스",
+   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PQm1MMm01Yl9fa1JkZUlWbWx6VGhhZGR1Y2wwcTU4cFRlNE5DZnd1cDBaSXdpdUV1NXBISEVFc3hSdnI5RXpTZFJmYlpzdVlValp5U2VVOUh2RjNNeWtLeUJoS1ZDeDNEZEVZdlpYZU4?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "FC서울 김기동 감독 재계약",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=FC%EC%84%9C%EC%9A%B8%20%EA%B9%80%EA%B8%B0%EB%8F%99%20%EA%B0%90%EB%8F%85%20%EC%9E%AC%EA%B3%84%EC%95%BD",
-   "news_title": "FC서울 우승 이끈 김기동 감독과 계약…포항은 네달란드 출신 멜빈 불 영입",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/sports/soccer/1293380.html"
+   "keyword": "용인광주고속화도로",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%9A%A9%EC%9D%B8%EA%B4%91%EC%A3%BC%EA%B3%A0%EC%86%8D%ED%99%94%EB%8F%84%EB%A1%9C",
+   "news_title": "용인~광주고속화도로 건설 잰걸음…정부 민간투자심사 통과",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261223163400061"
   },
   {
    "rank": 9,
-   "keyword": "한동훈 당원게시판 논란",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%8F%99%ED%9B%88%20%EB%8B%B9%EC%9B%90%EA%B2%8C%EC%8B%9C%ED%8C%90%20%EB%85%BC%EB%9E%80",
-   "news_title": "[단독] ‘한동훈 당원게시판’ 가족外 3개 계정…경찰 실사용자 확인 나서",
-   "news_source": "매일경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zaWdHOVBLcEpudEZRUTFHa2tpM0ZqVkFtQmVFY0UxREYybWNNajBlOVdYazNuNXY4ancyc09pU1VLQlNoU0JJTWpsQWUxNHhkVzNOeTV3?oc=5"
+   "keyword": "한국카드결제 해킹 유출",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%B9%B4%EB%93%9C%EA%B2%B0%EC%A0%9C%20%ED%95%B4%ED%82%B9%20%EC%9C%A0%EC%B6%9C",
+   "news_title": "한국신용카드결제 해킹으로 고객 카드번호 유출…병원도 피해",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261223165100017"
   },
   {
    "rank": 10,
-   "keyword": "이용규 전 야구선수 집행유예",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9A%A9%EA%B7%9C%20%EC%A0%84%20%EC%95%BC%EA%B5%AC%EC%84%A0%EC%88%98%20%EC%A7%91%ED%96%89%EC%9C%A0%EC%98%88",
-   "news_title": "'시속 136km 만취 운전' 이용규 전 프로야구 코치 징역형 집행유예 선고",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DazlPdXFPcm1tZ1VFSVRsdEo4Yjh6Q21hakZZVGJoSTBNZ1c1eWhkUTBnS0s1U3dxY09IWFl3Q3VETWZZM0VsRkljeDRQSmdlbXdtcEFQNm9zazZ1eHBlTjFvRFlHSWhkaFBmRk1LcnFHaXQ3UGtVONIBeEFVX3lxTE1DcGxOb2ZDVjhiZVE0eW42U2w1YTdiTUNEVXk2OW5ZLWoyZDFfa1J6VG5mTmZERXA1R3h0cU5NSXVQUlRNX0YwZDk2YzFOaFdOVFd5Tm1fbkhPMHRCbVl5WmZwT1hkSmJUbDlSR185Z3JFWEdlQm80Tw?oc=5"
+   "keyword": "기촉법 본회의 통과",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EA%B8%B0%EC%B4%89%EB%B2%95%20%EB%B3%B8%ED%9A%8C%EC%9D%98%20%ED%86%B5%EA%B3%BC",
+   "news_title": "기촉법, 일몰 이틀 앞두고 국회 통과…기업 워크아웃제 4년 연장",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907003&plink=RSSLINK&cooper=RSSREADER"
   }
  ],
  "community": [
   {
-   "rank": 5,
-   "title": "여자친구의 무서운 AI 활용법",
-   "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=daily_life&no=29362"
-  },
-  {
-   "rank": 10,
-   "title": "노트북 램교체가 쉽다더니 쉬운게 아니네요",
-   "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=computer&no=705935"
-  },
-  {
-   "rank": 11,
-   "title": "트위터에서 반응 좋던 가짜 AI 근황......",
-   "category": "IT",
+   "rank": 4,
+   "title": "은근 젊은층 사이에서도 의견 갈리는 회식문화",
+   "category": "생활",
    "source": "더쿠",
-   "url": "https://theqoo.net/hot/4442457721"
+   "url": "https://theqoo.net/hot/4442607395"
   }
  ],
  "counts": {
   "deals": 23,
   "trends": 10,
-  "community": 3
+  "community": 1
  },
- "digest": "ceb7df400a5592d6656951462ccbb8930b4b80ddcdd7c1a485a8ec66152a2bdc"
+ "digest": "21fa588d4afc7c2f4b8afc857c4ae6ac8ce3fa2f32e592afabaea37662022dc9"
 }
