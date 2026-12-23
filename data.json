@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T23:00:06+09:00",
- "updated_label": "12월 23일 23:00",
+ "updated_at": "2026-12-23T23:54:55+09:00",
+ "updated_label": "12월 23일 23:54",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -470,78 +470,51 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "공공기관 174곳 지방 이전",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20174%EA%B3%B3%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84",
-   "news_title": "한은→세종, 농협→전북, 코트라→부산…공공기관 174개 지방이전",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EX0VrZUxLRy0xemtoVFdoY0h3SjNaam9tM1FCVHlDS3E4NGZBUm45YWtZV2tkb2VEZnVraU1VZG1pYmN1dkF0SkpyTDdlQkpyeElUVFk0M21JWTjSAWBBVV95cUxNSElBN182QU83QjVqVTZGMl9qZC1SeWxBMkVUWjMyUHVDZ2Z5bWRrZ2tJQ21OWXMtNldzQTJpYTZ4YmpXcVpyLWcxcVh5MVF2YThfZ1FTNkgwSmhRUXJkX3o?oc=5"
-  },
-  {
-   "rank": 2,
-   "keyword": "대학생 국회 총궐기 시위",
+   "keyword": "대학생 국회 앞 집회",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%99%EC%83%9D%20%EA%B5%AD%ED%9A%8C%20%EC%B4%9D%EA%B6%90%EA%B8%B0%20%EC%8B%9C%EC%9C%84",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%99%EC%83%9D%20%EA%B5%AD%ED%9A%8C%20%EC%95%9E%20%EC%A7%91%ED%9A%8C",
    "news_title": "“민주주의는 그런것이 아닙니다”…‘5천 대학생’의 외침, 국회 앞 도착",
    "news_source": "동아일보",
    "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iYS1BZ1hUR0VJUjhnSm1QOW1vSkY4RTh4YWFFX0x4M05sbDE3VHhROHpGUkVTcHFXdzFJa0RuX0U2NzlRNFd5WkwxanYxMy10TU53dWZIWGxvOG9pWmRBSnAwWDB0M3pyT1BfRXQ1QXlzS0ZDNFHSAWZBVV95cUxNUGhLVURSb2FZNzBvaTc1R2xHWFFXb2RHcWJTTFBoTEczdkdGTHdyUmJ2bE9yWXdtR0lsbU5DM2Jta2RmQXdvSEx1WG9lbjZkSFYxXzlSN2h5M3lXVEZ3Vy1tS2pkRUE?oc=5"
   },
   {
+   "rank": 2,
+   "keyword": "미국 PCE 물가 지표",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20PCE%20%EB%AC%BC%EA%B0%80%20%EC%A7%80%ED%91%9C",
+   "news_title": "'14일 만의 외국인 귀환' 코스피, 미국 PCE 발표 주목",
+   "news_source": "머니투데이",
+   "news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lSS1HTzJHUnFjdjZxSjl4Y205NkRWbmwtRm92Ym1PRlVuSXJaeENYX2s3Q2NuS3U1TTFKWnVTOUUtUGRocWFhVWF1dUx2cmxkZTk1Q0ZDQlhjXzByR0hfTUVNUlV2WmU10gFuQVVfeXFMTUNWa0ZGYkp2d3dnc0ZrcVZGMGZ0aFhmM1VPRjJDZFNuUDJpZDQ3cVdSVWo3MXRHb05EcXRmTTFTa0FZOGxlbVJTLVpBZWo2S1VveEMzX1FpQ2RMYjdDeTltRXZEclpoOVhKck5ZaGc?oc=5"
+  },
+  {
    "rank": 3,
-   "keyword": "조희대 탄핵 심판 증인",
+   "keyword": "제주대 전남대 학생총회",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EC%8B%AC%ED%8C%90%20%EC%A6%9D%EC%9D%B8",
-   "news_title": "국회 측, 조희대 탄핵심판 증인 32명 신청‥\"한덕수, 전·현직 대법관 6명 포함\"",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PcXQ3QmVlRTd6blU1b1JhMUVOVUZwekNLSGJ6WHotRWVycldqRGlfVGltOUJ4Q3JYT2tNV0ZweXVxOGEwTFN6bmRSbzdoOUVtQU9aV2U5TlM4Zmg1V2lnZHotTXZkWkZNMDRfeFdEYTZjaEVzSDhjR9IBeEFVX3lxTE9rRVJEQU00MUIzdlhoUmtrR05laUJOZ0ZYSnBINjlpVmxseHZyQUU4YXV2X1FEVEpzZkU4SFpsbmQ2NFBYb3kycTA1N0hxSnRWNUNEbE9EcncwOEFNVllRWTNFNHVUYS1IN2lhSEJJWlVaaDgyUHg1Yg?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%EB%8C%80%20%EC%A0%84%EB%82%A8%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C",
+   "news_title": "실시간 난리 난 제주대 학생총회",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4442908573"
   },
   {
    "rank": 4,
-   "keyword": "프로배구 순위 경쟁",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%ED%94%84%EB%A1%9C%EB%B0%B0%EA%B5%AC%20%EC%88%9C%EC%9C%84%20%EA%B2%BD%EC%9F%81",
-   "news_title": "[프로배구 중간순위] 23일",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261203196267007"
+   "keyword": "한준호 직무 중지",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%A7%81%EB%AC%B4%20%EC%A4%91%EC%A7%80",
+   "news_title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다”",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "트럼프 아이젠코트 회담",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%95%84%EC%9D%B4%EC%A0%A0%EC%BD%94%ED%8A%B8%20%ED%9A%8C%EB%8B%B4",
-   "news_title": "트럼프 만난 아이젠코트 \"이란 핵무기 저지 공동 실무그룹 신설\"",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWZEtQX1VrMXZDeXVKd3JISFBEUEdlZGNkMl91U0Y2QkdUWm9zNXpkcWZveTNZTG00SU93em5GemFnSlUxM2tmMWdXX3h4aFFSRVA3WFp6ajB1ZmPSAWBBVV95cUxNZjBVNUtGWWQxTDdPV2l1WWNfQVFuMUVMcnRPUi1CSkFoMXphT2RzaWNkLW1UVTE2YjRlaHpDaHhkanpjU1VzSDVLanlpc0NaaE5YR3ZhZ2xSTlZDRXlWTXU?oc=5"
+   "keyword": "심형탁 쌍둥이 임신",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%8B%AC%ED%98%95%ED%83%81%20%EC%8C%8D%EB%91%A5%EC%9D%B4%20%EC%9E%84%EC%8B%A0",
+   "news_title": "슈돌에서 둘째 생겼다고 최초공개한 심형탁",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4442889488"
   },
   {
    "rank": 6,
-   "keyword": "한동훈 당원게시판 수사",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%8F%99%ED%9B%88%20%EB%8B%B9%EC%9B%90%EA%B2%8C%EC%8B%9C%ED%8C%90%20%EC%88%98%EC%82%AC",
-   "news_title": "[단독] ‘한동훈 당원게시판’ 가족外 3개 계정…경찰 실사용자 확인 나서",
-   "news_source": "매일경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zaWdHOVBLcEpudEZRUTFHa2tpM0ZqVkFtQmVFY0UxREYybWNNajBlOVdYazNuNXY4ancyc09pU1VLQlNoU0JJTWpsQWUxNHhkVzNOeTV3?oc=5"
-  },
-  {
-   "rank": 7,
-   "keyword": "헌재 재판소원 첫 인용",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%97%8C%EC%9E%AC%20%EC%9E%AC%ED%8C%90%EC%86%8C%EC%9B%90%20%EC%B2%AB%20%EC%9D%B8%EC%9A%A9",
-   "news_title": "헌재, 재판소원 첫 인용... 대법 판결 무효화했다",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5"
-  },
-  {
-   "rank": 8,
-   "keyword": "프로농구 이정현 활약",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%ED%94%84%EB%A1%9C%EB%86%8D%EA%B5%AC%20%EC%9D%B4%EC%A0%95%ED%98%84%20%ED%99%9C%EC%95%BD",
-   "news_title": "최준용 12점 활약한 나가사키, EASL 플레이오프 진출 확정",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261223181900007"
-  },
-  {
-   "rank": 9,
    "keyword": "러브앤딥스페이스 3주년",
    "category": "IT",
    "link": "https://search.naver.com/search.naver?query=%EB%9F%AC%EB%B8%8C%EC%95%A4%EB%94%A5%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%203%EC%A3%BC%EB%85%84",
@@ -550,13 +523,40 @@
    "news_url": "https://twitter.com/search?q=%23%EB%9F%AC%EB%B8%8C%EC%95%A4%EB%94%A5%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A43%EC%A3%BC%EB%85%84%EB%8C%80%ED%98%BC"
   },
   {
-   "rank": 10,
-   "keyword": "러우크라 탄도미사일 공방",
+   "rank": 7,
+   "keyword": "마라도나 주치의 징역",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%9F%AC%EC%9A%B0%ED%81%AC%EB%9D%BC%20%ED%83%84%EB%8F%84%EB%AF%B8%EC%82%AC%EC%9D%BC%20%EA%B3%B5%EB%B0%A9",
-   "news_title": "\"서방 정보당국, 세르비아 폭약공장 폭발은 러시아 총정찰국이 배후인 드론 공격\"",
-   "news_source": "뉴스핌",
-   "news_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kdURWZGdodVJZMnFWdk5YbHZ2czdKRG5uQXFXQlR1ZHYtVm85Y2NsTkJmS21nSUk2UzhNdi1CR1dlZkIxbl9kYW15NlBtMk9ud2hNUDIwMVlQZFRZ?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%A7%88%EB%9D%BC%EB%8F%84%EB%82%98%20%EC%A3%BC%EC%B9%98%EC%9D%98%20%EC%A7%95%EC%97%AD",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
+  },
+  {
+   "rank": 8,
+   "keyword": "오나라 동안 미모",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%98%A4%EB%82%98%EB%9D%BC%20%EB%8F%99%EC%95%88%20%EB%AF%B8%EB%AA%A8",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
+  },
+  {
+   "rank": 9,
+   "keyword": "유진 박 근황",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%EC%A7%84%20%EB%B0%95%20%EA%B7%BC%ED%99%A9",
+   "news_title": "유진 박",
+   "news_source": "주간조선",
+   "news_url": "https://weekly.chosun.com/news/articleView.html?idxno=60995"
+  },
+  {
+   "rank": 10,
+   "keyword": "출생아 수 증가세",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%B6%9C%EC%83%9D%EC%95%84%20%EC%88%98%20%EC%A6%9D%EA%B0%80%EC%84%B8",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
   }
  ],
  "community": [],
@@ -565,5 +565,5 @@
   "trends": 10,
   "community": 0
  },
- "digest": "52974b01d7a2a8acf79e09be650e533ad66ed0a947c0fe5578ea1fc001e66f33"
+ "digest": "45b7971631feb5e767c613da8900b2cf8a499e38a50087e11e9f0f65d450c611"
 }
