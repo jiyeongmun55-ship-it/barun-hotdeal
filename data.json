@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T16:01:40+09:00",
- "updated_label": "12월 23일 16:01",
+ "updated_at": "2026-12-23T17:10:07+09:00",
+ "updated_label": "12월 23일 17:10",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -18,7 +18,7 @@
    "orig_num": 16990,
    "rocket": true,
    "is_low": false,
-   "low_days": 4,
+   "low_days": 5,
    "low_price_num": 6900,
    "coupang_url": "https://www.coupang.com/vp/products/7030556771",
    "own_link": false
@@ -451,115 +451,122 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "한국은행 세종 이전",
+   "keyword": "공공기관 2차 이전",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84",
-   "news_title": "닥치고 지방 이전?... 공공기관 아닌 민간 새마을금고, 대구로",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/023/0004017103?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%202%EC%B0%A8%20%EC%9D%B4%EC%A0%84",
+   "news_title": "민형배 \"공공기관 2차 이전 기대 이하 일수도…파급효과 극대화해야\"",
+   "news_source": "뉴스1",
+   "news_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4QTM0c1VuQkx4VXlKOU03SmZsS2NFNUxkLWtUU0p3ME1JbEJfdnJhd3JwWDR3V3pNMFhQZjNxWU40a3BDTkNJdTg1R0pKZjE4VDNHQ3dvME9pYnVNSlBz?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "에일리 최시훈 이혼",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%90%EC%9D%BC%EB%A6%AC%20%EC%B5%9C%EC%8B%9C%ED%9B%88%20%EC%9D%B4%ED%98%BC",
-   "news_title": "“서로 사랑 식었다”…에일리·최시훈, 원만한 합의 이혼 전말",
-   "news_source": "매일경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85UnIzdkdxa193eVFZWjZ4ZExNRUM3elV4RmtFbzZublhNU1p5a0tZTkltTVc2Tm9PUXdYakh5V0p4b3ZpcGp5T2FuY0t1UHM3YzVQdl9LX3E?oc=5"
+   "keyword": "헌재 재판소원 첫 인용",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%97%8C%EC%9E%AC%20%EC%9E%AC%ED%8C%90%EC%86%8C%EC%9B%90%20%EC%B2%AB%20%EC%9D%B8%EC%9A%A9",
+   "news_title": "[속보] 헌재, 재판소원 첫 인용... 대법 판결 무효화했다",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "코스피 9000 전망",
+   "keyword": "코스피 반등 전망",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%209000%20%EC%A0%84%EB%A7%9D",
-   "news_title": "[속보] 내년 코스피 최대 '9000' 간다...주요 증권사 전망 발표",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4442367705"
+   "link": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EB%B0%98%EB%93%B1%20%EC%A0%84%EB%A7%9D",
+   "news_title": "코스피, 기관 매수에 1% 반등‥5,220선 마감",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QaXZ3LTZWNTA0aDRPWW1lTXZyR2pEbjFnSG5XaUNyeWY0Ty1XQVF5VEdYRFZ2YVNIa25xQ0JER3VzZ0tIMEFYV3d1aTJGTlVUazdNZnVJWU5KeVMxSDdYdHQzOGx5N0VTYmxPV1gzSHlpdWRsU1HSAXZBVV95cUxPam04SklkMnBIVThvOVZWemJRRUNQanRhZmx2MFA3N3BPZGp5NmN1cURlYzBiWUpldDlsaTVkd3lvWUR3MHIzazViTGZQSGJSUndJMzhwVHZOMkVxdjRoaTZsMU9vQTMxTk1KU1E5NmFFMEZxd1dR?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "NC 김주원 310억",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=NC%20%EA%B9%80%EC%A3%BC%EC%9B%90%20310%EC%96%B5",
-   "news_title": "김주원",
-   "news_source": "문화일보",
-   "news_url": "https://www.munhwa.com/article/11640836"
+   "keyword": "대법원장 탄핵 논란",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EB%85%BC%EB%9E%80",
+   "news_title": "조희대 쪽 “대법관 5명 증인 세우는 나라 없어” 탄핵 각하 주장",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GSWhtRWVYeVYyWG9yLVlZYWdVMl9SRlRHVWo5d09aQU9PNXNUbHVwTE1FMzRLWXZZMEViYlBKeVE3SnAwVUw3aXdDbHZpYkFrVUluVGhJOWhnWW9WbUFUR0xkUUQ0LWJrd1gzRlZSbWxXUQ?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "네덜란드 ASML 경고",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EB%84%A4%EB%8D%9C%EB%9E%80%EB%93%9C%20ASML%20%EA%B2%BD%EA%B3%A0",
-   "news_title": "네덜란드 ASML, 美 반도체 수출 규제에 경고…\"공급망 혼란 우려\"",
-   "news_source": "한국무역협회-KITA.NET",
-   "news_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTlNvdnZzT3VSUXlOcmNjcDZ1RVZNWjRoNUh0cWlDc3g0ODhla3pJM2ViMFZUaGZmNW9wNmlLLXdLUkdNQ2ItamRNdFNXYUg5Qm9XTVJ0QnotdnhPOXlJLVdOMDNwRnJTSTZXMVBaNVQ4MC1tZzl4bWY1dUFWdUpQQlpPQmdEYmZiQ0lZNkMycnJ0bGZHekxFbFZzQm1oc2dRWDI5aVU2a185bzRySDBnZ3djQ25fMENJb3JocmJZLTdEdjFzZHQ4M2tWM3kweDdTc2pJb2tR?oc=5"
+   "keyword": "국민의힘 권한쟁의 각하",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B5%AD%EB%AF%BC%EC%9D%98%ED%9E%98%20%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%20%EA%B0%81%ED%95%98",
+   "news_title": "'대법관 재제청' 국힘 권한쟁의 만장일치 각하…\"국회 권한 대신 못 다퉈\"(종합)",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/421/0009361736?ntype=RANKING"
   },
   {
    "rank": 6,
-   "keyword": "마약 밀반입 일당 검거",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%A7%88%EC%95%BD%20%EB%B0%80%EB%B0%98%EC%9E%85%20%EC%9D%BC%EB%8B%B9%20%EA%B2%80%EA%B1%B0",
-   "news_title": "섬유유연제 포장에 액상 필로폰 숨겨…176억 규모 마약 유통 사범 18명 송치",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/society/society_general/1293350.html"
+   "keyword": "제주 서귀포 특별재난지역 선포",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%20%EC%84%9C%EA%B7%80%ED%8F%AC%20%ED%8A%B9%EB%B3%84%EC%9E%AC%EB%82%9C%EC%A7%80%EC%97%AD%20%EC%84%A0%ED%8F%AC",
+   "news_title": "이 대통령, 호우피해 제주 서귀포 3개 읍·면 특별재난지역 선포",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906902&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 7,
-   "keyword": "실손보험료 인상",
+   "keyword": "한국은행 노조 지역비하 논란",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%8B%A4%EC%86%90%EB%B3%B4%ED%97%98%EB%A3%8C%20%EC%9D%B8%EC%83%81",
-   "news_title": "가입자 3500만 실손보험…내년 평균 9.2% 오른다",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/economy/finance/1293348.html"
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EB%85%B8%EC%A1%B0%20%EC%A7%80%EC%97%AD%EB%B9%84%ED%95%98%20%EB%85%BC%EB%9E%80",
+   "news_title": "아래 한국은행 노조위원장 대구 세종 지역비하 글은 포도다.jpg",
+   "news_source": "에펨코리아",
+   "news_url": "https://www.fmkorea.com/best/10683962563"
   },
   {
    "rank": 8,
-   "keyword": "어린이 레이저 장난감 위험",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%96%B4%EB%A6%B0%EC%9D%B4%20%EB%A0%88%EC%9D%B4%EC%A0%80%20%EC%9E%A5%EB%82%9C%EA%B0%90%20%EC%9C%84%ED%97%98",
-   "news_title": "어린이 레이저 장난감, 망막 황반 손상 위험…직접 노출 땐 안과 진료",
-   "news_source": "이데일리",
-   "news_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYTdSclRveEdFUUVwMlBBZ3Itc1pWYmlkbzFiWm5ETEhaMjBTVnEyemx0YUx3bUZKTTJ1TkVrV0hzeDYtTG1EVTB2bDRQVHFDZEkwNXJMSllWNFZUaWQxclljMmJMcWdndkd4WElzVkE5QjYwZEdQeGRLSm5obTVDXw?oc=5"
+   "keyword": "FC서울 김기동 감독 재계약",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=FC%EC%84%9C%EC%9A%B8%20%EA%B9%80%EA%B8%B0%EB%8F%99%20%EA%B0%90%EB%8F%85%20%EC%9E%AC%EA%B3%84%EC%95%BD",
+   "news_title": "FC서울 우승 이끈 김기동 감독과 계약…포항은 네달란드 출신 멜빈 불 영입",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/sports/soccer/1293380.html"
   },
   {
    "rank": 9,
-   "keyword": "지진 피해 현황",
+   "keyword": "한동훈 당원게시판 논란",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%EC%A7%84%20%ED%94%BC%ED%95%B4%20%ED%98%84%ED%99%A9",
-   "news_title": "서천 지진에 국가유산청 \"현재까지 피해 없어\"",
-   "news_source": "YTN",
-   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wMXFvOVZRbjRPT0Y2Ynk3ZFZyQndyVmlBeW5wTVRILTZhS2dyZVhER21yNHJxTVhISXhzbTRBSWlaQXBUMUx2WVl1dlh6dWRuYVRFeFJjRnBrOGZHTWc?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%8F%99%ED%9B%88%20%EB%8B%B9%EC%9B%90%EA%B2%8C%EC%8B%9C%ED%8C%90%20%EB%85%BC%EB%9E%80",
+   "news_title": "[단독] ‘한동훈 당원게시판’ 가족外 3개 계정…경찰 실사용자 확인 나서",
+   "news_source": "매일경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zaWdHOVBLcEpudEZRUTFHa2tpM0ZqVkFtQmVFY0UxREYybWNNajBlOVdYazNuNXY4ancyc09pU1VLQlNoU0JJTWpsQWUxNHhkVzNOeTV3?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "해외직구 흑채 미생물 검출",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EC%99%B8%EC%A7%81%EA%B5%AC%20%ED%9D%91%EC%B1%84%20%EB%AF%B8%EC%83%9D%EB%AC%BC%20%EA%B2%80%EC%B6%9C",
-   "news_title": "“아빠, 뿌리지 마”…해외직구 ‘흑채’서 미생물 국내 안전기준 2만배 초과 검출",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/662/0000111305?ntype=RANKING"
+   "keyword": "이용규 전 야구선수 집행유예",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9A%A9%EA%B7%9C%20%EC%A0%84%20%EC%95%BC%EA%B5%AC%EC%84%A0%EC%88%98%20%EC%A7%91%ED%96%89%EC%9C%A0%EC%98%88",
+   "news_title": "'시속 136km 만취 운전' 이용규 전 프로야구 코치 징역형 집행유예 선고",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DazlPdXFPcm1tZ1VFSVRsdEo4Yjh6Q21hakZZVGJoSTBNZ1c1eWhkUTBnS0s1U3dxY09IWFl3Q3VETWZZM0VsRkljeDRQSmdlbXdtcEFQNm9zazZ1eHBlTjFvRFlHSWhkaFBmRk1LcnFHaXQ3UGtVONIBeEFVX3lxTE1DcGxOb2ZDVjhiZVE0eW42U2w1YTdiTUNEVXk2OW5ZLWoyZDFfa1J6VG5mTmZERXA1R3h0cU5NSXVQUlRNX0YwZDk2YzFOaFdOVFd5Tm1fbkhPMHRCbVl5WmZwT1hkSmJUbDlSR185Z3JFWEdlQm80Tw?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 6,
-   "title": "씹갓겜된 로스트아크 근황...",
+   "rank": 5,
+   "title": "여자친구의 무서운 AI 활용법",
    "category": "IT",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=493784&_dcbest=1&page=1"
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=daily_life&no=29362"
   },
   {
-   "rank": 7,
-   "title": "드디어 아이패드 1세대 활용처를 찾았습니다",
+   "rank": 10,
+   "title": "노트북 램교체가 쉽다더니 쉬운게 아니네요",
    "category": "IT",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19313617?od=T31&po=0&category=0&groupCd="
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=computer&no=705935"
+  },
+  {
+   "rank": 11,
+   "title": "트위터에서 반응 좋던 가짜 AI 근황......",
+   "category": "IT",
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4442457721"
   }
  ],
  "counts": {
   "deals": 23,
   "trends": 10,
-  "community": 2
+  "community": 3
  },
- "digest": "8037de3c77460d64c550d9951c635e6059cb5d0657caef6d3aec2dcf522c5711"
+ "digest": "ceb7df400a5592d6656951462ccbb8930b4b80ddcdd7c1a485a8ec66152a2bdc"
 }
