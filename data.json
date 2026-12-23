@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T13:54:16+09:00",
- "updated_label": "12월 23일 13:54",
+ "updated_at": "2026-12-23T14:51:05+09:00",
+ "updated_label": "12월 23일 14:51",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -451,122 +451,108 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "클린트 이스트우드 별세",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%81%B4%EB%A6%B0%ED%8A%B8%20%EC%9D%B4%EC%8A%A4%ED%8A%B8%EC%9A%B0%EB%93%9C%20%EB%B3%84%EC%84%B8",
-   "news_title": "할리우드의 영원한 카우보이…클린트 이스트우드 별세(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qbVlFYjJHWjlRVjhMWmY0blV3VjkxTVNvQTU2c2FYQ3J4V3pHckNYYzNySUdiSkJjLUpOSXhjZndxbWdXZUdzNE5BTmVRSzJqT1ZqaS13TzYxTFXSAWBBVV95cUxOWGVtV3plYkxHLWZOTElPVU4wSVFlbjdoS3poS19NNmtwalhtNHg1RjlpVUhSNmw1bzJYSUJqX0plc1VPeEo4a3pqa2VWR24wcS1CektwWnZTYndxbWM1VXI?oc=5"
+   "keyword": "한국은행 세종 이전 반발",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%B0%9C",
+   "news_title": "한국은행, 세종으로 간다…공공기관 174개 지방 이전",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906416&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 2,
-   "keyword": "공공기관 지방 이전",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84",
-   "news_title": "한은→세종, 농협→전북, 코트라→부산…공공기관 174개 지방이전",
+   "keyword": "김주원 10년 310억 대형 계약",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A3%BC%EC%9B%90%2010%EB%85%84%20310%EC%96%B5%20%EB%8C%80%ED%98%95%20%EA%B3%84%EC%95%BD",
+   "news_title": "김주원",
    "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EX0VrZUxLRy0xemtoVFdoY0h3SjNaam9tM1FCVHlDS3E4NGZBUm45YWtZV2tkb2VEZnVraU1VZG1pYmN1dkF0SkpyTDdlQkpyeElUVFk0M21JWTjSAWBBVV95cUxNSElBN182QU83QjVqVTZGMl9qZC1SeWxBMkVUWjMyUHVDZ2Z5bWRrZ2tJQ21OWXMtNldzQTJpYTZ4YmpXcVpyLWcxcVh5MVF2YThfZ1FTNkgwSmhRUXJkX3o?oc=5"
+   "news_url": "https://www.yna.co.kr/view/AKR20261223100900007"
   },
   {
    "rank": 3,
-   "keyword": "대학생 조희대 탄핵 규탄",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%99%EC%83%9D%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84",
-   "news_title": "‘조희대 탄핵 소추 규탄’ 오늘 저녁 대학생 총궐기…다리 건너 국회로 행진",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qd0FTQlJlRzRTR3VJQnJxbDJEVjJ2RmRNSDhuN1ktWjNjNHZ4VFF1czZxM3pnRmVNZkJ1M1RBMFA1bHpwa3BUMmZHWUlTVTBzTEhyRnRkRENmbjBGX1Q3M3NTVVhRZ3A0WFhoWS1tdExRZw?oc=5"
+   "keyword": "클린트 이스트우드 별세",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%81%B4%EB%A6%B0%ED%8A%B8%20%EC%9D%B4%EC%8A%A4%ED%8A%B8%EC%9A%B0%EB%93%9C%20%EB%B3%84%EC%84%B8",
+   "news_title": "‘할리우드의 전설’ 클린트 이스트우드 별세…향년 96세",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/020/0003771918?ntype=RANKING"
   },
   {
    "rank": 4,
-   "keyword": "한은 금리인상 아파트값",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%9D%80%20%EA%B8%88%EB%A6%AC%EC%9D%B8%EC%83%81%20%EC%95%84%ED%8C%8C%ED%8A%B8%EA%B0%92",
-   "news_title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/009/0005781672?ntype=RANKING"
+   "keyword": "이용규 만취 운전 집행유예",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9A%A9%EA%B7%9C%20%EB%A7%8C%EC%B7%A8%20%EC%9A%B4%EC%A0%84%20%EC%A7%91%ED%96%89%EC%9C%A0%EC%98%88",
+   "news_title": "'만취 운전 사고' 이용규 전 코치 징역형 집행유예 선고",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261223110000060"
   },
   {
    "rank": 5,
-   "keyword": "이재명 대통령 지지율",
+   "keyword": "SK하이닉스 공사현장 끼임 사고",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8",
-   "news_title": "이재명 대통령 지지율 28.1%‥2주 전보다 10%p 가까이 하락 [KSOI]",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iMWtzUHZMemc4eDhHU1hzTEp6ZlNTMHRoS2NKMFlsM1dvQVYtdHBId1M0bGRvN01DY2tZYy1RWVkwWHhFSkptb3c3aEZRQ2I3RVlJMlRvSlJEdFBURS12NGtibGVva1lzMmZkUGJ3dzMwQ3U3akdzRTlB0gF6QVVfeXFMTjBZMF9hU2JUeUJWVlI0LXZ2SVI0Vmk0TnZZOXVPdW00QkhHU2pnSHppT1o3RUwyZVJzVnlCU0dQUUxzUjJSSkptQWtuOUU4Umw4dTc5RjVEN2pQTXNCeFBmZDlKeHd5b3NUV0h6WkRTQWZubm1fV0RGcFE?oc=5"
+   "link": "https://search.naver.com/search.naver?query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EA%B3%B5%EC%82%AC%ED%98%84%EC%9E%A5%20%EB%81%BC%EC%9E%84%20%EC%82%AC%EA%B3%A0",
+   "news_title": "용인 SK하이닉스 반도체클러스터 공사현장서 끼임 사고",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261223107400061"
   },
   {
    "rank": 6,
-   "keyword": "국딩 시절 추억의 장난",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B5%AD%EB%94%A9%20%EC%8B%9C%EC%A0%88%20%EC%B6%94%EC%96%B5%EC%9D%98%20%EC%9E%A5%EB%82%9C",
-   "news_title": "아재들 국딩때 12월만 되면 은근 당한 것 55",
-   "news_source": "뽐뿌",
-   "news_url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10234845"
+   "keyword": "대구 로봇산업 1.2조 투자협약",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EA%B5%AC%20%EB%A1%9C%EB%B4%87%EC%82%B0%EC%97%85%201.2%EC%A1%B0%20%ED%88%AC%EC%9E%90%ED%98%91%EC%95%BD",
+   "news_title": "대구 로봇 성장엔진 육성 박차…산업부·업계, 1.2조 투자협약",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261223104900003"
   },
   {
    "rank": 7,
-   "keyword": "김주원 NC 다년계약",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A3%BC%EC%9B%90%20NC%20%EB%8B%A4%EB%85%84%EA%B3%84%EC%95%BD",
-   "news_title": "김주원 비 FA 다년계약 10년 310억",
-   "news_source": "엠팍",
-   "news_url": "https://mlbpark.donga.com/mp/b.php?id=202612230120772281&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "keyword": "스페이스X 사상 첫 더블 캐치",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%20%EC%82%AC%EC%83%81%20%EC%B2%AB%20%EB%8D%94%EB%B8%94%20%EC%BA%90%EC%B9%98",
+   "news_title": "[영상] 발사대 로봇팔에 '착착'…스페이스X, 사상 첫 '더블 캐치' 성공",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261223106200704"
   },
   {
    "rank": 8,
-   "keyword": "노트북 램교체 논란",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EB%85%B8%ED%8A%B8%EB%B6%81%20%EB%9E%A8%EA%B5%90%EC%B2%B4%20%EB%85%BC%EB%9E%80",
-   "news_title": "노트북 램교체가 쉽다더니 쉬운게 아니네요 15",
-   "news_source": "뽐뿌",
-   "news_url": "https://www.ppomppu.co.kr/zboard/view.php?id=computer&no=705935"
+   "keyword": "엘지전자 폴란드 히트펌프 라인",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%98%EC%A7%80%EC%A0%84%EC%9E%90%20%ED%8F%B4%EB%9E%80%EB%93%9C%20%ED%9E%88%ED%8A%B8%ED%8E%8C%ED%94%84%20%EB%9D%BC%EC%9D%B8",
+   "news_title": "엘지전자, 유럽 히트펌프 시장 커지자…폴란드 생산라인 신설",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/economy/marketing/1293330.html"
   },
   {
    "rank": 9,
-   "keyword": "복싱 챔피언 대 헬창",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%B3%B5%EC%8B%B1%20%EC%B1%94%ED%94%BC%EC%96%B8%20%EB%8C%80%20%ED%97%AC%EC%B0%BD",
-   "news_title": "68kg 복싱 4대기구 챔피언 vs 120kg 헬창 58",
-   "news_source": "뽐뿌",
-   "news_url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10234907"
+   "keyword": "주현영 건강 문제 라디오 중단",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%ED%98%84%EC%98%81%20%EA%B1%B4%EA%B0%95%20%EB%AC%B8%EC%A0%9C%20%EB%9D%BC%EB%94%94%EC%98%A4%20%EC%A4%91%EB%8B%A8",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
   },
   {
    "rank": 10,
-   "keyword": "새벽배송 존폐 논란",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%83%88%EB%B2%BD%EB%B0%B0%EC%86%A1%20%EC%A1%B4%ED%8F%90%20%EB%85%BC%EB%9E%80",
-   "news_title": "새벽 배송 없애려고 난리일까요 7",
+   "keyword": "성심당 임신부 혜택 중단",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%EC%8B%AC%EB%8B%B9%20%EC%9E%84%EC%8B%A0%EB%B6%80%20%ED%98%9C%ED%83%9D%20%EC%A4%91%EB%8B%A8",
+   "news_title": "성심당 임신부 동반 혜택 중단 ㄷ 37",
    "news_source": "뽐뿌",
-   "news_url": "https://www.ppomppu.co.kr/zboard/view.php?id=social&no=51391"
+   "news_url": "https://www.ppomppu.co.kr/zboard/view.php?id=coffee&no=22175"
   }
  ],
  "community": [
   {
-   "rank": 7,
-   "title": "올해도 내일부터 호텔.모텔 만석이네요 ㄷㄷㄷ",
+   "rank": 14,
+   "title": "호불호 갈리는 캠핑 삼겹살",
    "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120772209&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 8,
-   "title": "스타벅스 프리퀀시 교환하실 형님계시나요",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612230120772347&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 10,
-   "title": "코덱스는 오늘 또 업데이트가 있네요.",
-   "category": "IT",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19313538?od=T31&po=0&category=0&groupCd="
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2766642"
   }
  ],
  "counts": {
   "deals": 23,
   "trends": 10,
-  "community": 3
+  "community": 1
  },
- "digest": "4a6d63aa1620da8923f3f34f65b52f5088e2c568b9f3bc44a0813bc3d8cae36f"
+ "digest": "2a6df3fc54be898ee1c51dbab5e438b3c3a160e1527e299101cb4bfb1acecdf7"
 }
