@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T03:48:34+09:00",
- "updated_label": "12월 25일 03:48",
+ "updated_at": "2026-12-25T04:45:26+09:00",
+ "updated_label": "12월 25일 04:45",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -469,9 +469,9 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "관세사 시험 부정",
+   "keyword": "관세사 AI 부정행위",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B4%80%EC%84%B8%EC%82%AC%20%EC%8B%9C%ED%97%98%20%EB%B6%80%EC%A0%95",
+   "link": "https://search.naver.com/search.naver?query=%EA%B4%80%EC%84%B8%EC%82%AC%20AI%20%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84",
    "news_title": "경찰, 관세사 수석 합격자 ‘AI 부정’ 의혹 수사 착수",
    "news_source": "한겨레",
    "news_url": "https://www.hani.co.kr/arti/society/society_general/1293620.html"
@@ -481,90 +481,97 @@
    "keyword": "국민연금 주식 축소",
    "category": "경제",
    "link": "https://search.naver.com/search.naver?query=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%20%EC%A3%BC%EC%8B%9D%20%EC%B6%95%EC%86%8C",
-   "news_title": "국민연금기금위, 전략적자산배분 확대 조치 종료...허용범위도 조정",
-   "news_source": "YTN",
-   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wcldnYUtyYmRMaGZhaXI2N0NFSzVSRzJhTHl4MzBUQ3IxTld3WDN5ZE84YUMydENiRVNwaUh0VWhJa29hYXZhZVVRNXRnZEJDRmxkaVhxQ0k2Skg2T3MwUGtlY3R1Q29EQTNvVEgxSjVYTTh0dGc?oc=5"
+   "news_title": "'피같은 내 노후자금'…108조 날아간 국민연금 결단 내렸다",
+   "news_source": "한국경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS0dGWXVUNVRzelV4TFpyYVFBYnZJb0ZkdWFRekJwZTh3eUNCQ29WNkIzQ2dLdGUxUmUzQkRkaUp6UmdPOFI3Y2dmd0V3Y3NqaTExbmxvZlpnQQ?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "비비지 활동 유지",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%B9%84%EB%B9%84%EC%A7%80%20%ED%99%9C%EB%8F%99%20%EC%9C%A0%EC%A7%80",
-   "news_title": "은하·신비·엄지, 비비지 활동명 계속 쓴다..\"기다려줘 진심으로 감사\"[공식]",
-   "news_source": "Chosunbiz",
-   "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSlQ5cmZRYjBKN09ZV0t3YVE2TE5TVms4TWwxcXhLWmRqVGxiNEFXTVZHYWY5M1BXR2NlN2tuT0FZZkJEMGhZNlJxOVdKc3IxYjNaczRZLTJxTENnRFlYd05vN3UwLVhvQmktRXJXMXl0X0thaUtRMnlQaXF4VlRfaGx5STJ1ZHdjN0JpU0djR0EtbnPSAacBQVVfeXFMTnJZTG5UVUZ0cnp2czdiR25ocTBzczlWZXp4QkFTS21XS21hcXVRUTI2cUhhOE8teXhtYjN0elV6LU9oMkMxVHZTdXVjZEoyaHl2bGQzb3UzRzl0OGl0dGZiV09XUFl2NVZZLXc0c282QWZBWFR0SHVhZWdCblN5STNpSDJBV3lpQ05aYnE0eS1LcjFpdERWQUxucko2eGJQUU43ek1rYlU?oc=5"
+   "keyword": "최태원 노소영 이혼",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%ED%83%9C%EC%9B%90%20%EB%85%B8%EC%86%8C%EC%98%81%20%EC%9D%B4%ED%98%BC",
+   "news_title": "최태원, 노소영에 9440억 전액 지급…'크리스마스 이브' 세기의 이혼 마침표",
+   "news_source": "머니투데이",
+   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1N2doUUZwWk9CcnZNZk1uRzN1emJDRFdkbHBtdkYzTEpleW5DYUcwNFF0enBKUGtjRFRjN2R4QURCaUU3OEFjUXpGZld0Tm0zWmF0UmlHb1ZoRjFDamcxbWNxSllVV2VwVHFr0gFwQVVfeXFMT2JuSG5Ndm1scDJ4MlJ2M1JrMnp5bGQwNXcyekk0Zl9xWnJaeVEwc052blVrMXZ4WWNPYU1NT2dPa1BoTUFqNEZzREIzdFFwMFdTazEtQjJULVRWdFVVQ3JQQ1dsbFptTlZXMUlkNEUtTA?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "서태지 부모 돌봄",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%ED%83%9C%EC%A7%80%20%EB%B6%80%EB%AA%A8%20%EB%8F%8C%EB%B4%84",
-   "news_title": "'신보 공백 12년' 서태지, 부모 돌봄 근황 고백…은퇴엔 선 긋고 작업 재개 여지",
-   "news_source": "SBS 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0Q2xUdGkyZ2ZyVl8yeEVYUkRCUzNrT3JIR00xMEg0cnRhSmhZNlM1TjVZbFo2TDFtUFVRX3JnQ05MaFBhWnlkclRzSWVnSE5DVnRhTVJ4RmljX1BXbTFETTNjTWhZRE1vR3c?oc=5"
+   "keyword": "제주 공공기관 이전 홀대",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%9D%B4%EC%A0%84%20%ED%99%80%EB%8C%80",
+   "news_title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "독도 방어 훈련",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8F%85%EB%8F%84%20%EB%B0%A9%EC%96%B4%20%ED%9B%88%EB%A0%A8",
-   "news_title": "[속보] 日 ‘독도 영유권’ 주장하자…군, 독도에 함정·헬리콥터 보내 방어훈련",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/029/0003066204?ntype=RANKING"
-  },
-  {
-   "rank": 6,
-   "keyword": "수시 최초합 포기",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%88%98%EC%8B%9C%20%EC%B5%9C%EC%B4%88%ED%95%A9%20%ED%8F%AC%EA%B8%B0",
-   "news_title": "SKY 수시 최초 합격자 2540명 등록포기, 6년새 최다…“중복합격 영향”",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/029/0003066210?ntype=RANKING"
-  },
-  {
-   "rank": 7,
-   "keyword": "러우크라이나 성탄 휴전",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%9F%AC%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EC%84%B1%ED%83%84%20%ED%9C%B4%EC%A0%84",
-   "news_title": "러·우크라 성탄 휴전 맞아 전사자 시신 273구 맞교환",
-   "news_source": "동아일보",
-   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04QW9VRHdGUlZjQk5oengwMllSd3R0SkYzNVB0TEtDZFBJdW90cnpsZFNlYW4zbUhUNHFZVkNRRXM2ajFuVldWZEZsdEc4OU1zY0k4c3E1VUYxTU5aU0NyVjc2UGduT1N2cWRjVFk3aG5pRDDSAWZBVV95cUxQWkN3ZTdodHRVYTZab3hPSGdESU5wNEFFQTUyQWNWc0NwYXFrbTljOHNLUFRzS3RJSHdTSFBEdmU2MGhBYVJDemdMUnh2SjdfM01CYmJtcVdfQkdDdEpHazBnVm1lc2c?oc=5"
-  },
-  {
-   "rank": 8,
-   "keyword": "스위치 2 구입 가이드",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%8A%A4%EC%9C%84%EC%B9%98%202%20%EA%B5%AC%EC%9E%85%20%EA%B0%80%EC%9D%B4%EB%93%9C",
-   "news_title": "스위치 2 샀는데 게임도 다시 사야 할까? 젤다·동물의 숲 등 10종 구입 가이드",
-   "news_source": "게임인",
-   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zYmI1azVvWEhiUk1MTjEzZjg5b1AtMTlQVlUtbzRiM3dyTkE3ZW5hdXRvbktXdzM5Yk1HQzZIeXNiZmloNEw4ZEdFRWZLSnRJS1p1VmhPZkJSX040NW1taFFpakFfXzF2Y0E?oc=5"
-  },
-  {
-   "rank": 9,
    "keyword": "가비 결혼 임신",
    "category": "연예",
    "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EB%B9%84%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0",
-   "news_title": "가비 유튜브에 올라온 임신 + 결혼 소식",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4443558553"
+   "news_title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YY1had2tJR2dxTngzQjdBMWpVbkh1TkgwRWs2VjRpZU9SSzgtQmlzZXp0SVBBX1I3YTVfU09OdE1ONUVfQXAzZHhwakFZRFJfZE9RdkF1UG5IOXfSAWBBVV95cUxOZ2htT2tyRkRISkhEYUZ3M1FheHFpT2VHaVhUV0J5NlY3cVFyTTdJazF6NXFJTGhMNzhuRmE1aUxsdm1Bb0t3aWU2aFE2dmstSmRaWVMtNmZpR1VJenZHbFQ?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "배현진 징계무효 승소",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%B0%ED%98%84%EC%A7%84%20%EC%A7%95%EA%B3%84%EB%AC%B4%ED%9A%A8%20%EC%8A%B9%EC%86%8C",
+   "news_title": "배현진 ‘징계무효’ 승소에 한동훈 행보 촉각… 신당설도 분분",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/005/0001893350?ntype=RANKING"
+  },
+  {
+   "rank": 7,
+   "keyword": "트럼프 칩 수출통제",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%B9%A9%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C",
+   "news_title": "트럼프 \"칩 수출통제법에 서명할 것…거부권 행사 안 해\"",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jdl9NeEprZ3U3MkJxWDVSOUZzem4tbXVvX29jS1JJclBjWUtjU1JuSk1CTWxOc1d6eXc1VjdHTDBMbHFVY1N2YkpEUW5vX0pVM3BON0d2bXNBUDBhRV9xQkl4ME83Sk0?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "SKY 수시 최초합 등록 포기",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=SKY%20%EC%88%98%EC%8B%9C%20%EC%B5%9C%EC%B4%88%ED%95%A9%20%EB%93%B1%EB%A1%9D%20%ED%8F%AC%EA%B8%B0",
+   "news_title": "서울대·연세대·고려대 수시 최초합격자 2540명 등록 포기… 6년 새 최다",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/023/0004017397?ntype=RANKING"
+  },
+  {
+   "rank": 9,
+   "keyword": "메타 AI 안경 판매 금지",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EB%A9%94%ED%83%80%20AI%20%EC%95%88%EA%B2%BD%20%ED%8C%90%EB%A7%A4%20%EA%B8%88%EC%A7%80",
+   "news_title": "메타 AI안경 네덜란드서 판매 중단 명령…\"사생활 침해 우려\"(종합)",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261224171451098"
   },
   {
    "rank": 10,
-   "keyword": "FC온라인 인기 급상승",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=FC%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EC%9D%B8%EA%B8%B0%20%EA%B8%89%EC%83%81%EC%8A%B9",
-   "news_title": "fc온라인",
-   "news_source": "금강일보",
-   "news_url": "https://www.ggilbo.com/news/articleView.html?idxno=1200731"
+   "keyword": "삼성전자 실적 호조",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%8B%A4%EC%A0%81%20%ED%98%B8%EC%A1%B0",
+   "news_title": "이재용 회장도 깜짝 놀라겠네…\"삼성전자, 앉아서 7조 벌었다\"",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/015/0005369536?ntype=RANKING"
   }
  ],
  "community": [
   {
-   "rank": 5,
-   "title": "요즘은 증명사진 찍으러 사진관 갈필요도 없네요",
-   "category": "IT",
+   "rank": 7,
+   "title": "오프라인 음식점에서 3개월 무이자 할부가 다 되는게 아니네요",
+   "category": "생활",
    "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120797778&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120797853&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 9,
+   "title": "우리나라 여행 단점",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120797868&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   },
   {
    "rank": 11,
@@ -572,12 +579,19 @@
    "category": "생활",
    "source": "클리앙",
    "url": "https://www.clien.net/service/board/park/19314718?od=T31&po=0&category=0&groupCd="
+  },
+  {
+   "rank": 13,
+   "title": "스페이스X, 내년 엔비디아 칩 334조원어치 구매할 듯",
+   "category": "IT",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19314720?od=T31&po=0&category=0&groupCd="
   }
  ],
  "counts": {
   "deals": 24,
   "trends": 10,
-  "community": 2
+  "community": 4
  },
- "digest": "acc0634d16ea2189b286a050d8e12d13a791d9232588ac6f5f62d02346853af1"
+ "digest": "c44d7e5fba03f4a4596571f53a627db8a2d45742f6d903ba68e7941bea507018"
 }
