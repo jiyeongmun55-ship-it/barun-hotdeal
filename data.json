@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T17:10:34+09:00",
- "updated_label": "12월 24일 17:10",
+ "updated_at": "2026-12-24T18:53:26+09:00",
+ "updated_label": "12월 24일 18:53",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -40,25 +40,6 @@
    "low_days": 0,
    "low_price_num": 4780,
    "coupang_url": "https://www.coupang.com/vp/products/8955396347",
-   "own_link": false
-  },
-  {
-   "product_id": "7030556771",
-   "title": "곰곰 한돈 등뼈 (냉동), 2kg, 1개",
-   "category": "생활·주방",
-   "unit": "356원/100g당",
-   "discount": "58.2%",
-   "discount_num": 58.2,
-   "price_label": "와우 회원가",
-   "price": "7,110원",
-   "price_num": 7110,
-   "orig_price": "16,990원",
-   "orig_num": 16990,
-   "rocket": true,
-   "is_low": false,
-   "low_days": 6,
-   "low_price_num": 6900,
-   "coupang_url": "https://www.coupang.com/vp/products/7030556771",
    "own_link": false
   },
   {
@@ -488,115 +469,129 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "미중 무역휴전 연장",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%A4%91%20%EB%AC%B4%EC%97%AD%ED%9C%B4%EC%A0%84%20%EC%97%B0%EC%9E%A5",
-   "news_title": "[도쿄증시-마감] 미·중 무역 휴전 연장에 상승…61,000선 탈환은 불발",
-   "news_source": "연합인포맥스",
-   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zQmhOaFdpbXBlWTF6WFlrYXhra2o1ODZlNEZWYzNVWmR5alZWMm9IdWVNX0JUVjZEN0RQeHJVZG5JWWNnc1FwcXZZODQzc3ZqWndON0FZbkJDRUpBZVFCR01HM3NUMVRzYktWUTU4NjI?oc=5"
+   "keyword": "가비 결혼 임신 겹경사",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EB%B9%84%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0%20%EA%B2%B9%EA%B2%BD%EC%82%AC",
+   "news_title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261224161700005"
   },
   {
    "rank": 2,
-   "keyword": "조석래 명예회장 사망 수사",
+   "keyword": "조석래 효성 명예회장 사망 의혹",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%EC%84%9D%EB%9E%98%20%EB%AA%85%EC%98%88%ED%9A%8C%EC%9E%A5%20%EC%82%AC%EB%A7%9D%20%EC%88%98%EC%82%AC",
-   "news_title": "경찰, 故 조석래 효성 명예회장 살해 혐의로 서울대병원 압수수색",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/011/0004696344?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%EC%84%9D%EB%9E%98%20%ED%9A%A8%EC%84%B1%20%EB%AA%85%EC%98%88%ED%9A%8C%EC%9E%A5%20%EC%82%AC%EB%A7%9D%20%EC%9D%98%ED%98%B9",
+   "news_title": "서울대병원 의료진, 효성그룹 조석래 명예회장 살인 혐의 입건",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zTDJGMU1vRW1IZExUT3ZnZmtTSWRGMjNMR2NTSlFTNGJGN0ladHF0X2NHRUNUSVJJWUlxSmM3bldXcjZKUGNRSDVvVXNTX3YwMEVoTlVNOVdGRWh5ZUpvdkxZc3l1WVFEX1BhcHRVbWkyUUwtUFhfetIBeEFVX3lxTE1XeERCZ2dCNjRHMVNtOWg5eHd1akxWM2xVMEdMV2JnZGtEMWtnQ1gwUWdOaWg1ckdnU2tFcjJKQW0wbHhKaEdKdWNMNFdjakpWd3NfeUlmYTdrTEEzUjVrcFBmeEwyR2QwQU51cHEtTjNYdFdQeTBtUA?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "공공기관 지방이전 논란",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
-   "news_title": "기준도 없고 협의도 부족… 정치 논리로 흩뿌리는 공공기관 이전",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU2htT2JkcGs1cFV4WmF3T3luYmNVYlFKMTJnSEVyWTZDTUxVem0zbmpMc1N6Y0tqZVdFUS1yVGNERUhLRWMtQVpzNnZubmRHOU1QLWFXZGVhNVM2UmdWSXNnUXdLUngwc2hKMnJVSGM0cjFyTlh1bkE5R2pmTmFmOXhXVjBsZUxnZ0p4ckpR?oc=5"
-  },
-  {
-   "rank": 4,
-   "keyword": "김명수 합참의장 무죄",
+   "keyword": "대통령 지지율 하락 및 국정 기조",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AA%85%EC%88%98%20%ED%95%A9%EC%B0%B8%EC%9D%98%EC%9E%A5%20%EB%AC%B4%EC%A3%84",
-   "news_title": "김명수 전 합참의장, 내란 가담 혐의 1심서 무죄 선고",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ucG51NlhTbUI1SDFEZFE2R0RMR1hqaVV4OGJZZjFxMnhvT2dOLU1xWVpNZEgyNENVZUhWOS14WXVubzFlNVlLZGc5dlZCZ2NaWk56cHRsWWZ3eVl2cVpuSDZuVUxDeXJNaXdhbXp0WHVLTWJidFg0RdIBeEFVX3lxTFAwN2ppTG9QRnJQdU1QdmdfQzdabmFaSUlLQ0hIWUZMTkhuSDRTRTI4MkhvRWg0bXdKRUFud0UwVXotOEZwUnhiVkU3cDdvcmJ2aUlhaHZzb1ZCclR5Wkh0SF9CVkw4SGJnX2NtR0RoQ3FCN0Yyd0NuVA?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "서울 아파트값 하락",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EC%95%84%ED%8C%8C%ED%8A%B8%EA%B0%92%20%ED%95%98%EB%9D%BD",
-   "news_title": "강남 따라잡는 줄 알았는데…집주인들 한숨 깊어진 '이곳'",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/015/0005369423?ntype=RANKING"
-  },
-  {
-   "rank": 6,
-   "keyword": "대통령 지지율 하락",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%20%ED%95%98%EB%9D%BD",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%20%ED%95%98%EB%9D%BD%20%EB%B0%8F%20%EA%B5%AD%EC%A0%95%20%EA%B8%B0%EC%A1%B0",
    "news_title": "이 대통령 “기득권 저항·부당한 압력에 주저 말고 정책 추진”",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56aXpoejlENVVlVEhfZV94NzZNT2Fqa290MG01ai1NN1I2YlhWeVMtODdhbGNGbkVCV2huaEtUNUI0aUJ4Tmx3dkpYdHM4S08yeUZ3OFNIWndqU0tKZTRTRzV3cU1wcDhSLUdZ?oc=5"
   },
   {
-   "rank": 7,
-   "keyword": "윤석열 명태균 여론조사 무죄",
+   "rank": 4,
+   "keyword": "공공기관 지방 이전 갈등",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EA%B0%88%EB%93%B1",
+   "news_title": "한은 이전, ‘사상 첫 파업’ 채비-‘세종 사무소 명시’ 입법 공방으로 확전",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DX2RxN05NeFFUVTVhZ2gxVlI2YU44VzRONDN4OGlSNWNha1RLSGhFMC1tUGJoZXRMX2FDVnRFdlFYd1BBbURyeVV6eDlvb0g1Z1A5MXR6V19RaDM3M0RtSEE4RGpTblhlYWVYTXlUTzdmdw?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "대학생 총궐기 집회",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9C%A4%EC%84%9D%EC%97%B4%20%EB%AA%85%ED%83%9C%EA%B7%A0%20%EC%97%AC%EB%A1%A0%EC%A1%B0%EC%82%AC%20%EB%AC%B4%EC%A3%84",
-   "news_title": "김건희 이어 윤석열도 ‘명태균 공짜 여론조사’ 무죄 확정",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%99%EC%83%9D%20%EC%B4%9D%EA%B6%90%EA%B8%B0%20%EC%A7%91%ED%9A%8C",
+   "news_title": "대학생 외침에도…與서 “조희대는 핑계, 민주당 반감 쌓인것”",
    "news_source": "동아일보",
-   "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hOW41UXk5WUtqWDRpMFRnaVJaYnhVZURuY1lKSWhWT1FFWDVKVmUzZFAxR1ZPTEZTVnhBZnRsS1NSZ3lneDlod3RkXzNLZVJ4NVFTRmx4X1UxUnptNlV6dl84TmVMY0dHbG1NejlKaEZWZDNNNHZZ0gFmQVVfeXFMT211MzRjalVyaXNwUmRrSUN5a1dxN19YNnV5R2FoazlTSFFMQW1ZV2pjZUxhVkh6eUI1Rm5BUWw5RmJOVDg3Qm52QnZzZm1VSjF4WEZvdDZSanVHemdGWmxYb1hEam9n?oc=5"
+   "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TMTZ3SXd2cUJaRi1NZGIyV016aU1UcVdnU3ZYTjc3NVJpZWF1ZUtCZTg5UE5oXzNnWDRxa2FhSVdsLV9SM29SZGVscHhwZXZLTm5yRDlpakx1SXlSMUI1dVNFY2pOU19sVk9JSlp5bEJFbDQ1TTBJ0gFmQVVfeXFMTS1Qbm8yUWVwRUhYQlR0RWFfeF9vc1hCaGdNYnBEV29scnhBcFRpbm5WVzhnZVI1aW1NT2E4eDJQek9CRmtqaEptREI1cU92U2ZyX2J4dXh6Nm94ei1iQi05bmlNckVB?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "성탄절 한파 폭설 특보",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4%20%ED%8A%B9%EB%B3%B4",
+   "news_title": "성탄절 한파에 주말 체감 -20도…서해안 30㎝ 폭설",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wMFVfZVdnN1BmWFFJMjMxSGNpamlpRWVOajVNV2MzblNuTTZVeGd0U2I4YmJVc1JBSmlLNHB4c0JHaHktZl9qWkZpby0zRk1NcXJRRTZ4RS1HbmxDLW5Ob2xFOVJobGs?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "김명수 전 합참의장 1심 무죄",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AA%85%EC%88%98%20%EC%A0%84%20%ED%95%A9%EC%B0%B8%EC%9D%98%EC%9E%A5%201%EC%8B%AC%20%EB%AC%B4%EC%A3%84",
+   "news_title": "[속보] ’내란 가담’ 김명수 전 합참의장 1심 무죄",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnMzJlbjY2OUE3NlNGN1NtcV85WmlTYUlwS2pyV2FlbTktcUliOC1tS1ctbE8yV3JFLTluTEp1T2dGODVsbXZuY0VNbUtqUmd3X3FPNlNBNVdyYTU0Rm5qMkMtcUlzUXc?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "아이유 선결제 요구 논란",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20%EC%84%A0%EA%B2%B0%EC%A0%9C%20%EC%9A%94%EA%B5%AC%20%EB%85%BC%EB%9E%80",
-   "news_title": "조희대 탄핵 규탄 집회에 ‘국밥 선결제’ 요구받은 아이유… 결국 SNS 댓글창 닫았다",
-   "news_source": "Chosunbiz",
-   "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQelZZUWdsVVFTRHpGSng1eFhPSVdIN0Utalh1eGFsaGNXVXVpemNLd0VOdkV0enRlamJWamZMMkNrVFlJNUY3X1FoTm5pNTdzU1JFSldoNmdGb0xUMjlZaHRRd29FVmt4dlVqWjNqUzllVGMxMU1hVWFlbkxxTVdQVFpVVEVXN29ielVobW90ZUZQTTjSAacBQVVfeXFMTS1KdnJ5MEg4aWRmeWZuYnZSdUktYXctSDlvclF1X1FqaTh3ZUVKSTdxMGtiazU0ZngxaUtOVUJIVEszLW1Ucmk2N3VQNDJPM1RBQlpyRC1wS1c2YVlTUUZ2dlU5OWJRQXVGSXk0dDVTdjE4YjFpcElPZmY3NXRCNXgzeVpUUVJWVzIyQlpjUWlrTFRYalRtc1pWbTN6VHB6b19WZFEtTk0?oc=5"
+   "keyword": "한학자 항소심 징역형",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%ED%95%99%EC%9E%90%20%ED%95%AD%EC%86%8C%EC%8B%AC%20%EC%A7%95%EC%97%AD%ED%98%95",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
   },
   {
    "rank": 9,
+   "keyword": "아이유 SNS 댓글창 폐쇄 논란",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20SNS%20%EB%8C%93%EA%B8%80%EC%B0%BD%20%ED%8F%90%EC%87%84%20%EB%85%BC%EB%9E%80",
+   "news_title": "아이유, ‘좌이유’ 선 넘는 공격에 SNS 댓글창 폐쇄",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/028/0002838340?ntype=RANKING"
+  },
+  {
+   "rank": 10,
    "keyword": "최태원 노소영 재산분할",
    "category": "경제",
    "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%ED%83%9C%EC%9B%90%20%EB%85%B8%EC%86%8C%EC%98%81%20%EC%9E%AC%EC%82%B0%EB%B6%84%ED%95%A0",
    "news_title": "대법 “최태원, 노소영에 9440억 줘야”…9년 공방 마무리",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBROU5sRkNaMVZELTJoVnBMQ1R6VWt0MjVJcVdwZzFWaThwOHk4TE9EeHZtaEVJTjJXRThuWG42TDYxak5qYXU5YzJOQnVQakhQUWdHU2dGbVR0LVhSNHA3YjhGNU13bkZieG5iUDZlNHJIZw?oc=5"
-  },
-  {
-   "rank": 10,
-   "keyword": "겨울철 극한 한파 폭설",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%EC%B2%A0%20%EA%B7%B9%ED%95%9C%20%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4",
-   "news_title": "주말 아침 -16도…크리스마스 연휴 한파·폭설 덮친다",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/215/0001277382?ntype=RANKING"
   }
  ],
  "community": [
   {
-   "rank": 11,
-   "title": "어벤져스 둠스데이 관객들 추측에대해 감독의 말",
-   "category": "IT",
+   "rank": 6,
+   "title": "과장 승진했습니다 축하해주세요 ㅎㅎ",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239571"
+  },
+  {
+   "rank": 8,
+   "title": "동네 보쌈 정식집인데 진짜 맛있네요.JPG",
+   "category": "생활",
    "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612240120792114&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612240120793221&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 12,
+   "title": "쌍용빠 이긴 하지만 이번 렉스턴은 좀..",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985722"
   },
   {
    "rank": 13,
-   "title": "젤다의 전설 영화 게임 비교 ㄷ",
+   "title": "gta6 pc포팅 모드 근황...jpg",
    "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=gameforum&no=382478"
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612240120793224&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   }
  ],
  "counts": {
-  "deals": 25,
+  "deals": 24,
   "trends": 10,
-  "community": 2
+  "community": 4
  },
- "digest": "08bced40471d454ebf52bf7fa220e581ed5c2890e52df613473cb962d280762e"
+ "digest": "a7ba495e8edb76fd7253e2b8b5856f6e21bfa2509b7c1799c8055202b17c183b"
 }
