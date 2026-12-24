@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T00:49:51+09:00",
- "updated_label": "12월 25일 00:49",
+ "updated_at": "2026-12-25T01:49:16+09:00",
+ "updated_label": "12월 25일 01:49",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -469,24 +469,69 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "크리스마스 화이트 크리스마스",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%ED%99%94%EC%9D%B4%ED%8A%B8%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4",
-   "news_title": "[내일날씨] 전국 곳곳 화이트 크리스마스…전라·제주 20㎝ 이상",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OS01HUHlYMi1RdTZZVGJWV2JKSUpBbzFCemIwb1N6RHBHaUxfWVpnN3FUMVhQeEtPT2ZTVk9idVpYVlNZZlQ0UUJseDUwcW1LaGJpTVFRb2ttMzjSAWBBVV95cUxNQ0ptX25iNGVhMzF0b2lYWkFxZ1JnSEZIbFFXeWV5SF9IUHdtSVIyUzVSbjZ3NnpGVnJNY1pFTTNYbmMyZV9pQ0x0NUUtNWtodm9fXzN2Z1RfZ0IzQ1pMWDA?oc=5"
+   "keyword": "국민연금 국내주식 비중",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%20%EA%B5%AD%EB%82%B4%EC%A3%BC%EC%8B%9D%20%EB%B9%84%EC%A4%91",
+   "news_title": "국민연금기금위, 전략적자산배분 확대 조치 종료...허용범위도 조정",
+   "news_source": "YTN",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wcldnYUtyYmRMaGZhaXI2N0NFSzVSRzJhTHl4MzBUQ3IxTld3WDN5ZE84YUMydENiRVNwaUh0VWhJa29hYXZhZVVRNXRnZEJDRmxkaVhxQ0k2Skg2T3MwUGtlY3R1Q29EQTNvVEgxSjVYTTh0dGc?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "고 조석래 회장 사망 의혹 수사",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%20%EC%A1%B0%EC%84%9D%EB%9E%98%20%ED%9A%8C%EC%9E%A5%20%EC%82%AC%EB%A7%9D%20%EC%9D%98%ED%98%B9%20%EC%88%98%EC%82%AC",
-   "news_title": "효성 “故 조석래 회장 사망 경위 수사, 놀랍고 당황… 사실관계 명확히 밝혀주길\"",
-   "news_source": "Chosunbiz",
-   "news_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONHIxR1BuS2tTMFh2SUZiZUtMMkFGekd6Rlg4cGMxVmFLb00yM3ZwbW9kM0lRenBvdEFiVHgxZzZlQWM0TjFUXzlOcGdNWmdJU2R6NUNZRkJKUmhVd0lDakxsT1lDcXhoSWZ5Wi1wVE9TeHZRMURpVzRhSUd4X1dBd1gwcGvSAZgBQVVfeXFMTUdOOG15NktPNW43RnJVeXpSVG4wNW5fc25YcFlOYW50U1NKREJ2bmlaNmxJcUJsemx1VWhBLTJodFRJSlM2b243M1BvTUZOUzZUVEdHTGVLcDM3VnFSZDQ1UU8xYm01MmhGRzB5VEl6di1kZE43THpJSzhWTF9NTGxMWHVWUWtfejVkYWlmWmo1VGViUTRjNVk?oc=5"
+   "keyword": "가비 결혼 임신 발표",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EB%B9%84%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0%20%EB%B0%9C%ED%91%9C",
+   "news_title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YY1had2tJR2dxTngzQjdBMWpVbkh1TkgwRWs2VjRpZU9SSzgtQmlzZXp0SVBBX1I3YTVfU09OdE1ONUVfQXAzZHhwakFZRFJfZE9RdkF1UG5IOXfSAWBBVV95cUxOZ2htT2tyRkRISkhEYUZ3M1FheHFpT2VHaVhUV0J5NlY3cVFyTTdJazF6NXFJTGhMNzhuRmE1aUxsdm1Bb0t3aWU2aFE2dmstSmRaWVMtNmZpR1VJenZHbFQ?oc=5"
   },
   {
    "rank": 3,
+   "keyword": "V.O.S 김경록 트로트 전향",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=V.O.S%20%EA%B9%80%EA%B2%BD%EB%A1%9D%20%ED%8A%B8%EB%A1%9C%ED%8A%B8%20%EC%A0%84%ED%96%A5",
+   "news_title": "택배 뛰던 슈스케 준우승자, ‘두 딸 아빠’ V.O.S 김경록... 성탄전야 달궈",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/023/0004017412?ntype=RANKING"
+  },
+  {
+   "rank": 4,
+   "keyword": "공무원 AI 역량 강화 교육",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EB%AC%B4%EC%9B%90%20AI%20%EC%97%AD%EB%9F%89%20%EA%B0%95%ED%99%94%20%EA%B5%90%EC%9C%A1",
+   "news_title": "이 대통령, \"AI 활용 못하면 도태… 공무원 AI 역량 강화\" 강조",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/656/0000196552?ntype=RANKING"
+  },
+  {
+   "rank": 5,
+   "keyword": "성시경 신곡 사랑이 눈에",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%EC%8B%9C%EA%B2%BD%20%EC%8B%A0%EA%B3%A1%20%EC%82%AC%EB%9E%91%EC%9D%B4%20%EB%88%88%EC%97%90",
+   "news_title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.kbs.co.kr/news/view.do?ncd=8747069"
+  },
+  {
+   "rank": 6,
+   "keyword": "공공기관 2차 지방 이전 반대",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%202%EC%B0%A8%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%8C%80",
+   "news_title": "\"공공기관 2차 이전 전면 재검토하라\"… 박완수 경남지사, 청와대 앞 1인 시위",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GbmRZU2x1MFhVVHI5RHVKXzdPZEhxZTY3V19qVzhMdWVic19RT0VRWkYtVVFSN2c5SmJEa0FybXpsVUFPbmM2azlqNTN0X01GVWl3aldzOEVTMF93djVPOTBzNTZRTmNsRDdNSkwzTHJJM2Y5X2htNTln?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "서울대 연세대 고려대 수시 미등록",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EB%8C%80%20%EC%97%B0%EC%84%B8%EB%8C%80%20%EA%B3%A0%EB%A0%A4%EB%8C%80%20%EC%88%98%EC%8B%9C%20%EB%AF%B8%EB%93%B1%EB%A1%9D",
+   "news_title": "SKY 수시 최초 합격자 2540명 등록 포기… 6년 새 최다",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/656/0000196549?ntype=RANKING"
+  },
+  {
+   "rank": 8,
    "keyword": "미중 무역휴전 연장",
    "category": "경제",
    "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%A4%91%20%EB%AC%B4%EC%97%AD%ED%9C%B4%EC%A0%84%20%EC%97%B0%EC%9E%A5",
@@ -495,82 +540,51 @@
    "news_url": "https://www.yna.co.kr/view/AKR20261224176000009"
   },
   {
-   "rank": 4,
-   "keyword": "공공기관 2차 이전 논란",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%202%EC%B0%A8%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
-   "news_title": "여당서도 “공공기관 이전, 군사작전하듯 밀어붙여선 안 돼”",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kWTJDRlRqVGkySk15V29XanR2TlZhUUdZY0NZcURWaEx4SHR3cnBHblVUc2JwMi14VGN1amFFS3BYWFBTX1FMUmF6UnZ6V3MzNWpURGt2REJoZ9IBX0FVX3lxTE5PZkV1WVRXcFVjcDV0QkdTUHYyLTI5NW9IMEQ2Z1I0cmludFMtUi14LXIzY093cEcxVEpQT3NOYXdta05kNUlNZlRKenZBR3BoMkNPM1NVX0hnYi1YVnZJ?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "박시환 관련 검색",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%95%EC%8B%9C%ED%99%98%20%EA%B4%80%EB%A0%A8%20%EA%B2%80%EC%83%89",
-   "news_title": "박시환",
-   "news_source": "조선일보",
-   "news_url": "https://www.chosun.com/culture-life/culture_general/2026/12/24/UEPOMBNZ6JFLZKZ6R4PYWFCQFU/"
-  },
-  {
-   "rank": 6,
-   "keyword": "서장훈 방송 화제",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9E%A5%ED%9B%88%20%EB%B0%A9%EC%86%A1%20%ED%99%94%EC%A0%9C",
-   "news_title": "서장훈",
-   "news_source": "스포츠동아",
-   "news_url": "https://sports.donga.com/ent/article/all/20261224/135260512/1"
-  },
-  {
-   "rank": 7,
-   "keyword": "서태지 근황 공개",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%ED%83%9C%EC%A7%80%20%EA%B7%BC%ED%99%A9%20%EA%B3%B5%EA%B0%9C",
-   "news_title": "'신보 공백 12년' 서태지, 부모 돌봄 근황 고백…은퇴엔 선 긋고 작업 재개 여지",
-   "news_source": "SBS 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0Q2xUdGkyZ2ZyVl8yeEVYUkRCUzNrT3JIR00xMEg0cnRhSmhZNlM1TjVZbFo2TDFtUFVRX3JnQ05MaFBhWnlkclRzSWVnSE5DVnRhTVJ4RmljX1BXbTFETTNjTWhZRE1vR3c?oc=5"
-  },
-  {
-   "rank": 8,
-   "keyword": "중소벤처기업진흥공단 이슈",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EC%A7%84%ED%9D%A5%EA%B3%B5%EB%8B%A8%20%EC%9D%B4%EC%8A%88",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
-  },
-  {
    "rank": 9,
-   "keyword": "인도 스리랑카 크리켓",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B8%EB%8F%84%20%EC%8A%A4%EB%A6%AC%EB%9E%91%EC%B9%B4%20%ED%81%AC%EB%A6%AC%EC%BC%93",
-   "news_title": "india national cricket team vs sri lanka national cricket team match scorecard",
-   "news_source": "Rediff.com",
-   "news_url": "https://m.rediff.com/match/score/10861241"
+   "keyword": "보이저 1호 데이터 전송 재개",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EB%B3%B4%EC%9D%B4%EC%A0%80%201%ED%98%B8%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%A0%84%EC%86%A1%20%EC%9E%AC%EA%B0%9C",
+   "news_title": "49년 만에 '1광일' 도달한 보이저 1호⋯과학 데이터 전송 재개",
+   "news_source": "이투데이",
+   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84NllCS0hfOHJoU1FZc2ZTZ0tXaTlGa2IyaXpvM01UQmJJa25YQlFfSFJQcnRIYmR5UUNqRWlzWG52cHdETFE2aTYzeVBjOXhVQ2s3LQ?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "가비 결혼 임신 발표",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EB%B9%84%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0%20%EB%B0%9C%ED%91%9C",
-   "news_title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+   "keyword": "화이트 크리스마스 날씨",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%ED%99%94%EC%9D%B4%ED%8A%B8%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EB%82%A0%EC%94%A8",
+   "news_title": "[내일날씨] 전국 곳곳 화이트 크리스마스…전라·제주 20㎝ 이상",
    "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YY1had2tJR2dxTngzQjdBMWpVbkh1TkgwRWs2VjRpZU9SSzgtQmlzZXp0SVBBX1I3YTVfU09OdE1ONUVfQXAzZHhwakFZRFJfZE9RdkF1UG5IOXfSAWBBVV95cUxOZ2htT2tyRkRISkhEYUZ3M1FheHFpT2VHaVhUV0J5NlY3cVFyTTdJazF6NXFJTGhMNzhuRmE1aUxsdm1Bb0t3aWU2aFE2dmstSmRaWVMtNmZpR1VJenZHbFQ?oc=5"
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OS01HUHlYMi1RdTZZVGJWV2JKSUpBbzFCemIwb1N6RHBHaUxfWVpnN3FUMVhQeEtPT2ZTVk9idVpYVlNZZlQ0UUJseDUwcW1LaGJpTVFRb2ttMzjSAWBBVV95cUxNQ0ptX25iNGVhMzF0b2lYWkFxZ1JnSEZIbFFXeWV5SF9IUHdtSVIyUzVSbjZ3NnpGVnJNY1pFTTNYbmMyZV9pQ0x0NUUtNWtodm9fXzN2Z1RfZ0IzQ1pMWDA?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 8,
-   "title": "오늘 잠실 모텔 시세 근황",
+   "rank": 10,
+   "title": "핫후라이드는 bhc>>>bbq네요",
    "category": "생활",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10237840"
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120797442&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 11,
+   "title": "솔직히 일반인이 일본 가볼만한 곳은 단 4곳",
+   "category": "생활",
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494645&_dcbest=1&page=1"
+  },
+  {
+   "rank": 14,
+   "title": "벤츠 e220d 소모품 교체 직접 해보았습니다",
+   "category": "생활",
+   "source": "보배드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1057927&vdate="
   }
  ],
  "counts": {
   "deals": 24,
   "trends": 10,
-  "community": 1
+  "community": 3
  },
- "digest": "6105cab2f2a515f5f109d7ea81143eea489464ff7d553a54b978540ceeb12acc"
+ "digest": "ef5a9101491c87b80abc41807734b6b6876a2a48d0502987ea3c8e3951a855a8"
 }
