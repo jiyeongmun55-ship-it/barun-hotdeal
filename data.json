@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T11:01:56+09:00",
- "updated_label": "12월 24일 11:01",
+ "updated_at": "2026-12-24T11:53:01+09:00",
+ "updated_label": "12월 24일 11:53",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -488,60 +488,78 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "아이유 SNS 댓글창",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20SNS%20%EB%8C%93%EA%B8%80%EC%B0%BD",
-   "news_title": "\"커피 선결제\" \"대학축제 출연료만 받나요\" 소녀시대 유리 SNS 댓글창 몸살",
-   "news_source": "TV조선뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13SEp5SW9JWDdadEpYN2d5cl9KZ1ozc2c1T09KSW9Zc3V1SUZCalhCNkxYYXJTNWpNZGRxT2hRZWZfcVF6Wms1UHZJcGlSamd5VVFZeDJScmlLQm9OOFhleUxsZDRrclpNVUVkR1B2WU9meHVxVDdxVDEwTnN5WU0?oc=5"
+   "keyword": "최태원 노소영 재산분할",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%ED%83%9C%EC%9B%90%20%EB%85%B8%EC%86%8C%EC%98%81%20%EC%9E%AC%EC%82%B0%EB%B6%84%ED%95%A0",
+   "news_title": "[속보] 대법 \"최태원, 노소영에 9440억 줘야\" 재산분할 확정",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTHBaak1ITXNkT3ZfcWRPel9wR1llcXBuX0NRTWNaeDFVTEwzQV9ERFlTSVVReDVHd1R1OVR2bm8yNV9BWnJZT2QyU1JiQ1dpdHBwVC1Dd2s1MXQ4c1dDSzFaZ21GbThub0RfZmVXZGVTdFJjSWNTRXVnNkZhNWdMdGU4TXk4SUE?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "SK하이닉스 AI펀드",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20AI%ED%8E%80%EB%93%9C",
-   "news_title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 결정",
-   "news_source": "인베스트조선",
-   "news_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUjAwR3FuV0VOSEtPUDVKaEZWdTkwODZWR2tZOTU2UmgyN2xhYjVxUV9SMTROMXhGOFJTTl8zRFg1RFR1bi1QSk9fUTNsRjRTakFodG9NUUFIN181VkJYZ1Jhdmk5MnJQYl9WM2QybE9zbTFfSExPWTJOUXZma1E4VzlQQQ?oc=5"
+   "keyword": "아이유 댓글창 폐쇄",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20%EB%8C%93%EA%B8%80%EC%B0%BD%20%ED%8F%90%EC%87%84",
+   "news_title": "아이유, ‘좌이유’ 선 넘는 공격에 SNS 댓글창 폐쇄",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ONkxaYlBPNmhGTVBBZnRiUHZ3aE5qalRUSnVoNUMxZFBFQW1BRXdKcWFseUdDQldheVl6ZGNvWnpoRDUyOWJ4eldoajJab0szc0YwZzBfQ1NoRkI1dEZrQjRYelFLNkRKRFFKVXhybXVxQQ?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "키빗업 루키아 사과",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%82%A4%EB%B9%97%EC%97%85%20%EB%A3%A8%ED%82%A4%EC%95%84%20%EC%82%AC%EA%B3%BC",
-   "news_title": "키빗업 루키아, SNS서 가명으로 여러 여성에게 접근 의혹…자필 사과",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4443182300"
+   "keyword": "강태영 농협은행장 연임",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%95%ED%83%9C%EC%98%81%20%EB%86%8D%ED%98%91%EC%9D%80%ED%96%89%EC%9E%A5%20%EC%97%B0%EC%9E%84",
+   "news_title": "강태영 NH농협은행장, 임기 1년 연장…역대 두번째 연임",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/economy/finance/1293495.html"
   },
   {
    "rank": 4,
+   "keyword": "배현진 당원권 정지 무효",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%B0%ED%98%84%EC%A7%84%20%EB%8B%B9%EC%9B%90%EA%B6%8C%20%EC%A0%95%EC%A7%80%20%EB%AC%B4%ED%9A%A8",
+   "news_title": "배현진 ‘국민의힘 당원권 정지’ 징계 무효소송 승소",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JajJyVkxRR1RhR3AzOW5sSTE4OEowNGxmUFZGSzhoWnI5ekJkejloQU11aERmeG42NjBuRFUybThPVVVvNlpVTmVfcVBWUy10cTZRUlh4VFRHdXc?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "대통령 신년 연하장",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%8B%A0%EB%85%84%20%EC%97%B0%ED%95%98%EC%9E%A5",
+   "news_title": "이 대통령, 새해 연하장 발송…“더 치열하게 임하고 세심히 살피겠다”",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEMG92UHY0NVQ0eUR5MXJZd2N4Ujl0cDZNRFdfNTJJWG5BeFZjU2ZaaW94bm9wSHctTkNVTG9OUUxueXZST04yZU1PSXpBVW50TGRCVEFvUkZKUdIBX0FVX3lxTE5nQmlCTndraFZncXZiY1lXUWpmZzItdVdSSjdEU2lsUUxZWUJGN1VCdVIzcEFGMjVDNzV5ZkVKVGdPTUF3TVBfckJ1VWw3VFpITXZUWjE2OGhWMlRURGxF?oc=5"
+  },
+  {
+   "rank": 6,
    "keyword": "공공기관 지방 이전",
    "category": "경제",
    "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84",
-   "news_title": "1차 땐 16곳이 4735억 빚냈는데… 2차 공공기관 이전 ‘돈줄’ 대책은 어디에?",
+   "news_title": "1차 땐 16곳 4735억 빚... 2차 公기관 이전 돈줄 대책은?",
    "news_source": "조선일보",
    "news_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZFpSdWxON2doQzgyZ1VKSC1CUjh5dEhrN3VqREFJQ19hOHRkY1FlcE1LSW9UVjc2OHY1WDk4dnlNczd5Skp5TjBSQ3RGdk5LM1FPRTd3dTY4aG4tdjNRRVZ5dWhuOVpLV2J2V0dNUGRzUXRHS2praURnSkszRUdiVHVsTkFoWEhSOU9hUEl3?oc=5"
   },
   {
-   "rank": 5,
-   "keyword": "남미 엘니뇨 재앙",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%82%A8%EB%AF%B8%20%EC%97%98%EB%8B%88%EB%87%A8%20%EC%9E%AC%EC%95%99",
-   "news_title": "엘니뇨 강타 남미…페루 산사태 사망자 54명·파라과이 재앙 선포",
-   "news_source": "뉴스1",
-   "news_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uajNoZGZrV0VyNVZFd3ZSYm9vaGVYdDFfVElneVpzSlA0OVVYU0Y4ckFreVZTS3BkOWROb0xrTlRRX1ZpZjFCOWxPYVdwUUhvaWlYM1Z4Q2EzX0xw?oc=5"
-  },
-  {
-   "rank": 6,
-   "keyword": "에일리 이혼 최시훈",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%90%EC%9D%BC%EB%A6%AC%20%EC%9D%B4%ED%98%BC%20%EC%B5%9C%EC%8B%9C%ED%9B%88",
-   "news_title": "에일리와 이혼 최시훈 \"아내 게임 현질, 돈 관리 못 해\" 발언 재조명",
-   "news_source": "머니투데이",
-   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuVDkxLU00WUtsTHo5WURKeXZGODUzZFR1S1VFQmRqMVBtV192YkJCbVhlZzMxWnphazdEMlJEdlNwX2dTbVc3QWhNcS1GTzNyNjVfNVRnNXBPcFJKYnZwcXV1U192YXFMNzVIXzdfVDRRRTQ?oc=5"
-  },
-  {
    "rank": 7,
+   "keyword": "서소문고가 철거 재검토",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%86%8C%EB%AC%B8%EA%B3%A0%EA%B0%80%20%EC%B2%A0%EA%B1%B0%20%EC%9E%AC%EA%B2%80%ED%86%A0",
+   "news_title": "헐고 보니 교통량 45% '뚝'…서울시, 서소문고가 설치 재검토",
+   "news_source": "머니투데이",
+   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jRjViRXFkaDcyYmpiSDFueERhOTNkdTRoZDFLQ3hYUzNKQ1NYTlp6S3B5VVh4UVFYYUZPUUhjZEdMQno3N0FObXd0MVZlMjREdGxKb3ZpRXB2UW9LQnlnRGZxRFRFV1FXb3fSAW9BVV95cUxNS2NzOFByUEFpYktEcmV6STNjZUdESmViLUxES1VaMzlzaktQX0VlWkxqTk5SWTIzRXpjUU40VV9DdHlSYXVxZzRXa1ViZjVZSnk1ajF5d0N1NHp0NzhnRHVZWmRXUTFrd2dNNDFRSm8?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "SK하이닉스 13조 투자",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2013%EC%A1%B0%20%ED%88%AC%EC%9E%90",
+   "news_title": "SK하이닉스, AI·반도체 펀드에 13.4조 투자",
+   "news_source": "머니투데이",
+   "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tUVBSNnIzeGVpRHFmT05nZXdGbjdPYTk4MHcyRlZvNkJvV3FpaVB4b3NjWS1yRlFhdGVPcmtFMFJLeVN4UmdaY1d3NUZ3N2ZJZ0VlLWwySW1ERk1PcFA3cFNWc0NlVzU4dVJIOdIBckFVX3lxTFA3Wm5kV1RPd1pnVmY2d3B2eHBLUEgweG1qZVFrWVZJWmlsZXFObF8xSS11NlVWT3ZiS3QxY19kT0Z4Ylk0X2ZpOElKUkdjUU1lcEJ4SVhIR2U3eXdZQVVlN0hSZHBNaVpmczg0dHU4MjgtUQ?oc=5"
+  },
+  {
+   "rank": 9,
    "keyword": "노태악 특검 소환",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EB%85%B8%ED%83%9C%EC%95%85%20%ED%8A%B9%EA%B2%80%20%EC%86%8C%ED%99%98",
@@ -550,47 +568,29 @@
    "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vNjRaZmg2UzEzalJaQ2F2dnJYQi1YQmktRGxFSXJuVUVqZGdscnZud0RjV19wZ1NNNDlZLTVSeExHYXpYcXdkeGxZRlFTWXhPa3huaXlUY0VRdE5KTHVPNTZwUkh0ZVZlOHJkRUU1ZVRWQQ?oc=5"
   },
   {
-   "rank": 8,
-   "keyword": "배현진 당원권 정지 소송",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%B0%ED%98%84%EC%A7%84%20%EB%8B%B9%EC%9B%90%EA%B6%8C%20%EC%A0%95%EC%A7%80%20%EC%86%8C%EC%86%A1",
-   "news_title": "배현진 ‘국민의힘 당원권 정지’ 징계 무효소송 승소",
-   "news_source": "KBS 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DYnZqOExETEpGaU11MEU2VGJNeld2RmdXbjZJTy1rSkxDZDJ3OXRrbnZmbTFfSkYxT24xR1dHaDY2TDBsUWd1WW8yNDdQVGt1b0RCdWRULTlvUzNQd250SnZHajFyQQ?oc=5"
-  },
-  {
-   "rank": 9,
-   "keyword": "상급종합병원 지정 탈락",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%83%81%EA%B8%89%EC%A2%85%ED%95%A9%EB%B3%91%EC%9B%90%20%EC%A7%80%EC%A0%95%20%ED%83%88%EB%9D%BD",
-   "news_title": "강남세브란스·이대목동 등 5곳 상급종합병원 탈락… 제주·경기 북부엔 첫 지정",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQklpM0wtcUlKWXNjOWZ6RFRBck0zczlHMmJZNVhXTWIzMXhfM3N0WmtaYW5jSWVSVncxN1BFUWNSV0xUWTVsenhoaGluc0pXQjBHM3o4RE5jdzFSQk1aSlVWVmQ2MG5RUENVLURHMVlvcTBqTmJKdU1SRWdydDVhMjh1Ukw0dkc4dU4zX0p6WQ?oc=5"
-  },
-  {
    "rank": 10,
-   "keyword": "미국 중국 무역 휴전",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%A4%91%EA%B5%AD%20%EB%AC%B4%EC%97%AD%20%ED%9C%B4%EC%A0%84",
-   "news_title": "미국과 중국, 무역 휴전 6개월 추가 연장 합의",
-   "news_source": "VOA 한국어 홈페이지",
-   "news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56c2VTUUNNb1laUXVkbFJQOU5hUVpKaXBfUUhKdmV3QlQ1dElQMzZkSVQtQ0RmVV9YN0ZQTC1YTmVUV0JYXzNZNU82aEZiRml00gFTQVVfeXFMTjJOdkViREFUbWFYMDZyelUtSUFuek9aSTdVdTVfSHJ4bGxHUVdrZTd6UVNKdjVuR0pFNEpUTF9aeVZWY3U5cldibmc2QlVfZWFuV2c?oc=5"
+   "keyword": "키빗업 루키아 사과",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%82%A4%EB%B9%97%EC%97%85%20%EB%A3%A8%ED%82%A4%EC%95%84%20%EC%82%AC%EA%B3%BC",
+   "news_title": "키빗업 루키아, SNS서 가명으로 여러 여성에게 접근 의혹…자필 사과",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4443182300"
   }
  ],
  "community": [
   {
-   "rank": 7,
-   "title": "오싹오싹 AI의 발전으로 가장 먼저 만날수도 있는 미래기술",
+   "rank": 4,
+   "title": "AI안경으로 공인중개사 수석급 합격",
+   "category": "IT",
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494281&_dcbest=1&page=1"
+  },
+  {
+   "rank": 5,
+   "title": "오싹오싹 AI 발전으로 가장 먼저 만날 미래기술",
    "category": "IT",
    "source": "디시인사이드",
    "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494273&_dcbest=1&page=1"
-  },
-  {
-   "rank": 11,
-   "title": "<삼체 시즌 2> 공식 예고편",
-   "category": "IT",
-   "source": "에펨코리아",
-   "url": "https://www.fmkorea.com/best/10685507072"
   }
  ],
  "counts": {
@@ -598,5 +598,5 @@
   "trends": 10,
   "community": 2
  },
- "digest": "ac8f2b70ea9c0acee9709c271f81ba4f7c3a345c0837d85b88193afb1eb1764d"
+ "digest": "5e968b1b16dea26672a3dc0042353b6f67b7619edf5ee9ca90393b5c5ac2fcd4"
 }
