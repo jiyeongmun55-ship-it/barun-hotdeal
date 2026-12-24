@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T14:52:14+09:00",
- "updated_label": "12월 24일 14:52",
+ "updated_at": "2026-12-24T16:02:13+09:00",
+ "updated_label": "12월 24일 16:02",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -488,115 +488,122 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "한국은행 세종 이전 반발",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%B0%9C",
-   "news_title": "이 대통령, 한은 반발에 “중앙은행 독립성, 소재지 따라 결정되는 것 아냐”",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/politics/bluehouse/1293523.html"
-  },
-  {
-   "rank": 2,
-   "keyword": "아이유 SNS 댓글창 폐쇄",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20SNS%20%EB%8C%93%EA%B8%80%EC%B0%BD%20%ED%8F%90%EC%87%84",
-   "news_title": "조희대 탄핵 규탄 집회에 ‘국밥 선결제’ 요구받은 아이유… 결국 SNS 댓글창 닫았다",
-   "news_source": "Chosunbiz",
-   "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQelZZUWdsVVFTRHpGSng1eFhPSVdIN0Utalh1eGFsaGNXVXVpemNLd0VOdkV0enRlamJWamZMMkNrVFlJNUY3X1FoTm5pNTdzU1JFSldoNmdGb0xUMjlZaHRRd29FVmt4dlVqWjNqUzllVGMxMU1hVWFlbkxxTVdQVFpVVEVXN29ielVobW90ZUZQTTjSAacBQVVfeXFMTS1KdnJ5MEg4aWRmeWZuYnZSdUktYXctSDlvclF1X1FqaTh3ZUVKSTdxMGtiazU0ZngxaUtOVUJIVEszLW1Ucmk2N3VQNDJPM1RBQlpyRC1wS1c2YVlTUUZ2dlU5OWJRQXVGSXk0dDVTdjE4YjFpcElPZmY3NXRCNXgzeVpUUVJWVzIyQlpjUWlrTFRYalRtc1pWbTN6VHB6b19WZFEtTk0?oc=5"
-  },
-  {
-   "rank": 3,
    "keyword": "윤석열 명태균 무죄",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EC%9C%A4%EC%84%9D%EC%97%B4%20%EB%AA%85%ED%83%9C%EA%B7%A0%20%EB%AC%B4%EC%A3%84",
-   "news_title": "[속보]김건희 이어 윤석열도 ‘명태균 공짜 여론조사’ 무죄 확정",
+   "news_title": "김건희 이어 윤석열도 ‘명태균 공짜 여론조사’ 무죄 확정",
    "news_source": "동아일보",
    "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hOW41UXk5WUtqWDRpMFRnaVJaYnhVZURuY1lKSWhWT1FFWDVKVmUzZFAxR1ZPTEZTVnhBZnRsS1NSZ3lneDlod3RkXzNLZVJ4NVFTRmx4X1UxUnptNlV6dl84TmVMY0dHbG1NejlKaEZWZDNNNHZZ0gFmQVVfeXFMT211MzRjalVyaXNwUmRrSUN5a1dxN19YNnV5R2FoazlTSFFMQW1ZV2pjZUxhVkh6eUI1Rm5BUWw5RmJOVDg3Qm52QnZzZm1VSjF4WEZvdDZSanVHemdGWmxYb1hEam9n?oc=5"
   },
   {
+   "rank": 2,
+   "keyword": "공공기관 지방 이전",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84",
+   "news_title": "이 대통령 \"공공기관, 국가발전 동참해야…독립성, 소재지로 결정 안돼\"",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WaUNiRVpuSFhFeGVnNGhmd2IzTWhSd29QZEJIcnM3RURIekZNN2xNWXFIdDZXaGFUZEphS0p2QkZlb3AxTVFFVGtQYVdGU3p0bHJoRlQtOUFxZkxNa2ROdUJKU0VrQ0U?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "최태원 노소영 재산분할",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%ED%83%9C%EC%9B%90%20%EB%85%B8%EC%86%8C%EC%98%81%20%EC%9E%AC%EC%82%B0%EB%B6%84%ED%95%A0",
+   "news_title": "대법 \"최태원, 노소영에 9440억 줘야\" 재산분할 확정",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTHBaak1ITXNkT3ZfcWRPel9wR1llcXBuX0NRTWNaeDFVTEwzQV9ERFlTSVVReDVHd1R1OVR2bm8yNV9BWnJZT2QyU1JiQ1dpdHBwVC1Dd2s1MXQ4c1dDSzFaZ21GbThub0RfZmVXZGVTdFJjSWNTRXVnNkZhNWdMdGU4TXk4SUE?oc=5"
+  },
+  {
    "rank": 4,
-   "keyword": "광주광역시 돔구장",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%94%EA%B5%AC%EC%9E%A5",
-   "news_title": "최대 3만석 ‘돔구장 후보지’에 대구시…비수도권 문화 격차 해소될까",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/area/yeongnam/1293521.html"
+   "keyword": "가요대전 레드카펫",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB",
+   "news_title": "가요대전",
+   "news_source": "X 트렌드",
+   "news_url": "https://twitter.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84"
   },
   {
    "rank": 5,
-   "keyword": "대통령 지지율 최저",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EC%A7%80%EC%9C%A8%20%EC%B5%9C%EC%A0%80",
-   "news_title": "李 지지율 7%p 급락하며 ‘취임 후 최저’ 36%…민주 30%-국힘 28%",
-   "news_source": "동아일보",
-   "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmUUFyb01HdXhPTzhFQVZ4SDBlaEZ3WkFxVi1fNWxrN1oxTFZraDNnMWtZdkZfaGFvWThSR0JjVjlrQ29ZWm92UjZjenpRV0VIM0FKMV81NnJCUkZsYzBpYXJqdEs5Z3Vlb0JTaEtzTWs4cG41SW0w0gFmQVVfeXFMTjNaS29HTm1BcUNFaEFjS2pNZHRldzRGdVpXaW4wbmF2c3gwQy1kS2xqQm1ud0MxeldPWUxfekhBV3JyRTYzYnF1R3ZIZ0lsR2ZQUVdGZVEydFh2VWJBVWVTYVotYnZn?oc=5"
+   "keyword": "미중 무역휴전 연장",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%A4%91%20%EB%AC%B4%EC%97%AD%ED%9C%B4%EC%A0%84%20%EC%97%B0%EC%9E%A5",
+   "news_title": "중국도 미국과 무역휴전 6개월 연장 확인",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52SDV3OEEzZFV2UWE3Y2hESmEwcUl6dklfTHVCXzR2UURJSXA3eHlNUHF1T3QxWkJlYlc4QXhnS21WNGxFQjhvZ3RFWkJfdThGRUs2dEtsU1Q1Vnc?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "청주 여고생 실종 발견",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%B2%AD%EC%A3%BC%20%EC%97%AC%EA%B3%A0%EC%83%9D%20%EC%8B%A4%EC%A2%85%20%EB%B0%9C%EA%B2%AC",
-   "news_title": "실종 노인 찾다가…청주 야산서 숨진 여고생 발견",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/020/0003772294?ntype=RANKING"
+   "keyword": "서울 아파트값 하락",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EC%95%84%ED%8C%8C%ED%8A%B8%EA%B0%92%20%ED%95%98%EB%9D%BD",
+   "news_title": "[더갤] 속보) 서울 아파트값 4주 연속 하락",
+   "news_source": "디시인사이드",
+   "news_url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494397&_dcbest=1&page=1"
   },
   {
    "rank": 7,
+   "keyword": "청주 여고생 실종 사망",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%B2%AD%EC%A3%BC%20%EC%97%AC%EA%B3%A0%EC%83%9D%20%EC%8B%A4%EC%A2%85%20%EC%82%AC%EB%A7%9D",
+   "news_title": "실종 노인 찾던 경찰, 청주 야산서 숨진 17살 여고생 발견",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/437/0000527212?ntype=RANKING"
+  },
+  {
+   "rank": 8,
+   "keyword": "효성 조석래 명예회장",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%9A%A8%EC%84%B1%20%EC%A1%B0%EC%84%9D%EB%9E%98%20%EB%AA%85%EC%98%88%ED%9A%8C%EC%9E%A5",
+   "news_title": "효성 조석래 명예회장 살해당했나…서울대병원 의료진 살인 혐의 입건",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/055/0001412895?ntype=RANKING"
+  },
+  {
+   "rank": 9,
+   "keyword": "한국은행 세종 이전",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84",
+   "news_title": "한국은행이 서울에서 50분 걸리는 세종도 못가겠다고 하는 이유",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4443293595"
+  },
+  {
+   "rank": 10,
    "keyword": "배현진 징계 무효",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EB%B0%B0%ED%98%84%EC%A7%84%20%EC%A7%95%EA%B3%84%20%EB%AC%B4%ED%9A%A8",
    "news_title": "배현진 ‘당원권 징계’ 무효... 장동혁 ‘윤리위 정치’ 타격",
    "news_source": "조선일보",
    "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOay1zWWZSQ1k3MW9TZEREbm5fc3BkN0w5N2ZSWnRTYjhjcmwxZTlGeVZmTl85b3FNb1hKUk5ERTZEclhKMEUtQmMwNTBqOGxleFZtQWVrYThuc1Q5cGhpVHA5TG9JYmxnczRUYVVHOTUyRml4bHE1OGE2Zl9BNFJuQmtyMDk1UQ?oc=5"
-  },
-  {
-   "rank": 8,
-   "keyword": "삼성중공업 수주",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85%20%EC%88%98%EC%A3%BC",
-   "news_title": "삼성중공업",
-   "news_source": "경기도뉴스포털",
-   "news_url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=s017&number=72363"
-  },
-  {
-   "rank": 9,
-   "keyword": "화이트 크리스마스 날씨",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%ED%99%94%EC%9D%B4%ED%8A%B8%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EB%82%A0%EC%94%A8",
-   "news_title": "[내일날씨] 전국 곳곳 화이트 크리스마스…전라·제주 20㎝ 이상",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OS01HUHlYMi1RdTZZVGJWV2JKSUpBbzFCemIwb1N6RHBHaUxfWVpnN3FUMVhQeEtPT2ZTVk9idVpYVlNZZlQ0UUJseDUwcW1LaGJpTVFRb2ttMzjSAWBBVV95cUxNQ0ptX25iNGVhMzF0b2lYWkFxZ1JnSEZIbFFXeWV5SF9IUHdtSVIyUzVSbjZ3NnpGVnJNY1pFTTNYbmMyZV9pQ0x0NUUtNWtodm9fXzN2Z1RfZ0IzQ1pMWDA?oc=5"
-  },
-  {
-   "rank": 10,
-   "keyword": "트럼프 반도체 무역",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EB%AC%B4%EC%97%AD",
-   "news_title": "베선트 “중국과 무역휴전 6개월 연장 합의…내년 7월 10일까지”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNEVPQmV6TklBQ0l5d0xyN3hMSUl4MmlzUjFibGw0UGpLdEJrS2V5a0lQUlg5WHAtYk9fQ3BZTjFSR1ZFemFfSXZnUEZ1TVFCQkQ4bm9ycDVoODlYM3JkV2RiNEJzWm81RjlnLVVFWVIyQmhDSmpVU1pKckpJdnNaU1R3?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 13,
-   "title": "친동생보니 2~3시간씩 웨이팅 해가며 빵사와도 다먹지도 않더군요",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612240120790341&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "rank": 11,
+   "title": "지피티 이미지 생성 신기능 생김",
+   "category": "IT",
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494362&_dcbest=1&page=1"
   },
   {
-   "rank": 14,
-   "title": "A형 독감 수액vs먹는 약 뭐가 낫나요?",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612240120790320&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "rank": 12,
+   "title": "실시간으로 피드백 반영하는 앤트로픽 직원들",
+   "category": "IT",
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494389&_dcbest=1&page=1"
+  },
+  {
+   "rank": 13,
+   "title": "실시간 논란중인 중국게임 표절 이슈",
+   "category": "IT",
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494375&_dcbest=1&page=1"
   }
  ],
  "counts": {
   "deals": 25,
   "trends": 10,
-  "community": 2
+  "community": 3
  },
- "digest": "13358a1c1be489701b21ad1be832d21de89cdd43281b6f0ecf6e7e1570fa1a9d"
+ "digest": "f02cb4a62a12dfd1feb259c6903e6ada4913f741becf305c398381cf9a8ce4b1"
 }
