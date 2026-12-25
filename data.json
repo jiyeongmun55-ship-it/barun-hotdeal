@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T14:54:35+09:00",
- "updated_label": "12월 25일 14:54",
+ "updated_at": "2026-12-25T16:04:58+09:00",
+ "updated_label": "12월 25일 16:04",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -547,51 +547,42 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "장흥 주택 화재 참사",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%9D%A5%20%EC%A3%BC%ED%83%9D%20%ED%99%94%EC%9E%AC%20%EC%B0%B8%EC%82%AC",
-   "news_title": "전남광주 장흥 단독주택서 화재…3남매 심정지",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/area/honam/1293682.html"
+   "keyword": "여행자 세관신고 웹 해킹",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%AC%ED%96%89%EC%9E%90%20%EC%84%B8%EA%B4%80%EC%8B%A0%EA%B3%A0%20%EC%9B%B9%20%ED%95%B4%ED%82%B9",
+   "news_title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261225038052002"
   },
   {
    "rank": 2,
-   "keyword": "배우 김민 보신각 제야의 종",
+   "keyword": "SBS 가요대전 아티스트",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%B0%EC%9A%B0%20%EA%B9%80%EB%AF%BC%20%EB%B3%B4%EC%8B%A0%EA%B0%81%20%EC%A0%9C%EC%95%BC%EC%9D%98%20%EC%A2%85",
-   "news_title": "김민",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://imnews.imbc.com/news/2026/society/article/10002937_36918.html"
+   "link": "https://search.naver.com/search.naver?query=SBS%20%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EC%95%84%ED%8B%B0%EC%8A%A4%ED%8A%B8",
+   "news_title": "#성현이_가요대전",
+   "news_source": "X 트렌드",
+   "news_url": "https://twitter.com/search?q=%23%EC%84%B1%ED%98%84%EC%9D%B4_%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84"
   },
   {
    "rank": 3,
-   "keyword": "성탄절 한파 대설",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%ED%95%9C%ED%8C%8C%20%EB%8C%80%EC%84%A4",
-   "news_title": "성탄절 연휴 강추위···한파 재난 위기경보 ‘주의’로 격상",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wWkhpNm1yS2x3XzFkT1ZBc0JFZWZheTVURlJwcl9adjhIOWJBT09GVjNqTDliWmJJYXRWR2x6NHpvc2lFWUhBLVJBMWpRZkxsWThDZHV3Q1RKUdIBX0FVX3lxTFBhRGVrbG5ubDhkbHZJZVBqRi00bUdsUGF2cEh2ZUxDTFRPbmdZaEVKM09Oby01YkFyWUlIUXBfQmJwcVFRV1JJQjNqdlpMUDBCalJvc3pQLTJMUXNHQ09V?oc=5"
+   "keyword": "이지영 이투스 강의 중단",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A7%80%EC%98%81%20%EC%9D%B4%ED%88%AC%EC%8A%A4%20%EA%B0%95%EC%9D%98%20%EC%A4%91%EB%8B%A8",
+   "news_title": "\"수강료 월 2만원 약속 깨졌다\"…이지영, 이투스 인강 중단한다?",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/437/0000527365?ntype=RANKING"
   },
   {
    "rank": 4,
-   "keyword": "임성한 작가 근황",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%84%B1%ED%95%9C%20%EC%9E%91%EA%B0%80%20%EA%B7%BC%ED%99%A9",
-   "news_title": "임성한자로 맞은 엄은향 근황",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4443968412"
+   "keyword": "전남 장흥 주택 화재",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EB%82%A8%20%EC%9E%A5%ED%9D%A5%20%EC%A3%BC%ED%83%9D%20%ED%99%94%EC%9E%AC",
+   "news_title": "전남광주 장흥 단독주택서 화재…3남매 심정지",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uXzRuQmJ6Q3NnUmtxSUYxZ3FKZHY5LWQwRnFRWU4yZGE5UlN2dU5xXzVqNG96YlFMM3UxNlYyWWVpTVY0UmVtS2R0WU9mcmpxZU9JdWd1UnpvMGZoTk5Ibg?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "한국은행 지방 이전 논란",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
-   "news_title": "한국은행 직원들이 한국은행 지방 이전 추진에 강력 반대하는 진짜 이유",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4443969409"
-  },
-  {
-   "rank": 6,
    "keyword": "진도 해상 화물선 충돌",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EC%A7%84%EB%8F%84%20%ED%95%B4%EC%83%81%20%ED%99%94%EB%AC%BC%EC%84%A0%20%EC%B6%A9%EB%8F%8C",
@@ -600,47 +591,78 @@
    "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkRDlMdlBuM2dNeVVtaE0wNFpDYlh6U3BHeWRIRkRLRkRiUzEtNmRDYVMzRU5PYjFGbmQ1ZWplWXpCZjJuX1hadGpsREJtcU9Jd2J3S1ZtWER6aVNUUVZDRWczQ2NtXzJGcG1RdXFYdnN0cG0tSkxBVtIBeEFVX3lxTFBzYkZrazRTWmlacTJuQTlxd0JXdVFJVVhXMWEzX09qTVptNlhKdXVjdTAtV0tnam1kN0I0WW5NcFB1M09CdVVDd19XQkJlQnBlTlA4d2h6NzJNOVVueDBsdEJnazF1X2JYbGh6SllsQUFmN3cxV0E2QQ?oc=5"
   },
   {
+   "rank": 6,
+   "keyword": "한국은행 지방 이전 반대",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%8C%80",
+   "news_title": "한국은행 옮긴다고 했는데 외국인 반응 ㅋㅋㅋㅋㅋㅋ",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4444038677"
+  },
+  {
    "rank": 7,
-   "keyword": "허경환 결혼 발표",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EB%B0%9C%ED%91%9C",
-   "news_title": "'결혼·2세 발표' 허경환, 하루 전 집부터 바꿨다…예비 신부와 첫 만남 최초 공개 ('미우새')",
-   "news_source": "Chosunbiz",
-   "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYnkzTzBfZFotNzhzUXA0Q2tKcjhhSW5xdlhWR1JScG12Ni1CWS0wUzZJQmNyOWw3Zk4zTlJ3VjRtY2J6a2Jrd01saFJlWjJSVkVOeHktcHZLXzlZOHRzRDVuRWlObFlFQWpHT3BrNVRqVkdNUjRKd2xmX2RFSXF1Uy1fVnVyVGhORGlJeVpxMmR0XzDSAacBQVVfeXFMTmwyU1Zyenk4VFY4TThLeGZHeGRKSXI1Vld2WXpUeUZMVVItTUFpNFRlUmdvSVNaY2JpZ2FkNGNwd2xKM3V0amZCd1hfMFJlUFZxbHp5TkRGYm53bEF0RjdWSmUtSmdsT1FuakFvWDJ2ellHVmJKNlBwTExQVHVpWlp4aUpoVXMwc3FxeTE4QU5JWncxRXYzV3k1U1d3VXBSM2RFaEZlNlU?oc=5"
+   "keyword": "크리스마스 최강 한파",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EC%B5%9C%EA%B0%95%20%ED%95%9C%ED%8C%8C",
+   "news_title": "눈 내리는 크리스마스…밤사이 올겨울 최강 한파 주의",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TdEY1aTlJS0Fua0gwQTRFNHpqVjRLQkV1dkdoVFZDa0NTeHhpUmlkUkpVUzNydWxxQmRpSXNtQURwWlZuako4Y0dIYjdWRU9WZ2lLQmdXX1d5SkNpYUQwd2x3dXFGWDYyaVFudGFYX09Ldw?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "대법원장 탄핵심판 변론준비",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%EC%8B%AC%ED%8C%90%20%EB%B3%80%EB%A1%A0%EC%A4%80%EB%B9%84",
-   "news_title": "조 대법원장 헌재 출석 여부 주목…29일 첫 변론준비기일, 출석 가능성은?",
-   "news_source": "매일경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tUE1PYllOTVpJNDhGbEgtQllGWThBZ3BmSXZyS29BVHdXQzJKWDk0Yl92RzA0S1NVS2FERXpPX056ZldUTmZzZlhZSU9VUE5UVlh6Tg?oc=5"
+   "keyword": "가비 임신 결혼",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EB%B9%84%20%EC%9E%84%EC%8B%A0%20%EA%B2%B0%ED%98%BC",
+   "news_title": "가비, 임신중 '스디파' 콘서트→지예은♥바타 결혼식서 '격렬 댄스'..D라인 포착[Oh!쎈 이슈]",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR1Y2QlU5VGY1cS1GY0xXVC1Vd2t6VnozWVdyTjdEc2FiUHhZbnRKeVRVb0c2UXhzbG0wUldBTVZUMWpzR2UyUzQ4VXE5bVFLbjAycFl0MHdMU1VYaDlDczVtaGs1ai1zekEyNE83eVRvY2EyWHlNS3Y5TmhEeXFCV3RFRnBNWWxISDJjLWRXSQ?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "GTA6 비공식 PC 빌드",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=GTA6%20%EB%B9%84%EA%B3%B5%EC%8B%9D%20PC%20%EB%B9%8C%EB%93%9C",
-   "news_title": "테이크투, 〈GTA6〉 비공식 PC 빌드 방어 공세에도 해적판 풀려",
-   "news_source": "글로벌E",
-   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OUHpJMTk5U2NEMUVUbzlROUU5WVpPZG0tRlQ3NmJsWjdUYTd2NnU3dHNicTBLZDhRNlk0b1hSZmY4XzRpaFIwTjBKb1JfUVhkUTJaT0lxT0FITVpVMGZOb2tfbVhCdHVPTUsw0gFvQVVfeXFMUG0tZmdEVm5JT003WFhYNnhRaE04eURhVURuZlNTNzVtYTNBZW9DTEF3OXdWZk1HTWRIWTZvOC14aXQ0aHI2LWFkT2ZscVJ6ZzhxLUN6Vk5GbHVUTUJFWXZfSFRvVjF1eFVKd3E5NDJj?oc=5"
+   "keyword": "아이유 유리 악플 피해",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20%EC%9C%A0%EB%A6%AC%20%EC%95%85%ED%94%8C%20%ED%94%BC%ED%95%B4",
+   "news_title": "아이유 이어 유리도 ’선결제’ 악플 몸살…SM “선처·합의 없다“",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wd1ROZkV5bk9SYWR4VUNNVE9LdHpNYUpxUlFxbjBvNXJiMDAtX0MzTWJrUGkzTzdLNG5rNDZfY0VoeERoLW5aVE1faVdNakZUVi1acldTUGxwVnhOMnpQMkVQekQ5RzA?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "실손보험료 대폭 인상",
+   "keyword": "트럼프 반도체 수출통제",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%8B%A4%EC%86%90%EB%B3%B4%ED%97%98%EB%A3%8C%20%EB%8C%80%ED%8F%AD%20%EC%9D%B8%EC%83%81",
-   "news_title": "또 오르는 실손보험료, 5년 만에 최대 인상",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/036/0000054637?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C",
+   "news_title": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고",
+   "news_source": "YTN",
+   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFWlc3akdmTU5CNFNmaWNjbkVYOFZJS3ZWTUFhVThtNGNPNUMwa3M3NnloTEMxeDg4RDl1U1Z6WVQzNmRoU1d2Q2pCNEEyQnFsTEdQWnVDaHZGVlNGcVE?oc=5"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 9,
+   "title": "크리스마스에 먹는 빠가사리 매운탕.jpg",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120802512&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 14,
+   "title": "카페에 간 울집 댕댕이 ㄷㄷㄷ.JPG",
+   "category": "생활",
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2767544"
+  },
+  {
+   "rank": 15,
+   "title": "유아기 지나고 자식이 10대되니 떨어져 살고싶은 엄마들",
+   "category": "생활",
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4443942213"
+  }
+ ],
  "counts": {
   "deals": 28,
   "trends": 10,
-  "community": 0
+  "community": 3
  },
- "digest": "f2c24af17821481604868542177d89e2b7d89738fc773db5d2504742171a1525"
+ "digest": "af6ac9bd7193868034e80d1e026e8573863ca594a23065d1b8fa3112898c5131"
 }
