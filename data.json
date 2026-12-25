@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T21:52:32+09:00",
- "updated_label": "12월 25일 21:52",
+ "updated_at": "2026-12-25T22:54:32+09:00",
+ "updated_label": "12월 25일 22:54",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -547,51 +547,15 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "해리포터 드라마 공개",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EB%93%9C%EB%9D%BC%EB%A7%88%20%EA%B3%B5%EA%B0%9C",
-   "news_title": "harry potter",
-   "news_source": "Chosunbiz",
-   "news_url": "https://biz.chosun.com/en/en-entertainment/2026/12/25/MXSGT7PU2VCHZBCO6FPOZNCP4U/"
+   "keyword": "한파 재난위기경보 주의",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%ED%8C%8C%20%EC%9E%AC%EB%82%9C%EC%9C%84%EA%B8%B0%EA%B2%BD%EB%B3%B4%20%EC%A3%BC%EC%9D%98",
+   "news_title": "내일부터 영하 강추위‥정부 한파재난위기경보 '주의' 격상",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YUG9CbnBHVDA4bmplMWV5Mm1zeFhIZFBoVGI4OEs2cjhBdW1UVmxEUVI1VlE1bFM1QkN6djIzWUZIQy02RnpqRjAwVklzbk1VRldKSlFnZFlETDZsdEtYQ3I4S0RWM0RsZ18yVl9nMmZ6TnRmU2s5LdIBeEFVX3lxTFBoQzFRSDJkWXVOQ3N3VUdGM3YyUmtsRmNrMjRpWHRxaHJGRGF1dUlXUEYyOVU2QXRqOEpXMm81NEhoUkZYNThZNk1wRmNzNHkzcFduZkJrV25qVmwzQnVBOWViRXpKQW4zVUdvbVc5VUhDdFNraFpjMg?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "SBS 가요대전 개최",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=SBS%20%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EA%B0%9C%EC%B5%9C",
-   "news_title": "레드카펫의 눈부신 무대…SBS 2026 가요대전 30TH",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rVkgzV01FUUdNeWVIQUN5bmkwV2pobWVsZG04aVNYV2lIRHNsVWRRRmw5VF9QV3MzeFFjbmNfaU5ncDViOU1QM0NtOTl5Q0poZFB4ODBpSTJZM2w2bGxtSElLZC1uczNYbXBiODFNaldmMlMtTU1HVA?oc=5"
-  },
-  {
-   "rank": 3,
-   "keyword": "한국은행 지방 이전 논란",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
-   "news_title": "민주당, 이전 반대하는 한은 겨냥 “지방에 대한 천박한 인식 드러내”",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/023/0004017537?ntype=RANKING"
-  },
-  {
-   "rank": 4,
-   "keyword": "송파구 빌라 화재",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%86%A1%ED%8C%8C%EA%B5%AC%20%EB%B9%8C%EB%9D%BC%20%ED%99%94%EC%9E%AC",
-   "news_title": "[속보] 서울 송파 삼전동 빌라서 불… 21명 구조, 이 중 5명 부상",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbzhzY3RiMVZXcm81RjhVaEMxOE1JZzhETzVhMUVSUUJHWERPemFrcjhTbmdaVHg0T25ETVctZDdoOVRFbGs1Q1hsOTA4cElRdkFpd2d2NldjVDlNcnVielQyNTBnNUllaTgzdnJ6bDN4aHRLTnlhRTNnckNYel9HN0E4a3VWYTJRZnY3TlFHTDI?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "장흥 성탄절 화재 참사",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%9D%A5%20%EC%84%B1%ED%83%84%EC%A0%88%20%ED%99%94%EC%9E%AC%20%EC%B0%B8%EC%82%AC",
-   "news_title": "“크게 인사하던 애들인데”…성탄절 화마에 허망하게 떠난 장흥 3남매",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5meGVSem8xWlRxd1dxVFFQdkhNOVhEOTljZGRSQWFaQ0lhdXhKVHNwSDBZUHNncWw3M28wNjFGb1lRcnF6MHNYNlJLZV95NFpENkliQlR2WVFjWHUya3NqUw?oc=5"
-  },
-  {
-   "rank": 6,
    "keyword": "최시원 AI 집회 사진",
    "category": "연예",
    "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%EC%8B%9C%EC%9B%90%20AI%20%EC%A7%91%ED%9A%8C%20%EC%82%AC%EC%A7%84",
@@ -600,69 +564,91 @@
    "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41cmFwcncwX0k2NXRyWENndzkzQUlXWUt4YWhmYmlsVUJDY2lYX1ViUGxoTzhGbjJoX1VqQTBBWHJqTGZKS2plOXN5SnJ1bnNxR1NRX3lMTG5DZGw5SmtwVG1hTzM2QnhwTE5sRXFHOA?oc=5"
   },
   {
-   "rank": 7,
-   "keyword": "트럼프 반도체 통제",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%86%B5%EC%A0%9C",
-   "news_title": "트럼프 “쿠바 군사행동, 2주 안에 판단”…계속되는 공습 저울질",
+   "rank": 3,
+   "keyword": "유리 선결제 악플 피해",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%EB%A6%AC%20%EC%84%A0%EA%B2%B0%EC%A0%9C%20%EC%95%85%ED%94%8C%20%ED%94%BC%ED%95%B4",
+   "news_title": "아이유 이어 유리도 ’선결제’ 악플 몸살…“선처·합의 없다“",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wd1ROZkV5bk9SYWR4VUNNVE9LdHpNYUpxUlFxbjBvNXJiMDAtX0MzTWJrUGkzTzdLNG5rNDZfY0VoeERoLW5aVE1faVdNakZUVi1acldTUGxwVnhOMnpQMkVQekQ5RzA?oc=5"
+  },
+  {
+   "rank": 4,
+   "keyword": "장흥 주택 화재 삼남매 참변",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%9D%A5%20%EC%A3%BC%ED%83%9D%20%ED%99%94%EC%9E%AC%20%EC%82%BC%EB%82%A8%EB%A7%A4%20%EC%B0%B8%EB%B3%80",
+   "news_title": "’성탄절 참변’ 삼남매 임시분향소…영정 대신 세 아이 웃는 사진",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZOFZqUHpONFU4Sm9Sd24wRkVUZEJiOEpuTl9BR2NkTjlPZTRkb3ZQVHNnSlhVR3o4UjVGMnJuSHhBV2pVWU92aHNndWxqN3RpYjhFbFUtMVZXT0ZxQk5SRFBmVFB3RFk?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "교황 AI 위험성 경고",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B5%90%ED%99%A9%20AI%20%EC%9C%84%ED%97%98%EC%84%B1%20%EA%B2%BD%EA%B3%A0",
+   "news_title": "교황, 성탄 미사서 AI 위험성 또 경고‥전쟁도 비판",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMRVZxdFNScGV1bUw4SV9tU3dCUWtES1NMZUI2NXl2ZTZvbUczWkdMTXBsazdWR2dqVTNqVmNBcXNQVXIwQzVNdFMzcDZITF90UnEtVmZPQWJCWDFCa2dwZlljM0hHTk9uS1NBM1JxZnRjMVF0RUHSAXZBVV95cUxNSnozT1VGWjJPM0JiOEtyUzhnUkw1UGV5WnF5Zk96LW1tVjk4MTR1cGR1UURkSlh3TTQ5S3ZsMl8tRV96eVI0RTZzZ1FlVDNDNUkwV2RWNFF4cVVCZkkyRnhHOGhtRHhDdTlwR0JBWDFNSDhKOW53?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "이재명 대통령 성탄 미사 참석",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%84%B1%ED%83%84%20%EB%AF%B8%EC%82%AC%20%EC%B0%B8%EC%84%9D",
+   "news_title": "이 대통령 부부, 성탄 미사·예배 참석…국민 평안과 화합 기원",
    "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tbHZhdTBqbXFhMXdaNWR5S2poMXIyWTlmVU9GYUJXTzBkQUF1bmdoQjdOSkxTQVFkNzJiNm1WazRpNzF5Y1VPeXFicXl5cUpEZ3ZFdUNzSVRkM09CNVFkck1YSjhpSHljc010RGczVQ?oc=5"
+   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLcTQ5d0hKTS1jODNDak81QjIzZGtsTzBkemxBODduTmRPRFNIa2lGMzFyQk9Qa1Zkb0MtMkdCeXhmRmx4NFRyV3FwN2FjSm1YMTFBVEJBdDc2WlNjalYyVkRmT0k0eHB3bFE4?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "송파구 다세대주택 화재",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%86%A1%ED%8C%8C%EA%B5%AC%20%EB%8B%A4%EC%84%B8%EB%8C%80%EC%A3%BC%ED%83%9D%20%ED%99%94%EC%9E%AC",
+   "news_title": "서울 송파구 빌라 화재…2명 병원 이송, 20여명 옥상 대피",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYRnI2QU9FSEtvMHp1ZFhJM3VsZV93YUhFQ2FTb2RpWTk4WHgxc0ZOZ0RQZDRvaXJMSGZVOW5YX25fYV91dlA2SmliTk1PT0cxb3MzOWswOHlYQkh1Sms3c2ExOWZQR0RvUl9hdjgwUWhiQQ?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "김원효 추모 사진 논란",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%9B%90%ED%9A%A8%20%EC%B6%94%EB%AA%A8%20%EC%82%AC%EC%A7%84%20%EB%85%BC%EB%9E%80",
-   "news_title": "영정사진 앞에서 산타 모자 쓰고 셀카?…김원효 추모 사진 갑론을박",
-   "news_source": "머니투데이",
-   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45UFBXcWFxNnl4Yzl3REVOeHFXQ1RjOHAyUmhHZV9fbkVMaXpwUTlZWUFWTVRHZDVkZG5hUzBBOUVLak1uNkZrYmlYdDRkaW5tMV9mcS1iYXJReGxtNHhoVUV3VVpOZWNsYW5RRlhvaFZ0ZDTSAXhBVV95cUxNSzR3MW5PWGZvOUZWVm5UUjBadzVaUnVleGtoTFlJRlpwSEMtdVVGS1JJYnJCZ2pIdjBFaXFiTDVTRWFTU0lqVW95NEQtb1JEbVI3VzBvb1ZfLWFQeklDMVNnak4xa05lZGlXTkYxUDFIWlJ0Vks0NVE?oc=5"
+   "keyword": "진도 해상 선박 충돌",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A7%84%EB%8F%84%20%ED%95%B4%EC%83%81%20%EC%84%A0%EB%B0%95%20%EC%B6%A9%EB%8F%8C",
+   "news_title": "한 총리, 진도 선박충돌에 \"가용자원 총동원해 오염 확산 막겠다\"",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909735&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 9,
-   "keyword": "성탄절 한파 폭설",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4",
-   "news_title": "크리스마스에 찾아온 ‘한파’... 내일 서울 아침은 영하 12도",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRElacWtyVmdYZzI1ZnBJeUdRdmpZTTVWME5wM1R3SGZrU0lySkt6VklrWGswWmFtaExBbE5GeWFuVHhDMmtaMGpSV3o1THJ6NFplT0doWnpvXzBlZ2JQN0s2bXpweHhyZmVURmFFSzdtbFZEZmpjV3hBa1pmNGJoN1pNeTNzd2NYY3g4WHZwNVBJaGt2Wk1v?oc=5"
+   "keyword": "네이버클라우드 해킹",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EB%84%A4%EC%9D%B4%EB%B2%84%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%ED%95%B4%ED%82%B9",
+   "news_title": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/economy/it/1293728.html"
   },
   {
    "rank": 10,
-   "keyword": "진도 해상 화물선 충돌",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A7%84%EB%8F%84%20%ED%95%B4%EC%83%81%20%ED%99%94%EB%AC%BC%EC%84%A0%20%EC%B6%A9%EB%8F%8C",
-   "news_title": "진도 해상서 화물선 충돌‥벙커C유 유출에 방제 3단계 발령",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkRDlMdlBuM2dNeVVtaE0wNFpDYlh6U3BHeWRIRkRLRkRiUzEtNmRDYVMzRU5PYjFGbmQ1ZWplWXpCZjJuX1hadGpsREJtcU9Jd2J3S1ZtWER6aVNUUVZDRWczQ2NtXzJGcG1RdXFYdnN0cG0tSkxBVtIBeEFVX3lxTFBzYkZrazRTWmlacTJuQTlxd0JXdVFJVVhXMWEzX09qTVptNlhKdXVjdTAtV0tnam1kN0I0WW5NcFB1M09CdVVDd19XQkJlQnBlTlA4d2h6NzJNOVVueDBsdEJnazF1X2JYbGh6SllsQUFmN3cxV0E2QQ?oc=5"
+   "keyword": "서태지 부모님 돌보는 근황",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%ED%83%9C%EC%A7%80%20%EB%B6%80%EB%AA%A8%EB%8B%98%20%EB%8F%8C%EB%B3%B4%EB%8A%94%20%EA%B7%BC%ED%99%A9",
+   "news_title": "'12년 공백' 서태지 \"몇 해 전부터 부모님 돌보는 중…현재 잠정 휴기\"",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/082/0001413514?ntype=RANKING"
   }
  ],
  "community": [
   {
-   "rank": 11,
-   "title": "신박한 자동차 성에 제거 방법",
-   "category": "생활",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985846"
-  },
-  {
-   "rank": 12,
-   "title": "운전 40년을 했어도 오늘같이 주차 못 할 때가 있다",
-   "category": "생활",
-   "source": "보배드림",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058137&vdate="
-  },
-  {
-   "rank": 14,
-   "title": "1970년대 울나라 성탄절 풍경",
+   "rank": 9,
+   "title": "호불호 많이 갈리는 인디애의 전통 포크 샌드위치",
    "category": "생활",
    "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120806088&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120806724&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   }
  ],
  "counts": {
   "deals": 28,
   "trends": 10,
-  "community": 3
+  "community": 1
  },
- "digest": "bda4cabee9966b904316db78f033c5d3195d4b55fcb65ade0d2b0ef0f06325f3"
+ "digest": "a3f7feef974f84e82bf76dae3a6907557cf38a74da840301a60d5471218b5752"
 }
