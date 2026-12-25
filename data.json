@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T20:41:36+09:00",
- "updated_label": "12월 25일 20:41",
+ "updated_at": "2026-12-25T21:52:32+09:00",
+ "updated_label": "12월 25일 21:52",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -547,129 +547,122 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "가요대전 라인업",
+   "keyword": "해리포터 드라마 공개",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EB%9D%BC%EC%9D%B8%EC%97%85",
-   "news_title": "가요대전 라인업",
-   "news_source": "programs.sbs.co.kr",
-   "news_url": "https://programs.sbs.co.kr/enter/2026sbsgayo/vod/90854/22000641624"
-  },
-  {
-   "rank": 2,
-   "keyword": "드라마 해리포터",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%93%9C%EB%9D%BC%EB%A7%88%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EB%93%9C%EB%9D%BC%EB%A7%88%20%EA%B3%B5%EA%B0%9C",
    "news_title": "harry potter",
    "news_source": "Chosunbiz",
    "news_url": "https://biz.chosun.com/en/en-entertainment/2026/12/25/MXSGT7PU2VCHZBCO6FPOZNCP4U/"
   },
   {
+   "rank": 2,
+   "keyword": "SBS 가요대전 개최",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=SBS%20%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EA%B0%9C%EC%B5%9C",
+   "news_title": "레드카펫의 눈부신 무대…SBS 2026 가요대전 30TH",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rVkgzV01FUUdNeWVIQUN5bmkwV2pobWVsZG04aVNYV2lIRHNsVWRRRmw5VF9QV3MzeFFjbmNfaU5ncDViOU1QM0NtOTl5Q0poZFB4ODBpSTJZM2w2bGxtSElLZC1uczNYbXBiODFNaldmMlMtTU1HVA?oc=5"
+  },
+  {
    "rank": 3,
-   "keyword": "송파구 다세대주택 화재",
+   "keyword": "한국은행 지방 이전 논란",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
+   "news_title": "민주당, 이전 반대하는 한은 겨냥 “지방에 대한 천박한 인식 드러내”",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/023/0004017537?ntype=RANKING"
+  },
+  {
+   "rank": 4,
+   "keyword": "송파구 빌라 화재",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%86%A1%ED%8C%8C%EA%B5%AC%20%EB%8B%A4%EC%84%B8%EB%8C%80%EC%A3%BC%ED%83%9D%20%ED%99%94%EC%9E%AC",
+   "link": "https://search.naver.com/search.naver?query=%EC%86%A1%ED%8C%8C%EA%B5%AC%20%EB%B9%8C%EB%9D%BC%20%ED%99%94%EC%9E%AC",
    "news_title": "[속보] 서울 송파 삼전동 빌라서 불… 21명 구조, 이 중 5명 부상",
    "news_source": "조선일보",
    "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbzhzY3RiMVZXcm81RjhVaEMxOE1JZzhETzVhMUVSUUJHWERPemFrcjhTbmdaVHg0T25ETVctZDdoOVRFbGs1Q1hsOTA4cElRdkFpd2d2NldjVDlNcnVielQyNTBnNUllaTgzdnJ6bDN4aHRLTnlhRTNnckNYel9HN0E4a3VWYTJRZnY3TlFHTDI?oc=5"
   },
   {
-   "rank": 4,
-   "keyword": "장흥 3남매 성탄절 화재",
+   "rank": 5,
+   "keyword": "장흥 성탄절 화재 참사",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%9D%A5%203%EB%82%A8%EB%A7%A4%20%EC%84%B1%ED%83%84%EC%A0%88%20%ED%99%94%EC%9E%AC",
-   "news_title": "“큰소리로 인사하던 애들인데”…성탄절에 3남매 숨진 장흥 마을 침통",
+   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%9D%A5%20%EC%84%B1%ED%83%84%EC%A0%88%20%ED%99%94%EC%9E%AC%20%EC%B0%B8%EC%82%AC",
+   "news_title": "“크게 인사하던 애들인데”…성탄절 화마에 허망하게 떠난 장흥 3남매",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5meGVSem8xWlRxd1dxVFFQdkhNOVhEOTljZGRSQWFaQ0lhdXhKVHNwSDBZUHNncWw3M28wNjFGb1lRcnF6MHNYNlJLZV95NFpENkliQlR2WVFjWHUya3NqUw?oc=5"
   },
   {
-   "rank": 5,
-   "keyword": "아이유 악플러 고소",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20%EC%95%85%ED%94%8C%EB%9F%AC%20%EA%B3%A0%EC%86%8C",
-   "news_title": "아이유 이어 유리도 ’선결제’ 악플 몸살…“선처·합의 없다“",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wd1ROZkV5bk9SYWR4VUNNVE9LdHpNYUpxUlFxbjBvNXJiMDAtX0MzTWJrUGkzTzdLNG5rNDZfY0VoeERoLW5aVE1faVdNakZUVi1acldTUGxwVnhOMnpQMkVQekQ5RzA?oc=5"
-  },
-  {
    "rank": 6,
-   "keyword": "네이버클라우드 해킹",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EB%84%A4%EC%9D%B4%EB%B2%84%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%ED%95%B4%ED%82%B9",
-   "news_title": "네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261225061400017"
-  },
-  {
-   "rank": 7,
-   "keyword": "택시 추돌 일가족 사상",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%83%9D%EC%8B%9C%20%EC%B6%94%EB%8F%8C%20%EC%9D%BC%EA%B0%80%EC%A1%B1%20%EC%82%AC%EC%83%81",
-   "news_title": "일가족 태운 택시 ‘쾅’ 30대 엄마 심정지 후 회복, 7살 딸과 남편 중상…외국인 3명도 부상",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/081/0003712427?ntype=RANKING"
-  },
-  {
-   "rank": 8,
    "keyword": "최시원 AI 집회 사진",
    "category": "연예",
    "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%EC%8B%9C%EC%9B%90%20AI%20%EC%A7%91%ED%9A%8C%20%EC%82%AC%EC%A7%84",
    "news_title": "“극우 날조에 최시원 망신살 ㅋㅋㅋ” 조롱했는데… 서강대교 꽉 채운 인파, ‘AI 뻥튀기’ 아닌 진짜였다 [넷만세]",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/081/0003712400?ntype=RANKING"
+   "news_source": "서울신문",
+   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41cmFwcncwX0k2NXRyWENndzkzQUlXWUt4YWhmYmlsVUJDY2lYX1ViUGxoTzhGbjJoX1VqQTBBWHJqTGZKS2plOXN5SnJ1bnNxR1NRX3lMTG5DZGw5SmtwVG1hTzM2QnhwTE5sRXFHOA?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "트럼프 반도체 통제",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%ED%86%B5%EC%A0%9C",
+   "news_title": "트럼프 “쿠바 군사행동, 2주 안에 판단”…계속되는 공습 저울질",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tbHZhdTBqbXFhMXdaNWR5S2poMXIyWTlmVU9GYUJXTzBkQUF1bmdoQjdOSkxTQVFkNzJiNm1WazRpNzF5Y1VPeXFicXl5cUpEZ3ZFdUNzSVRkM09CNVFkck1YSjhpSHljc010RGczVQ?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "김원효 추모 사진 논란",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%9B%90%ED%9A%A8%20%EC%B6%94%EB%AA%A8%20%EC%82%AC%EC%A7%84%20%EB%85%BC%EB%9E%80",
+   "news_title": "영정사진 앞에서 산타 모자 쓰고 셀카?…김원효 추모 사진 갑론을박",
+   "news_source": "머니투데이",
+   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45UFBXcWFxNnl4Yzl3REVOeHFXQ1RjOHAyUmhHZV9fbkVMaXpwUTlZWUFWTVRHZDVkZG5hUzBBOUVLak1uNkZrYmlYdDRkaW5tMV9mcS1iYXJReGxtNHhoVUV3VVpOZWNsYW5RRlhvaFZ0ZDTSAXhBVV95cUxNSzR3MW5PWGZvOUZWVm5UUjBadzVaUnVleGtoTFlJRlpwSEMtdVVGS1JJYnJCZ2pIdjBFaXFiTDVTRWFTU0lqVW95NEQtb1JEbVI3VzBvb1ZfLWFQeklDMVNnak4xa05lZGlXTkYxUDFIWlJ0Vks0NVE?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "크리스마스 한파 특보",
+   "keyword": "성탄절 한파 폭설",
    "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%ED%95%9C%ED%8C%8C%20%ED%8A%B9%EB%B3%B4",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4",
    "news_title": "크리스마스에 찾아온 ‘한파’... 내일 서울 아침은 영하 12도",
    "news_source": "조선일보",
    "news_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRElacWtyVmdYZzI1ZnBJeUdRdmpZTTVWME5wM1R3SGZrU0lySkt6VklrWGswWmFtaExBbE5GeWFuVHhDMmtaMGpSV3o1THJ6NFplT0doWnpvXzBlZ2JQN0s2bXpweHhyZmVURmFFSzdtbFZEZmpjV3hBa1pmNGJoN1pNeTNzd2NYY3g4WHZwNVBJaGt2Wk1v?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "트럼프 반도체 수출통제",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C",
-   "news_title": "트럼프 “쿠바 군사행동, 2주 안에 판단”…계속되는 공습 저울질",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tbHZhdTBqbXFhMXdaNWR5S2poMXIyWTlmVU9GYUJXTzBkQUF1bmdoQjdOSkxTQVFkNzJiNm1WazRpNzF5Y1VPeXFicXl5cUpEZ3ZFdUNzSVRkM09CNVFkck1YSjhpSHljc010RGczVQ?oc=5"
+   "keyword": "진도 해상 화물선 충돌",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A7%84%EB%8F%84%20%ED%95%B4%EC%83%81%20%ED%99%94%EB%AC%BC%EC%84%A0%20%EC%B6%A9%EB%8F%8C",
+   "news_title": "진도 해상서 화물선 충돌‥벙커C유 유출에 방제 3단계 발령",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkRDlMdlBuM2dNeVVtaE0wNFpDYlh6U3BHeWRIRkRLRkRiUzEtNmRDYVMzRU5PYjFGbmQ1ZWplWXpCZjJuX1hadGpsREJtcU9Jd2J3S1ZtWER6aVNUUVZDRWczQ2NtXzJGcG1RdXFYdnN0cG0tSkxBVtIBeEFVX3lxTFBzYkZrazRTWmlacTJuQTlxd0JXdVFJVVhXMWEzX09qTVptNlhKdXVjdTAtV0tnam1kN0I0WW5NcFB1M09CdVVDd19XQkJlQnBlTlA4d2h6NzJNOVVueDBsdEJnazF1X2JYbGh6SllsQUFmN3cxV0E2QQ?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 8,
-   "title": "정육점에서 산 고기 19만원어치.jpg",
+   "rank": 11,
+   "title": "신박한 자동차 성에 제거 방법",
    "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120805554&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 9,
-   "title": "홋카이도 폭설시즌 시작.jpg",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120805533&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 10,
-   "title": "오늘 먹은 오믈렛.jpg",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120805512&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985846"
   },
   {
    "rank": 12,
-   "title": "노트북램 32기가가 꼭 필요한가요?",
-   "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=computer&no=705945"
+   "title": "운전 40년을 했어도 오늘같이 주차 못 할 때가 있다",
+   "category": "생활",
+   "source": "보배드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058137&vdate="
+  },
+  {
+   "rank": 14,
+   "title": "1970년대 울나라 성탄절 풍경",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120806088&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   }
  ],
  "counts": {
   "deals": 28,
   "trends": 10,
-  "community": 4
+  "community": 3
  },
- "digest": "bf5ba957502dfc2512967f1d9c15a8fdc491a3888431a391081489519d9b89dd"
+ "digest": "bda4cabee9966b904316db78f033c5d3195d4b55fcb65ade0d2b0ef0f06325f3"
 }
