@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T19:45:50+09:00",
- "updated_label": "12월 25일 19:45",
+ "updated_at": "2026-12-25T20:41:36+09:00",
+ "updated_label": "12월 25일 20:41",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -547,100 +547,129 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "송파구 다세대주택 화재",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%86%A1%ED%8C%8C%EA%B5%AC%20%EB%8B%A4%EC%84%B8%EB%8C%80%EC%A3%BC%ED%83%9D%20%ED%99%94%EC%9E%AC",
-   "news_title": "한준호 행안장관, 송파구 다세대주택 화재에 총력 대응 주문",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sQzN1VXd2X29EQXZFVVc1dXZteTd6bTVQNjg3YnBJX2FmNEtfempKVkprQkI2b2dQcTJHbndTREx3QndZSzBoQjlVZklPcUFsRW5mNW5IbElSakVVZVRqS3g0eG5wMkJ4akxxeC1DTkl1Y2pzSjF4SNIBeEFVX3lxTE5LdER6dDFYZzdwN2VHV2hKSFZrQkVUSHQzX2k5d3hfbEZGaHVtbk8wZWRrTDdwTGlFNnpkVlJ0X2dvN2ZhdDR2UkJoa2IzOVRtajh2SF9veUFYYi1UYnYwUzh6UFlWeVJMVDRiRWxpUGlhMjFrbmtTRw?oc=5"
+   "keyword": "가요대전 라인업",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EB%9D%BC%EC%9D%B8%EC%97%85",
+   "news_title": "가요대전 라인업",
+   "news_source": "programs.sbs.co.kr",
+   "news_url": "https://programs.sbs.co.kr/enter/2026sbsgayo/vod/90854/22000641624"
   },
   {
    "rank": 2,
-   "keyword": "성탄절 전국 미사 예배",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%EC%A0%84%EA%B5%AD%20%EB%AF%B8%EC%82%AC%20%EC%98%88%EB%B0%B0",
-   "news_title": "이 대통령 부부, 성탄 미사·예배 참석… 국민 평안과 화합 기원",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLcTQ5d0hKTS1jODNDak81QjIzZGtsTzBkemxBODduTmRPRFNIa2lGMzFyQk9Qa1Zkb0MtMkdCeXhmRmx4NFRyV3FwN2FjSm1YMTFBVEJBdDc2WlNjalYyVkRmT0k0eHB3bFE4?oc=5"
+   "keyword": "드라마 해리포터",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%93%9C%EB%9D%BC%EB%A7%88%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0",
+   "news_title": "harry potter",
+   "news_source": "Chosunbiz",
+   "news_url": "https://biz.chosun.com/en/en-entertainment/2026/12/25/MXSGT7PU2VCHZBCO6FPOZNCP4U/"
   },
   {
    "rank": 3,
-   "keyword": "제주 강풍 항공편 결항",
+   "keyword": "송파구 다세대주택 화재",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%20%EA%B0%95%ED%92%8D%20%ED%95%AD%EA%B3%B5%ED%8E%B8%20%EA%B2%B0%ED%95%AD",
-   "news_title": "대한항공 최악이네요 그냥 싹 결항(강풍) 38",
-   "news_source": "뽐뿌",
-   "news_url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10238663"
+   "link": "https://search.naver.com/search.naver?query=%EC%86%A1%ED%8C%8C%EA%B5%AC%20%EB%8B%A4%EC%84%B8%EB%8C%80%EC%A3%BC%ED%83%9D%20%ED%99%94%EC%9E%AC",
+   "news_title": "[속보] 서울 송파 삼전동 빌라서 불… 21명 구조, 이 중 5명 부상",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbzhzY3RiMVZXcm81RjhVaEMxOE1JZzhETzVhMUVSUUJHWERPemFrcjhTbmdaVHg0T25ETVctZDdoOVRFbGs1Q1hsOTA4cElRdkFpd2d2NldjVDlNcnVielQyNTBnNUllaTgzdnJ6bDN4aHRLTnlhRTNnckNYel9HN0E4a3VWYTJRZnY3TlFHTDI?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "’유승민 딸 채용 특혜 논란’ 후폭풍…인천대",
+   "keyword": "장흥 3남매 성탄절 화재",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%E2%80%99%EC%9C%A0%EC%8A%B9%EB%AF%BC%20%EB%94%B8%20%EC%B1%84%EC%9A%A9%20%ED%8A%B9%ED%98%9C%20%EB%85%BC%EB%9E%80%E2%80%99%20%ED%9B%84%ED%8F%AD%ED%92%8D%E2%80%A6%EC%9D%B8%EC%B2%9C%EB%8C%80",
-   "news_title": "’유승민 딸 채용 특혜 논란’ 후폭풍…인천대, 28일 학생총회 안건 상정",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnMktFYmxyVFcySk9STGJ6RjVSWUx4TWFmUy1jQWFDZkkta0E4dVVzUFJqNzAxblRuZno4LTluLWhwaUJxakcza2FvMlpENk5teHhHcWRKVGVEaS1vSTVxdlB4Vkh5U0U?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%9D%A5%203%EB%82%A8%EB%A7%A4%20%EC%84%B1%ED%83%84%EC%A0%88%20%ED%99%94%EC%9E%AC",
+   "news_title": "“큰소리로 인사하던 애들인데”…성탄절에 3남매 숨진 장흥 마을 침통",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5meGVSem8xWlRxd1dxVFFQdkhNOVhEOTljZGRSQWFaQ0lhdXhKVHNwSDBZUHNncWw3M28wNjFGb1lRcnF6MHNYNlJLZV95NFpENkliQlR2WVFjWHUya3NqUw?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "아이유 이어 유리도 ’선결제’ 악플",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20%EC%9D%B4%EC%96%B4%20%EC%9C%A0%EB%A6%AC%EB%8F%84%20%E2%80%99%EC%84%A0%EA%B2%B0%EC%A0%9C%E2%80%99%20%EC%95%85%ED%94%8C",
+   "keyword": "아이유 악플러 고소",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20%EC%95%85%ED%94%8C%EB%9F%AC%20%EA%B3%A0%EC%86%8C",
    "news_title": "아이유 이어 유리도 ’선결제’ 악플 몸살…“선처·합의 없다“",
    "news_source": "연합뉴스TV",
    "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wd1ROZkV5bk9SYWR4VUNNVE9LdHpNYUpxUlFxbjBvNXJiMDAtX0MzTWJrUGkzTzdLNG5rNDZfY0VoeERoLW5aVE1faVdNakZUVi1acldTUGxwVnhOMnpQMkVQekQ5RzA?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "크리스마스 기념 산책 완료",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%EA%B8%B0%EB%85%90%20%EC%82%B0%EC%B1%85%20%EC%99%84%EB%A3%8C",
-   "news_title": "크리스마스 기념 산책 완료",
-   "news_source": "엠팍",
-   "news_url": "https://mlbpark.donga.com/mp/b.php?id=202612250120804840&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "keyword": "네이버클라우드 해킹",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EB%84%A4%EC%9D%B4%EB%B2%84%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%ED%95%B4%ED%82%B9",
+   "news_title": "네이버클라우드 공공기관용 서비스 해킹…관리자 정보 유출",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261225061400017"
   },
   {
    "rank": 7,
-   "keyword": "’도보 투쟁 이틀차’ 장동혁 “이 대통령 재판",
+   "keyword": "택시 추돌 일가족 사상",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%E2%80%99%EB%8F%84%EB%B3%B4%20%ED%88%AC%EC%9F%81%20%EC%9D%B4%ED%8B%80%EC%B0%A8%E2%80%99%20%EC%9E%A5%EB%8F%99%ED%98%81%20%E2%80%9C%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%9E%AC%ED%8C%90",
-   "news_title": "’도보 투쟁 이틀차’ 장동혁 “이 대통령 재판 재개·曺 탄핵 기각“",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bi1vRmF2MDVwT1VYQXF0SVpjNW5QampCbFJnUXAzMV9wWDZPQllXNHN3YWhjYVg2bHpWZnJ1LUNQczRVb0RsZE1yTVRFUnd2NTVmZms0cnNjdVY2VC12TlphUDd5blk?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%83%9D%EC%8B%9C%20%EC%B6%94%EB%8F%8C%20%EC%9D%BC%EA%B0%80%EC%A1%B1%20%EC%82%AC%EC%83%81",
+   "news_title": "일가족 태운 택시 ‘쾅’ 30대 엄마 심정지 후 회복, 7살 딸과 남편 중상…외국인 3명도 부상",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/081/0003712427?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "가요대전 라인업",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EB%9D%BC%EC%9D%B8%EC%97%85",
-   "news_title": "가요대전 라인업",
-   "news_source": "programs.sbs.co.kr",
-   "news_url": "https://programs.sbs.co.kr/enter/2026sbsgayo/vod/90854/22000641611"
+   "keyword": "최시원 AI 집회 사진",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%EC%8B%9C%EC%9B%90%20AI%20%EC%A7%91%ED%9A%8C%20%EC%82%AC%EC%A7%84",
+   "news_title": "“극우 날조에 최시원 망신살 ㅋㅋㅋ” 조롱했는데… 서강대교 꽉 채운 인파, ‘AI 뻥튀기’ 아닌 진짜였다 [넷만세]",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/081/0003712400?ntype=RANKING"
   },
   {
    "rank": 9,
-   "keyword": "에일리, 최시훈 이혼 이틀 만에 여봉봉 열창",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%90%EC%9D%BC%EB%A6%AC%2C%20%EC%B5%9C%EC%8B%9C%ED%9B%88%20%EC%9D%B4%ED%98%BC%20%EC%9D%B4%ED%8B%80%20%EB%A7%8C%EC%97%90%20%EC%97%AC%EB%B4%89%EB%B4%89%20%EC%97%B4%EC%B0%BD",
-   "news_title": "'최시훈과 이혼 발표' 2일 만에…에일리, 콘서트서 \"내 사랑 여봉봉\" 열창[이슈S]",
-   "news_source": "SPOTV NEWS",
-   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UWGt5QXNpalVlQWxjaVo1SWNYTmRicWoyYmJrenFwVHR5SHF6X0xrb0RNZVNJMGs5bktnNGVRNjhLeFEyMVRkODVmNHBxM2tCVUU3Y3J6eWJJOFhtUlRlX1RUcDVjeXRZRjJ1Q3JSLUI?oc=5"
+   "keyword": "크리스마스 한파 특보",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%ED%95%9C%ED%8C%8C%20%ED%8A%B9%EB%B3%B4",
+   "news_title": "크리스마스에 찾아온 ‘한파’... 내일 서울 아침은 영하 12도",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRElacWtyVmdYZzI1ZnBJeUdRdmpZTTVWME5wM1R3SGZrU0lySkt6VklrWGswWmFtaExBbE5GeWFuVHhDMmtaMGpSV3o1THJ6NFplT0doWnpvXzBlZ2JQN0s2bXpweHhyZmVURmFFSzdtbFZEZmpjV3hBa1pmNGJoN1pNeTNzd2NYY3g4WHZwNVBJaGt2Wk1v?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "[속보]장흥서 주택 화재로 7·8·11살",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%5B%EC%86%8D%EB%B3%B4%5D%EC%9E%A5%ED%9D%A5%EC%84%9C%20%EC%A3%BC%ED%83%9D%20%ED%99%94%EC%9E%AC%EB%A1%9C%207%C2%B78%C2%B711%EC%82%B4",
-   "news_title": "[속보]장흥서 주택 화재로 7·8·11살 3남매 사망",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4444013812"
+   "keyword": "트럼프 반도체 수출통제",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C",
+   "news_title": "트럼프 “쿠바 군사행동, 2주 안에 판단”…계속되는 공습 저울질",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tbHZhdTBqbXFhMXdaNWR5S2poMXIyWTlmVU9GYUJXTzBkQUF1bmdoQjdOSkxTQVFkNzJiNm1WazRpNzF5Y1VPeXFicXl5cUpEZ3ZFdUNzSVRkM09CNVFkck1YSjhpSHljc010RGczVQ?oc=5"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 8,
+   "title": "정육점에서 산 고기 19만원어치.jpg",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120805554&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 9,
+   "title": "홋카이도 폭설시즌 시작.jpg",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120805533&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 10,
+   "title": "오늘 먹은 오믈렛.jpg",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120805512&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 12,
+   "title": "노트북램 32기가가 꼭 필요한가요?",
+   "category": "IT",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=computer&no=705945"
+  }
+ ],
  "counts": {
   "deals": 28,
   "trends": 10,
-  "community": 0
+  "community": 4
  },
- "digest": "5c56f622e0e80afcffcc91c49915b7a9ef7ac9eaf892563b61d1f6b65aefac04"
+ "digest": "bf5ba957502dfc2512967f1d9c15a8fdc491a3888431a391081489519d9b89dd"
 }
