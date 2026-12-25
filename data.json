@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T11:01:48+09:00",
- "updated_label": "12월 25일 11:01",
+ "updated_at": "2026-12-25T11:52:53+09:00",
+ "updated_label": "12월 25일 11:52",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -547,100 +547,122 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "성탄절 대통령 메시지",
+   "keyword": "독도 방어훈련 실시",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EB%A9%94%EC%8B%9C%EC%A7%80",
-   "news_title": "이 대통령, 성탄절 맞아 “ 더욱 치열하게 국정에 임할 것”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRbzhCOHRuZE1IM2J1S25YWFhsTlZVem1ac1NldkR5c1A3cUNQSWR4SDJZUFRYZVROcXdqUk14NkdEelljVnJ1S3pYaGtaQlo0VDBlbzFablhQSEVKcHQ1NjdKNktZNGVrT0Vj?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%8F%85%EB%8F%84%20%EB%B0%A9%EC%96%B4%ED%9B%88%EB%A0%A8%20%EC%8B%A4%EC%8B%9C",
+   "news_title": "[단독] 일본 억지 나흘 만에 '독도 훈련'…해병대도 투입",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909130&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 2,
-   "keyword": "진도 해상 선박 충돌",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A7%84%EB%8F%84%20%ED%95%B4%EC%83%81%20%EC%84%A0%EB%B0%95%20%EC%B6%A9%EB%8F%8C",
-   "news_title": "진도 해상서 화물선끼리 충돌…벙커C유 유출",
+   "keyword": "소녀시대 유리 악플 대응",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%20%EC%9C%A0%EB%A6%AC%20%EC%95%85%ED%94%8C%20%EB%8C%80%EC%9D%91",
+   "news_title": "유리 쪽, “선결제 왜 안 해!” 악플 공격에 “강력 대응, 선처 없다”",
    "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XZVNWSzJWLVpwYmFZUWh1ajRyZEsxTXlYSkVTSElsdmI4YzJpWEZYNUowM2kxSWZUbmRPQktxdHdxRmNUSnVOcXduLWhzcVNvWWd1UUwtQVd5LWhOTjNqUg?oc=5"
+   "news_url": "https://www.hani.co.kr/arti/society/society_general/1293664.html"
   },
   {
    "rank": 3,
-   "keyword": "트럼프 반도체 수출통제법",
+   "keyword": "이지영 이투스 강의 중단",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95",
-   "news_title": "트럼프, 중국 보복 경고에도…‘대중 AI 칩 통제법’ 서명 방침",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkxVUGhROWVvT1VkSXNTeVJNWFRadndaOXN3enZidDFjLW1FZFVvNTB5SEtyQ09DWGhNN3dLTUptdnQ1Zm85SDJNSE9hVVhNU1RhdjlzV0NVM1h5VFF0UmhyR2NoTk1fYzg2YU1xVnQ1R3E1QnVDZS10cmpHQXFzMUFR?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A7%80%EC%98%81%20%EC%9D%B4%ED%88%AC%EC%8A%A4%20%EA%B0%95%EC%9D%98%20%EC%A4%91%EB%8B%A8",
+   "news_title": "‘일타강사’ 이지영 “이투스 인강 어렵게 됐다”…수강료 ‘월2만원 vs 연 46만원’ 무슨 일?",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/081/0003712285?ntype=RANKING"
   },
   {
    "rank": 4,
-   "keyword": "허경환 예비신부 공개",
+   "keyword": "허경환 결혼 비하인드",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EC%98%88%EB%B9%84%EC%8B%A0%EB%B6%80%20%EA%B3%B5%EA%B0%9C",
+   "link": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EB%B9%84%ED%95%98%EC%9D%B8%EB%93%9C",
    "news_title": "'유부남' 된 허경환, '결혼+2세 임신' 비하인드 공개 ('미우새')",
    "news_source": "조선일보",
    "news_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQanlody16dU82NGt5Ml9Pckl1MWxjcElvT0hvMEZSRXJLcmpWMmM1bm1CV0JVZkNxWE9xRUZNRG1acWF2WW4xV2M3Z1ZRSmNGWnZxbzcwN29xdVl5RW9ubTVUbTlBOXphTTBSbUNWRUI1ZG1iWXNzcENiWTI1TkVpZzdlMVlZN0VXSXF6LVpZTQ?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "배현진 징계 무효 소송",
+   "keyword": "배현진 징계 무효 판결",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%B0%ED%98%84%EC%A7%84%20%EC%A7%95%EA%B3%84%20%EB%AC%B4%ED%9A%A8%20%EC%86%8C%EC%86%A1",
-   "news_title": "‘징계 무효 승소’ 배현진 “장동혁 지도부 ‘정치 숙청’에 첫 사망선고”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EUHVDN3RHa0dkeTlQNFdIcEFpd1NrZnk3SmZYdEFNOENxS2Q4QXFVOTRRZHJDTTNTcXJlR0lzbVR2c0lCRTcyNHY5bl9hWllDMkt1cjhWV3ZGcUtFUm1oS3NhOS1QUjA0R2c?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%B0%ED%98%84%EC%A7%84%20%EC%A7%95%EA%B3%84%20%EB%AC%B4%ED%9A%A8%20%ED%8C%90%EA%B2%B0",
+   "news_title": "배현진 ‘당원권 정지’ 무효 판결… 장동혁의 징계 정치, 법원서 스톱",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTVJyd2FxZ2gwRUZHa3R3a2s0czJubThkRENGb0hobmRsYW1XRm9pSjU1Uzd5ZGNIelZhZnQ5WTd2NHFrQ2NDanpxaURJdTVleE1keHVPMlBFUldSLUdBaDNjSklYUHdNQ1pzUXlKc3FhVUwtdjBaZUs4aXNMREhSR0FJa2dNZw?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "이지영 인강 중단",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A7%80%EC%98%81%20%EC%9D%B8%EA%B0%95%20%EC%A4%91%EB%8B%A8",
-   "news_title": "‘일타강사’ 이지영 “이투스 인강 진행 어렵게 됐다”…무슨 일",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/025/0003575113?ntype=RANKING"
-  },
-  {
-   "rank": 7,
-   "keyword": "가비 결혼 임신 발표",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EB%B9%84%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0%20%EB%B0%9C%ED%91%9C",
-   "news_title": "댄서 가비, 결혼·임신 동시 발표…\"내년 5월 출산\"",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZTkpnaDBXU1ZyU2tSRWRGY3NkbFp6TTRaREZMYU1WMFhZN0N6ZVdiY1E4YWllX09tQzFOQlI2VHEzMEpBLVVTMjJ1VDlzdjJHNzExNEZEbUpmSVhSMUZmRk1ndTh1MWc?oc=5"
-  },
-  {
-   "rank": 8,
-   "keyword": "안성탕면 대만 품절",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%88%EC%84%B1%ED%83%95%EB%A9%B4%20%EB%8C%80%EB%A7%8C%20%ED%92%88%EC%A0%88",
-   "news_title": "\"반 캔 넣었더니 감칠맛 폭발\"…대만서 품절 대란 일으킨 안성탕면",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/277/0005860943?ntype=RANKING"
-  },
-  {
-   "rank": 9,
-   "keyword": "백종원 근황 및 특허",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%B1%EC%A2%85%EC%9B%90%20%EA%B7%BC%ED%99%A9%20%EB%B0%8F%20%ED%8A%B9%ED%97%88",
-   "news_title": "[백갤] 백종원 근황.",
-   "news_source": "디시인사이드",
-   "news_url": "https://gall.dcinside.com/board/view/?id=dcbest&no=494864&_dcbest=1&page=1"
-  },
-  {
-   "rank": 10,
-   "keyword": "오현규 시즌 9호골",
+   "keyword": "오현규 튀르키예컵 골",
    "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%98%A4%ED%98%84%EA%B7%9C%20%EC%8B%9C%EC%A6%8C%209%ED%98%B8%EA%B3%A8",
+   "link": "https://search.naver.com/search.naver?query=%EC%98%A4%ED%98%84%EA%B7%9C%20%ED%8A%80%EB%A5%B4%ED%82%A4%EC%98%88%EC%BB%B5%20%EA%B3%A8",
    "news_title": "",
    "news_source": "",
    "news_url": ""
+  },
+  {
+   "rank": 7,
+   "keyword": "이규한 근황",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EA%B7%9C%ED%95%9C%20%EA%B7%BC%ED%99%A9",
+   "news_title": "이규한",
+   "news_source": "동아일보",
+   "news_url": "https://www.donga.com/news/Entertainment/article/all/20261224/135264939/1"
+  },
+  {
+   "rank": 8,
+   "keyword": "진도 해상 선박 충돌",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A7%84%EB%8F%84%20%ED%95%B4%EC%83%81%20%EC%84%A0%EB%B0%95%20%EC%B6%A9%EB%8F%8C",
+   "news_title": "한 총리, 진도 선박 충돌에 \"헤양오염 확산방지 최선 다할 것\"",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ITVRzWUFNSWVkeFUxcEF5WjFULU9KMk1DYUotTHQzVGxvdDJMOTRHS2NRQkxTXzg2QUwxMDFQRjNJdXg1S0tkUmNLYzFUQXhLQ0hRc05Oekx2anAxZTBLZ05ZMlNrLTQ?oc=5"
+  },
+  {
+   "rank": 9,
+   "keyword": "트럼프 반도체 수출통제법",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95",
+   "news_title": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
+   "news_source": "머니투데이",
+   "news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdERNQkVkNnpTUkg2MTNfWHd1enJ4LThVaGxGQkhyanM5S3g0RDVPTnFUandtcGFIQVkzY19oUk9QNEFnelI5ZmlxWFpNWDFza1NuM2lkZ2ZWbXgyd0Z3alNKM3h5aWxk0gFuQVVfeXFMTlpQckJhYXUxNkpab2pmUlEyRXcxaWRTR19XN09aeGZucmtNUFd3TklTV3BTclMweU5rRkY4bElrb0xNRzhmaXNtUkdhVzE4Q05LRFVLb2Vnang4Skc1MkticDJBTWlYSVQ0T3JPWFE?oc=5"
+  },
+  {
+   "rank": 10,
+   "keyword": "엔비디아 대규모 투자",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%ED%88%AC%EC%9E%90",
+   "news_title": "엔비디아 올해 93조원 투자…내년에는 줄어드나",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261225025200009"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 9,
+   "title": "여학생이 개발한 임산부 배려좌석",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=29029"
+  },
+  {
+   "rank": 10,
+   "title": "후쿠오카 가면 그 식당 조심하라",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=29010"
+  },
+  {
+   "rank": 11,
+   "title": "39년만에 다시만난 유치원 선생님",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612250120799530&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  }
+ ],
  "counts": {
   "deals": 28,
   "trends": 10,
-  "community": 0
+  "community": 3
  },
- "digest": "9461310c31d17a0ff886c9aebc523a1535abb4b6faab7b18e823b56ed0eb7f84"
+ "digest": "901adcaa0e4fa5f225c2732522efbb0a2a49af3dabd8d80108cd00fce420475d"
 }
