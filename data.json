@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-26T03:47:39+09:00",
- "updated_label": "12월 26일 03:47",
+ "updated_at": "2026-12-26T04:43:35+09:00",
+ "updated_label": "12월 26일 04:43",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -547,15 +547,6 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "네이버클라우드 해킹 정보유출",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EB%84%A4%EC%9D%B4%EB%B2%84%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%ED%95%B4%ED%82%B9%20%EC%A0%95%EB%B3%B4%EC%9C%A0%EC%B6%9C",
-   "news_title": "[단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/214/0001544492?ntype=RANKING"
-  },
-  {
-   "rank": 2,
    "keyword": "SBS 가요대전 샤이니 무대",
    "category": "연예",
    "link": "https://search.naver.com/search.naver?query=SBS%20%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EC%83%A4%EC%9D%B4%EB%8B%88%20%EB%AC%B4%EB%8C%80",
@@ -564,99 +555,108 @@
    "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hUHlwdk5uekk5WC00bGFpT2Z6MnVYV0F1SDFIV21LYVdZQnI0a0IwZ1hQa1RJcGFNZFFpckFWVzl6WlgwWDlWejRyQkRIYll1MEZySU05aURDdG8?oc=5"
   },
   {
-   "rank": 3,
-   "keyword": "드라마 해리포터 기대감",
+   "rank": 2,
+   "keyword": "해리포터 드라마화",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%93%9C%EB%9D%BC%EB%A7%88%20%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EA%B8%B0%EB%8C%80%EA%B0%90",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EB%93%9C%EB%9D%BC%EB%A7%88%ED%99%94",
    "news_title": "해리포터",
    "news_source": "X 트렌드",
    "news_url": "https://twitter.com/search?q=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
   },
   {
-   "rank": 4,
-   "keyword": "트럼프 쿠바 군사타격 경고",
+   "rank": 3,
+   "keyword": "트럼프 쿠바 타격 검토",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BF%A0%EB%B0%94%20%EA%B5%B0%EC%82%AC%ED%83%80%EA%B2%A9%20%EA%B2%BD%EA%B3%A0",
-   "news_title": "트럼프, 성탄절에도 불법 이민자 비난…중간선거 참패 책임 부인",
-   "news_source": "동아일보",
-   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VeS1fQXpjWUhneUcwVzVnQzJUbmZtTHl4N3daWW44bGV2TGtZYlVVZlZweEhJUUpydkxzbWE5ZG9sbFJVeEdqWlZpVzFmdjBWN0l2OE1Zc09mQnYtcmhXSkxwUFpmOWxMWGdlZlFKLVc2RXPSAWZBVV95cUxQbU1mNFNyUG0yNmRvbHZ5VTNITGNFaVd5ZW5zb2JiQzljb295VnF5czNuemFhNlNvaEw0TDNNSklPSXE1NjE0Njh3aWRYX3J2UldZYS14QTJQWEp6S3YtTHoyZUN6bUE?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BF%A0%EB%B0%94%20%ED%83%80%EA%B2%A9%20%EA%B2%80%ED%86%A0",
+   "news_title": "트럼프, 강경 이민정책 지속 의지 밝혀…중간선거 참패 또 남탓(종합)",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96ekN1ejltVGU2TFc1OUsxZU5DSEJsbkh4ek9SWTNxc2R3Uzl6cDBsUWNDUjBpOWh1RmhlYjlDQ3BhZDJJSlBwYXpPYW5PU0lldnlxRHVsRkswdzTSAWBBVV95cUxPWENlQWRyZlpfWHBJZEtubEtYQk40NHpoZE5jT3dKSm16R2NZck5oSTZuNnpPb3RVMXdZS0dLd1RQUmNuM1ZTMTVOQ2dpNmFzUkRCRzhlSFlYVGZEZHFYcEQ?oc=5"
   },
   {
-   "rank": 5,
-   "keyword": "한국은행 지방이전 논란",
+   "rank": 4,
+   "keyword": "한국은행 지방 이전 논란",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
    "news_title": "민주당, 이전 반대하는 한은 겨냥 \"지방에 대한 천박한 인식 드러내\"",
    "news_source": "조선일보",
    "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGI0dEYwTE5jYkxZaVQtVWtPeUtqNFd0VXg5R2ttVU1pbjZrbWMzRFhQTGlQNkZ4UUpmQWZ1QzVoTC1LOVlkU2lndVl2MGtuU2kyemZ3Z3FITEFGeVRlYXlPY0ZpYWp2TWlEcWNZNmVPeFBhRDhvb2w4NFZTQldCRDJvcXQ3dw?oc=5"
   },
   {
+   "rank": 5,
+   "keyword": "네이버클라우드 해킹 유출",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EB%84%A4%EC%9D%B4%EB%B2%84%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%20%ED%95%B4%ED%82%B9%20%EC%9C%A0%EC%B6%9C",
+   "news_title": "네이버클라우드 공공기관용 서비스 해킹…일부 관리자 정보 유출",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/economy/it/1293728.html"
+  },
+  {
    "rank": 6,
-   "keyword": "송파구 빌라 화재",
+   "keyword": "핀란드 영공 미사일 격추",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%86%A1%ED%8C%8C%EA%B5%AC%20%EB%B9%8C%EB%9D%BC%20%ED%99%94%EC%9E%AC",
-   "news_title": "서울 송파 삼전동 빌라서 불… 21명 구조, 7명 부상",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbzhzY3RiMVZXcm81RjhVaEMxOE1JZzhETzVhMUVSUUJHWERPemFrcjhTbmdaVHg0T25ETVctZDdoOVRFbGs1Q1hsOTA4cElRdkFpd2d2NldjVDlNcnVielQyNTBnNUllaTgzdnJ6bDN4aHRLTnlhRTNnckNYel9HN0E4a3VWYTJRZnY3TlFHTDI?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%95%80%EB%9E%80%EB%93%9C%20%EC%98%81%EA%B3%B5%20%EB%AF%B8%EC%82%AC%EC%9D%BC%20%EA%B2%A9%EC%B6%94",
+   "news_title": "핀란드 \"영공서 격추한 비행체, 폭발물 탑재 러 미사일인 듯\"(종합)",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261225064651098"
   },
   {
    "rank": 7,
-   "keyword": "성탄절 한파 폭설",
+   "keyword": "송파구 빌라 화재",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%86%A1%ED%8C%8C%EA%B5%AC%20%EB%B9%8C%EB%9D%BC%20%ED%99%94%EC%9E%AC",
+   "news_title": "서울 송파구 빌라 화재, 부상자 5명 병원 이송…50대 남성 1명 중상",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41N3lEQ0JTMU9OSXp6cGtZLWtuS0N6VTlZdXMxSFN4T200WV9oOEx0WEhDQ2Zna29zRDJaYzBTV1doc0h1RDhBVzJpbHpwd0hreUdzSWI2U1pNTmhmYjZjTWFhcFVZRl9Ta0loOEh5dG1ZUQ?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "교황 성탄 미사 AI 경고",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B5%90%ED%99%A9%20%EC%84%B1%ED%83%84%20%EB%AF%B8%EC%82%AC%20AI%20%EA%B2%BD%EA%B3%A0",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
+  },
+  {
+   "rank": 9,
+   "keyword": "한파 재난 위기경보",
    "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%ED%8C%8C%20%EC%9E%AC%EB%82%9C%20%EC%9C%84%EA%B8%B0%EA%B2%BD%EB%B3%B4",
    "news_title": "한파 재난 위기경보 ‘주의’로 격상…“장시간 야외 활동 자제”",
    "news_source": "서울신문",
    "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5seFdBLS1vMTFNckxfT1Z4U2l0VW56V2FGWGJjaUNfY0RKMDM1dVhHbXVRcmx4dUhSa2xCVW1WbEY5eEF5d19ONXQ3WHVVVmhQd3ZVVWQ0N2lMdWtRZXVpaHprUVdOeUJDSV96Ty1OZw?oc=5"
   },
   {
-   "rank": 8,
-   "keyword": "AI 가상 결혼식 소동",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=AI%20%EA%B0%80%EC%83%81%20%EA%B2%B0%ED%98%BC%EC%8B%9D%20%EC%86%8C%EB%8F%99",
-   "news_title": "반도체 개발하랬더니 키스하고 사랑 나누고…합동결혼식까지 올린 AI",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/009/0005782849?ntype=RANKING"
-  },
-  {
-   "rank": 9,
-   "keyword": "소녀시대 유리 악플 대응",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80%20%EC%9C%A0%EB%A6%AC%20%EC%95%85%ED%94%8C%20%EB%8C%80%EC%9D%91",
-   "news_title": "소녀시대 유리, ‘선결제’ 요구 빗발치자 악플 강경대응 “선처나 합의 없다”",
-   "news_source": "주간조선",
-   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GNUZJbTVHRGxGOXpxbDROY3VHaEp0bzQ2WXZqcE5sbDV0ckZFOUVBSGh6YmRGMjdzZkplOEU4aTFXanRVY29neXA5Zl9KSHQ1SjBEWUZLTEhZY1RHMlpzZ3JLT0xlRWRlNjlB?oc=5"
-  },
-  {
    "rank": 10,
-   "keyword": "마라톤 기록 조작 인플루언서",
+   "keyword": "성탄절 장흥 화재",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%A7%88%EB%9D%BC%ED%86%A4%20%EA%B8%B0%EB%A1%9D%20%EC%A1%B0%EC%9E%91%20%EC%9D%B8%ED%94%8C%EB%A3%A8%EC%96%B8%EC%84%9C",
-   "news_title": "\"한국인 망신 다 시켰네\"…'풀코스 완주' 자랑한 인플루언서, 측정 칩에 덜미",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/277/0005861025?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%EC%9E%A5%ED%9D%A5%20%ED%99%94%EC%9E%AC",
+   "news_title": "성탄절 초등·유치원생 3남매 ‘참변’, 부모가 장 보러 간 사이 화마에...",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTkNYR1ZlaDlCNjY1TUw4LVl4dFlsREtXS1BjUWQ0TF9mendJTFR2QS0zUVdFeGVIcmV2bFdoYXNKRmNjcEFjbnY3WG81N2Q1M1FJUTdINllWUnctc2ZPdElXOFcyOTA1WDZYcjRMS0NFa1hvU3ZYcFBtWXZ6bzJZQWU5U3Z6RENxRmtya3BR?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 5,
-   "title": "패딩 안 살래요... 한국인들 심상찮은 상황",
+   "rank": 3,
+   "title": "한겨울인데 패딩 안 살래요... 심상찮은 상황",
    "category": "생활",
    "source": "더쿠",
    "url": "https://theqoo.net/hot/4444194543"
   },
   {
-   "rank": 8,
-   "title": "에픽게임즈 DEATHLOOP 무료 배포",
+   "rank": 4,
+   "title": "나도 게임만들어 봤어",
    "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=758954"
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495297&_dcbest=1&page=1"
   },
   {
-   "rank": 9,
-   "title": "노트북 램 32기가 꼭 필요한가요?",
-   "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=computer&no=705945"
+   "rank": 8,
+   "title": "밥 먹으면 설사하고 몸무게 주는 검사받을까",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120808458&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   }
  ],
  "counts": {
@@ -664,5 +664,5 @@
   "trends": 10,
   "community": 3
  },
- "digest": "cb4a4a4486f3d6ade38ec5c585757cbd504fa034de1cf79084c9f096766b8400"
+ "digest": "0f493989e077daee7028c92225dbc08fecbe107d3e8ff2e9c26fcbd9938b8af8"
 }
