@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-26T16:55:49+09:00",
- "updated_label": "12월 26일 16:55",
+ "updated_at": "2026-12-26T17:45:13+09:00",
+ "updated_label": "12월 26일 17:45",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -470,100 +470,129 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "장흥 삼남매 화재 참변",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%9D%A5%20%EC%82%BC%EB%82%A8%EB%A7%A4%20%ED%99%94%EC%9E%AC%20%EC%B0%B8%EB%B3%80",
-   "news_title": "세 남매는 왜 화장실서 발견됐나…'성탄절 비극' 장흥 화재 합동감식",
-   "news_source": "한국경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xM09Odk5nQThVbTdoVElmVVpBRThfbDZrYmRxVkxDajhLTHlreUhzczRUeFdNZzVPcmh0Q3U1M3Nrak5sRlJ1dm9mRUFCNTdzZGEydDlDS0hQZw?oc=5"
+   "keyword": "한국은행 세종 이전 논란",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
+   "news_title": "이 대통령 \"춘천은 되고 세종은 안 되나\"…국힘에 공개질의",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBybmJCTXFaZ0RqbDNpMnNvdkxTRXdkaGhES2tjMGxiaHVMbldVbnJqVTE3X1I3aWQ5SUotdEFYN25GNnBzRWFFT0s4WlhZTUxlMXNiYm8xYUpQTEJZNmI1Q0gzcWtOd2M?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "이재명 핵추진잠수함 추진",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%ED%95%B5%EC%B6%94%EC%A7%84%EC%9E%A0%EC%88%98%ED%95%A8%20%EC%B6%94%EC%A7%84",
-   "news_title": "이 대통령 \"핵잠 건조절차 이미 시작‥핵연료 도입 협의 중\"",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc?oc=5"
+   "keyword": "해리포터 3040 마법템",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%203040%20%EB%A7%88%EB%B2%95%ED%85%9C",
+   "news_title": "어린 시절 해리포터에 푹 빠졌는데…3040 지갑 노린 '마법템'",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/015/0005369958?ntype=RANKING"
   },
   {
    "rank": 3,
-   "keyword": "마라톤 수박 자르기 논란",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%A7%88%EB%9D%BC%ED%86%A4%20%EC%88%98%EB%B0%95%20%EC%9E%90%EB%A5%B4%EA%B8%B0%20%EB%85%BC%EB%9E%80",
-   "news_title": "“나라 망신” 한국 인플루언서, 유명 마라톤서 ‘수박 자르기’ 발각…결국 기록 취소",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/016/0002741798?ntype=RANKING"
+   "keyword": "엘레나 리바키나 테니스",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%98%EB%A0%88%EB%82%98%20%EB%A6%AC%EB%B0%94%ED%82%A4%EB%82%98%20%ED%85%8C%EB%8B%88%EC%8A%A4",
+   "news_title": "사발렌카, 세계 1위 리바키나에 설욕…'더 식스' 결승 선착",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261226042500007"
   },
   {
    "rank": 4,
-   "keyword": "원주 DB 대 안양 정관장",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%9B%90%EC%A3%BC%20DB%20%EB%8C%80%20%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5",
-   "news_title": "[프로농구 원주전적] 정관장 76-71 DB",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261226040600007"
+   "keyword": "북한 AI 암호화폐 탈취",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EB%B6%81%ED%95%9C%20AI%20%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90%20%ED%83%88%EC%B7%A8",
+   "news_title": "북한 해커, 챗GPT·제미나이로 가상자산 4억달러 탈취 5",
+   "news_source": "뽐뿌",
+   "news_url": "https://www.ppomppu.co.kr/zboard/view.php?id=news_society&no=517660"
   },
   {
    "rank": 5,
-   "keyword": "핀란드 영공 미사일 격추",
+   "keyword": "성탄절 삼남매 화재 참변",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%80%EB%9E%80%EB%93%9C%20%EC%98%81%EA%B3%B5%20%EB%AF%B8%EC%82%AC%EC%9D%BC%20%EA%B2%A9%EC%B6%94",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%EC%82%BC%EB%82%A8%EB%A7%A4%20%ED%99%94%EC%9E%AC%20%EC%B0%B8%EB%B3%80",
+   "news_title": "성탄절 주택 화재로 삼 남매 참변…마을 주민들이 빈소 지켜",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yYlh0Yl9UU0VQWVZGYVpqcE0tdkJ3cHB5ZGNNbE1RdV80WDNfdXpCNmRwR2NNSHdzNUdyMEFWVE9OZDJxTFEyQTU4RlpENENnMF84cDB0eF9Oa3M?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "핀란드 러시아 미사일 격추",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%80%EB%9E%80%EB%93%9C%20%EB%9F%AC%EC%8B%9C%EC%95%84%20%EB%AF%B8%EC%82%AC%EC%9D%BC%20%EA%B2%A9%EC%B6%94",
    "news_title": "핀란드 \"영공서 격추한 비행체, 폭발물 탑재 러 미사일인 듯\"",
    "news_source": "MBC 뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02bDV5b2NDSGgtRWRERVJJUUJockUtUDY5SWlHX1ZITU5makNZbFozWTc5ZjlMMzBXcEJ4c2ZxWFhWZHR5RFdMakxYc1lEMnFhUnE4NFBST1RZdjFRUjNCTEs5X2lENm1oM211WEIwZ1NNRDJkS1HSAXZBVV95cUxNUXBwTzhlamVtaEF4M042NjBaQ1UteFZmdFNuZkpyYzNOZlNxR2JCTEwwb3pqUzgwekkzdUJ3SDd4YVAxcFN5VTVHbmw1MG1tMEl6OXdZZkNLNVV0OXFaU09Oa3hIREMyalZiY2lULUswZzM5eVF3?oc=5"
   },
   {
-   "rank": 6,
-   "keyword": "굿파트너2 출생의 비밀",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882%20%EC%B6%9C%EC%83%9D%EC%9D%98%20%EB%B9%84%EB%B0%80",
-   "news_title": "\"굿파트너2'측 \"고대하던 김혜윤의 이혼쇼 본격 시작\"",
-   "news_source": "Chosunbiz",
-   "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeldLSThNUXZuQlNQVDV0T0QyXzY2REpEaks4YlI2amhjS00yWDZLQzdvc1g5Tm42TlVKa1lWS1RNR25JYnNQM0xwcWV3SXYwaGIwYXY4dG1ocmMzdGJIR2NsSGRjZHZpcWM2MWVMNVM4UmxuSUZzNEMwdGhyZG11WXY0emFYdzJ5aVp3Q21kbk5JbmfSAacBQVVfeXFMTnNjWHZkb3paODBvMk9UdjFOSUFRQjh5YkJEQmJZUElwTUdYb3hFVFJ5Rmlnck9UdTRJTVBGOHZabGZLWUt0OHpQM18yNzAwQ1FPRnUxdG5BYml2VXRwTDRkMDY5ZmU3T0o1ZjV3elJ2dDhxenhtNmpRSkVjNTB6VUxNeENfRHVVNmdnZ0RUcjFFVFVxNEl6Z1ZIcDdXa1ZBZ1plc2pZekU?oc=5"
-  },
-  {
    "rank": 7,
-   "keyword": "한국은행 춘천 이전 공방",
+   "keyword": "삼성전자 75조 돈보따리",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%B6%98%EC%B2%9C%20%EC%9D%B4%EC%A0%84%20%EA%B3%B5%EB%B0%A9",
-   "news_title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금]",
+   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%2075%EC%A1%B0%20%EB%8F%88%EB%B3%B4%EB%94%B0%EB%A6%AC",
+   "news_title": "삼성전자 주주들 기다리는 1월…75조 '돈 보따리' 풀리나 [분석+]",
    "news_source": "한국경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFWllJa3pwRVJvd2xKMTF3N2pocFhrLXNKRjJSbVFQWElCcGdmeS1BSXFVcXRlOWdTWXhFc3VVRjg2VDZwX1l3d0I0T1F5MEFXV2hjZ3RSZjNvUQ?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "김정은 백두산 스키장 준공",
+   "keyword": "러시아 키이우 미사일 공습",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%EB%B0%B1%EB%91%90%EC%82%B0%20%EC%8A%A4%ED%82%A4%EC%9E%A5%20%EC%A4%80%EA%B3%B5",
-   "news_title": "김정은, 백두산 스키휴양지 준공식…주애, 가죽코트입고 활강(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kaGhkT0JPNWJSYy1JbFEyNnBvb1JnV0tPRkQ4Z3J0WTBsQ2U2NmRaTEhKVEdDMXNvOFlpVXp0c09GVDBmT053cTcxdHBDalN1ZUFxUUZlMVFtZzQ?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%9F%AC%EC%8B%9C%EC%95%84%20%ED%82%A4%EC%9D%B4%EC%9A%B0%20%EB%AF%B8%EC%82%AC%EC%9D%BC%20%EA%B3%B5%EC%8A%B5",
+   "news_title": "러시아, 크리스마스 휴전 종료 후 우크라이나 키이우에 미사일 공격",
+   "news_source": "BBC",
+   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lRnVvM1J6WkQwamdwYWRHM2Fhb2lPeThpajRFM3F0MTlCcWJ1Rnk5QU9lcjNIQkQ1aXZGZmxlQkI1M3hhekNGcS1OS3ZwaTdub3pWc3NRRVZFN0JkTEHSAWNBVV95cUxPdmFJNmFJSVdMS0VfdmdFMzNmOHVaa1ppRzgzSmt6c3JKUXZDV0JxZWtvZ2F0RDhSRlJnaWlqbU5rU2NuS3pCdVN3MlY1Um9wQ3Y2VnV5U1UxODB4c0RqN2Q2OHM?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "전국 강추위와 대설",
+   "keyword": "영하 16도 한파 특보",
    "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B5%AD%20%EA%B0%95%EC%B6%94%EC%9C%84%EC%99%80%20%EB%8C%80%EC%84%A4",
-   "news_title": "오늘 최저 영하 15도 ‘강추위’…충남·호남·제주엔 ‘큰 눈’ 소식",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnd2IwQXBmZ2JhY1FaUHI4NWYzMzB0M0JsT3dqdWM2ZGh0d0gxWkQ1azJ1bXNKbVUyRkxmYjlEV3Q4d0FQUGQ0YjlJSEdES3liTllTOWItUk5WYjJHUWRGOXNMeVRSZ3hnTHktcQ?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%98%81%ED%95%98%2016%EB%8F%84%20%ED%95%9C%ED%8C%8C%20%ED%8A%B9%EB%B3%B4",
+   "news_title": "영하 16도 강추위, 내일까지 전국 덮친다",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM0FSaFkzXzlDWV9HNWJtc1hlSzdIZWs0Z25mdEpmT0ZORzBmRzNMNWg0WThVb2d4a0FuWlQ3bFhBd1Fla0NJc08tTjY1Q01MakxXN25fN0hJbFZGNWdyRTk3bmtzRHVEQlNhVHNrNlFWMzFWT19PVkx3WEJ2UlVhbkE1bE54WlhfU3hUYlVpMA?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "아고다 숙박 환불 수수료 논란",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EA%B3%A0%EB%8B%A4%20%EC%88%99%EB%B0%95%20%ED%99%98%EB%B6%88%20%EC%88%98%EC%88%98%EB%A3%8C%20%EB%85%BC%EB%9E%80",
-   "news_title": "\"숙박 예약 취소하니 환불액 0원\"…아고다 수수료 고지 논란",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/001/0016520852?ntype=RANKING"
+   "keyword": "음주운전 뺑소니 꼼수",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%8C%EC%A3%BC%EC%9A%B4%EC%A0%84%20%EB%BA%91%EC%86%8C%EB%8B%88%20%EA%BC%BC%EC%88%98",
+   "news_title": "오토바이 사고 내고 소주 한 병 더 마셨다…30대 男의 최후",
+   "news_source": "한국경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92Rm0zYTh4WFlUV1NvZC04bm4tWVBpc0k1ZnZsb2p6clpBc3ItRG5uSXFNX1Y5OHF3TWFVdFZwbmZhVllPWloxSlctVWNINjN4bXpaOXc0X1k3Zw?oc=5"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 4,
+   "title": "야겜 비평 By Hideo Kojima",
+   "category": "IT",
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495627&_dcbest=1&page=1"
+  },
+  {
+   "rank": 7,
+   "title": "제가 채소를 잘 안먹는 사람인줄 알았어요",
+   "category": "생활",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19315441?od=T31&po=0&category=0&groupCd="
+  },
+  {
+   "rank": 8,
+   "title": "엘칸토는 구두,로퍼 왜 이렇게 싸요?",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120814902&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 12,
+   "title": "이혼하고 혼자살려고 하는데요",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=problem&no=239630"
+  }
+ ],
  "counts": {
   "deals": 24,
   "trends": 10,
-  "community": 0
+  "community": 4
  },
- "digest": "8ba30e1f615e2d80c85c0ba4e8175d65cff7258197c9f538452e6a8b4b80a4c6"
+ "digest": "750ed1890d9575c0d01832ca7dd62e7fee9d3efea148c8db9aaa6dc41eef99ed"
 }
