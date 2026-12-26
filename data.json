@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-26T23:37:06+09:00",
- "updated_label": "12월 26일 23:37",
+ "updated_at": "2026-12-27T00:36:48+09:00",
+ "updated_label": "12월 27일 00:36",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -471,7 +471,7 @@
   {
    "rank": 1,
    "keyword": "한국은행 세종 이전 논란",
-   "category": "이슈",
+   "category": "경제",
    "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
    "news_title": "이 대통령 “국힘, 한은 ‘춘천 이전’ 공약…세종은 왜 반대?” 공개질의",
    "news_source": "한겨레",
@@ -479,106 +479,113 @@
   },
   {
    "rank": 2,
-   "keyword": "동국대 학생총회 대법원장 규탄",
+   "keyword": "야권 3인 3색 대여 공세",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8F%99%EA%B5%AD%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%EA%B7%9C%ED%83%84",
-   "news_title": "영하 9도 한파 뚫고... 동국대, ‘대법원장 탄핵 규탄’ 학생총회 소집",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNFU3ktNFhNRnhzZXBnMmtQRVNJUHBRVlV1d1oydkR0Y3g0ZEdXbWRVUUJ4cjc2QTF1OEU0TDRYT1VMQ2NGdEc5N3Rib1k2OFdoaWlleE9mVnlkb3VXTk45U0VWUl9WeDdHdl9hYWdleUM4LXlibmlYV0xqZnppbjRfdFJvRmR4U0ZxVXUyVXk?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%95%BC%EA%B6%8C%203%EC%9D%B8%203%EC%83%89%20%EB%8C%80%EC%97%AC%20%EA%B3%B5%EC%84%B8",
+   "news_title": "한동훈 \"조희대 탄핵소추, 이 대통령 때문에 생긴 일\"",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HX1FRaWZIOU9rMVZCR0pZdk1UbjRYU2ZKLUZvZ0wzb0o4SzdUVzFkdC1oMzM3YXdjNFhVQ2MyUWJhM3NXV21BWG9ndVhVRkw1Tkt0MG45bDhhb1BEVFRsZUFrc1pMNTlXZGF5YVVKU1J2QVpKNk50RjZR0gF6QVVfeXFMTThiVXJFN0pHWXlYZjNDTERXSmlRbHJObUlPekNUZnVZNG5sWDBIOF9EYXJ6cFNURlhDV296YUlOQWtybFFXRE5UeUlfZDR6b3BQNGxKclN6U3VjRmduUkozbXpKSVpLRDZjZGh0bTNwOG1uclAxT0EtRmc?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "제주 강풍 대설특보",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%20%EA%B0%95%ED%92%8D%20%EB%8C%80%EC%84%A4%ED%8A%B9%EB%B3%B4",
-   "news_title": "'전봇대도 쓰러졌다'...제주도, 강풍.대설특보 속 사고 잇따라",
-   "news_source": "헤드라인제주",
-   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBldzNTUHlLZ2tXUDhWSHhQLW9HM1RFNWFmYWh3ak9qU0JfdWMzSkFWbWY5MFZYMFhqX01FcVdwLUtwdV8zdkc3Y3JxQTdWX1dueUE5NV9nbUx0bklUWmZHOTMyaDRaM1JGc1hLSDExY0oyVG8?oc=5"
+   "keyword": "공공기관 지방 이전 강행",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EA%B0%95%ED%96%89",
+   "news_title": "'신의 직장' 지방行에 '입사 포기'…李, 공공기관 이전 의지 강조",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/448/0000659879?ntype=RANKING"
   },
   {
    "rank": 4,
-   "keyword": "만취 엄마 자녀 음주운전 사고",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%A7%8C%EC%B7%A8%20%EC%97%84%EB%A7%88%20%EC%9E%90%EB%85%80%20%EC%9D%8C%EC%A3%BC%EC%9A%B4%EC%A0%84%20%EC%82%AC%EA%B3%A0",
-   "news_title": "삼남매 잃고 집마저 불탔는데…15세 미만이라 안전보험금 못 받는다",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/421/0009365632?ntype=RANKING"
+   "keyword": "전국 폭설 및 한파 특보",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B5%AD%20%ED%8F%AD%EC%84%A4%20%EB%B0%8F%20%ED%95%9C%ED%8C%8C%20%ED%8A%B9%EB%B3%B4",
+   "news_title": "올해 마지막 일요일 오후, 눈 내려요…아침 최저 영하 16도",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNHRGaXFUOFJSaWZoWllSckRyTzI1clZqcmVzUFBqcXJOdjN6b3pPUzZGUnIwZDJFVkJnWlFSa3EyMHJpUlJCeWRtUWt0Mnk0M2Y0MENrNmN1akI0bHVlVm9DZkJKWGgtYlFGQlZBZUtKV0lUMVNTUjUyVE5HTDB2eGNB?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "한동훈 조희대 탄핵 공방",
+   "keyword": "울릉도 20대 공무원 숨진 채 발견",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EB%8F%99%ED%9B%88%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B3%B5%EB%B0%A9",
-   "news_title": "이 대통령 ‘필리버스터 철회’ 요청에 국민의힘 “대법원장 탄핵 입장부터 밝혀라”",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xcEtHcnlvbktoYVIyN3lfVHU3WWNPczdrZ2R4c0JFeHM2LXVxcE9CVDZhaUpDX3B6Yzl1bzdCTW9sMGF1eEhLWFViMDktdXhOeVlLbXNhYUJCd9IBX0FVX3lxTE5hNzkyNElZQW9HX3ZHRDhFTjZPbWNBMGhKU2dRd0JGWm1KRHlTX3Npd0xDZUJ5a2JHZFpzMkM3SXFaUGNEazNFRFk4YnVHSENRSm94TmpWME00UF9kbG5Z?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%9A%B8%EB%A6%89%EB%8F%84%2020%EB%8C%80%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EC%88%A8%EC%A7%84%20%EC%B1%84%20%EB%B0%9C%EA%B2%AC",
+   "news_title": "[속보]발령 한달 울릉도 20대 공무원, 숨진채 발견",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/021/0002842651?ntype=RANKING"
   },
   {
    "rank": 6,
-   "keyword": "면세점 쇼핑 영수증 논란",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%A9%B4%EC%84%B8%EC%A0%90%20%EC%87%BC%ED%95%91%20%EC%98%81%EC%88%98%EC%A6%9D%20%EB%85%BC%EB%9E%80",
-   "news_title": "\"일본 여행 간 김에 명품 쇼핑\" 하려 했는데…\"시간도 없는데 뭐야?\" 영수증 보고 '시큰둥'",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/277/0005861109?ntype=RANKING"
+   "keyword": "러시아 우크라이나 북한산 미사일 공격",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%9F%AC%EC%8B%9C%EC%95%84%20%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EB%B6%81%ED%95%9C%EC%82%B0%20%EB%AF%B8%EC%82%AC%EC%9D%BC%20%EA%B3%B5%EA%B2%A9",
+   "news_title": "러, 성탄 휴전 끝나자마자 우크라 공격…\"북한산 미사일도 사용\"(종합)",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96cTJKeko0SEtCTUNoTUhCd1hMTlRrcVJLSEpMTEt5YzRKWlNwTTFPZDBBNVlLNExrRG9rOUw4LVBUdTFqa0o3enpGbHZIQTV0c3ZJbjJCTG5TZzjSAWBBVV95cUxNS05tVXI1VlJXT1NKV19yZ05LWG4tbDg5Q3MwbUNJcjV2eHl3YW5SS3VPeW83YWRQWUZqSFdFRG42ZENwQ0R4bXdvb0pLbzIxWlRlcHBHb1hBS08wSnJiSG8?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "로또 1256회 당첨번호",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EB%A1%9C%EB%98%90%201256%ED%9A%8C%20%EB%8B%B9%EC%B2%A8%EB%B2%88%ED%98%B8",
-   "news_title": "로또 1등 '9·10·15·21·23·40'…15명 각 20억 1154만원씩",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/421/0009365767?ntype=RANKING"
+   "keyword": "해리포터 시리즈 덕후 인기",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%8B%9C%EB%A6%AC%EC%A6%88%20%EB%8D%95%ED%9B%84%20%EC%9D%B8%EA%B8%B0",
+   "news_title": "아니 해리포터 스네이프 ㄹㅇ 등장내내 저표정임",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4444833549"
   },
   {
    "rank": 8,
-   "keyword": "애스턴 빌라 대 리즈 유나이티드",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%A0%EC%8A%A4%ED%84%B4%20%EB%B9%8C%EB%9D%BC%20%EB%8C%80%20%EB%A6%AC%EC%A6%88%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C",
-   "news_title": "aston villa vs leeds",
-   "news_source": "The Guardian",
-   "news_url": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live"
+   "keyword": "안성재 7개월 만에 복귀",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%88%EC%84%B1%EC%9E%AC%207%EA%B0%9C%EC%9B%94%20%EB%A7%8C%EC%97%90%20%EB%B3%B5%EA%B7%80",
+   "news_title": "‘와인 바꿔치기’ 논란 안성재, 7개월 만에 유튜브 복귀…“너무 죄송한 마음”",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/032/0003491382?ntype=RANKING"
   },
   {
    "rank": 9,
-   "keyword": "김정은 딸 김주애 스키장",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%EB%94%B8%20%EA%B9%80%EC%A3%BC%EC%95%A0%20%EC%8A%A4%ED%82%A4%EC%9E%A5",
-   "news_title": "김정은, 백두산 배경으로 여성 간부들과 기념촬영",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wZ2ltRkZXR2prNmJWbnN4bkJOeFVyVlFoX2VvTXFHb214YXk5TmlzVUNxWjdwWkpBUF9VWUdvblFxc1hBVGRVQTVVNXcweHBtNnpEX2R0NTBTQ0pTTmNxS9IBYEFVX3lxTE0wZ2ltRkZXR2prNmJWbnN4bkJOeFVyVlFoX2VvTXFHb214YXk5TmlzVUNxWjdwWkpBUF9VWUdvblFxc1hBVGRVQTVVNXcweHBtNnpEX2R0NTBTQ0pTTmNxSw?oc=5"
+   "keyword": "성탄절 삼남매 화재 참사",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%EC%82%BC%EB%82%A8%EB%A7%A4%20%ED%99%94%EC%9E%AC%20%EC%B0%B8%EC%82%AC",
+   "news_title": "장흥군, 성탄절 화재로 삼남매 잃은 부모에 생계비·주거 지원",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NXd2UnFlRW1SUm9OazBKR0M3MGdZbzJ2WUFJcFBfUy1ZMkVJOFBudlptM2tlbGRXcnhWcTIwY2lkSVR0eEVGUWVvOFlqcnFtZEtXeGotNi1zZw?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "해리포터 시리즈 재조명",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%8B%9C%EB%A6%AC%EC%A6%88%20%EC%9E%AC%EC%A1%B0%EB%AA%85",
-   "news_title": "해리포터",
-   "news_source": "X 트렌드",
-   "news_url": "https://twitter.com/search?q=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
+   "keyword": "김정은 김주애 스키장 행보",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%EA%B9%80%EC%A3%BC%EC%95%A0%20%EC%8A%A4%ED%82%A4%EC%9E%A5%20%ED%96%89%EB%B3%B4",
+   "news_title": "가죽코트만 입고 스키장 활강한 김주애…김정은 '함박웃음'",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/448/0000659880?ntype=RANKING"
   }
  ],
  "community": [
   {
-   "rank": 3,
-   "title": "스갤 망해버린 갤럭시 링",
-   "category": "IT",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495756&_dcbest=1&page=1"
+   "rank": 4,
+   "title": "어제자 크리스마스+연휴 전국 상황",
+   "category": "생활",
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4444713312"
   },
   {
-   "rank": 7,
-   "title": "친구 삼촌이 마운자로 맞고 4일만에 돌아가셨다네요",
+   "rank": 9,
+   "title": "와규는 과대평가된 요리인가",
    "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120818784&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495760&_dcbest=1&page=1"
+  },
+  {
+   "rank": 12,
+   "title": "다음 차는 8기통 가야겠습니다",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985905"
   }
  ],
  "counts": {
   "deals": 24,
   "trends": 10,
-  "community": 2
+  "community": 3
  },
- "digest": "a06fd7fc8a6c0e988dbbedd679a83a76ff674be5f4eac16e66c4f21bdc0c76d6"
+ "digest": "fccd63a54c0e83ac5ffd804b9d88dd37c769800d83c621dfc2062c6ebed5ed29"
 }
