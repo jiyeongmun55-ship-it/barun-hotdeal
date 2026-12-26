@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-26T18:38:59+09:00",
- "updated_label": "12월 26일 18:38",
+ "updated_at": "2026-12-26T19:37:06+09:00",
+ "updated_label": "12월 26일 19:37",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -470,100 +470,115 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "북한 김주애 백두산 스키",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%B6%81%ED%95%9C%20%EA%B9%80%EC%A3%BC%EC%95%A0%20%EB%B0%B1%EB%91%90%EC%82%B0%20%EC%8A%A4%ED%82%A4",
-   "news_title": "김정은, 백두산 스키휴양지 준공식…주애, 가죽코트입고 활강(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kaGhkT0JPNWJSYy1JbFEyNnBvb1JnV0tPRkQ4Z3J0WTBsQ2U2NmRaTEhKVEdDMXNvOFlpVXp0c09GVDBmT053cTcxdHBDalN1ZUFxUUZlMVFtZzTSAWBBVV95cUxOMWlYOEhoRHp6bUNCYy1MWGh4MWkwOXdpWE9zY3E5bGRaZUNlZnE0WjV4LWtMVHJzb0JMZF9rNEYxYzBZZlNFV3RiSEJjbU9xMnE5aWtxZnpqMTE5dmtCWTY?oc=5"
+   "keyword": "겨울철 노로바이러스 확산",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%EC%B2%A0%20%EB%85%B8%EB%A1%9C%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4%20%ED%99%95%EC%82%B0",
+   "news_title": "\"굴 안 먹어도 전파 가능\"...겨울철 노로바이러스 기승",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/052/0002452188?ntype=RANKING"
   },
   {
    "rank": 2,
-   "keyword": "북한 해커 암호화폐 탈취",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EB%B6%81%ED%95%9C%20%ED%95%B4%EC%BB%A4%20%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90%20%ED%83%88%EC%B7%A8",
-   "news_title": "챗GPT·제미나이 동원한 北 해커들…가상화폐 5,360억 원 털었다",
-   "news_source": "KBC광주방송",
-   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByNXBLWFF6OWtucVdUR2wzVS1JQmduRjhxeUFLN2NKLXVNVEpvM1llSlZLQWtUenlwQ0RId3VPTmJlTzVMOEphaTd5c2REZk9sdmREdzJYVDV1aW5zOF9QLURR?oc=5"
+   "keyword": "북한 삼지연 스키휴양지 준공",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%B6%81%ED%95%9C%20%EC%82%BC%EC%A7%80%EC%97%B0%20%EC%8A%A4%ED%82%A4%ED%9C%B4%EC%96%91%EC%A7%80%20%EC%A4%80%EA%B3%B5",
+   "news_title": "북, 삼수군 공장·봉사소 준공…\"두메산골에도 전변의 새 역사\"",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910323&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 3,
-   "keyword": "수원 KT 프로농구 승리",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%88%98%EC%9B%90%20KT%20%ED%94%84%EB%A1%9C%EB%86%8D%EA%B5%AC%20%EC%8A%B9%EB%A6%AC",
-   "news_title": "[프로농구 수원전적] kt 87-78 KCC",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261226046200007"
+   "keyword": "김주애 설원 런웨이",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A3%BC%EC%95%A0%20%EC%84%A4%EC%9B%90%20%EB%9F%B0%EC%9B%A8%EC%9D%B4",
+   "news_title": "김주애 ’설원 런웨이’…가죽 코트 입고 ’노헬멧’ 활강",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03eGVFY1EzSXRuczBVRU5oZGlrV19QeWhmZG9sOEpxWFhyUFFCaU9ldUhTTktxSDFzRDFSbE02V19SdDNjQ2dGNmktVGt0UlZhZThKZTlsb2k4Wmx0ZkNEMl9sLWRiOWM?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "장흥 성탄절 삼남매 화재",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%9D%A5%20%EC%84%B1%ED%83%84%EC%A0%88%20%EC%82%BC%EB%82%A8%EB%A7%A4%20%ED%99%94%EC%9E%AC",
-   "news_title": "세 남매는 왜 화장실서 발견됐나…'성탄절 비극' 장흥 화재 합동감식",
-   "news_source": "한국경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xM09Odk5nQThVbTdoVElmVVpBRThfbDZrYmRxVkxDajhLTHlreUhzczRUeFdNZzVPcmh0Q3U1M3Nrak5sRlJ1dm9mRUFCNTdzZGEydDlDS0hQZw?oc=5"
+   "keyword": "성탄절 한파 폭설",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4",
+   "news_title": "[MBC 뉴스데스크 주요뉴스] 성탄절 연휴 덮친 '최강 한파'에 전국 꽁꽁‥서울 체감 영하 20도, 광주 27㎝ 폭설, 제주 강풍·폭설에 피해 속출",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45VVhQUEJCTnJFNmQ4dE93a1doenFtSXRRWDk2ZERSX3ZzOFRVVWJPVV9TaE1KTFZib1QtYUJpVW5HNDJ5VDFYdnl6RDBVcmptTzc4VWpQOVlfNURKNHZ2dEtfQXNGSE55NEV0RWk2UkMyeTB6N1p4UtIBeEFVX3lxTE1GN1JfdkFMQmJDeWFFR0Ric1dJdHRvQzF3WnpXYkhJSFJoRjFveWl0OVdRaW9BRVhWdUpJa3pyRkdEbTJyVjJOdWh4X1YyYjR5Z0N6S3RoLTRHejN4ZV8yVlhXMFhodjFlVURHWFhCel9oT2M0U1V2SA?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "전국 강추위와 대설",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B5%AD%20%EA%B0%95%EC%B6%94%EC%9C%84%EC%99%80%20%EB%8C%80%EC%84%A4",
-   "news_title": "오늘 최저 영하 15도 ‘강추위’…충남·호남·제주엔 ‘큰 눈’ 소식",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnd2IwQXBmZ2JhY1FaUHI4NWYzMzB0M0JsT3dqdWM2ZGh0d0gxWkQ1azJ1bXNKbVUyRkxmYjlEV3Q4d0FQUGQ0YjlJSEdES3liTllTOWItUk5WYjJHUWRGOXNMeVRSZ3hnTHktcQ?oc=5"
+   "keyword": "아이쇼스피드 한국 방문",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%87%BC%EC%8A%A4%ED%94%BC%EB%93%9C%20%ED%95%9C%EA%B5%AD%20%EB%B0%A9%EB%AC%B8",
+   "news_title": "[기음] 태어나서 k 핫도그 처음 먹어 본 아이쇼스피드 리액션ㄷㄷㄷㄷ",
+   "news_source": "디시인사이드",
+   "news_url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495631&_dcbest=1&page=1"
   },
   {
    "rank": 6,
-   "keyword": "AI 성우 일자리 위협",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=AI%20%EC%84%B1%EC%9A%B0%20%EC%9D%BC%EC%9E%90%EB%A6%AC%20%EC%9C%84%ED%98%91",
-   "news_title": "\"시킨 일은 뒷전\" 44차례 입맞춤에 질투까지…AI들의 합동결혼식 참석해보니",
+   "keyword": "장흥 화재 삼남매 참변",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%9D%A5%20%ED%99%94%EC%9E%AC%20%EC%82%BC%EB%82%A8%EB%A7%A4%20%EC%B0%B8%EB%B3%80",
+   "news_title": "마지막 나들이 된 막내 유치원 공연…'장흥 화재' 삼남매, 왜 못 빠져나왔나",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/277/0005861119?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/469/0000973683?ntype=RANKING"
   },
   {
    "rank": 7,
-   "keyword": "테니스 사발렌카 우승",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%ED%85%8C%EB%8B%88%EC%8A%A4%20%EC%82%AC%EB%B0%9C%EB%A0%8C%EC%B9%B4%20%EC%9A%B0%EC%8A%B9",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
+   "keyword": "한국은행 지방 이전 논란",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
+   "news_title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금]",
+   "news_source": "한국경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "여자농구 우리은행 연승",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%9E%90%EB%86%8D%EA%B5%AC%20%EC%9A%B0%EB%A6%AC%EC%9D%80%ED%96%89%20%EC%97%B0%EC%8A%B9",
-   "news_title": "김단비 25점…여자농구 우리은행, 선두그룹에 1경기차 추격(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261226040451007"
+   "keyword": "AI 성우 목소리 넷플릭스 갈등",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=AI%20%EC%84%B1%EC%9A%B0%20%EB%AA%A9%EC%86%8C%EB%A6%AC%20%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4%20%EA%B0%88%EB%93%B1",
+   "news_title": "AI에 ‘성우 목소리’ 넘기려는 넷플릭스…독일 배우들 갈등 중",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/international/international_general/1293762.html"
   },
   {
    "rank": 9,
-   "keyword": "굿파트너 시즌2 장나라",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88%20%EC%8B%9C%EC%A6%8C2%20%EC%9E%A5%EB%82%98%EB%9D%BC",
-   "news_title": "'굿파트너2' 장나라, 파격 조정안...김혜윤 동공지진",
-   "news_source": "머니투데이",
-   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pd2o2T1UwRzVIR3FDQnQ2QTR6WW1SLTJEZmFZWWZOenpxY01VX0dYR2VVMzJmaXhfN2VxQktmUXlFMm5uQ2FOQi1vZzEwU0NpN0FfM3lkeDBBRHlFdlRDNGFrd0lCMEk5c1RNbWJiSVNQSXc?oc=5"
+   "keyword": "러시아 우크라이나 미사일 공격",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%9F%AC%EC%8B%9C%EC%95%84%20%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EB%AF%B8%EC%82%AC%EC%9D%BC%20%EA%B3%B5%EA%B2%A9",
+   "news_title": "러시아, 크리스마스 휴전 종료 후 우크라이나 키이우에 미사일 공격",
+   "news_source": "BBC",
+   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lRnVvM1J6WkQwamdwYWRHM2Fhb2lPeThpajRFM3F0MTlCcWJ1Rnk5QU9lcjNIQkQ1aXZGZmxlQkI1M3hhekNGcS1OS3ZwaTdub3pWc3NRRVZFN0JkTEHSAWNBVV95cUxPdmFJNmFJSVdMS0VfdmdFMzNmOHVaa1ppRzgzSmt6c3JKUXZDV0JxZWtvZ2F0RDhSRlJnaWlqbU5rU2NuS3pCdVN3MlY1Um9wQ3Y2VnV5U1UxODB4c0RqN2Q2OHM?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "라인게임즈 엠버앤블레이드",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EB%9D%BC%EC%9D%B8%EA%B2%8C%EC%9E%84%EC%A6%88%20%EC%97%A0%EB%B2%84%EC%95%A4%EB%B8%94%EB%A0%88%EC%9D%B4%EB%93%9C",
-   "news_title": "라인게임즈, '엠버 앤 블레이드' 개발자 쇼케이스 공개…1월 8일 얼리 액세스",
-   "news_source": "스포츠조선",
-   "news_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzl6Q0dsVjluRDNYbFJJQWV2VkYwV1M3TGxpX2RNTjVBRGx5TnNQZlJrS3VaSWxldFIyMXQ2QURkaFFrNjZEZUhyRFpQbW55c1pPejdVdkYzandRZF96cEdMQy0wT1R3dGh5UElRM3FYd1hUTzhzQzFra204U2lzM05uVlg?oc=5"
+   "keyword": "서인영 교회 재혼",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9D%B8%EC%98%81%20%EA%B5%90%ED%9A%8C%20%EC%9E%AC%ED%98%BC",
+   "news_title": "서인영, 오늘 교회서 재혼…상대는 6살 연상 기업 대표",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/020/0003772630?ntype=RANKING"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 8,
+   "title": "산타는 떠났고 카드값만 남았다… 처참한 12월 26일 아침",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120816243&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 9,
+   "title": "김장해서 술먹고 있습니다.jpg",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612260120816222&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  }
+ ],
  "counts": {
   "deals": 24,
   "trends": 10,
-  "community": 0
+  "community": 2
  },
- "digest": "3059438b46b3df6a571180006b4cba283bca7f8e72b57becebb12d389f383b7f"
+ "digest": "565cd9f1482e01acfdc3ba43db54c97eb0a220e40e50ce72331c35e1c4b0605a"
 }
