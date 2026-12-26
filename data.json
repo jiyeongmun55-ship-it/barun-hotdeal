@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-26T12:46:49+09:00",
- "updated_label": "12월 26일 12:46",
+ "updated_at": "2026-12-26T13:47:38+09:00",
+ "updated_label": "12월 26일 13:47",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -470,115 +470,100 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "올겨울 최강 한파 폭설",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%98%AC%EA%B2%A8%EC%9A%B8%20%EC%B5%9C%EA%B0%95%20%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4",
-   "news_title": "[날씨] 서울 아침 체감 -20.8℃, 올겨울 최강 한파...서해안 폭설",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/052/0002452065?ntype=RANKING"
+   "keyword": "해리포터 호그와트",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%ED%98%B8%EA%B7%B8%EC%99%80%ED%8A%B8",
+   "news_title": "롤링, 드라마판 '해리포터' 호평…\"새 스네이프 좋아하게 될 것\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261226032700075"
   },
   {
    "rank": 2,
-   "keyword": "해리포터 호그와트 전시",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%ED%98%B8%EA%B7%B8%EC%99%80%ED%8A%B8%20%EC%A0%84%EC%8B%9C",
-   "news_title": "해리포터",
-   "news_source": "X 트렌드",
-   "news_url": "https://twitter.com/search?q=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
+   "keyword": "핵추진잠수함 건조",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B5%EC%B6%94%EC%A7%84%EC%9E%A0%EC%88%98%ED%95%A8%20%EA%B1%B4%EC%A1%B0",
+   "news_title": "이 대통령 \"핵잠 건조절차 이미 시작‥핵연료 도입 협의 중\"",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "장흥 세 남매 화재 참변",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%9D%A5%20%EC%84%B8%20%EB%82%A8%EB%A7%A4%20%ED%99%94%EC%9E%AC%20%EC%B0%B8%EB%B3%80",
-   "news_title": "[속보] 성탄절 ‘11살·8살·7살’ 세 남매 화마에 참변…경찰·소방 합동감식 착수",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/016/0002741781?ntype=RANKING"
+   "keyword": "크래비티 전원 재계약",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%9E%98%EB%B9%84%ED%8B%B0%20%EC%A0%84%EC%9B%90%20%EC%9E%AC%EA%B3%84%EC%95%BD",
+   "news_title": "크래비티, 7주년 앞두고 소속사와 전원 재계약…\"활동으로 보답\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261226031900005"
   },
   {
    "rank": 4,
-   "keyword": "오픈AI 로보틱스 선언",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%98%A4%ED%94%88AI%20%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%20%EC%84%A0%EC%96%B8",
-   "news_title": "이 대통령 \"잘 키우면 열 끌로드 안부럽다\"…'모두의AI' 독려",
-   "news_source": "SBS",
-   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909797&plink=RSSLINK&cooper=RSSREADER"
+   "keyword": "진도 선박 사고",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A7%84%EB%8F%84%20%EC%84%A0%EB%B0%95%20%EC%82%AC%EA%B3%A0",
+   "news_title": "진도 선박 충돌로 벙커C유 422㎘ 해상 누출…선장·항해사 입건(종합)",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261226023151054"
   },
   {
    "rank": 5,
-   "keyword": "겨울 간식 물가 상승",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%20%EA%B0%84%EC%8B%9D%20%EB%AC%BC%EA%B0%80%20%EC%83%81%EC%8A%B9",
-   "news_title": "겨울 간식 어쩌나…핫도그 한 팩 1만원 넘고 호떡·고구마도 들썩",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/016/0002741755?ntype=RANKING"
+   "keyword": "장흥 주택 화재",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%9D%A5%20%EC%A3%BC%ED%83%9D%20%ED%99%94%EC%9E%AC",
+   "news_title": "“아이들 웃음소리 들리는 건 저 집뿐이었는데”…장흥 세 남매 화재 합동감식",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04U3hIS1ZzLTZOS0hjekVMaDd1VUhOUWwxMGJoVFN0Z2llbUFTTEc4RWFQQlh6aEdSQTVhdlZHM1RRM1ZhMDI4YVU3aGpvTVpjVnJ4d0tNV1VfQdIBX0FVX3lxTE0xY21iOXU4OGdIblV1Tmw1Nnh4Wk5YZVI5czFnVUJ2MEphOWdiNTJtWFdhNjluZHBHa2VrS0tUUlF2X0l6QXFrcERQVmhQV1pySXpscmVHSFB1RzBhZ0Uw?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "군 부대 경비 민간 위탁",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B5%B0%20%EB%B6%80%EB%8C%80%20%EA%B2%BD%EB%B9%84%20%EB%AF%BC%EA%B0%84%20%EC%9C%84%ED%83%81",
-   "news_title": "군 부대 경비, 민간에 맡긴다…병역 인구 줄어 내년부터 시범 시행",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/politics/defense/1293749.html"
+   "keyword": "권유리 소속사 입장",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B6%8C%EC%9C%A0%EB%A6%AC%20%EC%86%8C%EC%86%8D%EC%82%AC%20%EC%9E%85%EC%9E%A5",
+   "news_title": "권유리 소속사 입장문 발표 30",
+   "news_source": "뽐뿌",
+   "news_url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10239325"
   },
   {
    "rank": 7,
-   "keyword": "서해상 UAP 미확인 현상",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%ED%95%B4%EC%83%81%20UAP%20%EB%AF%B8%ED%99%95%EC%9D%B8%20%ED%98%84%EC%83%81",
-   "news_title": "\"시속 772km로 서해 가른 구슬 6개\"…美국방부, 한반도 UAP 영상 공개",
+   "keyword": "김주애 공개 행보",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A3%BC%EC%95%A0%20%EA%B3%B5%EA%B0%9C%20%ED%96%89%EB%B3%B4",
+   "news_title": "김주애, 이번엔 가죽코트 입고 활강...김정은은 '박수'",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/014/0005624712?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/437/0000527463?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "서인영 스몰웨딩 재혼",
+   "keyword": "가요대전 샤이니 무대",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9D%B8%EC%98%81%20%EC%8A%A4%EB%AA%B0%EC%9B%A8%EB%94%A9%20%EC%9E%AC%ED%98%BC",
-   "news_title": "서인영, 오늘 재혼·교회서 스몰웨딩... \"1억 꽃 장식 이번엔 없다, 안 좋은 기억 다 빼\"",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/469/0000973679?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EC%83%A4%EC%9D%B4%EB%8B%88%20%EB%AC%B4%EB%8C%80",
+   "news_title": "가요대전",
+   "news_source": "X 트렌드",
+   "news_url": "https://twitter.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84"
   },
   {
    "rank": 9,
-   "keyword": "김정은 삼지연 스키장",
+   "keyword": "미국 성탄절 폭풍",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%EC%82%BC%EC%A7%80%EC%97%B0%20%EC%8A%A4%ED%82%A4%EC%9E%A5",
-   "news_title": "北 김정은, 삼지연 스키장 준공식 참석...딸 주애는 가죽코트 입고 활강",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/469/0000973681?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%84%B1%ED%83%84%EC%A0%88%20%ED%8F%AD%ED%92%8D",
+   "news_title": "美 성탄연휴 덮친 폭풍…항공 대란에 폭설·홍수·정전 피해",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hYXVEOHdMYlJfSmRKNmJvVDNxZUZ6UVh3cmZqbnQwTFQxZkxXSmZDYlJFMEtUN2xENTdibGktMzJaQXpyRHBfeXozNmJUVEZPajF4cHRuTXp1OUXSAWBBVV95cUxQV2o2c0JZS1kxbXdadXhuYlVzQjZxXzN6WUw0THFDSWotb3BfZUNlRnNqTWVmci02cUFvaFdrRTNZY003VWoxUjQ2RWtjV29Fd1I1VXIydVppRjFwLWdhU1c?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "약혼남 잔혹 살해 사건",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%BD%ED%98%BC%EB%82%A8%20%EC%9E%94%ED%98%B9%20%EC%82%B4%ED%95%B4%20%EC%82%AC%EA%B1%B4",
-   "news_title": "파혼 통보했다가 살해된 예비 신랑…유족, 여성 신상 공개 요구",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/014/0005624673?ntype=RANKING"
-  }
- ],
- "community": [
-  {
-   "rank": 6,
-   "title": "[기음] 옥수수소세지피자만듬",
+   "keyword": "성남 여수터널 사고",
    "category": "생활",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495482&_dcbest=1&page=1"
-  },
-  {
-   "rank": 10,
-   "title": "뱀서랑 디아 좋아해서 게임 만들어봤습니다",
-   "category": "IT",
-   "source": "인벤",
-   "url": "https://www.inven.co.kr/board/webzine/2097/2767770"
+   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%EB%82%A8%20%EC%97%AC%EC%88%98%ED%84%B0%EB%84%90%20%EC%82%AC%EA%B3%A0",
+   "news_title": "성남 여수터널서 잇단 교통사고…4명 부상",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261226033200061"
   }
  ],
+ "community": [],
  "counts": {
   "deals": 24,
   "trends": 10,
-  "community": 2
+  "community": 0
  },
- "digest": "c67e2d13e2772f0d747207f2afbd20ff428bdfb9840b5a79c5be7a0880cda68c"
+ "digest": "5689d21d1c9af44d667f1cd22b8cce771ad54af7742e9441baf40ba8ea60858d"
 }
