@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-26T21:48:56+09:00",
- "updated_label": "12월 26일 21:48",
+ "updated_at": "2026-12-26T22:45:21+09:00",
+ "updated_label": "12월 26일 22:45",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -470,100 +470,108 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "대학가 시국선언",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%99%EA%B0%80%20%EC%8B%9C%EA%B5%AD%EC%84%A0%EC%96%B8",
-   "news_title": "시국선언 참여 대학생 \"曺 탄핵, 비상계엄만큼 헌정질서 위협\"",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjNta1hrTmpfdVUtWkxtSVBVRjNVby1TU2t0X2V5ZTRJMTJtSkpkTXJWaEdLam5FNzNJR1VfclN6LTJwSU03WWRJbkJiOG1vMlV2VEJYWXJLSmlBS2tHNDBKTHNHUjVnNmJXemZmUlZYbXRQMnRfRzZxdEZEenpOQnBTMnpVUQ?oc=5"
+   "keyword": "로또 1256회 당첨",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%A1%9C%EB%98%90%201256%ED%9A%8C%20%EB%8B%B9%EC%B2%A8",
+   "news_title": "1256회 로또 1등 15명…당첨금 각 20억1천만원(종합)",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261226050100002"
   },
   {
    "rank": 2,
-   "keyword": "방송연예대상",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%A9%EC%86%A1%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81",
-   "news_title": "k연예대상 대상 누가 유력이죠?",
-   "news_source": "엠팍",
-   "news_url": "https://mlbpark.donga.com/mp/b.php?id=202612260120817626&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "keyword": "전국 최강 한파 대설",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B5%AD%20%EC%B5%9C%EA%B0%95%20%ED%95%9C%ED%8C%8C%20%EB%8C%80%EC%84%A4",
+   "news_title": "‘무더기 결항’ 제주공항 차츰 운항 재개…산지 대설경보",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpVms1aTU3WVNNNHFyRkx4Zld1SXV2LWZma2NNVzNZcWk0VG9LUXZmZllGQVR3NGNTX2FVVkJ2WnhfUWtzbVpBRDRKQTF5MHlHZ0dYMDhheDZxNTg?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "해리포터 시리즈",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%8B%9C%EB%A6%AC%EC%A6%88",
-   "news_title": "해리포터",
-   "news_source": "X 트렌드",
-   "news_url": "https://twitter.com/search?q=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
-  },
-  {
-   "rank": 4,
-   "keyword": "미라 안드레예바",
+   "keyword": "안드레예바 테니스",
    "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EB%9D%BC%20%EC%95%88%EB%93%9C%EB%A0%88%EC%98%88%EB%B0%94",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%88%EB%93%9C%EB%A0%88%EC%98%88%EB%B0%94%20%ED%85%8C%EB%8B%88%EC%8A%A4",
    "news_title": "세계 2위 안드레예바 vs 3위 사발렌카…'더 식스' 결승 격돌(종합)",
    "news_source": "연합뉴스",
    "news_url": "https://www.yna.co.kr/view/AKR20261226042551007"
   },
   {
+   "rank": 4,
+   "keyword": "안성재 7개월만 복귀",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%88%EC%84%B1%EC%9E%AC%207%EA%B0%9C%EC%9B%94%EB%A7%8C%20%EB%B3%B5%EA%B7%80",
+   "news_title": "‘와인 바꿔치기’ 논란 안성재, 7개월 만에 유튜브 복귀…“너무 죄송한 마음”",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/032/0003491382?ntype=RANKING"
+  },
+  {
    "rank": 5,
-   "keyword": "전국 한파 대설특보",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B5%AD%20%ED%95%9C%ED%8C%8C%20%EB%8C%80%EC%84%A4%ED%8A%B9%EB%B3%B4",
-   "news_title": "'전봇대도 쓰러졌다'...제주도, 강풍.대설특보 속 사고 잇따라",
-   "news_source": "헤드라인제주",
-   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBldzNTUHlLZ2tXUDhWSHhQLW9HM1RFNWFmYWh3ak9qU0JfdWMzSkFWbWY5MFZYMFhqX01FcVdwLUtwdV8zdkc3Y3JxQTdWX1dueUE5NV9nbUx0bklUWmZHOTMyaDRaM1JGc1hLSDExY0oyVG8?oc=5"
+   "keyword": "장나라 기부",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%82%98%EB%9D%BC%20%EA%B8%B0%EB%B6%80",
+   "news_title": "“좋은 옷도, 좋은 차도 없이”…장나라, 2000만 원 또 기부",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/020/0003772635?ntype=RANKING"
   },
   {
    "rank": 6,
-   "keyword": "삼남매 안타까운 화재 참사",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EB%82%A8%EB%A7%A4%20%EC%95%88%ED%83%80%EA%B9%8C%EC%9A%B4%20%ED%99%94%EC%9E%AC%20%EC%B0%B8%EC%82%AC",
-   "news_title": "숨진 삼남매 15세 미만…시민안전보험 지원 못받아",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/003/0014407472?ntype=RANKING"
+   "keyword": "크리스마스 한파 풍경",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%20%ED%95%9C%ED%8C%8C%20%ED%92%8D%EA%B2%BD",
+   "news_title": "美 성탄절 폭풍·폭우에 21만가구 정전…항공편 332편 취소·1381편 지연",
+   "news_source": "강원도민일보",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlZkd1ZUxCdVM0WEdBYktoTlloalZfdGtUdGdCS1hiRkNnRnpxbExqRDZoQkhubU41ekZaWmloamxnMEFLOTZFTm41NFB0SlFDdnNGcGF2eng2bVBXVFpBa05CVGcyLWs?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "우크라이나 전쟁",
+   "keyword": "김주애 스키장",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EC%A0%84%EC%9F%81",
-   "news_title": "러, 성탄절 휴전 끝나자 우크라 공습…키이우서 15명 사상",
-   "news_source": "동아일보",
-   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CNGM2YjdySmhrLWQ2Rk5WcjktZEp0aUpaZXlwREVWZUtFdmp4N0V0QnhrRmt4eGtjUGFqZ2I4cFdpVFAwRVVLeC1QMm0wQzNkVmExTVJvWWNzU3RTVEFwQ0Q0UC1lRFQ1QmRJc0hWSk81OG_SAWZBVV95cUxNMDJnNlR1azhpZ0ctUXAxN1dSc2VGMEstMTFZS0gxb0tYMjJNVnMtaDBYZTJYLXpxaEFOUDBHQlBKWkRkRTBxN2g2d2UwZllWSVNtREJ5N2pfY3FjMDlxVU9UdzVIUHc?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A3%BC%EC%95%A0%20%EC%8A%A4%ED%82%A4%EC%9E%A5",
+   "news_title": "김정은, 삼지연 스키장 준공식 참석…김주애, 얼굴 드러내고 스키 타",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zWFdRd29oYlBfVG1kTENzNTZ1Z05ibHlJODZrZWxFbE5Ud2xSelRYZzJ3OXFTX1ptYlVHOEdNOXNVUEhXV3QzalZWNW9zU3lmX0hJQjU5aV9sZ3NZWVg2XzlCOUVuN1dS?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "한국은행 지방 이전 반발",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%B0%9C",
-   "news_title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금]",
-   "news_source": "한국경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
+   "keyword": "넷플릭스 AI 성우 갈등",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4%20AI%20%EC%84%B1%EC%9A%B0%20%EA%B0%88%EB%93%B1",
+   "news_title": "AI에 ‘성우 목소리’ 넘기려는 넷플릭스…독일 배우들 갈등 중",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/028/0002838633?ntype=RANKING"
   },
   {
    "rank": 9,
-   "keyword": "AI 기술 격차",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=AI%20%EA%B8%B0%EC%88%A0%20%EA%B2%A9%EC%B0%A8",
-   "news_title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
-   "news_source": "전자신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kd1M1eXBBTXVEYmtxWU1FbUROM20tRjVyajBkUWZsTDR2aUxIOEdpMVhnd2l3VFFjeElJWTZkUVVrekNCV29Qekc0MjhsUQ?oc=5"
+   "keyword": "우크라이나 미사일 공습",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EB%AF%B8%EC%82%AC%EC%9D%BC%20%EA%B3%B5%EC%8A%B5",
+   "news_title": "러시아, 크리스마스 휴전 종료 후 우크라이나 키이우에 미사일 공격",
+   "news_source": "BBC",
+   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lRnVvM1J6WkQwamdwYWRHM2Fhb2lPeThpajRFM3F0MTlCcWJ1Rnk5QU9lcjNIQkQ1aXZGZmxlQkI1M3hhekNGcS1OS3ZwaTdub3pWc3NRRVZFN0JkTEHSAWNBVV95cUxPdmFJNmFJSVdMS0VfdmdFMzNmOHVaa1ppRzgzSmt6c3JKUXZDV0JxZWtvZ2F0RDhSRlJnaWlqbU5rU2NuS3pCdVN3MlY1Um9wQ3Y2VnV5U1UxODB4c0RqN2Q2OHM?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "로또 1등 당첨",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EB%A1%9C%EB%98%90%201%EB%93%B1%20%EB%8B%B9%EC%B2%A8",
-   "news_title": "1256회 로또 1등 15명…당첨금 각 20억1천만원(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261226050100002"
+   "keyword": "울릉도 신규 공무원 사망",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9A%B8%EB%A6%89%EB%8F%84%20%EC%8B%A0%EA%B7%9C%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EC%82%AC%EB%A7%9D",
+   "news_title": "[속보]발령 한달 울릉도 20대 공무원, 숨진채 발견",
+   "news_source": "문화일보",
+   "news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yNWxUWWFCVHBWalNNVERUVkc0TlpkcDVfQ3lEZG82LUtoR29wcFA5Q2tURlE2cXduSFppU05zWURUa3kwelNzX1hZMnV2TXJ0?oc=5"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 13,
+   "title": "GV90 옆에서 보니",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=985875"
+  }
+ ],
  "counts": {
   "deals": 24,
   "trends": 10,
-  "community": 0
+  "community": 1
  },
- "digest": "56ba816c7ab1980421a7d9ba25fdfcfe0f69ac775b678fd70aa253764e08c210"
+ "digest": "f7fdbac919947cdc323a899a0716194b514791ef75b4912755b3c099217a6f25"
 }
