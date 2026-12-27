@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>바른핫딜 | 오늘의 쿠팡 핫딜</title>
-<meta name="description" content="오늘 뜬 쿠팡 핫딜과 실시간 이슈를 한 화면에. 매시간 자동으로 새로 고칩니다.">
+<title>바른핫딜 | 오늘의 쿠팡·토스쇼핑 핫딜</title>
+<meta name="description" content="오늘 뜬 쿠팡 핫딜과 토스쇼핑 추천 상품, 실시간 이슈를 한 화면에. 초성 검색과 찜 기능까지. 매시간 자동으로 새로 고칩니다.">
 <meta name="theme-color" content="#ff3d2e">
 <meta name="color-scheme" content="light dark">
 
@@ -16,8 +16,8 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="바른핫딜">
-<meta property="og:title" content="바른핫딜 | 오늘의 쿠팡 핫딜">
-<meta property="og:description" content="오늘 뜬 쿠팡 핫딜과 실시간 이슈를 한 화면에. 매시간 자동으로 새로 고칩니다.">
+<meta property="og:title" content="바른핫딜 | 오늘의 쿠팡·토스쇼핑 핫딜">
+<meta property="og:description" content="오늘 뜬 쿠팡 핫딜과 토스쇼핑 추천 상품, 실시간 이슈를 한 화면에. 초성 검색과 찜 기능까지.">
 <meta property="og:url" content="https://jiyeongmun55-ship-it.github.io/barun-hotdeal/">
 <meta property="og:image" content="https://jiyeongmun55-ship-it.github.io/barun-hotdeal/icons/icon-512.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,7 +26,7 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 
@@ -50,7 +50,7 @@
       <span aria-hidden="true">📢</span>
       <span class="disc-text">
         이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
-        <span class="disc-toss" hidden>이 페이지는 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+        <span class="disc-toss" hidden>이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
       </span>
     </p>
   </div>
@@ -70,12 +70,21 @@
     <button class="tab" type="button" role="tab" id="tab-community" data-tab="community" aria-controls="panel-community" aria-selected="false">
       💬 커뮤니티
     </button>
+    <button class="tab" type="button" role="tab" id="tab-guide" data-tab="guide" aria-controls="panel-guide" aria-selected="false">
+      📖 고르는 법
+    </button>
   </div>
 </nav>
 
 <main class="wrap main">
 
   <section id="panel-deals" role="tabpanel" aria-labelledby="tab-deals">
+    <div class="toss-notice" id="tossNotice" hidden>
+      <strong>토스쇼핑 쉐어링크 안내</strong>
+      <p>이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <p>상품 가격·재고·배송은 토스쇼핑 화면에서 최종 확인해 주세요.</p>
+    </div>
+
     <div class="toss-pages" id="tossPages" hidden></div>
 
     <div class="bar">
@@ -84,10 +93,11 @@
         <span id="stampText">불러오는 중…</span>
       </p>
       <label class="search">
-        <span class="sr">상품 검색</span>
-        <input id="search" type="search" placeholder="상품 검색" autocomplete="off" enterkeyhint="search">
+        <span class="sr">상품 검색 (초성 검색 가능)</span>
+        <input id="search" type="search" placeholder="상품·초성 검색 (ㄱㄱ)" autocomplete="off" enterkeyhint="search">
       </label>
     </div>
+    <p class="search-hint" id="searchHint">상품명 또는 초성으로 찾아보세요 — ㄱㄱ(감귤) · ㅅㄷ(순대) · ㄸㅂㅇ(떡볶이) · ㅅㅁ(샘물)</p>
 
     <div class="chips" id="chips" role="group" aria-label="핫딜 필터"></div>
 
@@ -117,6 +127,65 @@
     <ol class="list" id="community"></ol>
   </section>
 
+  <section id="panel-guide" role="tabpanel" aria-labelledby="tab-guide" hidden>
+    <div class="guide-intro">
+      <h2>사기 전에 읽는 고르는 법</h2>
+      <p>핫딜을 누르기 전에 30초만 훑어봐도 실수를 줄일 수 있어요. 항목을 눌러 펼쳐 보세요.</p>
+    </div>
+
+    <div class="guides">
+      <details class="guide" open>
+        <summary>🍊 겨울 감귤 고르는 법 <small>조생·노지·브릭스 차이</small></summary>
+        <ul class="check">
+          <li><b>조생감귤</b>은 이른 가을부터 초겨울에 나오는 품종이에요. 껍질이 얇고 산미가 있는 편이라 상큼한 맛을 좋아할 때 잘 맞아요.</li>
+          <li><b>노지감귤</b>은 밖에서 자연스럽게 익혀 한겨울까지 나와요. 단맛이 올라가는 시기라 겉색이 알맞게 든 것을 고르세요.</li>
+          <li><b>브릭스(Brix)</b>는 당도 단위예요. “최고 15Brix”처럼 ‘최고’가 붙으면 그 상자에서 가장 높은 값 기준일 수 있으니, 평균 당도 표기가 있는지도 확인하세요.</li>
+          <li><b>10kg라도 다 같지 않아요.</b> 상자 무게가 포함되거나 개체 수가 다를 수 있으니 원/kg 단가로 다른 상품과 비교해 보세요.</li>
+          <li><b>도착 예정일·보관</b>: 산지 직송은 도착일이 길 수 있어요. 받은 뒤에는 서늘한 곳에 두고, 오래 둘 거면 냉장 보관하세요.</li>
+        </ul>
+        <p class="guide__tip">한 줄 요약: 가격보다 <b>단가·도착일·브릭스 표기 방식</b>을 같이 보세요.</p>
+      </details>
+
+      <details class="guide">
+        <summary>💧 생수·간편식 대량 구매 전 볼 3가지</summary>
+        <ul class="check">
+          <li><b>단가로 비교하세요.</b> 생수는 100ml당, 간편식은 100g당 가격으로 바꾸면 묶음 구성이 달라도 바로 비교돼요.</li>
+          <li><b>총액과 보관 공간.</b> 20개·4봉처럼 묶음이 크면 배송비 조건은 쉬워지지만, 다 먹기 전에 유통기한이 지나지 않는지와 보관할 곳이 있는지가 먼저예요.</li>
+          <li><b>제조일·유통기한·보관 방법.</b> 생수는 제조일과 유통기한을, 냉동·냉장 간편식은 보관 온도와 해동 안내를 확인하세요.</li>
+          <li><b>랜덤·옵션 문구.</b> “라벨랜덤”처럼 색상이나 디자인이 랜덤이면 사진과 다른 구성이 올 수 있어요.</li>
+          <li><b>최근 리뷰.</b> 전체 별점보다 최근 리뷰에서 파손·배송·맛 변화 이야기를 먼저 보세요.</li>
+        </ul>
+        <p class="guide__tip">한 줄 요약: 개당 가격보다 <b>100ml·100g당 단가</b>로 비교하면 실수가 줄어요.</p>
+      </details>
+
+      <details class="guide">
+        <summary>🏷️ 핫딜 할인율 함정 피하는 법</summary>
+        <ul class="check">
+          <li><b>할인율은 기준가에 따라 달라져요.</b> 정가가 높게 적혀 있으면 할인율이 커 보여도 평소 판매가와 비슷할 수 있어요.</li>
+          <li><b>“최저가”는 기록 기간 안에서만 맞는 말이에요.</b> 이 페이지의 “최근 N일 최저가”는 기록한 기간 안에서만 계산하고, 기록이 짧으면 아예 표시하지 않아요.</li>
+          <li><b>단위 가격을 확인하세요.</b> 1개 가격이 싸 보여도 g·ml당으로 바꾸면 더 비싼 경우가 많아요.</li>
+          <li><b>결제 화면의 최종 금액.</b> 배송비·쿠폰·회원가·카드 할인까지 더한 금액이 실제로 내는 돈이에요.</li>
+          <li><b>10초만 멈추기.</b> 지금 필요하지 않다면 찜(♡)에 담아 두고, 하루 뒤에도 사고 싶으면 그때 사도 늦지 않아요.</li>
+        </ul>
+        <p class="guide__tip">한 줄 요약: 할인율보다 <b>평소 가격</b>과 <b>단위 가격</b>을 먼저 보세요.</p>
+      </details>
+
+      <details class="guide">
+        <summary>🧤 겨울 방한·생활용품 고르는 기준</summary>
+        <ul class="check">
+          <li><b>온열 제품</b>: 전기요·온수매트는 소비전력, KC 안전 인증, 자동 꺼짐과 온도 조절 기능이 있는지 확인하세요.</li>
+          <li><b>핫팩</b>: 최고 온도와 지속 시간을 확인하고, 피부에 직접 붙이지 말고 얇은 옷 위에 사용하세요.</li>
+          <li><b>장갑·넥워머</b>: 터치 지원, 방수·방풍 여부, 안감 소재와 세탁 가능 여부를 확인하세요.</li>
+          <li><b>세탁·부품·A/S</b>: 전기요는 세탁 가능 여부를, 소모품은 교체 부품을 따로 파는지와 A/S 기간을 확인하세요.</li>
+          <li><b>반품 조건</b>: 개봉 후 반품이 어려운 위생·계절 상품이 있으니 결제 전에 꼭 확인하세요.</li>
+        </ul>
+        <p class="guide__tip">한 줄 요약: 따뜻함만큼 <b>안전 기능·전기 요금·세탁 가능 여부</b>도 중요해요.</p>
+      </details>
+    </div>
+
+    <p class="note">이 가이드는 일반적인 소비자 정보예요. 상품의 자세한 사양과 조건은 판매처 상품 페이지에서 확인해 주세요.</p>
+  </section>
+
   <p class="fail" id="fail" hidden>
     핫딜 목록을 불러오지 못했어요. 잠시 뒤 새로 고침해 주세요.
     <button type="button" id="retryBtn" class="link-btn">다시 불러오기</button>
@@ -126,9 +195,9 @@
 <footer class="foot">
   <div class="wrap">
     <p class="foot__disc">
-      <strong>쿠팡 파트너스 안내</strong><br>
-      이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
-      <span class="disc-toss" hidden>이 페이지는 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+      <strong>쿠팡 파트너스 · 토스쇼핑 쉐어링크 안내</strong><br>
+      이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>
+      <span class="disc-toss" hidden>이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
       상품 가격과 재고는 수시로 바뀌므로 결제 화면에서 최종 금액을 확인해 주세요.
     </p>
 
@@ -149,6 +218,6 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="app.js?v=1"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>

@@ -80,17 +80,28 @@ def check_toss(data, problems):
         title = str(item.get("title") or "").strip()
         if title:
             label += "(%s)" % title
+        price_text = item.get("price_text")
+        price_text = price_text.strip() if isinstance(price_text, str) else ""
+        known_price = price_ok(item.get("price"))
         missing = []
         if not title:
             missing.append("title(상품 이름)")
-        if not price_ok(item.get("price")):
-            missing.append("price(가격)")
+        if not known_price and not price_text:
+            missing.append("price(가격) 또는 price_text(가격 미확인 안내)")
         link = item.get("link")
         if not isinstance(link, str) or not HTTPS.match(link.strip()):
             missing.append("link(https:// 로 시작하는 쉐어링크)")
         if missing:
             problems.append("%s: %s 이(가) 없거나 잘못돼 화면에 나오지 않습니다." % (label, ", ".join(missing)))
             continue
+        if not known_price and item.get("orig_price") not in (None, ""):
+            problems.append("%s: 가격을 모르면 orig_price(정가)도 비워 주세요(할인율을 계산할 수 없습니다)." % label)
+        for field, name in (("price_text", "price_text(가격 미확인 안내)"),
+                            ("info", "info(별점·판매자 등)"),
+                            ("note", "note(안내 문구)")):
+            value = item.get(field)
+            if value not in (None, "") and not isinstance(value, str):
+                problems.append("%s: %s 는 글자로 적어 주세요." % (label, name))
         orig = item.get("orig_price")
         if orig not in (None, "") and not price_ok(orig):
             problems.append("%s: orig_price(정가)를 숫자로 적어 주세요." % label)
@@ -120,12 +131,22 @@ def check_toss_pages(data, problems):
     return count
 
 
+def check_toss_top(data, problems):
+    if not isinstance(data, dict):
+        return
+    disclosure = data.get("disclosure")
+    if disclosure not in (None, "") and (not isinstance(disclosure, str) or not disclosure.strip()):
+        problems.append("toss.json 의 disclosure(대가성 고지 문구)는 글자로 적어 주세요.")
+
+
 def main():
     problems = []
     links = load("links.json", problems)
     if links is not None:
         check_links(links, problems)
     toss = load("toss.json", problems)
+    if toss is not None:
+        check_toss_top(toss, problems)
     shown = check_toss(toss, problems) if toss is not None else 0
     page_count = check_toss_pages(toss, problems) if toss is not None else 0
 
