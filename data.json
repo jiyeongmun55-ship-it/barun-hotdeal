@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-27T20:41:38+09:00",
- "updated_label": "12월 27일 20:41",
+ "updated_at": "2026-12-27T21:50:39+09:00",
+ "updated_label": "12월 27일 21:50",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -40,6 +40,25 @@
    "low_days": 0,
    "low_price_num": 10450,
    "coupang_url": "https://www.coupang.com/vp/products/7778899675",
+   "own_link": false
+  },
+  {
+   "product_id": "8691097085",
+   "title": "메이튼 QI2 자동전력조절 차량용 맥세이프 고속 무선 충전 핸드폰 거치대 볼트맥스, MT78856, 블랙",
+   "category": "가전·디지털",
+   "unit": "",
+   "discount": "80.1%",
+   "discount_num": 80.1,
+   "price_label": "와우 회원가",
+   "price": "9,900원",
+   "price_num": 9900,
+   "orig_price": "49,800원",
+   "orig_num": 49800,
+   "rocket": true,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 9900,
+   "coupang_url": "https://www.coupang.com/vp/products/8691097085",
    "own_link": false
   },
   {
@@ -432,108 +451,108 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "서울 대설주의보",
+   "keyword": "수도권 대설주의보 빙판길",
    "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EB%8C%80%EC%84%A4%EC%A3%BC%EC%9D%98%EB%B3%B4",
-   "news_title": "서울에 최고 6㎝ 가까이 눈 쌓여…새벽 한 차례 더 쏟아져",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/001/0016522198?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EC%88%98%EB%8F%84%EA%B6%8C%20%EB%8C%80%EC%84%A4%EC%A3%BC%EC%9D%98%EB%B3%B4%20%EB%B9%99%ED%8C%90%EA%B8%B8",
+   "news_title": "“1시간 만에 도로 뒤덮을 눈”…오늘 밤부터 내일 아침까지 대설",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "부동산 시장 침체",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%8B%9C%EC%9E%A5%20%EC%B9%A8%EC%B2%B4",
-   "news_title": "“내년 파멸적 하락장” 경고 현실 되나…고가 아파트값 ‘뚝’",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/081/0003712556?ntype=RANKING"
+   "keyword": "임직원 개인정보 유출 사태",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%A7%81%EC%9B%90%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%EC%82%AC%ED%83%9C",
+   "news_title": "보안",
+   "news_source": "보안뉴스",
+   "news_url": "https://www.boannews.com/news/articleView.html?idxno=148253"
   },
   {
    "rank": 3,
-   "keyword": "영탁 활동 재개",
+   "keyword": "김영희 KBS 연예대상",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%98%81%ED%83%81%20%ED%99%9C%EB%8F%99%20%EC%9E%AC%EA%B0%9C",
-   "news_title": "영탁",
-   "news_source": "스포츠서울",
-   "news_url": "https://www.sportsseoul.com/news/read/1658681"
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%98%81%ED%9D%AC%20KBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81",
+   "news_title": "’말자쇼’ 김영희, 첫 KBS 연예대상…눈물의 수상소감 ’화제’",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuNU5ta3lLOXA5MnppS24tcU1pNmRWUUdnV0gyTWtZQjhQNlg3VW0zajJkWUdLMENGSzJPeTlhNmh3MExmLV9lZmxqVERza29OUzJ2ems5N2xFNDc5anhjTXp2TkF3dDQ?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "프랜차이즈 불법촬영 40대",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%94%84%EB%9E%9C%EC%B0%A8%EC%9D%B4%EC%A6%88%20%EB%B6%88%EB%B2%95%EC%B4%AC%EC%98%81%2040%EB%8C%80",
-   "news_title": "강남 프랜차이즈 식당서 동료 2명 불법촬영한 40대 남성 수사",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261227058500004"
+   "keyword": "갤럭시 S27 울트라 렌더링",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%A4%EB%9F%AD%EC%8B%9C%20S27%20%EC%9A%B8%ED%8A%B8%EB%9D%BC%20%EB%A0%8C%EB%8D%94%EB%A7%81",
+   "news_title": "갤럭시s27 울트라 렌더링",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4445251974"
   },
   {
    "rank": 5,
-   "keyword": "강남 마약 인질극",
+   "keyword": "러우전쟁 젤렌스키 대공습 경고",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%95%EB%82%A8%20%EB%A7%88%EC%95%BD%20%EC%9D%B8%EC%A7%88%EA%B7%B9",
-   "news_title": "강남 한복판 '마약 인질극'…\"배달기사한테 3800만원 털렸다\"",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/277/0005861157?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EB%9F%AC%EC%9A%B0%EC%A0%84%EC%9F%81%20%EC%A0%A4%EB%A0%8C%EC%8A%A4%ED%82%A4%20%EB%8C%80%EA%B3%B5%EC%8A%B5%20%EA%B2%BD%EA%B3%A0",
+   "news_title": "휴전 끝나자 공방 재개…젤렌스키 \"러, 연말 전 대공습 준비\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55czFoNzFIN0wxWTRXVEhSZ1FhNDVEdi1xXzE5SjJBQV9oZ3U2QXF5ZzVPa1JkcHJnTkExZW5CN1ZfY3lxOFZzU1NkenVyVkFqNExBMFJENDRDOWPSAWBBVV95cUxOS1pDbGFJeEhxaXZSZHRKU2UtVjJDbGdxY0Y3MDNzSW5OWDh6b3dmRDdrdHpELXJKRXBIZEh1eEJtZElvQ1B1WWY0c290d2N3dHp3d0VKamNObkhPMnpjSEc?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "교복 에르메스 야구선수",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EA%B5%90%EB%B3%B5%20%EC%97%90%EB%A5%B4%EB%A9%94%EC%8A%A4%20%EC%95%BC%EA%B5%AC%EC%84%A0%EC%88%98",
-   "news_title": "교복 위에 '1000만원 에르메스'…\"가난한 '효도 소년'인 줄 알았는데\" 日야구계 발칵",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/277/0005861209?ntype=RANKING"
+   "keyword": "허경환 예비신부 공개",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EC%98%88%EB%B9%84%EC%8B%A0%EB%B6%80%20%EA%B3%B5%EA%B0%9C",
+   "news_title": "허경환, 예비 신부 공개… 배우 닮은 미모에 서장훈 '깜짝'",
+   "news_source": "한국일보",
+   "news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMVFhsWnVYTDVDTkIxbGdzajBkalkzV3p3czlLcU5ySk9JeFNhTlRUVlVCT1lzLU90OVR6TDBqOFZnNFN0YmdsNHJYLVNPUHZTYnFVUVdUR3lwSEZoX1hlbWVzXy1Fd2JQV0t3N0pB0gFzQVVfeXFMUFFEeUFpSWhXZjVGNUxrMnNLVEg5UVZocXlzYm9VazFoR3hXLUNCZFphSjB4ck44SG5heEdYdFZNakZ4OXFFYnhpbGxTREdoSjZEMUhxNVYtenJTX0hncUdOTElwZFNXRFpaYXUxSjZWZG95bw?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "김영국 소방관 별세",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%98%81%EA%B5%AD%20%EC%86%8C%EB%B0%A9%EA%B4%80%20%EB%B3%84%EC%84%B8",
-   "news_title": "김영국 소방관, 8년 암투병 끝 46세로 별세… 혈관육종 공무상 재해 첫 인정",
+   "keyword": "SOOP 스트리머 대상 봉준",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=SOOP%20%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%A8%B8%20%EB%8C%80%EC%83%81%20%EB%B4%89%EC%A4%80",
+   "news_title": "25만명이 지켜본 SOOP 스트리머 대상…봉준 대상, 휴머노이드 로봇도 공개",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/081/0003712574?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/018/0006431116?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "대식가 먹방 규제",
+   "keyword": "만취 60대 폭설 역주행 사고",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EC%8B%9D%EA%B0%80%20%EB%A8%B9%EB%B0%A9%20%EA%B7%9C%EC%A0%9C",
-   "news_title": "“괴물같이 먹어야 뜬다고?”…5명 숨진 中 ‘대식가 먹방’ 결국 철퇴 [월드픽]",
+   "link": "https://search.naver.com/search.naver?query=%EB%A7%8C%EC%B7%A8%2060%EB%8C%80%20%ED%8F%AD%EC%84%A4%20%EC%97%AD%EC%A3%BC%ED%96%89%20%EC%82%AC%EA%B3%A0",
+   "news_title": "만취상태서 폭설 속 역주행한 60대…미성년 손녀 등 3명 부상",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/081/0003712481?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/087/0001240640?ntype=RANKING"
   },
   {
    "rank": 9,
-   "keyword": "백종원 가성비 논란",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%B1%EC%A2%85%EC%9B%90%20%EA%B0%80%EC%84%B1%EB%B9%84%20%EB%85%BC%EB%9E%80",
-   "news_title": "[백갤] 백종원 다까도 가성비로는 못 깐다",
-   "news_source": "디시인사이드",
-   "news_url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496256&_dcbest=1&page=1"
+   "keyword": "송혜교 200평대 저택 화제",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%86%A1%ED%98%9C%EA%B5%90%20200%ED%8F%89%EB%8C%80%20%EC%A0%80%ED%83%9D%20%ED%99%94%EC%A0%9C",
+   "news_title": "‘91억에 사 허물었다’…송혜교가 지은 200평대 저택은[누구집]",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/018/0006431097?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "프로농구 KB 선두",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%ED%94%84%EB%A1%9C%EB%86%8D%EA%B5%AC%20KB%20%EC%84%A0%EB%91%90",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
+   "keyword": "제니 562평 빌딩 신축",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EB%8B%88%20562%ED%8F%89%20%EB%B9%8C%EB%94%A9%20%EC%8B%A0%EC%B6%95",
+   "news_title": "200억에 산 대사관 싹 밀었다…제니, 562평 빌딩 짓는다",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/018/0006431319?ntype=RANKING"
   }
  ],
  "community": [
   {
-   "rank": 14,
-   "title": "K5 DL3 본넷이 말썽입니다",
+   "rank": 8,
+   "title": "물가 상승 여파로 갈수록 양이 너프되는 짜장면 근황",
    "category": "생활",
-   "source": "보배드림",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058501&vdate="
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240993"
   }
  ],
  "counts": {
-  "deals": 22,
+  "deals": 23,
   "trends": 10,
   "community": 1
  },
- "digest": "da74832ca5c55fd8ad612b75b0794c6797fb0dd5830929ed252232954a2e792b"
+ "digest": "f8158583def8cf33a7198d6f6ba4887ec1de3e8c9f041ad6482f9a68d8241b32"
 }
