@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T02:34:13+09:00",
- "updated_label": "12월 28일 02:34",
+ "updated_at": "2026-12-28T03:43:41+09:00",
+ "updated_label": "12월 28일 03:43",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -451,122 +451,100 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "전북 고창 폭설",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EB%B6%81%20%EA%B3%A0%EC%B0%BD%20%ED%8F%AD%EC%84%A4",
-   "news_title": "전북 고창에 40cm 넘는 눈…고립·사고 잇따라",
-   "news_source": "KBS 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RTmdQRUJ3Skk2QkJIa1RhMmw5cUZxZVhtS0dQcW9kM21EdjYtZzZzOGg0YURtdlprRHA1cG0wbEZ3SnBVQ2czV0dCc2pZVHVpbXQyTFo3bU9RaVU?oc=5"
+   "keyword": "맨유 경기 결과",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EB%A7%A8%EC%9C%A0%20%EA%B2%BD%EA%B8%B0%20%EA%B2%B0%EA%B3%BC",
+   "news_title": "맨유",
+   "news_source": "조선일보",
+   "news_url": "https://www.chosun.com/sports/world-football/2026/12/27/MMZDKNRWHA2TOM3EGE2DOM3BMI/"
   },
   {
    "rank": 2,
-   "keyword": "한국전력 나주 이전",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%A0%84%EB%A0%A5%20%EB%82%98%EC%A3%BC%20%EC%9D%B4%EC%A0%84",
-   "news_title": "한국은행이 불붙인 기관 이전 갈등…이제 입법 전쟁 시작 [뉴스AS]",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CbmlJSE9ZdDZMa055SzFNOG5FOFp2cGo1blNmLTh2dzFsSEN6cU1rZTNzZVFxY1BMclIwVkZQMldvQmxVZWxGVXR6ZUwwZUxpa3BLZzZza2dfLXZYejZ2UHFRakxDS3drc0NHZmd3X0xfdw?oc=5"
+   "keyword": "카메룬 래퍼 콘서트 압사 참사",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%B9%B4%EB%A9%94%EB%A3%AC%20%EB%9E%98%ED%8D%BC%20%EC%BD%98%EC%84%9C%ED%8A%B8%20%EC%95%95%EC%82%AC%20%EC%B0%B8%EC%82%AC",
+   "news_title": "래퍼 공연 앞두고 압사 사고, 최소 21명 사망… 카메룬 수도서 또 인명 참사",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/469/0000973864?ntype=RANKING"
   },
   {
    "rank": 3,
-   "keyword": "대법원장 규탄 결의안",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%EA%B7%9C%ED%83%84%20%EA%B2%B0%EC%9D%98%EC%95%88",
-   "news_title": "교통대 학생총회서 대법원장 탄핵소추 규탄결의 가결…반대 0표",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261228000700064"
+   "keyword": "해리포터 드라마 스네이프 논란",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EB%93%9C%EB%9D%BC%EB%A7%88%20%EC%8A%A4%EB%84%A4%EC%9D%B4%ED%94%84%20%EB%85%BC%EB%9E%80",
+   "news_title": "해리포터 해그리드 선임인 마법생물 교수가 ㅈㄴ 찐광기",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4445405587"
   },
   {
    "rank": 4,
-   "keyword": "카메룬 압사 사고",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%B9%B4%EB%A9%94%EB%A3%AC%20%EC%95%95%EC%82%AC%20%EC%82%AC%EA%B3%A0",
-   "news_title": "카메룬서 프랑스 래퍼 공연에 관객 몰려 압사사고…21명 사망(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261227055451099"
+   "keyword": "겨울 폭설과 한파",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%20%ED%8F%AD%EC%84%A4%EA%B3%BC%20%ED%95%9C%ED%8C%8C",
+   "news_title": "영하권 날씨에 빙판길 … 월요일 출근대란 '비상'",
+   "news_source": "매일경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VcGk2ck85aHp2Z0JTRWVTeWtoVWRTbThVT1l6WU04YlBTdnExSE1KNVBhQnVucEI0UW5ZcE54TWlZSDdDY3llSVk3WTJ0clc5TUcwTw?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "우크라이나 본토 타격",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EB%B3%B8%ED%86%A0%20%ED%83%80%EA%B2%A9",
-   "news_title": "젤렌스키 \"우크라산 미사일만으로 러시아 본토 첫 타격\"",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2VHk5d0pHVDItNkxBd3ZRUzgwX2ZlY2tVcVJyUzJfNmNyNTFVNkc3QTR5dzZ1T05IcG92MjRRVlpfOXU1b3pSUkhyckluTzBITnNGcFV6SHU0TzFtVHJ4eGtzd2hBUXdmc1p0ZXFIeWt5Ml9wMHfSAXZBVV95cUxQc0tuMHREVVFEcWxaWmYzSlhYVFJxQzBqQnphQmZVNS1RODRiazBBc1pWSGNjMU9NbFFneml4OExfcmlsTHU5WWp4b1dqbUxlbEc5NjQyZmNhT1A4MXlRbTVVaVpXRjJ1clJYRmhHRzFsMHgtUmpB?oc=5"
+   "keyword": "대한항공 좌석 등급 개편",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%20%EC%A2%8C%EC%84%9D%20%EB%93%B1%EA%B8%89%20%EA%B0%9C%ED%8E%B8",
+   "news_title": "급'나누기 진행중인 대한항공 근황 88",
+   "news_source": "뽐뿌",
+   "news_url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10241153"
   },
   {
    "rank": 6,
-   "keyword": "임직원 개인정보 유출",
+   "keyword": "엔비디아 HBM 점유율 경쟁",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%84%EC%A7%81%EC%9B%90%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
+   "link": "https://search.naver.com/search.naver?query=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20HBM%20%EC%A0%90%EC%9C%A0%EC%9C%A8%20%EA%B2%BD%EC%9F%81",
+   "news_title": "美, 새 반도체 수출 통제법 시행 땐 中과 AI격차 두 달 더 벌릴 수 있어",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcUJkMy1MdTM5TWZQSlU4VVB4YlBoNXk3WDVtQ0pDV1ZYdm9ZSW05NGQzSlBsSW1xT2IxN3FZTS13U2pmaWNRMWFUSE5IU2ZIbXBNWndDdUM3WmtscGNBTkxPcDFLR3dpalJya1NXMFBxTnVwWDZBZ2MtTDVCaHQxWmtNUQ?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "주앙 페드루",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%EC%95%99%20%ED%8E%98%EB%93%9C%EB%A3%A8",
-   "news_title": "주앙 페드루",
-   "news_source": "제민일보",
-   "news_url": "https://www.jemin.com/news/articleView.html?idxno=855610"
+   "keyword": "연고대 반도체학과 등록 포기",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%B0%EA%B3%A0%EB%8C%80%20%EB%B0%98%EB%8F%84%EC%B2%B4%ED%95%99%EA%B3%BC%20%EB%93%B1%EB%A1%9D%20%ED%8F%AC%EA%B8%B0",
+   "news_title": "“삼전닉스 취업이 대수야?”…연고대 반도체학과 60% 등록포기한 이유",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/009/0005783323?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "허경환 예비 신부",
+   "keyword": "인플루언서 마라톤 기록 취소",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B8%ED%94%8C%EB%A3%A8%EC%96%B8%EC%84%9C%20%EB%A7%88%EB%9D%BC%ED%86%A4%20%EA%B8%B0%EB%A1%9D%20%EC%B7%A8%EC%86%8C",
+   "news_title": "하프 뛰고 풀코스 인증 “국제적 망신”…서브3 자랑 韓인플루언서 결국 기록 취소",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/021/0002842754?ntype=RANKING"
+  },
+  {
+   "rank": 9,
+   "keyword": "허경환 예비신부 공개",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EC%98%88%EB%B9%84%20%EC%8B%A0%EB%B6%80",
+   "link": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EC%98%88%EB%B9%84%EC%8B%A0%EB%B6%80%20%EA%B3%B5%EA%B0%9C",
    "news_title": "",
    "news_source": "",
    "news_url": ""
   },
   {
-   "rank": 9,
-   "keyword": "주택시장 경착륙 우려",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%ED%83%9D%EC%8B%9C%EC%9E%A5%20%EA%B2%BD%EC%B0%A9%EB%A5%99%20%EC%9A%B0%EB%A0%A4",
-   "news_title": "이 대통령 “일각서 집값 폭락 걱정···경착륙해도 시장 개입 안 할 것”",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ET1V3S19Lem5WSDdwcGhvMmhLM0M5SlNULWd0Tk1mZmdxaFc2SnZzSm4wWDEyTG1TcGpkREpVTHg1U0w3NjhzS2RPMjBTb29hUURzc1YzVDl6d9IBX0FVX3lxTE5tRkh6MjNGaFAtcFQ0U0tfQ0ZHZmxFMFBRLVNFcFJPRjlrSGVzZWREM3RDTzViSXBTdkdzMGlmNDVJN2FwQ044MXUzVGZCRGlNaEdSYU9yRHo2NFNOVzZn?oc=5"
-  },
-  {
    "rank": 10,
-   "keyword": "맨유 노팅엄 포레스트",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EB%A7%A8%EC%9C%A0%20%EB%85%B8%ED%8C%85%EC%97%84%20%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8",
-   "news_title": "man utd vs nottm forest",
-   "news_source": "BBC",
-   "news_url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
+   "keyword": "아이유 신곡 티저 공개",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20%EC%8B%A0%EA%B3%A1%20%ED%8B%B0%EC%A0%80%20%EA%B3%B5%EA%B0%9C",
+   "news_title": "아이유 정규 6집 타이틀 'Good girl recipe' MV 티저",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4445391185"
   }
  ],
- "community": [
-  {
-   "rank": 6,
-   "title": "스타벅스 3만 7500원 케이크 실물",
-   "category": "생활",
-   "source": "인벤",
-   "url": "https://www.inven.co.kr/board/webzine/2097/2768435"
-  },
-  {
-   "rank": 11,
-   "title": "결혼 고민인데 현실적인 조언 부탁한다",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612280120833198&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 12,
-   "title": "친구랑 손절해야 되나 기분 나쁜 상황 판정",
-   "category": "생활",
-   "source": "더쿠",
-   "url": "https://theqoo.net/hot/4445337715"
-  }
- ],
+ "community": [],
  "counts": {
   "deals": 23,
   "trends": 10,
-  "community": 3
+  "community": 0
  },
- "digest": "971f6025056cc796d14a5a9f83507eeeac952e5bef368040207f78db937ca525"
+ "digest": "a46936171a3c0eba56739cfdb5f859abe8341060894c36a6af220842ef93e3d6"
 }
