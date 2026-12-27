@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-27T09:59:06+09:00",
- "updated_label": "12월 27일 09:59",
+ "updated_at": "2026-12-27T10:57:20+09:00",
+ "updated_label": "12월 27일 10:57",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -413,136 +413,115 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "김영희 KBS 연예대상",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%98%81%ED%9D%AC%20KBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81",
-   "news_title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxbUc3UDU4OHdMa1V3RXlBRU9UWUxuRGw0cmJzc2xIa1R6Z2xmQl9PSmU3NnpqTEpaX1FjV18za2FQVHZhVngtMnZDcThjeUl0OU9kRnhpTnRUWEnSAWBBVV95cUxNaW5UV05RRDB6dm4wb2VYbU5yUzljd1lnbHkyRXJKNzlZX01tY01YSG9oTnU1MVh3N3FHTEZqbGJrUlN0RUI1djY2MTFjRHBXTldUY1ZDLUktb0lTYlZ2cVk?oc=5"
+   "keyword": "대법원장 탄핵 및 대학가 시국선언",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EB%B0%8F%20%EB%8C%80%ED%95%99%EA%B0%80%20%EC%8B%9C%EA%B5%AD%EC%84%A0%EC%96%B8",
+   "news_title": "최강 한파도 못 막은 청춘의 분노... 동국대생들 ‘曺탄핵 규탄’ 결의",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNFU3ktNFhNRnhzZXBnMmtQRVNJUHBRVlV1d1oydkR0Y3g0ZEdXbWRVUUJ4cjc2QTF1OEU0TDRYT1VMQ2NGdEc5N3Rib1k2OFdoaWlleE9mVnlkb3VXTk45U0VWUl9WeDdHdl9hYWdleUM4LXlibmlYV0xqZnppbjRfdFJvRmR4U0ZxVXUyVXk?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "해리 포터 HBO 드라마",
+   "keyword": "해리포터 드라마 스네이프 캐스팅",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%20%ED%8F%AC%ED%84%B0%20HBO%20%EB%93%9C%EB%9D%BC%EB%A7%88",
-   "news_title": "드라마 '해리 포터' 英서 270만명 시청…7년만에 HBO 최고 기록",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EB%93%9C%EB%9D%BC%EB%A7%88%20%EC%8A%A4%EB%84%A4%EC%9D%B4%ED%94%84%20%EC%BA%90%EC%8A%A4%ED%8C%85",
+   "news_title": "LG생활건강, 비욘드·유시몰 '해리포터' 협업 한정판 출시",
    "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261227014700075"
+   "news_url": "https://www.yna.co.kr/view/AKR20261227018800030"
   },
   {
    "rank": 3,
-   "keyword": "김정은 낙원군 준공식",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%EB%82%99%EC%9B%90%EA%B5%B0%20%EC%A4%80%EA%B3%B5%EC%8B%9D",
-   "news_title": "김정은, 낙원군 지방공장 준공식 참석…\"사회주의 무릉도원으로\"",
-   "news_source": "SBS",
-   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910900&plink=RSSLINK&cooper=RSSREADER"
-  },
-  {
-   "rank": 4,
-   "keyword": "시흥 아파트 화재 사고",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%8B%9C%ED%9D%A5%20%EC%95%84%ED%8C%8C%ED%8A%B8%20%ED%99%94%EC%9E%AC%20%EC%82%AC%EA%B3%A0",
-   "news_title": "경기 시흥 아파트서 화재…10대 여학생 숨져",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ncUdVSDU1VXRORjVZSmlmc2p5bExiSmtESkVDWTB5YWFrd3lZbFZMUDc2X2w1amhwazBPdnJFUm1oaDkzNEZELXU3RE5zQy1RM0VJV21oS1NuNkpuTDBxVmlvVFpIZXc?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "장동혁 도보 투쟁",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%8F%99%ED%98%81%20%EB%8F%84%EB%B3%B4%20%ED%88%AC%EC%9F%81",
-   "news_title": "장동혁, ‘탄핵반대 도보투쟁’ 비판에 “청년 열정 짓밟는 비겁한 짓”",
-   "news_source": "KBS 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZMFhhc2RWaWlZU183cEF6VERnOVhneGtYQVg3U3ZPbG5sanpvVlBhNE9XRllkMlZnanBUZGdMaTNDNTBiQU1rc1p6dlIyZ2dJSm8xTDh3cGlnZW8?oc=5"
-  },
-  {
-   "rank": 6,
-   "keyword": "AI 반도체 수출 통제",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=AI%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%20%ED%86%B5%EC%A0%9C",
-   "news_title": "“미국이 ‘무역적자’ 들이밀면, 한국은 ‘반도체·HBM’ 들이대자”[반도 앨리스]",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZSEV0aENUN3dySVVzakF2RkxyZ0gyd2x3Ry1YZ1R5cEFzU0g3cWV1R3JxSDdINEZtVHdtQ01VVFVUT1pQZDRoaHJqek9kN1NpRmFaa2ZCZkZkQdIBX0FVX3lxTE5FM044YzhqSmJvbWdJaURULURINkxUcEpsMkFGdmNFakMybjRybXYtSEZQRW1YbHVidlVwTExFX0FmRFBCV2t1TXZFVFpsYWc2aVZ1RDZsc2xTVlRNSEsw?oc=5"
-  },
-  {
-   "rank": 7,
-   "keyword": "영하 한파 폭설",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%98%81%ED%95%98%20%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4",
-   "news_title": "영하 16도 한파에 곳곳 눈·비… 오후부터 수도권 최대 7㎝ 눈",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zZFJvS3JzV0ZTM0NSU2JzX3pTQUdZUDdtYjJlT3hFb29ZQW9aU3plRUhjYzN1MVp5dkJYcnpoUE5BZUh0V3NQN2I1MlpuLTE3VXZ6UVp6czZoa1N2Z1dHRDBZS1JiOGRvLTZwVnB1Y0hLUQ?oc=5"
-  },
-  {
-   "rank": 8,
-   "keyword": "한국은행 세종 이전 논란",
+   "keyword": "한국은행 지방 이전 논란",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
    "news_title": "이 대통령, 한은 이전 반발 속 “비난하고 반발해도 해야 할 일 꼭 해내야”",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5"
   },
   {
+   "rank": 4,
+   "keyword": "수도권 대설 및 최강 한파",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%88%98%EB%8F%84%EA%B6%8C%20%EB%8C%80%EC%84%A4%20%EB%B0%8F%20%EC%B5%9C%EA%B0%95%20%ED%95%9C%ED%8C%8C",
+   "news_title": "영하 16도 꽁꽁 언 일요일…오후부터 수도권 최대 7㎝ 눈",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zZFJvS3JzV0ZTM0NSU2JzX3pTQUdZUDdtYjJlT3hFb29ZQW9aU3plRUhjYzN1MVp5dkJYcnpoUE5BZUh0V3NQN2I1MlpuLTE3VXZ6UVp6czZoa1N2Z1dHRDBZS1JiOGRvLTZwVnB1Y0hLUQ?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "SK하이닉스 HBM4E 양산",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20HBM4E%20%EC%96%91%EC%82%B0",
+   "news_title": "'하루 영업익 2.5조원'…삼성전자·SK하이닉스, 브레이크 없는 4분기",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/421/0009366003?ntype=RANKING"
+  },
+  {
+   "rank": 6,
+   "keyword": "구준엽 故서희원 타이베이 신혼집 매각",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B5%AC%EC%A4%80%EC%97%BD%20%E6%95%85%EC%84%9C%ED%9D%AC%EC%9B%90%20%ED%83%80%EC%9D%B4%EB%B2%A0%EC%9D%B4%20%EC%8B%A0%ED%98%BC%EC%A7%91%20%EB%A7%A4%EA%B0%81",
+   "news_title": "구준엽·故서희원 타이베이 신혼집, 매입가보다 약 8억원 낮게 매각",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/003/0014407697?ntype=RANKING"
+  },
+  {
+   "rank": 7,
+   "keyword": "오리온 개인정보 유출 사태",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%98%A4%EB%A6%AC%EC%98%A8%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C%20%EC%82%AC%ED%83%9C",
+   "news_title": "오리온 “협력사 소통 시스템 등 해킹…개인정보 2,440건 유출”",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85bWhxMFNOZkhjaVFJWDYtMFBCMFdpVno1VnBmWFdMYVZsVnlJenRHWElsajhOanJmdDA3bmZiMXFuazM2RXlqVFIxZzM0RTNJRFM1SWRFM2huamM?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "허경환 예비신부 공개",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%97%88%EA%B2%BD%ED%99%98%20%EC%98%88%EB%B9%84%EC%8B%A0%EB%B6%80%20%EA%B3%B5%EA%B0%9C",
+   "news_title": "'미우새' 허경환, 모 배우 닮은 예비 신부 사진 공개..\"예쁘고 현명한 사람\"",
+   "news_source": "머니투데이",
+   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xeTZZVUdYWHhmNXBVUXV2Mk8tRHNLQUtJSWV2VnBaOGJpR21XVTZ1SFQ4SEJTV3lkZWlZUkgzTDg1SEVuUi0xOVpWU2FhdU1TRlNPdUFIb0Z0dUZTVUNNZ05COUZwVkswbDd1VmF1UjlZMW_SAXhBVV95cUxQMTc5dWdJVUpSaE1zUUJUSUIzX2RmbEFIS1VqREhwNlMwMjg5WkVpajgxVWdleWlCNVJ5OEJIZzlHekVmWWNSREZQbUZxczhIRjgzTGV3ZXdfU3MyUFQ4YzJHSUdDMFY4UFUySXBDeEtSUmM4VUNhMFU?oc=5"
+  },
+  {
    "rank": 9,
-   "keyword": "러시아 우크라이나 성탄절 휴전",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%9F%AC%EC%8B%9C%EC%95%84%20%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EC%84%B1%ED%83%84%EC%A0%88%20%ED%9C%B4%EC%A0%84",
-   "news_title": "러시아, 성탄절 휴전 종료 직후 우크라이나 공습 재개",
-   "news_source": "VOA 한국어 홈페이지",
-   "news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43RV85dHQ5Q3M4TkQySWFPZ0JVMUV3U0Z5YVpiYWV3cWppSl9RUDRXQ1VNSmNYcjhEME1hUVFTUzlJR2NXa01kOXVEdGVtOThk0gFTQVVfeXFMUFFjMENoczlWaVVlaVpjdDNuMnM5cW5qT1F6ZVl2S2RPRmdUYjRudlBicmEtTXBLcHpicURENnBsclVmTGlkcm5rUlBlWXlFa2pYd3c?oc=5"
+   "keyword": "김영희 KBS 연예대상 수상",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%98%81%ED%9D%AC%20KBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81%20%EC%88%98%EC%83%81",
+   "news_title": "’말자쇼’ 김영희, 첫 KBS 연예대상…눈물의 수상소감 ’화제’",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuNU5ta3lLOXA5MnppS24tcU1pNmRWUUdnV0gyTWtZQjhQNlg3VW0zajJkWUdLMENGSzJPeTlhNmh3MExmLV9lZmxqVERza29OUzJ2ems5N2xFNDc5anhjTXp2TkF3dDQ?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "SK하이닉스 HBM4E 개발",
+   "keyword": "연고대 반도체 계약학과 이탈",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20HBM4E%20%EA%B0%9C%EB%B0%9C",
-   "news_title": "SK하이닉스, 7세대 HBM4E 개발 완료…8단 첫 양산 개시(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261227012800003"
+   "link": "https://search.naver.com/search.naver?query=%EC%97%B0%EA%B3%A0%EB%8C%80%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B3%84%EC%95%BD%ED%95%99%EA%B3%BC%20%EC%9D%B4%ED%83%88",
+   "news_title": "삼전닉스 취업보다 의대?…연고대 반도체 붙고도 10명 중 6명 이탈",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/421/0009365876?ntype=RANKING"
   }
  ],
  "community": [
   {
-   "rank": 3,
+   "rank": 6,
    "title": "와 그릭요거트 17종에서 2종만 합격함;",
    "category": "생활",
    "source": "더쿠",
    "url": "https://theqoo.net/hot/4444864796"
   },
   {
-   "rank": 6,
-   "title": "아니, 버터 이거 왜 이렇게 비싼 건지?",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612270120820967&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 7,
-   "title": "물가가 많이 떨어졌네요. 이마트 계란 한판이",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612270120820946&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
    "rank": 8,
-   "title": "엄마랑 안 싸우고 해외여행 6번 다녀온 비법",
+   "title": "이케아 조식",
    "category": "생활",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=tour&no=116600"
-  },
-  {
-   "rank": 10,
-   "title": "요즘 애니 AI 퀄리티 근황 ㄷ",
-   "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92966"
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19315711?od=T31&po=0&category=0&groupCd="
   }
  ],
  "counts": {
   "deals": 21,
   "trends": 10,
-  "community": 5
+  "community": 2
  },
- "digest": "95183d6470159bb2b702fe6b3ceec5857d2f1a69e86aa29fa6fda00e648978ca"
+ "digest": "4a65f5c057a134ebd0532cd45874c9d2b24d285669dca3f00a6bddf3ec858d33"
 }
