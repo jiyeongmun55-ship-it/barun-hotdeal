@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-27T14:44:45+09:00",
- "updated_label": "12월 27일 14:44",
+ "updated_at": "2026-12-27T15:55:09+09:00",
+ "updated_label": "12월 27일 15:55",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -97,6 +97,25 @@
    "low_days": 0,
    "low_price_num": 7930,
    "coupang_url": "https://www.coupang.com/vp/products/1826522566",
+   "own_link": false
+  },
+  {
+   "product_id": "7786502321",
+   "title": "이토엔 오이오차 프리미엄 티백 말차포함 녹차 50개입, 1.8g, 50개입, 1개",
+   "category": "식품·음료",
+   "unit": "77원/1개당",
+   "discount": "70.1%",
+   "discount_num": 70.1,
+   "price_label": "판매가",
+   "price": "3,850원",
+   "price_num": 3850,
+   "orig_price": "12,860원",
+   "orig_num": 12860,
+   "rocket": false,
+   "is_low": false,
+   "low_days": 0,
+   "low_price_num": 3850,
+   "coupang_url": "https://www.coupang.com/vp/products/7786502321",
    "own_link": false
   },
   {
@@ -413,136 +432,136 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "우유팩 분리배출 변경",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%9A%B0%EC%9C%A0%ED%8C%A9%20%EB%B6%84%EB%A6%AC%EB%B0%B0%EC%B6%9C%20%EB%B3%80%EA%B2%BD",
-   "news_title": "새해부터 아파트 종이팩 분리배출…헹군 뒤 안 말려도 괜찮아요",
+   "keyword": "조희대 탄핵규탄 청소년 집회",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EA%B7%9C%ED%83%84%20%EC%B2%AD%EC%86%8C%EB%85%84%20%EC%A7%91%ED%9A%8C",
+   "news_title": "[속보] ‘탄핵규탄’ 중고생 2100명 집결…여야 당사로 행진 시작",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/079/0004224151?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/005/0001893608?ntype=RANKING"
   },
   {
    "rank": 2,
-   "keyword": "음주운전 손녀 동승",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%8C%EC%A3%BC%EC%9A%B4%EC%A0%84%20%EC%86%90%EB%85%80%20%EB%8F%99%EC%8A%B9",
-   "news_title": "네 살배기 손녀 태우고 음주운전하다 사고…60대 경찰 조사",
-   "news_source": "노컷뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pMWFvc2tXSXBJUnNCQWtUU3NwRGVkOWpIN0x6WHYtQmNUNDQyc04wU3hybTctV0l1U0lTWXphOUVhNTlodEFqaVpQelBrX3BrNnc?oc=5"
+   "keyword": "해리포터 오디션 및 드라마",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%98%A4%EB%94%94%EC%85%98%20%EB%B0%8F%20%EB%93%9C%EB%9D%BC%EB%A7%88",
+   "news_title": "해리포터",
+   "news_source": "X 트렌드",
+   "news_url": "https://twitter.com/search?q=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
   },
   {
    "rank": 3,
-   "keyword": "한국은행 2029 경제전망",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%202029%20%EA%B2%BD%EC%A0%9C%EC%A0%84%EB%A7%9D",
-   "news_title": "한은, 2029년 경제전망 발표 시점 8월로 앞당긴다",
-   "news_source": "연합인포맥스",
-   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZkN0R2tvZURzanJkcVNhYWN3WVZtZ0NKUm9ROGVaWVo2NnpHb19VUTZIUnNhLXR3QTJjVGJYWW1ST1A3WUJMcXc0Qk5IQzVVOFFvVXE0aW9HNWJ6REh2Z1F6RmRqbnVJdGtGekNJWU0?oc=5"
+   "keyword": "농구 버저비터 명장면",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EB%86%8D%EA%B5%AC%20%EB%B2%84%EC%A0%80%EB%B9%84%ED%84%B0%20%EB%AA%85%EC%9E%A5%EB%A9%B4",
+   "news_title": "서울 sk 대 울산 현대모비스",
+   "news_source": "Chosunbiz",
+   "news_url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/GU3TCYZRMFTDMOBTGFSDEN3CMY/"
   },
   {
    "rank": 4,
-   "keyword": "SK하이닉스 HBM4E 양산",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20HBM4E%20%EC%96%91%EC%82%B0",
-   "news_title": "SK하이닉스 ‘HBM4E 8단’ 양산 시작…반도체 업계 최초",
-   "news_source": "JTBC",
-   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tcERDR2Ytc1Z5Nm9GeWEyeWFfWXh3azFKNldtNlgtbXlfLVRIM2c5WlE2Wmt5ZTM3dTJiWW9mWHdqdnlWbkt1NzhMVnNmdERQSGFJUw?oc=5"
+   "keyword": "장흥 주택 화재 사고",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%9D%A5%20%EC%A3%BC%ED%83%9D%20%ED%99%94%EC%9E%AC%20%EC%82%AC%EA%B3%A0",
+   "news_title": "세남매 숨진 장흥 주택 화재, 최초 발화 지점 못 찾아",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/001/0016521643?ntype=RANKING"
   },
   {
    "rank": 5,
-   "keyword": "김정은 낙원군 공장 준공식",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%EB%82%99%EC%9B%90%EA%B5%B0%20%EA%B3%B5%EC%9E%A5%20%EC%A4%80%EA%B3%B5%EC%8B%9D",
-   "news_title": "김정은, 낙원군 지방공장 준공식 참석…\"사회주의 무릉도원으로\"",
-   "news_source": "SBS",
-   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910900&plink=RSSLINK&cooper=RSSREADER"
+   "keyword": "LG 박동원 보상선수 박지훈",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=LG%20%EB%B0%95%EB%8F%99%EC%9B%90%20%EB%B3%B4%EC%83%81%EC%84%A0%EC%88%98%20%EB%B0%95%EC%A7%80%ED%9B%88",
+   "news_title": "LG, FA 박동원 보상선수로 ‘내·외야 겸업’ 박지훈 지명",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/sports/baseball/1293818.html"
   },
   {
    "rank": 6,
-   "keyword": "연세대 개인정보 유출",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%B0%EC%84%B8%EB%8C%80%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
-   "news_title": "연세대서 졸업생·교직원 포함 개인정보 유출 사고…수사 의뢰",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/society/society_general/1293810.html"
+   "keyword": "일본 대설 및 여행 결항",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EB%8C%80%EC%84%A4%20%EB%B0%8F%20%EC%97%AC%ED%96%89%20%EA%B2%B0%ED%95%AD",
+   "news_title": "“지금이라도 여행 취소해야 하나”…비행기 ‘줄줄이’ 결항되고 있는 日 상황",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/011/0004696782?ntype=RANKING"
   },
   {
    "rank": 7,
-   "keyword": "미국 쿠바 인근 병력 증강",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%BF%A0%EB%B0%94%20%EC%9D%B8%EA%B7%BC%20%EB%B3%91%EB%A0%A5%20%EC%A6%9D%EA%B0%95",
-   "news_title": "미군, 카리브해 병력 증강…주유엔 미국 대사 \"쿠바 정권 고립\"",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKanFaeEZYeEdtTU1ENE92Tm9oZHkzczJaMVlxSVg2dElib3d5Y2dsVVBhc0lLekZOU0l1TWMwYjNOOGZsU0NhUEdQM04yYmthZkhGME1oaHpSNXd0eXlxeGVLOXpuR1E?oc=5"
+   "keyword": "현대차 주가 급등",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%98%84%EB%8C%80%EC%B0%A8%20%EC%A3%BC%EA%B0%80%20%EA%B8%89%EB%93%B1",
+   "news_title": "현대차 한 주도 안 샀는데…15% 급등에 개미들 '깜짝' 뭐길래",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/015/0005370066?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "전국 폭설 한파",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B5%AD%20%ED%8F%AD%EC%84%A4%20%ED%95%9C%ED%8C%8C",
-   "news_title": "일요일 최대 7㎝ 눈 예보…서울시, 제설 비상근무 1단계 돌입",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83RmhnMW4tQkdaYVdWS29DYU9EVmkyaWhrSWh4NzQxb19JdXlidS13bkpXQkEtZ21RWVM1dUpVVzJ1R3VvcFhuZkJhdDQ1TkQ1eF9GNXE0UUdVdGY1c2FKN0FoRQ?oc=5"
+   "keyword": "KBS 연예대상 김영희",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=KBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81%20%EA%B9%80%EC%98%81%ED%9D%AC",
+   "news_title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/001/0016521187?ntype=RANKING"
   },
   {
    "rank": 9,
-   "keyword": "러시아 우크라이나 공습",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%9F%AC%EC%8B%9C%EC%95%84%20%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EA%B3%B5%EC%8A%B5",
-   "news_title": "성탄 연휴 나토 상공에 러 드론·미사일 잇단 출몰",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45bTU3LTFLMTRwOTkzQTJjZERiQnpXRFEzZEJKVGNacktySGxUZVkybV9aU1BoODBuX3JlVFNrVmdZTmhMRVNadnRQbGU4OGhuTmZqTnVzellGVGE1eEJZd0R2R0Q4eG8?oc=5"
+   "keyword": "연봉 8천 지방 근무",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%B0%EB%B4%89%208%EC%B2%9C%20%EC%A7%80%EB%B0%A9%20%EA%B7%BC%EB%AC%B4",
+   "news_title": "충격) 연봉 8천 지방 올 사람? ㄷㄷ..jpg 125",
+   "news_source": "뽐뿌",
+   "news_url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240397"
   },
   {
    "rank": 10,
-   "keyword": "김영희 KBS 연예대상",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%98%81%ED%9D%AC%20KBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81",
-   "news_title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxbUc3UDU4OHdMa1V3RXlBRU9UWUxuRGw0cmJzc2xIa1R6Z2xmQl9PSmU3NnpqTEpaX1FjV18za2FQVHZhVngtMnZDcThjeUl0OU9kRnhpTnRUWEnSAWBBVV95cUxNaW5UV05RRDB6dm4wb2VYbU5yUzljd1lnbHkyRXJKNzlZX01tY01YSG9oTnU1MVh3N3FHTEZqbGJrUlN0RUI1djY2MTFjRHBXTldUY1ZDLUktb0lTYlZ2cVk?oc=5"
+   "keyword": "김주애 스키장 및 명품 논란",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A3%BC%EC%95%A0%20%EC%8A%A4%ED%82%A4%EC%9E%A5%20%EB%B0%8F%20%EB%AA%85%ED%92%88%20%EB%85%BC%EB%9E%80",
+   "news_title": "3000만원대 시계 이어 400만원 스키…김주애 또 명품 논란",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/015/0005370095?ntype=RANKING"
   }
  ],
  "community": [
   {
-   "rank": 8,
-   "title": "본죽과 이삭토스트에 대해 몰랐던 사실",
+   "rank": 2,
+   "title": "노안안약 넣었더니 시력 2배됨 ㄷㄷ",
    "category": "생활",
    "source": "더쿠",
-   "url": "https://theqoo.net/hot/4444971472"
+   "url": "https://theqoo.net/hot/4445070445"
   },
   {
    "rank": 9,
-   "title": "아이들과 함께하려고 만든 도트 RPG 게임",
+   "title": "싱글벙글 갤럭시S27 울트라 유력 이미지 등장",
    "category": "IT",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19315802?od=T31&po=0&category=0&groupCd="
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496146&_dcbest=1&page=1"
+  },
+  {
+   "rank": 11,
+   "title": "80년대까지 서민가정에서 자란 사람이라면 그 모습을 기억하고 있는 것",
+   "category": "생활",
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4445024448"
   },
   {
    "rank": 12,
-   "title": "저녁 8시 청국장 냄새 아파트 호소문",
+   "title": "요즘 사람들이 화가 많은거같긴 합니다.",
+   "category": "생활",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19315854?od=T31&po=0&category=0&groupCd="
+  },
+  {
+   "rank": 13,
+   "title": "저녁 8시 청국장 냄새 아파트 음식냄새 호소문에 주민들 분통",
    "category": "생활",
    "source": "뽐뿌",
    "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=29144"
-  },
-  {
-   "rank": 14,
-   "title": "피자는 항상 다음날 먹으면 노맛일까요",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612270120824210&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 15,
-   "title": "마누라가 꾸워준 닭다리살대파구이",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612270120824171&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   }
  ],
  "counts": {
-  "deals": 21,
+  "deals": 22,
   "trends": 10,
   "community": 5
  },
- "digest": "8eb9ad5366226b237749955a52b68e202688da84668205ba9cfaf557e2a8e81e"
+ "digest": "226eceb5cafdcaf01e6582fcf891c932842f42b1a04402990fea052fe6b8618e"
 }
