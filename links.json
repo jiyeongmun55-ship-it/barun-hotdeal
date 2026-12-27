@@ -1,6 +1,28 @@
 {
   "_사용법": "내 쿠팡 파트너스 링크를 상품별로 넣는 곳입니다. links 안에 \"상품번호\": \"내 제휴 링크\" 형식으로 한 줄씩 추가하면 그 상품의 '쿠팡에서 보기' 버튼이 내 링크로 바뀝니다. 상품번호는 아래 data.json 의 product_id 와 같습니다. 여기에 없는 상품은 쿠팡 상품 페이지(수수료 없음)로 연결됩니다. 이 파일은 공개되므로 링크 외의 개인정보는 적지 마세요.",
-  "links": {},
+  "links": {
+    "7851637092": "https://link.coupang.com/a/jPGHaizj9E",
+    "7778899675": "https://link.coupang.com/a/jPGIS11PxI",
+    "8691097085": "https://link.coupang.com/a/jPGKJqJ0k8",
+    "9170006975": "https://link.coupang.com/a/jPGMfD0v0e",
+    "1693264510": "https://link.coupang.com/a/jPGNScGO1Q",
+    "1826522566": "https://link.coupang.com/a/jPGPqo0j7s",
+    "7786502321": "https://link.coupang.com/a/jPGRc40nwy",
+    "9581144583": "https://link.coupang.com/a/jPGSueomku",
+    "7650971342": "https://link.coupang.com/a/jPGTZARtNA",
+    "9779439933": "https://link.coupang.com/a/jPGVw165JI",
+    "9696786651": "https://link.coupang.com/a/jPGW8s3tlI",
+    "4947594003": "https://link.coupang.com/a/jPGY7TRKdE",
+    "9711478256": "https://link.coupang.com/a/jPG0GFE6zk",
+    "6183451708": "https://link.coupang.com/a/jPG17C7DlA",
+    "8487404030": "https://link.coupang.com/a/jPG3IqnHbM",
+    "9512090299": "https://link.coupang.com/a/jPG6SAkYh2",
+    "6101296191": "https://link.coupang.com/a/jPG8sV0p4K",
+    "8387998350": "https://link.coupang.com/a/jPHbodIXzo",
+    "332471584": "https://link.coupang.com/a/jPHcVkJcY0",
+    "1419414761": "https://link.coupang.com/a/jPHevtIycK",
+    "7196702728": "https://link.coupang.com/a/jPG9vwWqIe"
+  },
   "_토스_사용법": "toss 안에 \"상품번호\": \"내 토스 쉐어링크\" 형식으로 추가하면 그 상품 카드에 '토스쇼핑에서 보기' 버튼이 생깁니다. 토스쇼핑에 같은 상품이 있을 때만 넣으세요. https:// 로 시작하는 링크만 쓰입니다. 하나라도 들어가면 페이지 상단·하단에 토스 쉐어링크 고지 문구가 함께 표시됩니다.",
   "toss": {}
 }
