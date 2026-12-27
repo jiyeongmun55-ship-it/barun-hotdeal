@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-27T08:33:55+09:00",
- "updated_label": "12월 27일 08:33",
+ "updated_at": "2026-12-27T09:59:06+09:00",
+ "updated_label": "12월 27일 09:59",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -416,112 +416,133 @@
    "keyword": "김영희 KBS 연예대상",
    "category": "연예",
    "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%98%81%ED%9D%AC%20KBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81",
-   "news_title": "'말자쇼' 김영희, 눈물의 KBS 첫 연예대상…\"후배들에게 희망 됐으면\"",
+   "news_title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
    "news_source": "연합뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxbUc3UDU4OHdMa1V3RXlBRU9UWUxuRGw0cmJzc2xIa1R6Z2xmQl9PSmU3NnpqTEpaX1FjV18za2FQVHZhVngtMnZDcThjeUl0OU9kRnhpTnRUWEnSAWBBVV95cUxNaW5UV05RRDB6dm4wb2VYbU5yUzljd1lnbHkyRXJKNzlZX01tY01YSG9oTnU1MVh3N3FHTEZqbGJrUlN0RUI1djY2MTFjRHBXTldUY1ZDLUktb0lTYlZ2cVk?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "전국 한파와 대설",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B5%AD%20%ED%95%9C%ED%8C%8C%EC%99%80%20%EB%8C%80%EC%84%A4",
-   "news_title": "올해 마지막 일요일 오후, 눈 내려요…아침 최저 영하 16도",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNHRGaXFUOFJSaWZoWllSckRyTzI1clZqcmVzUFBqcXJOdjN6b3pPUzZGUnIwZDJFVkJnWlFSa3EyMHJpUlJCeWRtUWt0Mnk0M2Y0MENrNmN1akI0bHVlVm9DZkJKWGgtYlFGQlZBZUtKV0lUMVNTUjUyVE5HTDB2eGNB?oc=5"
+   "keyword": "해리 포터 HBO 드라마",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%20%ED%8F%AC%ED%84%B0%20HBO%20%EB%93%9C%EB%9D%BC%EB%A7%88",
+   "news_title": "드라마 '해리 포터' 英서 270만명 시청…7년만에 HBO 최고 기록",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261227014700075"
   },
   {
    "rank": 3,
-   "keyword": "성탄절 화재 참변 비극",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%ED%99%94%EC%9E%AC%20%EC%B0%B8%EB%B3%80%20%EB%B9%84%EA%B7%B9",
-   "news_title": "장흥군, 성탄절 화재로 삼남매 잃은 부모에 생계비·주거 지원",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NXd2UnFlRW1SUm9OazBKR0M3MGdZbzJ2WUFJcFBfUy1ZMkVJOFBudlptM2tlbGRXcnhWcTIwY2lkSVR0eEVGUWVvOFlqcnFtZEtXeGotNi1zZ9IBX0FVX3lxTE1KcTBYZ1dubmx1VjJ5YjlWYldBS1BYeUp4SjRGWTFSdGNtVTlWNFJWTmM0OTFSSmlLczRtQUVKdFJ1U01TQWthX2xOY25qeDdJV1lWSXJQWUJKVkNraDYw?oc=5"
+   "keyword": "김정은 낙원군 준공식",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%EB%82%99%EC%9B%90%EA%B5%B0%20%EC%A4%80%EA%B3%B5%EC%8B%9D",
+   "news_title": "김정은, 낙원군 지방공장 준공식 참석…\"사회주의 무릉도원으로\"",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910900&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 4,
-   "keyword": "한국은행 이전 논란",
+   "keyword": "시흥 아파트 화재 사고",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%8B%9C%ED%9D%A5%20%EC%95%84%ED%8C%8C%ED%8A%B8%20%ED%99%94%EC%9E%AC%20%EC%82%AC%EA%B3%A0",
+   "news_title": "경기 시흥 아파트서 화재…10대 여학생 숨져",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ncUdVSDU1VXRORjVZSmlmc2p5bExiSmtESkVDWTB5YWFrd3lZbFZMUDc2X2w1amhwazBPdnJFUm1oaDkzNEZELXU3RE5zQy1RM0VJV21oS1NuNkpuTDBxVmlvVFpIZXc?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "장동혁 도보 투쟁",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%8F%99%ED%98%81%20%EB%8F%84%EB%B3%B4%20%ED%88%AC%EC%9F%81",
+   "news_title": "장동혁, ‘탄핵반대 도보투쟁’ 비판에 “청년 열정 짓밟는 비겁한 짓”",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZMFhhc2RWaWlZU183cEF6VERnOVhneGtYQVg3U3ZPbG5sanpvVlBhNE9XRllkMlZnanBUZGdMaTNDNTBiQU1rc1p6dlIyZ2dJSm8xTDh3cGlnZW8?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "AI 반도체 수출 통제",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=AI%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%20%ED%86%B5%EC%A0%9C",
+   "news_title": "“미국이 ‘무역적자’ 들이밀면, 한국은 ‘반도체·HBM’ 들이대자”[반도 앨리스]",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZSEV0aENUN3dySVVzakF2RkxyZ0gyd2x3Ry1YZ1R5cEFzU0g3cWV1R3JxSDdINEZtVHdtQ01VVFVUT1pQZDRoaHJqek9kN1NpRmFaa2ZCZkZkQdIBX0FVX3lxTE5FM044YzhqSmJvbWdJaURULURINkxUcEpsMkFGdmNFakMybjRybXYtSEZQRW1YbHVidlVwTExFX0FmRFBCV2t1TXZFVFpsYWc2aVZ1RDZsc2xTVlRNSEsw?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "영하 한파 폭설",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%98%81%ED%95%98%20%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4",
+   "news_title": "영하 16도 한파에 곳곳 눈·비… 오후부터 수도권 최대 7㎝ 눈",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zZFJvS3JzV0ZTM0NSU2JzX3pTQUdZUDdtYjJlT3hFb29ZQW9aU3plRUhjYzN1MVp5dkJYcnpoUE5BZUh0V3NQN2I1MlpuLTE3VXZ6UVp6czZoa1N2Z1dHRDBZS1JiOGRvLTZwVnB1Y0hLUQ?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "한국은행 세종 이전 논란",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84%20%EB%85%BC%EB%9E%80",
    "news_title": "이 대통령, 한은 이전 반발 속 “비난하고 반발해도 해야 할 일 꼭 해내야”",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5"
   },
   {
-   "rank": 5,
-   "keyword": "해리포터 시리즈 재조명",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%8B%9C%EB%A6%AC%EC%A6%88%20%EC%9E%AC%EC%A1%B0%EB%AA%85",
-   "news_title": "해리포터",
-   "news_source": "X 트렌드",
-   "news_url": "https://twitter.com/search?q=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
-  },
-  {
-   "rank": 6,
-   "keyword": "러시아 우크라이나 성탄절 휴전 이후 공방",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%9F%AC%EC%8B%9C%EC%95%84%20%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EC%84%B1%ED%83%84%EC%A0%88%20%ED%9C%B4%EC%A0%84%20%EC%9D%B4%ED%9B%84%20%EA%B3%B5%EB%B0%A9",
-   "news_title": "러시아, 성탄절 휴전 끝나자 우크라 공격…\"북한산 미사일 사용\"",
-   "news_source": "노컷뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NOEc2SUJNaVN3dXVTQjNHTVl4Q0g4VENkUnpqZUJ5dVlPcmpBcTN4V0todE1JdW83Y09zX3ExaVVXNVR1ZVJfYkRQb2wtYVg5X2c?oc=5"
-  },
-  {
-   "rank": 7,
-   "keyword": "국산 핵추진 잠수함 추진",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B5%AD%EC%82%B0%20%ED%95%B5%EC%B6%94%EC%A7%84%20%EC%9E%A0%EC%88%98%ED%95%A8%20%EC%B6%94%EC%A7%84",
-   "news_title": "李대통령 \"핵잠 건조절차 시작… 강력한 자력방위 시대 열겠다\"",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeDdmV1lKNmdSWXJPQTNIeURCV0VHRF9CUnJ6RGQtcml2aGlKZVJFQUJCdThYeUFxdWlrMXJ1bk9yaWJXaGNuRFJ1V1o5eUo4UUFrZVR0eWZEUkswMTQ3NGtDTDBCUjY3VU5aQ25FMUFRaDEwcXFsc01qU1lOOG1DRmhvWFJ2Zw?oc=5"
-  },
-  {
-   "rank": 8,
-   "keyword": "고물가 속 연말 소비 위축",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%AC%BC%EA%B0%80%20%EC%86%8D%20%EC%97%B0%EB%A7%90%20%EC%86%8C%EB%B9%84%20%EC%9C%84%EC%B6%95",
-   "news_title": "\"외식 대신 집밥\" \"소고기 대신 돼지고기\"‥지갑 닫은 연말",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/214/0001544564?ntype=RANKING"
-  },
-  {
    "rank": 9,
-   "keyword": "북한 해커 미국 AI 서비스 악용",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EB%B6%81%ED%95%9C%20%ED%95%B4%EC%BB%A4%20%EB%AF%B8%EA%B5%AD%20AI%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%95%85%EC%9A%A9",
-   "news_title": "북한 해커, 미국 AI 서비스 악용해 1400명 이상 피해…FBI “4억달러 이상 탈취”",
-   "news_source": "아시아투데이",
-   "news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ybjNEMmZCYU5CRlJVdU9sa095U0tIbndhX3RMOTFlTG9YS25CTm1XNzQ5R3dQZVFrbzl2b2Vzc2xKaS1icGVBSDZybkkzLTN0NTJWclltam41eW5pNHdXdm1JUDk2TGYzeHFvRjN3?oc=5"
+   "keyword": "러시아 우크라이나 성탄절 휴전",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%9F%AC%EC%8B%9C%EC%95%84%20%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EC%84%B1%ED%83%84%EC%A0%88%20%ED%9C%B4%EC%A0%84",
+   "news_title": "러시아, 성탄절 휴전 종료 직후 우크라이나 공습 재개",
+   "news_source": "VOA 한국어 홈페이지",
+   "news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43RV85dHQ5Q3M4TkQySWFPZ0JVMUV3U0Z5YVpiYWV3cWppSl9RUDRXQ1VNSmNYcjhEME1hUVFTUzlJR2NXa01kOXVEdGVtOThk0gFTQVVfeXFMUFFjMENoczlWaVVlaVpjdDNuMnM5cW5qT1F6ZVl2S2RPRmdUYjRudlBicmEtTXBLcHpicURENnBsclVmTGlkcm5rUlBlWXlFa2pYd3c?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "세계 최초 하얀 판다 야생 적응",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%B8%EA%B3%84%20%EC%B5%9C%EC%B4%88%20%ED%95%98%EC%96%80%20%ED%8C%90%EB%8B%A4%20%EC%95%BC%EC%83%9D%20%EC%A0%81%EC%9D%91",
-   "news_title": "\"살아남다니 놀라워\"…'세계 최초' 새하얀 판다, 야생서 9살 맞았다",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/277/0005861093?ntype=RANKING"
+   "keyword": "SK하이닉스 HBM4E 개발",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20HBM4E%20%EA%B0%9C%EB%B0%9C",
+   "news_title": "SK하이닉스, 7세대 HBM4E 개발 완료…8단 첫 양산 개시(종합)",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261227012800003"
   }
  ],
  "community": [
   {
-   "rank": 7,
-   "title": "와 그릭요거트 17종에서 2종만 합격함",
+   "rank": 3,
+   "title": "와 그릭요거트 17종에서 2종만 합격함;",
    "category": "생활",
    "source": "더쿠",
    "url": "https://theqoo.net/hot/4444864796"
   },
   {
-   "rank": 11,
-   "title": "일본 청개구리 세균 암 100% 완치 연구 결과",
+   "rank": 6,
+   "title": "아니, 버터 이거 왜 이렇게 비싼 건지?",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612270120820967&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 7,
+   "title": "물가가 많이 떨어졌네요. 이마트 계란 한판이",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612270120820946&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 8,
+   "title": "엄마랑 안 싸우고 해외여행 6번 다녀온 비법",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=tour&no=116600"
+  },
+  {
+   "rank": 10,
+   "title": "요즘 애니 AI 퀄리티 근황 ㄷ",
    "category": "IT",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=495971&_dcbest=1&page=1"
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=movie&no=92966"
   }
  ],
  "counts": {
   "deals": 21,
   "trends": 10,
-  "community": 2
+  "community": 5
  },
- "digest": "fe56a466d55175447ff3d4bcb446e08bc189faef3cbef099595db2aabcf1781f"
+ "digest": "95183d6470159bb2b702fe6b3ceec5857d2f1a69e86aa29fa6fda00e648978ca"
 }
