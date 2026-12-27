@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-27T15:55:09+09:00",
- "updated_label": "12월 27일 15:55",
+ "updated_at": "2026-12-27T16:54:39+09:00",
+ "updated_label": "12월 27일 16:54",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -432,136 +432,115 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "조희대 탄핵규탄 청소년 집회",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EA%B7%9C%ED%83%84%20%EC%B2%AD%EC%86%8C%EB%85%84%20%EC%A7%91%ED%9A%8C",
-   "news_title": "[속보] ‘탄핵규탄’ 중고생 2100명 집결…여야 당사로 행진 시작",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/005/0001893608?ntype=RANKING"
+   "keyword": "프로농구 경기 결과",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%ED%94%84%EB%A1%9C%EB%86%8D%EA%B5%AC%20%EA%B2%BD%EA%B8%B0%20%EA%B2%B0%EA%B3%BC",
+   "news_title": "[프로농구 대구전적] 한국가스공사 75-63 삼성",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261227044200007"
   },
   {
    "rank": 2,
-   "keyword": "해리포터 오디션 및 드라마",
+   "keyword": "전북 서해안 폭설",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EB%B6%81%20%EC%84%9C%ED%95%B4%EC%95%88%20%ED%8F%AD%EC%84%A4",
+   "news_title": "연휴 귀경길·월요일 출근길 두 차례 강한 눈…수도권·강원 최대 7㎝",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "해리포터 영화 오디션",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%98%A4%EB%94%94%EC%85%98%20%EB%B0%8F%20%EB%93%9C%EB%9D%BC%EB%A7%88",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EC%98%81%ED%99%94%20%EC%98%A4%EB%94%94%EC%85%98",
    "news_title": "해리포터",
    "news_source": "X 트렌드",
    "news_url": "https://twitter.com/search?q=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
   },
   {
-   "rank": 3,
-   "keyword": "농구 버저비터 명장면",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EB%86%8D%EA%B5%AC%20%EB%B2%84%EC%A0%80%EB%B9%84%ED%84%B0%20%EB%AA%85%EC%9E%A5%EB%A9%B4",
-   "news_title": "서울 sk 대 울산 현대모비스",
-   "news_source": "Chosunbiz",
-   "news_url": "https://biz.chosun.com/sports/sports_photo/2026/12/27/GU3TCYZRMFTDMOBTGFSDEN3CMY/"
-  },
-  {
    "rank": 4,
-   "keyword": "장흥 주택 화재 사고",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%9D%A5%20%EC%A3%BC%ED%83%9D%20%ED%99%94%EC%9E%AC%20%EC%82%AC%EA%B3%A0",
-   "news_title": "세남매 숨진 장흥 주택 화재, 최초 발화 지점 못 찾아",
+   "keyword": "한국은행 기관 이전 갈등",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EA%B8%B0%EA%B4%80%20%EC%9D%B4%EC%A0%84%20%EA%B0%88%EB%93%B1",
+   "news_title": "“한은·예보 출신 인재 모십니다”···공공기관 지방 이전 발표에 금융권, 인재 영입 ‘눈독’",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/001/0016521643?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/032/0003491439?ntype=RANKING"
   },
   {
    "rank": 5,
-   "keyword": "LG 박동원 보상선수 박지훈",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=LG%20%EB%B0%95%EB%8F%99%EC%9B%90%20%EB%B3%B4%EC%83%81%EC%84%A0%EC%88%98%20%EB%B0%95%EC%A7%80%ED%9B%88",
-   "news_title": "LG, FA 박동원 보상선수로 ‘내·외야 겸업’ 박지훈 지명",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/sports/baseball/1293818.html"
+   "keyword": "부동산 상위 1퍼센트 컷",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%83%81%EC%9C%84%201%ED%8D%BC%EC%84%BC%ED%8A%B8%20%EC%BB%B7",
+   "news_title": "부동산 상위 1% 컷은 34억, 중위가격은 1.7억···갈수록 심화하는 부동산 양극화",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZT3pVeWowMDZSRWl5QUlUVElOeWVncUZHZnFzN3Blc3NBZmNPTHdWVkwxVjlXTlU0dUx6RHgzU0VibVFZb2Z5SDRlX2lpd0V5al9Ta3VmTHh3Z9IBX0FVX3lxTE9YYVdiTTJUb1JHYnlOUzQ4Z3AxbmNnaXY3RHdMWWw0emxqOFNFWWxjQlJVUTR1MExIMlh6VzQya0ZKVzZxbmhsSV9LQlp4Wkp2SkhvaEd3Mms0UWlZeEtV?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "일본 대설 및 여행 결항",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%EB%8C%80%EC%84%A4%20%EB%B0%8F%20%EC%97%AC%ED%96%89%20%EA%B2%B0%ED%95%AD",
-   "news_title": "“지금이라도 여행 취소해야 하나”…비행기 ‘줄줄이’ 결항되고 있는 日 상황",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/011/0004696782?ntype=RANKING"
+   "keyword": "경주시 공무원 캄보디아 구금",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B2%BD%EC%A3%BC%EC%8B%9C%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84%20%EA%B5%AC%EA%B8%88",
+   "news_title": "근로자 데리러 캄보디아 간 경주시 공무원, 인신매매 혐의 구금(종합)",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261227039151053"
   },
   {
    "rank": 7,
-   "keyword": "현대차 주가 급등",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%98%84%EB%8C%80%EC%B0%A8%20%EC%A3%BC%EA%B0%80%20%EA%B8%89%EB%93%B1",
-   "news_title": "현대차 한 주도 안 샀는데…15% 급등에 개미들 '깜짝' 뭐길래",
+   "keyword": "강남 마약 인질극 사건",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%95%EB%82%A8%20%EB%A7%88%EC%95%BD%20%EC%9D%B8%EC%A7%88%EA%B7%B9%20%EC%82%AC%EA%B1%B4",
+   "news_title": "퀵서비스 기사가 인질강도 돌변...마약상 감금한 뒤 \"마약 내놔\"",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/015/0005370066?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/052/0002452399?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "KBS 연예대상 김영희",
+   "keyword": "구준엽 서희원 펜트하우스 매각",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=KBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81%20%EA%B9%80%EC%98%81%ED%9D%AC",
-   "news_title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
+   "link": "https://search.naver.com/search.naver?query=%EA%B5%AC%EC%A4%80%EC%97%BD%20%EC%84%9C%ED%9D%AC%EC%9B%90%20%ED%8E%9C%ED%8A%B8%ED%95%98%EC%9A%B0%EC%8A%A4%20%EB%A7%A4%EA%B0%81",
+   "news_title": "구준엽·故서희원 타이베이 펜트하우스, 매입가보다 8억원 낮춰 매각",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/001/0016521187?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/020/0003772648?ntype=RANKING"
   },
   {
    "rank": 9,
-   "keyword": "연봉 8천 지방 근무",
+   "keyword": "테슬라 일론 머스크 기부",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%B0%EB%B4%89%208%EC%B2%9C%20%EC%A7%80%EB%B0%A9%20%EA%B7%BC%EB%AC%B4",
-   "news_title": "충격) 연봉 8천 지방 올 사람? ㄷㄷ..jpg 125",
-   "news_source": "뽐뿌",
-   "news_url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240397"
+   "link": "https://search.naver.com/search.naver?query=%ED%85%8C%EC%8A%AC%EB%9D%BC%20%EC%9D%BC%EB%A1%A0%20%EB%A8%B8%EC%8A%A4%ED%81%AC%20%EA%B8%B0%EB%B6%80",
+   "news_title": "머스크 ’주식 2주씩’ 기부에…’트럼프 계좌’ 하루새 100만개 늘었다",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzSkZzWkJEZWNaM19lYVhmYURXcGp1aEJ6Z3FSWGNpaTVUWGhVU0p6a3RKQ3RSSnBKTEdBTm9xYlpfNTdleVB1am1WWG5hOFZWeUxFeC1TNnh2endCSVZicTdpNkkwTUk?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "김주애 스키장 및 명품 논란",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A3%BC%EC%95%A0%20%EC%8A%A4%ED%82%A4%EC%9E%A5%20%EB%B0%8F%20%EB%AA%85%ED%92%88%20%EB%85%BC%EB%9E%80",
-   "news_title": "3000만원대 시계 이어 400만원 스키…김주애 또 명품 논란",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/015/0005370095?ntype=RANKING"
+   "keyword": "토스 개인정보 유출",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%ED%86%A0%EC%8A%A4%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
   }
  ],
  "community": [
   {
-   "rank": 2,
-   "title": "노안안약 넣었더니 시력 2배됨 ㄷㄷ",
-   "category": "생활",
-   "source": "더쿠",
-   "url": "https://theqoo.net/hot/4445070445"
-  },
-  {
-   "rank": 9,
-   "title": "싱글벙글 갤럭시S27 울트라 유력 이미지 등장",
+   "rank": 6,
+   "title": "코딩에이전트 도입하고 삶이 너무 크게 변화함",
    "category": "IT",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496146&_dcbest=1&page=1"
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612270120826823&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   },
   {
-   "rank": 11,
-   "title": "80년대까지 서민가정에서 자란 사람이라면 그 모습을 기억하고 있는 것",
-   "category": "생활",
-   "source": "더쿠",
-   "url": "https://theqoo.net/hot/4445024448"
-  },
-  {
-   "rank": 12,
-   "title": "요즘 사람들이 화가 많은거같긴 합니다.",
-   "category": "생활",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19315854?od=T31&po=0&category=0&groupCd="
-  },
-  {
-   "rank": 13,
-   "title": "저녁 8시 청국장 냄새 아파트 음식냄새 호소문에 주민들 분통",
+   "rank": 8,
+   "title": "듣보잡이라 했던 패딩이 의외로 좋군요",
    "category": "생활",
    "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=youtube_info&no=29144"
+   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10240415"
   }
  ],
  "counts": {
   "deals": 22,
   "trends": 10,
-  "community": 5
+  "community": 2
  },
- "digest": "226eceb5cafdcaf01e6582fcf891c932842f42b1a04402990fea052fe6b8618e"
+ "digest": "8973c3f439905378d62d7a18f7c156074cd83d12355036de8e745c661c349cd1"
 }
