@@ -5,3 +5,5 @@ __pycache__/
 *.tmp
 .toss.env
 .toss_token.json
+
+내링크.txt
