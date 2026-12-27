@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T05:37:29+09:00",
- "updated_label": "12월 28일 05:37",
+ "updated_at": "2026-12-28T07:39:12+09:00",
+ "updated_label": "12월 28일 07:39",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -451,108 +451,100 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "전국 폭설 한파",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EA%B5%AD%20%ED%8F%AD%EC%84%A4%20%ED%95%9C%ED%8C%8C",
-   "news_title": "고창 41.5㎝ 폭설···전북 교통사고·차량 고립 잇따라",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrNV9iTy1xNDRWUkNiMEM2ZjFGaTlOcHRlY1hTTFkxTWoxOEtJa0cxN28zMm5SczZkSjlmN0sxYmMxXzdFMlhUUFpFb1pNS19yNXhVT1VzY1RuUdIBX0FVX3lxTE91elpmdjBpdEhBZnNhT1gzZlJnV3VzalRXc3plYi1FbS1KZUpYZHpoekdoNXU2OWZ5SUxWWkstR2gzNlpMMklmSjhuaWF3NG45S0V2VHJmRElNV0FieFZR?oc=5"
+   "keyword": "이재명 대통령 지방이전 발언",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EB%B0%9C%EC%96%B8",
+   "news_title": "李대통령 \"한은 노조위원장, 선비정신으로 지방 이전 앞장서길\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SUnhxeU8yYTFaaUYyUHQwbmVCaE9pM01RZHUyUVp2MlNYQ2RQSGZoVGtrZTBENloxenJ6UlZVMW5CZmg2bExoVUJQS3Y2Tk05VXNmOWtVaWRQc0XSAWBBVV95cUxOXzBGc3l0Y2w1WlRVQTMxSzhwNVZZZlpyNXVWNTNqdXpGWlExZDUyUWpyQm9Lc2R5NFFoS2tneHV3cV9hZmdyNDFXYndGZTVvTVFIenlESzZ2Nk9kUDgzanI?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "프리미어리그 중계",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4%EB%A6%AC%EA%B7%B8%20%EC%A4%91%EA%B3%84",
-   "news_title": "프리미어리그",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261227014900007"
+   "keyword": "트럼프 반도체 수출통제법",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C%EB%B2%95",
+   "news_title": "속보 트럼프 \"대중 반도체 수출통제법 서명 안 해...발효는 허용\"",
+   "news_source": "YTN",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mS05TV0RaNGZHN24yZUVJR3JGYXp6aWk0SnNwTU5wOGxta0RscmVIQ2xxWl9EbmJFQmFkdC1JQ25IcldHaGVCNVk0X0hrb0s4ZGd0Y2FXQl9zck9qZ0tRb2I0ckt5cGVJLW9fdWRvaGxCVzRyNWc?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "쿠바 군함 파견",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%BF%A0%EB%B0%94%20%EA%B5%B0%ED%95%A8%20%ED%8C%8C%EA%B2%AC",
-   "news_title": "\"쿠바 공격 안돼\" 마가도 반대…밴스·루비오도 셈법 복잡",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rYmNCZ1RqUTNMV0ctNmlqNVFZSmV1RFlOSmVZUGQ0bU1NZnpQYlctS3drTjJ4ZGdYdDJiRi1JaEtyX0MxMjZOWEZGMHV6SUl6cmo5OGQ0YV9yOTTSAWBBVV95cUxPWlJWbVVURUFCZGFvWjA2WnREVU1JMnh1VFZ0NXl1eFhaam82UnNsMTR4REM4U1NpNGxaRHpDaVhMelV1VFBPOXFzMC1ZMWtpUExNS2VJb04wV21ZX0tqXzk?oc=5"
+   "keyword": "해리포터 드라마 캐스팅 논란",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0%20%EB%93%9C%EB%9D%BC%EB%A7%88%20%EC%BA%90%EC%8A%A4%ED%8C%85%20%EB%85%BC%EB%9E%80",
+   "news_title": "[해리포터] 영드 셜록 봤던 사람들 다 기절초풍할 해리포터 캐스팅",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4445413872"
   },
   {
    "rank": 4,
-   "keyword": "안대희 전 대법관",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%88%EB%8C%80%ED%9D%AC%20%EC%A0%84%20%EB%8C%80%EB%B2%95%EA%B4%80",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
+   "keyword": "삼성전자 코딩 인증시험 폐지",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%BD%94%EB%94%A9%20%EC%9D%B8%EC%A6%9D%EC%8B%9C%ED%97%98%20%ED%8F%90%EC%A7%80",
+   "news_title": "코딩 잘하면 연 600만원 받았는데…삼성전자, 인증시험 폐지",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/014/0005625118?ntype=RANKING"
   },
   {
    "rank": 5,
-   "keyword": "장흥 삼남매 화재",
+   "keyword": "우크라이나 미사일 러시아 타격",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%ED%9D%A5%20%EC%82%BC%EB%82%A8%EB%A7%A4%20%ED%99%94%EC%9E%AC",
-   "news_title": "‘성탄절 화재 비극’ 삼남매, 보험금도 못타…장흥군, 유족 지원 나서",
-   "news_source": "매일경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fZnJ0ekVicjRGVkZHTERxZU1KRTdhVTlvdnlIc3VBWU5YZTI0TG1qSmZlOWdaRUVkeFhJSzNLZmZkMnFsdEtJZnhJTDlmTmprMTVuMQ?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EB%AF%B8%EC%82%AC%EC%9D%BC%20%EB%9F%AC%EC%8B%9C%EC%95%84%20%ED%83%80%EA%B2%A9",
+   "news_title": "젤렌스키 \"우크라산 미사일만으로 러시아 본토 첫 타격\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aSnRTZm5xZHZ0RnM3QVkwX2RYanhQSXExLWZmd0pvY1o0NTJwa3ZtVUQtcmcxd19qNDBhdlRZUVRPd0FrNmxLWW1uWGtkN3V0WXlsSGZfaWtEVDTSAWBBVV95cUxQS29hakVwRkU1SmY2MDlOTXlyc1VWVVBJdF9Sd1pXOXVWZ09CVkhDUE9oX2FaUEpRb1JFeG1tcElyNVVQcGMzeTBacVFsRVBhamtBWDRfemFkdE5BYnVqeHg?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "한국 핵잠수함 건조",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%20%ED%95%B5%EC%9E%A0%EC%88%98%ED%95%A8%20%EA%B1%B4%EC%A1%B0",
-   "news_title": "한국 핵잠수함 건조 착수에 中 강한 경계 “군사 명분 없어”",
-   "news_source": "서울신문",
-   "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tOFA3SlJjT3VJazR2aUZQa2R6UmlrcmxZdUdwZ1dzMlJTa3FCZ3cycUFzQWhVNl9aRDdzZmZVNkl6OHBMRW10OUEzV2xYZzBfVFhua3hCMGl5TDgyR0dwd3hWSWx3YXktUnJieldObGo1TXloNXVJ?oc=5"
+   "keyword": "일본 폭설 및 홋카이도 냉기",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%B3%B8%20%ED%8F%AD%EC%84%A4%20%EB%B0%8F%20%ED%99%8B%EC%B9%B4%EC%9D%B4%EB%8F%84%20%EB%83%89%EA%B8%B0",
+   "news_title": "일본 상공 덮쳤다, 영하 39도 최강 냉기…110㎝ 폭설 홋카이도",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWVaYTdtZGZ5VnYySG5YWnhpeTVEX2V4dC0xdlRpVkFuSXZId3FnblBoX2JVTC10dGp2S2ZUcHE4NnY4TS1HbjlXVy1lOTZUMElVcTIyOEpUa0dDYWhKZ2s0OGkxOHk4eHp6ZHZFXzlaSUV6c3J4bDNUSmk4eHpZVl93?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "삼성전자 협력사 해킹",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%ED%98%91%EB%A0%A5%EC%82%AC%20%ED%95%B4%ED%82%B9",
-   "news_title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/028/0002838692?ntype=RANKING"
+   "keyword": "트럼프 쿠바 군사행동 논란",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BF%A0%EB%B0%94%20%EA%B5%B0%EC%82%AC%ED%96%89%EB%8F%99%20%EB%85%BC%EB%9E%80",
+   "news_title": "\"쿠바 공격, 마가도 반대…밴스·루비오도 셈법 복잡\"",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1laW1WVHVrNXBiakhjbTNpOGdmZG9YMVJidm9nUXB4eHlkcEJZaTZBNTNtREZzNWt3UjBhWkwyaWZNY09DX0QwSnM4SFM4Tl83dzVvY2pFcGM5dkljR1ZFRVFmMjk4ZkE?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "삼성전자 배당금 지급",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%B0%B0%EB%8B%B9%EA%B8%88%20%EC%A7%80%EA%B8%89",
-   "news_title": "\"삼성전자 1000주면 580만 원?\"… 작년의 10배 '역대급 배당', 내일 놓치면 끝이다",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/014/0005624989?ntype=RANKING"
+   "keyword": "김영희 KBS 연예대상 대상",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%98%81%ED%9D%AC%20KBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81%20%EB%8C%80%EC%83%81",
+   "news_title": "‘말자쇼’ 김영희, 대상 호명에 오열 “누구보다 나를 미워했는데..”[2026 KBS 연예대상]",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMkkzenZqdW5RRmRtd2p0dlhnNExIcUVnZlNNZU9IaEhMd0JWb2pXQW8zZ1RjaUJDLUI5amxpMjVER0RORG9MdlFlVFR3T2lrSU1KbW5JRjVwNzVyUzU3ci13QUwtSklrYU1EUzBMbVNJMGtqZ0hFQnU5cTVyTzZHZ21FaktLUFB0RDNyWG43TQ?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "우유팩 분리배출 변경",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%9A%B0%EC%9C%A0%ED%8C%A9%20%EB%B6%84%EB%A6%AC%EB%B0%B0%EC%B6%9C%20%EB%B3%80%EA%B2%BD",
-   "news_title": "우유팩, 새해부터 따로 배출해야…납작하게만 해도 된다",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/028/0002838680?ntype=RANKING"
+   "keyword": "아르헨티나 연어 트럭 약탈",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EB%A5%B4%ED%97%A8%ED%8B%B0%EB%82%98%20%EC%97%B0%EC%96%B4%20%ED%8A%B8%EB%9F%AD%20%EC%95%BD%ED%83%88",
+   "news_title": "아르헨서 연어 24t 실은 트럭 전복…주민 500여명 몰려 약탈",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84R0pRaFFwTmFfZUw0eWt3NVJMTk9aSkVuUnhkVFhwMUFWaDNsNWV0NG9YWkxJNE5RTFVCbXdjWUhnT2lVSEhNcS1VQnpKSnoyQVh6UlZOQVcwZEXSAWBBVV95cUxQZnZBaDBaQ2FDRGNLSkZfRmJxQnBiVlpURnI2UmNPeU1JaDFicV9KY01KT0F1bUlSd3p3VG9OeXcxTEZPcFFTODU0ekNEMDY2aE5xdDI5WXlNWjFOU1J2M3U?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "아이유 정규6집 티저",
+   "keyword": "이상순 미주신경 기능 저하",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20%EC%A0%95%EA%B7%9C6%EC%A7%91%20%ED%8B%B0%EC%A0%80",
-   "news_title": "아이유 정규 6집 타이틀 'Good girl recipe' MV 티저",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4445391185"
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%83%81%EC%88%9C%20%EB%AF%B8%EC%A3%BC%EC%8B%A0%EA%B2%BD%20%EA%B8%B0%EB%8A%A5%20%EC%A0%80%ED%95%98",
+   "news_title": "\"효리도 너무 놀랐다\" 이상순, 미주신경 기능 저하 겪은 뒤 근황 [헬스톡]",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/014/0005625110?ntype=RANKING"
   }
  ],
- "community": [
-  {
-   "rank": 7,
-   "title": "1인당 40은 좀 그래도 20까지는 좋은 식당 갈만하죠",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612280120833408&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  }
- ],
+ "community": [],
  "counts": {
   "deals": 23,
   "trends": 10,
-  "community": 1
+  "community": 0
  },
- "digest": "b12033bc259bf5d54926803b5d5209b11a851fccff5a4d12abc32c5e3851cbc0"
+ "digest": "053056f83c7e88048d6cbe02871bdf2d2e65aac218c807bca02b3c4c57e7d4db"
 }
