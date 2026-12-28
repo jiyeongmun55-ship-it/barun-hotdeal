@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T00:51:50+09:00",
- "updated_label": "12월 29일 00:51",
+ "updated_at": "2026-12-29T01:53:57+09:00",
+ "updated_label": "12월 29일 01:53",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -527,129 +527,108 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "미국 쿠바 공습",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5",
-   "news_title": "미 “F-35 등 폭탄 32발 투하”…쿠바 봉쇄 11개월 만에 공습",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xOXVxR3VDYk0xaEh5cGQxeGwzbGlCNHJlOTZaU1ZQejN4T01QVzMyeEltaER3TzZWdnktWlpIbE5JM05PZFdRRVhiTWVLUjFXc1BiVWNhWUdHZllWekVRQWx2TUtyNUd2MUdrVWExaw?oc=5"
+   "keyword": "삼성전자 목표가 하락",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AA%A9%ED%91%9C%EA%B0%80%20%ED%95%98%EB%9D%BD",
+   "news_title": "\"반도체 부족하다더니 이젠 아니라고?\"…삼성전자 목표가 낮춘 증권사",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/018/0006431430?ntype=RANKING"
   },
   {
    "rank": 2,
-   "keyword": "관세냥이 남편 부정행위",
+   "keyword": "헌재 조희대 탄핵 심판",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B4%80%EC%84%B8%EB%83%A5%EC%9D%B4%20%EB%82%A8%ED%8E%B8%20%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84",
-   "news_title": "[단독] ‘커닝 부부’였나… ‘관세냥이’ 의혹 여성, 남편도 부정행위 적발",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/005/0001893890?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%ED%97%8C%EC%9E%AC%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EC%8B%AC%ED%8C%90",
+   "news_title": "헌재, 조희대 탄핵 사건 “김상환·오영준 회피 안해...재판관 9인 체제로 심리”",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5za0hQY2UwclVUc0xDQ1oteUEzMnViUnNSekhlLTFwTnl2amtCOE05a3hCYTJjcURXLXdMOWdXM2dEaVBaWUpJQWpKMElkZ3FuR0hfUjB5RWh1d9IBX0FVX3lxTFBwWXNHY2xkc0ktRVVwV3ZjZ2FFTFJmNFExRENVdWRoUGg0Y2dyN3dVZElZcWYzcmg5WFlTdWw2eVVmYktDdl91VXVleWdocDJHYnpMX2lSV1JvRkRpczlJ?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "대법원장 탄핵 규탄 학생총회",
+   "keyword": "대법원장 탄핵 대학생 시위",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C",
-   "news_title": "카이스트, 조희대 탄핵 규탄 결의안 가결... 846명 중 94.2% 찬성",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUHltcmZNVHlOcS0yV3hURkQtRWpBMWR3Zm9qRFRjVklpUzBmY2R5cVZ1b2VLOEt3bFN2Q1pBQVFrRjR2R3hCMllxQUszOWFLcEVseE5lT0FuUlpPbHF5ZU5STGdzRFlQN0RFZlZrWkIzWi1jR2xlSHBpcEcwN1RPZTdGTm4tZw?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EB%8C%80%ED%95%99%EC%83%9D%20%EC%8B%9C%EC%9C%84",
+   "news_title": "국회 간 대학생들 “집권당 오판보다 수정능력 상실 더 위험”",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QZnQ2M3E5X1RaRldBb0E2djlHMjEyYTMzbFZ5ZGZGVTV5NkVWckoxY1cwYXZRWFhfTm5iUHQyZ01uaUFHWTY1UXkwQVhvVlJ4VTNaR3V6S2VlU3lPN2VfdUNtbmZTSThjR2tfdm9sdlpwYjRm?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "경주 공무원 캄보디아 구금",
+   "keyword": "김민석 윤리심판원 기각",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B2%BD%EC%A3%BC%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84%20%EA%B5%AC%EA%B8%88",
-   "news_title": "경주시, 공무원 구금 알고도 10여일간 '쉬쉬'…사태 감추려 했나",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxdV9mQmZUWTgyXy1KbmtsZXZBTFNfcng4SkJIWmpNUTdWVG8tSGF1M0NPTHc4RVMyZS1FSWgxSVIzSktKaFVGdlNSc2pzUDRaU1dhaUF5UjI1VmvSAWBBVV95cUxPUlhCZXNRejNCbDl2TEM3NDdiLUhYbVRQcktGcXpUN3dESDl1UE0yX3hYQ0Z6Wkc4Z0RsTTByd3lPX1lIWjk0dC1lSnFSOTZodFpRUzVkR19OSTFFdkhtQmk?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "금융기관 지방 이전 반발",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EA%B8%88%EC%9C%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%B0%9C",
-   "news_title": "예금보험공사 노조 \"신입 35명 중 8명이 입사 포기‥한은 등 6개 기관 노조와 연대\"",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1MVBVVVlnSzBwUlZ0RG5YdGFqNmtndmx2QVVweXVkbjZHY0p2MU5JV3U4ejBqMlN1MFA1MzIzRWs3TFE2SXF1Ry1xbkp5Q3hmZURkS3gxSGZvVDBKa1FDV1piWkFYWUVVT0xwY3FzVzgtcjdRbXfSAXZBVV95cUxOV2U0U2g3QWZ4eWM4MGdDd0llcVBmWEVWRGNtcTA2TTEwUEs0QkUzeXVReXB0ODhMLU44YWdKamZMRkdMTmRpU0JsUmFtX2Rsb01KSTlPUm41cjQ0T1J4eGtscDVmTlAzWE5QcjQxMjZxbjZWWWl3?oc=5"
-  },
-  {
-   "rank": 6,
-   "keyword": "달 착륙 우주 탐사",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EB%8B%AC%20%EC%B0%A9%EB%A5%99%20%EC%9A%B0%EC%A3%BC%20%ED%83%90%EC%82%AC",
-   "news_title": "달 착륙",
-   "news_source": "주간경향",
-   "news_url": "https://weekly.khan.co.kr/article/202612281611001"
-  },
-  {
-   "rank": 7,
-   "keyword": "카카오 플랫폼 정책",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%B9%B4%EC%B9%B4%EC%98%A4%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20%EC%A0%95%EC%B1%85",
-   "news_title": "카카오",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261227029200017"
-  },
-  {
-   "rank": 8,
-   "keyword": "김민석 징계 기각 논란",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AF%BC%EC%84%9D%20%EC%A7%95%EA%B3%84%20%EA%B8%B0%EA%B0%81%20%EB%85%BC%EB%9E%80",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AF%BC%EC%84%9D%20%EC%9C%A4%EB%A6%AC%EC%8B%AC%ED%8C%90%EC%9B%90%20%EA%B8%B0%EA%B0%81",
    "news_title": "김민석 “탄핵 기각, 거취와 무관”…철회 주장엔 징계 경고",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUEE1dnVJc2VXal8wNWRDU2k4WjNiZEo3UzNPblhtTWUwWnFlUER0TWM1c2laeGJ4RWpsb0htM3JDRUt1YWZRNjRLR05iUTIzWkZiVnNyV3c0eC1tMXJBMXNxN3NDSW1wYXc?oc=5"
   },
   {
-   "rank": 9,
-   "keyword": "초등학교 노로바이러스 확산",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90%20%EB%85%B8%EB%A1%9C%EB%B0%94%EC%9D%B4%EB%9F%AC%EC%8A%A4%20%ED%99%95%EC%82%B0",
-   "news_title": "[단독] 초등학교 집단 감염‥노로바이러스 급속 확산",
+   "rank": 5,
+   "keyword": "미국 쿠바 공습",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5",
+   "news_title": "미국, 2026년 쿠바 압박 강화…외교 채널은 유지",
+   "news_source": "VOA 한국어 홈페이지",
+   "news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yTm8xaWMyNGVXOVAwcmtDYzl5NzVqWTNkTDRFcUVrY1NCV212TWFHSjl3bGZZT3pMaGo3NXF2cU1xQ0Q0N2w1YXRBY3JrSTR60gFTQVVfeXFMUHFYQVREMmVmV3E5RGNyOXlYclRuOHVlRHZtZUVfNFA4SWRSc3dQUHZaaWo1TURpYURWWEx5cEpXRG5vU0N1RWhSd2Z3TGhzV2JxQWM?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "경주시 공무원 캄보디아 구금",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B2%BD%EC%A3%BC%EC%8B%9C%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84%20%EA%B5%AC%EA%B8%88",
+   "news_title": "경주시, 공무원 구금 알고도 10여일간 '쉬쉬'…사태 감추려 했나",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxdV9mQmZUWTgyXy1KbmtsZXZBTFNfcng4SkJIWmpNUTdWVG8tSGF1M0NPTHc4RVMyZS1FSWgxSVIzSktKaFVGdlNSc2pzUDRaU1dhaUF5UjI1VmvSAWBBVV95cUxPUlhCZXNRejNCbDl2TEM3NDdiLUhYbVRQcktGcXpUN3dESDl1UE0yX3hYQ0Z6Wkc4Z0RsTTByd3lPX1lIWjk0dC1lSnFSOTZodFpRUzVkR19OSTFFdkhtQmk?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "관세냥이 부부 부정행위 의혹",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B4%80%EC%84%B8%EB%83%A5%EC%9D%B4%20%EB%B6%80%EB%B6%80%20%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84%20%EC%9D%98%ED%98%B9",
+   "news_title": "‘부부가 AI 커닝을?’…‘관세냥이女’ 남편도 부정행위 의혹",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/214/0001544916?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/016/0002742532?ntype=RANKING"
+  },
+  {
+   "rank": 8,
+   "keyword": "겨울철 계절 밈과 일상",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EA%B2%A8%EC%9A%B8%EC%B2%A0%20%EA%B3%84%EC%A0%88%20%EB%B0%88%EA%B3%BC%20%EC%9D%BC%EC%83%81",
+   "news_title": "원덬이 만든 눈사람 자랑",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4445888587"
+  },
+  {
+   "rank": 9,
+   "keyword": "롯데그룹 현황",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%A1%AF%EB%8D%B0%EA%B7%B8%EB%A3%B9%20%ED%98%84%ED%99%A9",
+   "news_title": "롯데그룹",
+   "news_source": "부산일보",
+   "news_url": "https://www.busan.com/view/busan/view.php?code=2026122817333981766"
   },
   {
    "rank": 10,
-   "keyword": "신임 검찰총장 후보 추천",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%8B%A0%EC%9E%84%20%EA%B2%80%EC%B0%B0%EC%B4%9D%EC%9E%A5%20%ED%9B%84%EB%B3%B4%20%EC%B6%94%EC%B2%9C",
-   "news_title": "신임 검찰총장 후보에 이정현·박철우·여운국·성창익",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85dVN1cUtaRXIxaUxLYVUxU0x6YmR2V3U1bXU3bjlLZ3U0WUt2ZEVUUllPbk9VZEVmdm95MW9nWEhabFJoSDJFV3ZDX29tRHV1Q3cxNURycS1zdWM3UGRrN3gxVlMzMzVPOU44bjJQWDd2QQ?oc=5"
+   "keyword": "옥주현 근황",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%98%A5%EC%A3%BC%ED%98%84%20%EA%B7%BC%ED%99%A9",
+   "news_title": "옥주현",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.kbs.co.kr/news/view.do?ncd=8749736"
   }
  ],
  "community": [
   {
-   "rank": 6,
-   "title": "겨울철 되면 무조건 해줘야 하는 국룰 행동.jpg",
-   "category": "생활",
-   "source": "디시인사이드",
-   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=496968&_dcbest=1&page=1"
-  },
-  {
-   "rank": 9,
-   "title": "눈탱이 치려다 딱 걸린 보일러 수리업체 사장",
-   "category": "생활",
-   "source": "인벤",
-   "url": "https://www.inven.co.kr/board/webzine/2097/2768491"
-  },
-  {
-   "rank": 11,
-   "title": "19년지기 찐친구들과 함께한 연말 모임 인증",
+   "rank": 8,
+   "title": "소 혀 먹는 나라",
    "category": "생활",
    "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612290120844547&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 12,
-   "title": "아산 아파트 엘리베이터에서 찾은 따뜻한 나눔",
-   "category": "생활",
-   "source": "보배드림",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058780&vdate="
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612290120844781&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   }
  ],
  "counts": {
   "deals": 27,
   "trends": 10,
-  "community": 4
+  "community": 1
  },
- "digest": "52505e5bc9be57c48a4d57702650d4dd2782296673483cc3bc014bae0eb1abb2"
+ "digest": "49e7f1a3872344b05705166b8f885de8e5ff11033efb86f465fa32711f4514ba"
 }
