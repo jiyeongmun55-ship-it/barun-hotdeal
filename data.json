@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T14:09:34+09:00",
- "updated_label": "12월 28일 14:09",
+ "updated_at": "2026-12-28T16:26:19+09:00",
+ "updated_label": "12월 28일 16:26",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -527,115 +527,100 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "삼성전자 주가 하락",
+   "keyword": "SBS 연예대상 후보",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=SBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81%20%ED%9B%84%EB%B3%B4",
+   "news_title": "'주사이모' 또 전현무 저격…SBS 연예대상 MC 발탁 이어 KBS 수상 소감도 정조준 [Oh!쎈 이슈]",
+   "news_source": "미주중앙일보",
+   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6U3RZaHA1QktJaGY0T2dGcTN2eWtrRlItTE9VajlVZ1V4THEzY1BoVTdaeFlhZGh0MUJiTExXV2V5d3BfSVlQTkM1UGxkcTlTTHphRzRsS3BkZVdTd2xHOHpB?oc=5"
+  },
+  {
+   "rank": 2,
+   "keyword": "삼성전자 목표가 하향",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EC%A3%BC%EA%B0%80%20%ED%95%98%EB%9D%BD",
+   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%EB%AA%A9%ED%91%9C%EA%B0%80%20%ED%95%98%ED%96%A5",
    "news_title": "\"반도체 부족하다더니 이젠 아니라고?\"…삼성전자 목표가 낮춘 증권사",
    "news_source": "네이버 뉴스",
    "news_url": "https://n.news.naver.com/article/018/0006431430?ntype=RANKING"
   },
   {
-   "rank": 2,
-   "keyword": "제프리 힌턴 AI 경고",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%ED%94%84%EB%A6%AC%20%ED%9E%8C%ED%84%B4%20AI%20%EA%B2%BD%EA%B3%A0",
-   "news_title": "'AI 대부' 힌턴 교수 \"내년 AI 분야서 체르노빌급 대재앙 가능성\"",
-   "news_source": "한국일보",
-   "news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0REdpbFBGNEU4bVZBUXdhdHN6Y2FnWGx2a2hSaFVpTmZsYzhnUUxoU1YwbWlmVlB5SmRITVNkT1pJUlVRcWNrYXFPUEE3dWl2aDRsdUhmSUlZSDFuNGRPU2E0S0dfTGhKeVNTdDh30gFzQVVfeXFMT25UNmROZC1KUGYzTlhaZ0RXRDdSeDFXY3c4M0NUVHNXdmxPRW01ZXo5aGl2Z2pKX0NrNkVxcko2WUpwQ0ZfY2RrTkdQNjMtSmtIejlON1lhQlNRUXJtbVBtbEhCcHg0cVQtR0VobmQ0SHRRZw?oc=5"
-  },
-  {
    "rank": 3,
-   "keyword": "경찰 남녀통합공채 논란",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B2%BD%EC%B0%B0%20%EB%82%A8%EB%85%80%ED%86%B5%ED%95%A9%EA%B3%B5%EC%B1%84%20%EB%85%BC%EB%9E%80",
-   "news_title": "순경 공채 여성 합격자 70% 넘자...\"통합채용 재검토해야\"",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4445550036"
+   "keyword": "공정위 쿠팡 조사",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EC%A0%95%EC%9C%84%20%EC%BF%A0%ED%8C%A1%20%EC%A1%B0%EC%82%AC",
+   "news_title": "[단독] 공정위, ‘총수 지정’ 관련 쿠팡 본사 현장조사",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/056/0012321240?ntype=RANKING"
   },
   {
    "rank": 4,
-   "keyword": "성탄절 세 삼매 비극",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%B1%ED%83%84%EC%A0%88%20%EC%84%B8%20%EC%82%BC%EB%A7%A4%20%EB%B9%84%EA%B7%B9",
-   "news_title": "성탄절에 떠난 어린 삼남매…유족 오열 속 마지막 배웅",
-   "news_source": "뉴스1",
-   "news_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JeC1OZkpsZWI5RUZFMkVVdUwwaGZrSEdqTUpqN0VTRVl3VHNabEpKSmlualZ2eWd2OVJMZGpsLTZnd19taC1lM3JXX2YzU3prclNucjhjelVXR1VtTEJ3?oc=5"
+   "keyword": "이삭토스트 이순채 효과",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%82%AD%ED%86%A0%EC%8A%A4%ED%8A%B8%20%EC%9D%B4%EC%88%9C%EC%B1%84%20%ED%9A%A8%EA%B3%BC",
+   "news_title": "'이순채' 효과…이삭토스트 매출 71.5% 급증",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/052/0002452647?ntype=RANKING"
   },
   {
    "rank": 5,
-   "keyword": "조진웅 행보",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%EC%A7%84%EC%9B%85%20%ED%96%89%EB%B3%B4",
-   "news_title": "조진웅",
-   "news_source": "매일경제",
-   "news_url": "https://www.mk.co.kr/news/broadcasting-service/12243862"
+   "keyword": "마약류 유통 투약 검거",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%A7%88%EC%95%BD%EB%A5%98%20%EC%9C%A0%ED%86%B5%20%ED%88%AC%EC%95%BD%20%EA%B2%80%EA%B1%B0",
+   "news_title": "유명 래퍼에 인방 BJ까지 걸렸다···강남·이태원 클럽서 마약류 유통·투약한 71명 검거",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDUjBCVDhQUndDaTJyVTluV19lcEt3LW9yeG1UZ3RIYjBmQVZ5VjlSdUZvak1sMS01UndScFpPZHYwQl85b1U3WUZac3BqbGI5b3VhWUR5WEg1d9IBX0FVX3lxTE1SaDBtTjIzcm9XWm9aVWlpZXpmMTFGeWNmeU9VWDJNTVNVNWY5ellHczlweTA4LWxUR2JWTWFCd1JBNWJFRFFrSENhd0czQk40ZjB0cWd3LTRxT2Y5b0cw?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "방시혁 하이브 의장 소환",
+   "keyword": "주민등록증 유효기간 도입",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%A9%EC%8B%9C%ED%98%81%20%ED%95%98%EC%9D%B4%EB%B8%8C%20%EC%9D%98%EC%9E%A5%20%EC%86%8C%ED%99%98",
-   "news_title": "공소청, 방시혁 하이브 의장 소환 조사…‘사기적 부정거래’ 혐의",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kYzZkaXJpMU5FdGV4elVRN3dfS011SVcwR3BFcDhFZ0tkTFplbURXSU1wYkpfaV93M3JGRmpXMnJSY25GZ1g4T2p4LS12enBvdkNmcWp1aWRVRDJ0NnpkUmNtTy10YXhZSFFqWlhvYmJWQQ?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EC%A6%9D%20%EC%9C%A0%ED%9A%A8%EA%B8%B0%EA%B0%84%20%EB%8F%84%EC%9E%85",
+   "news_title": "[단독] 정부, 실물 주민등록증 유효기간 도입 검토…단계별 추진전략 마련 [주민등록증도 유효기간 생기나]",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4445581368"
   },
   {
    "rank": 7,
-   "keyword": "스토킹 고위험군 피습",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%8A%A4%ED%86%A0%ED%82%B9%20%EA%B3%A0%EC%9C%84%ED%97%98%EA%B5%B0%20%ED%94%BC%EC%8A%B5",
-   "news_title": "[단독] 이사하고 경호원까지 붙였는데… 스토킹 ‘고위험군’ 여성 결국 흉기 피습",
-   "news_source": "세계일보",
-   "news_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00M2NIVFE4dUVnWWNiaGZNZHFvSGlIOWFpcjlOWFFURW5GdDQ1YVV1TllyaENVc0VNWnpvTEJ0VXdycDJJMmZBVUZGUEt6QnVoSWJ4b3k0VTQ?oc=5"
+   "keyword": "코스피 하락 바이오 강세",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%20%EB%B0%94%EC%9D%B4%EC%98%A4%20%EA%B0%95%EC%84%B8",
+   "news_title": "코스피 1%대 하락…코스닥은 바이오.로봇주 강세",
+   "news_source": "매일경제 마켓",
+   "news_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93RUVaSTRwcUNLbHA0aWxMREtXbW9MZ2FRUlc4U3hxRjNsazZfQzVWVzVDYTVDUWxmZWpRck9RbmZBTzhrZkhLckJaMEI0akVKNkE?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "우크라이나 미사일 타격",
+   "keyword": "수서 주차장 공포 사건",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EB%AF%B8%EC%82%AC%EC%9D%BC%20%ED%83%80%EA%B2%A9",
+   "link": "https://search.naver.com/search.naver?query=%EC%88%98%EC%84%9C%20%EC%A3%BC%EC%B0%A8%EC%9E%A5%20%EA%B3%B5%ED%8F%AC%20%EC%82%AC%EA%B1%B4",
+   "news_title": "끼어들기 안 받아줬다가‥지하주차장서 3시간 '공포'",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/214/0001544709?ntype=RANKING"
+  },
+  {
+   "rank": 9,
+   "keyword": "스위치2 링피트 호환",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%8A%A4%EC%9C%84%EC%B9%982%20%EB%A7%81%ED%94%BC%ED%8A%B8%20%ED%98%B8%ED%99%98",
+   "news_title": "스위치 2로 링 피트 하려면 옛 조이콘이 필요하다…새해 운동 게임 10종 준비물",
+   "news_source": "게임인",
+   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ITnFxVlJOVEVpZEtVX2p3aUhZOUxpTEVzMmtYYmtPWGM4cTVfQU5HZUhBQ05hMmNjMVBGSWtqSUppS3h5RVFBQnpzX3Q5ZFE0c1BTZXZ6cVFzbk1wYTlOeTg0TEJ2dk5iQXc?oc=5"
+  },
+  {
+   "rank": 10,
+   "keyword": "우크라이나 미사일 공격",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EB%AF%B8%EC%82%AC%EC%9D%BC%20%EA%B3%B5%EA%B2%A9",
    "news_title": "우크라, 자국산 미사일 4종 ‘섞어쏘기’로 러 공장 타격했다",
    "news_source": "조선일보",
    "news_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdkp4dkxVX0tqU0NKeWhRbUtwUDhpMk9SSThEMTZMbkkzOTJoa2RkRjREa1JIeWw3QUFESjVJbFZnN1dWWmxMc3dvc1VxTDRKNFpGd1laR1pOYktCWHFKUG5oOEFjZzJmNGxXTk9sb3BNSXFpNm5aSVRVTEVib3cybmplMHZzUUl0Vm02TjFWN3dpTmpfa0Fsc1BtVmt6Zw?oc=5"
-  },
-  {
-   "rank": 9,
-   "keyword": "제니 562평 빌딩",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EB%8B%88%20562%ED%8F%89%20%EB%B9%8C%EB%94%A9",
-   "news_title": "200억에 산 대사관 싹 밀었다…제니, 562평 빌딩 짓는다",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/018/0006431319?ntype=RANKING"
-  },
-  {
-   "rank": 10,
-   "keyword": "탑 나나 열애",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%83%91%20%EB%82%98%EB%82%98%20%EC%97%B4%EC%95%A0",
-   "news_title": "‘공개 열애’ 탑♥나나, 반려견 안고 크리스마스 데이트",
-   "news_source": "매일경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rSE5mOUlGcGhIbkJ1d1otTDlYcEx3SzBCbVFzc1VpNEZ6bkJxT18tcjFwcGNvT0tVR3dqYXFrRkk2bHViLXNzeXp5aGpyX2RsWS0xUVhLYUI?oc=5"
   }
  ],
- "community": [
-  {
-   "rank": 9,
-   "title": "국밥 영수증에 군인 엄마들 글썽인 이유",
-   "category": "생활",
-   "source": "더쿠",
-   "url": "https://theqoo.net/hot/4445550442"
-  },
-  {
-   "rank": 10,
-   "title": "아까 지나가다 봤는데 bmw x1 이쁘네요",
-   "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612280120837140&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  }
- ],
+ "community": [],
  "counts": {
   "deals": 27,
   "trends": 10,
-  "community": 2
+  "community": 0
  },
- "digest": "c14bab88870e6d12d6e8ff0f75d8c9f325b6df6638c081bc5b285f5fed9d9cad"
+ "digest": "b9af2589a466b28095538d181e3c13fc76c7c2c5216da1e5428cb558177c174a"
 }
