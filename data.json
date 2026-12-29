@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T16:20:09+09:00",
- "updated_label": "12월 29일 16:20",
+ "updated_at": "2026-12-29T17:56:47+09:00",
+ "updated_label": "12월 29일 17:56",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -508,100 +508,108 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "공공기관",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80",
-   "news_title": "이 대통령 \"행정·공공기관 이전, 지방 경제·산업 기반 구축에 정부 역량 총집중\"",
-   "news_source": "대한민국 정책브리핑",
-   "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAybWljQUNkdV9IWldlWWR6UnRMMG1Udm53aHBZS3hqYkhWTWgyc2dPeXFfcmlTV3ZDVUpNWGVyYWl5bVBNMjRDNDFIQ2VQRHIzQk5Wb1ZsSkFiSm9DZV8xRlVpT2VUbWRmQ0owOA?oc=5"
+   "keyword": "승헌쓰 명예훼손 논란",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%8A%B9%ED%97%8C%EC%93%B0%20%EB%AA%85%EC%98%88%ED%9B%BC%EC%86%90%20%EB%85%BC%EB%9E%80",
+   "news_title": "[기갤] 유튜버 승헌쓰 논란 타임라인 정리",
+   "news_source": "디시인사이드",
+   "news_url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497407&_dcbest=1&page=1"
   },
   {
    "rank": 2,
-   "keyword": "홈플러스 MBK 기소 7명 제외 김병주",
+   "keyword": "트럼프 쿠바 공습",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%99%88%ED%94%8C%EB%9F%AC%EC%8A%A4%20MBK%20%EA%B8%B0%EC%86%8C%207%EB%AA%85%20%EC%A0%9C%EC%99%B8%20%EA%B9%80%EB%B3%91%EC%A3%BC",
-   "news_title": "[속보] 공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5",
+   "news_title": "美 쿠바 공습에 국제사회 비판 고조… 동맹국들은 온도차",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ015MVJPWW1ELUZld01pZUhOSzBzRXRmNG1VMWN2RjFNZHRXcERhWnl6aU0ySzc5MFhIS05La1R4YkNKVHY4ZnB3VFhlNk9DeE44UmVMSzRfdVQ2b09kaG8tN0RqbndNWDRJdHAzbWVHcVV0TWZBT1R2UGx1SVdDSWtUY0ZweUtXRGllOXhuTWhkaVp2MXZlWDlOcjRHZw?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "유리지갑 소득세 개편",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%EB%A6%AC%EC%A7%80%EA%B0%91%20%EC%86%8C%EB%93%9D%EC%84%B8%20%EA%B0%9C%ED%8E%B8",
+   "news_title": "‘유리지갑’ 세 부담 줄인다…정부 “소득세 과표, 2년마다 물가 반영”",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzZ2FhQmVMc0tiODViU3VPRGh0SlFSYUpFVEU2Smt1dHlvUjVqQm9Jc3N0RlI3QkMxQW1OblB1ZC11ZmpfX1B2YVp1WXBNWlNQY2lfY25ZdnFRaEhUam5jNElUbjk5OXl2NDRj?oc=5"
+  },
+  {
+   "rank": 4,
+   "keyword": "조희대 탄핵 심판",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EC%8B%AC%ED%8C%90",
+   "news_title": "[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkw5VFlrX2EyR2JBUTdQMkNDSkR6Vloxdm0zLVNQd3hjQzBYU1J5NXhoN3B0MHhOQjljMENMbnQ0dHBKMVoxeUMtOGFJYS15N2tZQXFvM19tRElfNU5YdTI5WkhnNTU1Z2x6ZkN2d0lzcGM1NWtnZDJWWm5nbjB1MXlaRXRTVkk?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "노현정 20년만 복귀",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%85%B8%ED%98%84%EC%A0%95%2020%EB%85%84%EB%A7%8C%20%EB%B3%B5%EA%B7%80",
+   "news_title": "‘현대家 며느리’ 노현정, 은퇴 20년 만 전격 복귀…유튜버 된다",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0ZuNDNqbmw4QWo0NXZVQnRTeWtrcmNqNTZiejF0VUxBMk1hTGVBb1FONDVoQThULXBmdkpFTVZiZExpU1E4TEFqci1waVl1WlpFUk52SlhUX0ZseGVKTFROZnRJclBCY0huWm40dHg0VkYyZ191blVnOVZWVWpNQW1lYmZEd3RIY3Q5a2R2MA?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "백종원 레시피 신메뉴",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%B1%EC%A2%85%EC%9B%90%20%EB%A0%88%EC%8B%9C%ED%94%BC%20%EC%8B%A0%EB%A9%94%EB%89%B4",
+   "news_title": "[백갤] 백종원이 꿈에서 본 레시피 “간장 양념 삼겹살”",
+   "news_source": "디시인사이드",
+   "news_url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497410&_dcbest=1&page=1"
+  },
+  {
+   "rank": 7,
+   "keyword": "대출 규제 부의 대물림",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EC%B6%9C%20%EA%B7%9C%EC%A0%9C%20%EB%B6%80%EC%9D%98%20%EB%8C%80%EB%AC%BC%EB%A6%BC",
+   "news_title": "[단독] 대출 규제가 만든 ‘부의 대물림’…서울 2030 집주인 60% ‘부모 찬스’",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/028/0002839045?ntype=RANKING"
+  },
+  {
+   "rank": 8,
+   "keyword": "송일국 삼둥이 폭풍성장",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%86%A1%EC%9D%BC%EA%B5%AD%20%EC%82%BC%EB%91%A5%EC%9D%B4%20%ED%8F%AD%ED%92%8D%EC%84%B1%EC%9E%A5",
+   "news_title": "송일국子 삼둥이, 키 더컸다고? 중2에 '188cm' 충격 근황..\"父 옷 같이입어\"",
+   "news_source": "미주중앙일보",
+   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KdjkzUUNJamNmbFlvNE1jVllxWFlzeEtrZ2RacDRZLTUwRVpBQzlFSmZOMFBFWlBfNjJBLURlaTRzQ19zdkxqZ01rUFQ1YnBBZ0c5azg5SGlpaXdFdXBJallB?oc=5"
+  },
+  {
+   "rank": 9,
+   "keyword": "홈플러스 사태 MBK",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%99%88%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EC%82%AC%ED%83%9C%20MBK",
+   "news_title": "공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소",
    "news_source": "MBC 뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82T2wzbW9Pbkg0RVFLcGxQcDREcE9obVFGYnJQS25NMHRXVlpSdndDMnp1ZkZDajlOTEhfS0pOdzd4M0VRLVhfSG5kbnhVYXZKUlNwTWFCUGJKMEtIb2dyVnZTWkptQkhmeGlwRlNVTWQtdUdKVkx2RNIBeEFVX3lxTE9nYklpNk11ZUROSDNUUVdpOTdXelpSV3JuanBJeG5xT21ZNG9KNU9JVmllMUQ2VDdPaFpaZENON3U1NnJWQ3YydldUZFpqc3NVaUVkLWMyX1ZweW9iaHhvZ1BvZzNNa2xNLVNJVGhhbFVaWDJTMWpyaw?oc=5"
   },
   {
-   "rank": 3,
-   "keyword": "이재명 가짜뉴스 대응 지시",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EA%B0%80%EC%A7%9C%EB%89%B4%EC%8A%A4%20%EB%8C%80%EC%9D%91%20%EC%A7%80%EC%8B%9C",
-   "news_title": "李, 한준호에 가짜뉴스 대응 맡겨… \"좀 챙겨보실랍니까\"",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObzZyMk45cjNtOW9yTTlyX1owbk5IZ1JQME5WdjNzR28zWWdBalVub1E2Uk41bDVCX284VzMyWTB2MVprbFNPaG1LVFpkblVTejdmdndpeU16ZV9aa1lWUUFpSl9GT2xBb2lTRy1VZzFJVDQzWGpKRjRPRHltN05yWEZ2VTlieVNSZ2EtSkdOOWQ?oc=5"
-  },
-  {
-   "rank": 4,
-   "keyword": "“이 맛있는 걸 한국인들만 먹었어?” 美서",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%E2%80%9C%EC%9D%B4%20%EB%A7%9B%EC%9E%88%EB%8A%94%20%EA%B1%B8%20%ED%95%9C%EA%B5%AD%EC%9D%B8%EB%93%A4%EB%A7%8C%20%EB%A8%B9%EC%97%88%EC%96%B4%3F%E2%80%9D%20%E7%BE%8E%EC%84%9C",
-   "news_title": "“이 맛있는 걸 한국인들만 먹었어?” 美서 난리 나더니…수출 대박 터졌다는 ‘이것’",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/011/0004697479?ntype=RANKING"
-  },
-  {
-   "rank": 5,
-   "keyword": "국회 본회의 통과",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B5%AD%ED%9A%8C%20%EB%B3%B8%ED%9A%8C%EC%9D%98%20%ED%86%B5%EA%B3%BC",
-   "news_title": "[속보] 청해·아크·동명·한빛부대 파견연장 동의안, 국회 본회의 통과",
-   "news_source": "SBS",
-   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914681&plink=RSSLINK&cooper=RSSREADER"
-  },
-  {
-   "rank": 6,
-   "keyword": "조희대 대법원장 변론 준비",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%EB%B3%80%EB%A1%A0%20%EC%A4%80%EB%B9%84",
-   "news_title": "[속보]국회 “실체적 진실 규명” vs 조희대 측 “변론 전 각하”…곧 탄핵심판 시작",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FMG0zS2xqcWhoTzFpWThwM3MzWVRzWWVqWjBBQWJBT015NEhJUDU5NUpVRGE2Wng5WGFwTFk1Q3ZWOVlhb0kyS18xY2NxRXYzaVZtbTJfZl9QUQ?oc=5"
-  },
-  {
-   "rank": 7,
-   "keyword": "카카오클라우드도 뚫렸다‥개인·접속인증 정보 유출",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EB%8F%84%20%EB%9A%AB%EB%A0%B8%EB%8B%A4%E2%80%A5%EA%B0%9C%EC%9D%B8%C2%B7%EC%A0%91%EC%86%8D%EC%9D%B8%EC%A6%9D%20%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
-   "news_title": "카카오클라우드도 뚫렸다‥개인·접속인증 정보 유출",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81TFNabWhKam16OWdPWDAwZi1ZVm80MUJMa2tmVGc1ME11R0xXN0c3R0JNT0xGR1FoaXdIc3ZLUUhYYWQyZHJhUm1MRmhWaG1icC1PQUMzZ09saFNSUlRQOFpyV3h3V3ViM3J5WmpkdWpQRnJPamfSAXZBVV95cUxPcnVpdnRpVGVDZzdZallzX0RPdDZPWlF2VkxhMWJNWTRaVjlHUjJ3MXpUQ0MybUJ1QXdNRkVXSGRRdjdSakxnakRRb2xPQlItTmtjODRJVzlrNk9NamdzZkVxWnJ6c3VJMWZlaTkzdGJ5WXVuQTB3?oc=5"
-  },
-  {
-   "rank": 8,
-   "keyword": "[속보] 국힘, 파병안·민생법안 3건 필버",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%5B%EC%86%8D%EB%B3%B4%5D%20%EA%B5%AD%ED%9E%98%2C%20%ED%8C%8C%EB%B3%91%EC%95%88%C2%B7%EB%AF%BC%EC%83%9D%EB%B2%95%EC%95%88%203%EA%B1%B4%20%ED%95%84%EB%B2%84",
-   "news_title": "[속보] 국힘, 파병안·민생법안 3건 필버 않기로...\"민생 고려\"",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM0RLUnJGdWVMVVdQTU16TGZjU2NJdU50eVlFT2hzLVo2RlBRRkdkakwzd2FEX3ZpdFY3enBOUEhTNkNIY3FfeHpQX0RpUXJLY3hvXzdNMS1scEc4MGI4Mm9oX0o4YUFkMjBIeGliWnJyUzhJdE9LYVlEdjBmdk5XRy04NGtjdw?oc=5"
-  },
-  {
-   "rank": 9,
-   "keyword": "“탄핵 반대 집회 나가는 학생 파악해달라",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%E2%80%9C%ED%83%84%ED%95%B5%20%EB%B0%98%EB%8C%80%20%EC%A7%91%ED%9A%8C%20%EB%82%98%EA%B0%80%EB%8A%94%20%ED%95%99%EC%83%9D%20%ED%8C%8C%EC%95%85%ED%95%B4%EB%8B%AC%EB%9D%BC",
-   "news_title": "“탄핵 반대 집회 나가는 학생 파악해달라”… 교사 단톡방에 올라온 ‘긴급 협조사항’",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/081/0003713129?ntype=RANKING"
-  },
-  {
    "rank": 10,
-   "keyword": "4년 만에 근로소득세 낮춘다, 소득세 하위",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=4%EB%85%84%20%EB%A7%8C%EC%97%90%20%EA%B7%BC%EB%A1%9C%EC%86%8C%EB%93%9D%EC%84%B8%20%EB%82%AE%EC%B6%98%EB%8B%A4%2C%20%EC%86%8C%EB%93%9D%EC%84%B8%20%ED%95%98%EC%9C%84",
-   "news_title": "4년 만에 근로소득세 낮춘다, 소득세 하위 과표구간 2개 상향",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRU5wb3BaczNzcDJNNGtMQlV6ZmxQcHBnTmtZbnlka1R2M0pMTzR2b0R3ZXZ2Ukt5UGFIWmJ5OGZ5MnZKT09odTRMQ05GZXVEVWhubjk5b3g4dXlBRjRpRjRkQ0JCRXZyQkNiSHEzckVSNlJzSjVaRW9hWTFTRTI5MXBOeV9qS2c1Z1h5OUJB?oc=5"
+   "keyword": "메가커피 손흥민 계약종료",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%A9%94%EA%B0%80%EC%BB%A4%ED%94%BC%20%EC%86%90%ED%9D%A5%EB%AF%BC%20%EA%B3%84%EC%95%BD%EC%A2%85%EB%A3%8C",
+   "news_title": "메가MGC커피, 손흥민과 모델 계약 종료…4년 4개월 동행 마침표",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4446262635"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 8,
+   "title": "주문해놓고 보내지 말아달라…치킨집 돈쭐 난 사연",
+   "category": "생활",
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2768695"
+  }
+ ],
  "counts": {
   "deals": 26,
   "trends": 10,
-  "community": 0
+  "community": 1
  },
- "digest": "d12f07f1220b1b8d8ae0347ce3b838dab43610451f03bcef0edc510c543515c1"
+ "digest": "79128fc8eda10fd8dad225a0bb692f4b87bfd3652b5a9e138db999bb3080cb66"
 }
