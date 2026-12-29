@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T17:56:47+09:00",
- "updated_label": "12월 29일 17:56",
+ "updated_at": "2026-12-29T18:53:24+09:00",
+ "updated_label": "12월 29일 18:53",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -508,108 +508,115 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "승헌쓰 명예훼손 논란",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%8A%B9%ED%97%8C%EC%93%B0%20%EB%AA%85%EC%98%88%ED%9B%BC%EC%86%90%20%EB%85%BC%EB%9E%80",
-   "news_title": "[기갤] 유튜버 승헌쓰 논란 타임라인 정리",
-   "news_source": "디시인사이드",
-   "news_url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497407&_dcbest=1&page=1"
+   "keyword": "조희대 탄핵심판",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%8B%AC%ED%8C%90",
+   "news_title": "헌재, 국회에 “曺탄핵 6개사유 보완”…曺측엔 “李사건 신속심리 이유 밝혀라”",
+   "news_source": "동아일보",
+   "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43N0dwS1RLS291NEs2R19YRmM5aXFlRkEya3pXcDM2TlNtZjAwcmpLZnhCc0tGZ3gyR3VmelBqNnJzcWdjMm1vWEZQbnROTUtpb25PN3FEbFAxdWpzV05DaXdLczVSNWJNdnFOUE04YUs1UWhVbG930gFmQVVfeXFMUFZGLUlTa1lVYko4NV9KYkl2dU01TGlvdUtkWGFWdDJaX0VhU2ZFZlhvcXNKTDhjWFlrUUVIZVlhYkhMYW1WcEVmb2MxZmdSTzI0eTZJZlBWcDBmNVUycWxfb0xHdkN3?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "트럼프 쿠바 공습",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5",
-   "news_title": "美 쿠바 공습에 국제사회 비판 고조… 동맹국들은 온도차",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ015MVJPWW1ELUZld01pZUhOSzBzRXRmNG1VMWN2RjFNZHRXcERhWnl6aU0ySzc5MFhIS05La1R4YkNKVHY4ZnB3VFhlNk9DeE44UmVMSzRfdVQ2b09kaG8tN0RqbndNWDRJdHAzbWVHcVV0TWZBT1R2UGx1SVdDSWtUY0ZweUtXRGllOXhuTWhkaVp2MXZlWDlOcjRHZw?oc=5"
-  },
-  {
-   "rank": 3,
-   "keyword": "유리지갑 소득세 개편",
+   "keyword": "연말정산 소득세",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%EB%A6%AC%EC%A7%80%EA%B0%91%20%EC%86%8C%EB%93%9D%EC%84%B8%20%EA%B0%9C%ED%8E%B8",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0%20%EC%86%8C%EB%93%9D%EC%84%B8",
    "news_title": "‘유리지갑’ 세 부담 줄인다…정부 “소득세 과표, 2년마다 물가 반영”",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzZ2FhQmVMc0tiODViU3VPRGh0SlFSYUpFVEU2Smt1dHlvUjVqQm9Jc3N0RlI3QkMxQW1OblB1ZC11ZmpfX1B2YVp1WXBNWlNQY2lfY25ZdnFRaEhUam5jNElUbjk5OXl2NDRj?oc=5"
   },
   {
-   "rank": 4,
-   "keyword": "조희대 탄핵 심판",
+   "rank": 3,
+   "keyword": "유승민 딸 임용 논란",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EC%8B%AC%ED%8C%90",
-   "news_title": "[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkw5VFlrX2EyR2JBUTdQMkNDSkR6Vloxdm0zLVNQd3hjQzBYU1J5NXhoN3B0MHhOQjljMENMbnQ0dHBKMVoxeUMtOGFJYS15N2tZQXFvM19tRElfNU5YdTI5WkhnNTU1Z2x6ZkN2d0lzcGM1NWtnZDJWWm5nbjB1MXlaRXRTVkk?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%EC%8A%B9%EB%AF%BC%20%EB%94%B8%20%EC%9E%84%EC%9A%A9%20%EB%85%BC%EB%9E%80",
+   "news_title": "[자막뉴스] '유담 임용 규탄' 90.7% 찬성에…\"죄 억지로 만들어\" 유승민 정면 반박",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914949&plink=RSSLINK&cooper=RSSREADER"
+  },
+  {
+   "rank": 4,
+   "keyword": "노현정 근황",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%85%B8%ED%98%84%EC%A0%95%20%EA%B7%BC%ED%99%A9",
+   "news_title": "현대家 결혼 후 방송 떠났던 노현정…20년 만에 '깜짝 행보'",
+   "news_source": "한국경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjVFRpeXZZOEZMYW1nd04wTFdFUkh2M3BNR1NlOFNBRjVibnRwTXJ3SjB2TnAtSU5WZ0ctM1kxY2dTQjN3djNBSWgyYlJtSVVQOXZqcGtKaFYxZw?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "노현정 20년만 복귀",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%85%B8%ED%98%84%EC%A0%95%2020%EB%85%84%EB%A7%8C%20%EB%B3%B5%EA%B7%80",
-   "news_title": "‘현대家 며느리’ 노현정, 은퇴 20년 만 전격 복귀…유튜버 된다",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0ZuNDNqbmw4QWo0NXZVQnRTeWtrcmNqNTZiejF0VUxBMk1hTGVBb1FONDVoQThULXBmdkpFTVZiZExpU1E4TEFqci1waVl1WlpFUk52SlhUX0ZseGVKTFROZnRJclBCY0huWm40dHg0VkYyZ191blVnOVZWVWpNQW1lYmZEd3RIY3Q5a2R2MA?oc=5"
+   "keyword": "가계대출 금리 상승",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EA%B3%84%EB%8C%80%EC%B6%9C%20%EA%B8%88%EB%A6%AC%20%EC%83%81%EC%8A%B9",
+   "news_title": "가계대출 금리 5.11%, 3년9개월 만에 ‘최고’…주담대는 7개월 만에 하락",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpRDlNN0hIeklZVXNMQm0tTGFOVzJMY0RBYWlPZXphSHBQUmZPWTdvMjNuTWZOVkJ4TlpYdzdZemdYblRhSXhKdllHSy0zaEZQNFpveGE5NmdXUzA5anZLcmU3Zlh2b29kMnhPazlJcktLZw?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "백종원 레시피 신메뉴",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%B1%EC%A2%85%EC%9B%90%20%EB%A0%88%EC%8B%9C%ED%94%BC%20%EC%8B%A0%EB%A9%94%EB%89%B4",
-   "news_title": "[백갤] 백종원이 꿈에서 본 레시피 “간장 양념 삼겹살”",
-   "news_source": "디시인사이드",
-   "news_url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497410&_dcbest=1&page=1"
+   "keyword": "공무원 보수 인상",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%B3%B4%EC%88%98%20%EC%9D%B8%EC%83%81",
+   "news_title": "내년 공무원 보수 3.9% 인상…9급 초임 연봉 3,600만 원 넘는다",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/660/0000124671?ntype=RANKING"
   },
   {
    "rank": 7,
-   "keyword": "대출 규제 부의 대물림",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EC%B6%9C%20%EA%B7%9C%EC%A0%9C%20%EB%B6%80%EC%9D%98%20%EB%8C%80%EB%AC%BC%EB%A6%BC",
-   "news_title": "[단독] 대출 규제가 만든 ‘부의 대물림’…서울 2030 집주인 60% ‘부모 찬스’",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/028/0002839045?ntype=RANKING"
+   "keyword": "삼둥이 폭풍 성장",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EB%91%A5%EC%9D%B4%20%ED%8F%AD%ED%92%8D%20%EC%84%B1%EC%9E%A5",
+   "news_title": "송일국, 중2 삼둥이 폭풍 성장 근황 대한 188cm·민국 185cm",
+   "news_source": "톱스타뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrRUJNTVdaNWRvZ2NzckVFUWVWS3Z4YXFhZFZrZEw4WXFERHFWaDlieVFlTFI3N0NJZ1UxM092ck1DQzJ1U01CaWhGbDZacl85WnE4M2RBZWlKZVhuZUlvQWFYSGRDeUJLbDdUWElDMThaZw?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "송일국 삼둥이 폭풍성장",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%86%A1%EC%9D%BC%EA%B5%AD%20%EC%82%BC%EB%91%A5%EC%9D%B4%20%ED%8F%AD%ED%92%8D%EC%84%B1%EC%9E%A5",
-   "news_title": "송일국子 삼둥이, 키 더컸다고? 중2에 '188cm' 충격 근황..\"父 옷 같이입어\"",
-   "news_source": "미주중앙일보",
-   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KdjkzUUNJamNmbFlvNE1jVllxWFlzeEtrZ2RacDRZLTUwRVpBQzlFSmZOMFBFWlBfNjJBLURlaTRzQ19zdkxqZ01rUFQ1YnBBZ0c5azg5SGlpaXdFdXBJallB?oc=5"
+   "keyword": "안랩 주가 급등",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%88%EB%9E%A9%20%EC%A3%BC%EA%B0%80%20%EA%B8%89%EB%93%B1",
+   "news_title": "7일 만에 67% 폭등했다…안랩 주가에 무슨 일이",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/215/0001277873?ntype=RANKING"
   },
   {
    "rank": 9,
-   "keyword": "홈플러스 사태 MBK",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%99%88%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EC%82%AC%ED%83%9C%20MBK",
-   "news_title": "공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82T2wzbW9Pbkg0RVFLcGxQcDREcE9obVFGYnJQS25NMHRXVlpSdndDMnp1ZkZDajlOTEhfS0pOdzd4M0VRLVhfSG5kbnhVYXZKUlNwTWFCUGJKMEtIb2dyVnZTWkptQkhmeGlwRlNVTWQtdUdKVkx2RNIBeEFVX3lxTE9nYklpNk11ZUROSDNUUVdpOTdXelpSV3JuanBJeG5xT21ZNG9KNU9JVmllMUQ2VDdPaFpaZENON3U1NnJWQ3YydldUZFpqc3NVaUVkLWMyX1ZweW9iaHhvZ1BvZzNNa2xNLVNJVGhhbFVaWDJTMWpyaw?oc=5"
+   "keyword": "초등생 무인점포 선행",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%B4%88%EB%93%B1%EC%83%9D%20%EB%AC%B4%EC%9D%B8%EC%A0%90%ED%8F%AC%20%EC%84%A0%ED%96%89",
+   "news_title": "\"뉘집 딸이야\"…아무도 시키지 않았는데 무인점포 치운 초등생",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/215/0001277832?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "메가커피 손흥민 계약종료",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%A9%94%EA%B0%80%EC%BB%A4%ED%94%BC%20%EC%86%90%ED%9D%A5%EB%AF%BC%20%EA%B3%84%EC%95%BD%EC%A2%85%EB%A3%8C",
-   "news_title": "메가MGC커피, 손흥민과 모델 계약 종료…4년 4개월 동행 마침표",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4446262635"
+   "keyword": "핵잠수함 연료봉",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%B5%EC%9E%A0%EC%88%98%ED%95%A8%20%EC%97%B0%EB%A3%8C%EB%B4%89",
+   "news_title": "韓 핵잠, 美서 농축우라늄 들여와 연료봉 직접 만든다…내년 건조 계약 추진",
+   "news_source": "한국경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJRlR1RGdYV0R0SWIzXy1DTjZueVNUSW91QlNmVjI2Mmx3UFBrbGpTbm1vMVZSRW9DdjljQ1QycFUyVm5DZ3pvYlVVYm1MaUFXZWl3SVNDZ1Ridw?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 8,
-   "title": "주문해놓고 보내지 말아달라…치킨집 돈쭐 난 사연",
+   "rank": 7,
+   "title": "디올이 3650만원에 출시한 신상 레이디 디올백",
    "category": "생활",
-   "source": "인벤",
-   "url": "https://www.inven.co.kr/board/webzine/2097/2768695"
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4446233027"
+  },
+  {
+   "rank": 12,
+   "title": "백종원이 꿈에서 본 레시피 간장 양념 삼겹살",
+   "category": "생활",
+   "source": "디시인사이드",
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=497410&_dcbest=1&page=1"
   }
  ],
  "counts": {
   "deals": 26,
   "trends": 10,
-  "community": 1
+  "community": 2
  },
- "digest": "79128fc8eda10fd8dad225a0bb692f4b87bfd3652b5a9e138db999bb3080cb66"
+ "digest": "1513eec8d713d7a26279e5c670a78a5b1d95d5e2b70c0ffa15b22437fa12ffb6"
 }
