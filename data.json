@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T23:51:58+09:00",
- "updated_label": "12월 29일 23:51",
+ "updated_at": "2026-12-30T00:50:49+09:00",
+ "updated_label": "12월 30일 00:50",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -508,122 +508,100 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "지방 이전 산은 노조 논란",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%20%EC%82%B0%EC%9D%80%20%EB%85%B8%EC%A1%B0%20%EB%85%BC%EB%9E%80",
-   "news_title": "\"당비 1천 원 내는 게 부산행 막는 것\"‥산은 노조, 당원 가입 독려",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/214/0001545174?ntype=RANKING"
+   "keyword": "美 쿠바 공습 우려 커져",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%E7%BE%8E%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%20%EC%9A%B0%EB%A0%A4%20%EC%BB%A4%EC%A0%B8",
+   "news_title": "[파고파고] 미국의 쿠바 공습, 북한은 다를까?…이일규 전 북한대사관 참사관 긴급 인터뷰",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914595&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 2,
-   "keyword": "미국 쿠바 공습",
+   "keyword": "법무부 출입국 해킹, 정보 유출",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5",
-   "news_title": "‘레임덕 위기’ 트럼프의 도박…쿠바 공습으로 정치적 반전 시도",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTX3pBRnU0Sjh2US16eFNMSFZMbnpxODJyVFE0TnpRb0J1LWw5OEppWnFGOWpXdTRTLTAxSVlZM2wxZVVmc1BzWG1DTHplM2FSTjlGVm5ReDUyc0F0Y0hOTl9manJmYjl3a2VOT0Rhaw?oc=5"
-  },
-  {
-   "rank": 3,
-   "keyword": "연봉 과세표준 개편",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%B0%EB%B4%89%20%EA%B3%BC%EC%84%B8%ED%91%9C%EC%A4%80%20%EA%B0%9C%ED%8E%B8",
-   "news_title": "‘연봉 8500만원’ 소득세 40만원 줄어…과세기반 더 약화 우려",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NZVhSSkY2eFQtejBfTUNoNUplMVUtNGZZSDVOSHUzTGV1X0hFOVd5blJVWWxqUVU2aWtJbGNUcDlNc2RnNW9XSVhoaEV5R2Uzd2hCQjdrMXhaOFVBYjNqcUZza19jbU5qV2U1RXh2M2pmZw?oc=5"
-  },
-  {
-   "rank": 4,
-   "keyword": "AI 영화 미래 논란",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=AI%20%EC%98%81%ED%99%94%20%EB%AF%B8%EB%9E%98%20%EB%85%BC%EB%9E%80",
-   "news_title": "올해 최악의 영화와 AI 영화의 미래",
-   "news_source": "브런치",
-   "news_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtcGZkaUJTN3phVi1CNVZnYi0xNFRiY1ByMlB1Sk5PNUlkeDhhVDRoMnU1M0NpQ0hYYzlMSmJXbFN4TjdBeVUyZ3hfT0h4Zw?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "외계행성 대기 규명",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%99%B8%EA%B3%84%ED%96%89%EC%84%B1%20%EB%8C%80%EA%B8%B0%20%EA%B7%9C%EB%AA%85",
-   "news_title": "외계행성 대기 조성 논란 ‘마침표’…韓 연구진, 국산 분광기로 규명",
-   "news_source": "www.dt.co.kr",
-   "news_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwRHJGQkJRcDd6dDZtSWZlYUkzSHF2WGp0TEFaN0h2a241RGlxTkdWbFJaMkRXNTRmRHA2T0JqbEhPQU1RM2JhMl9VdV9WQQ?oc=5"
-  },
-  {
-   "rank": 6,
-   "keyword": "푸틴 핀란드 영공 침범 사과",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%91%B8%ED%8B%B4%20%ED%95%80%EB%9E%80%EB%93%9C%20%EC%98%81%EA%B3%B5%20%EC%B9%A8%EB%B2%94%20%EC%82%AC%EA%B3%BC",
-   "news_title": "푸틴, 러 순항미사일 핀란드 영공 침범 인정·사과 \"기술 결함 때문\"",
-   "news_source": "뉴스핌",
-   "news_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jQ0VqRzN5STZsZEhlRkVlYW9HcHZaR0dzNDNLcUE3TUJGTlZ3MzZfeGhlMExSUTNiZFIzQVFxUmZYSWVIbHBmLVZwTFUyblFQWEdEc19aRjV5QmlI?oc=5"
-  },
-  {
-   "rank": 7,
-   "keyword": "노현정 유튜브 복귀",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%85%B8%ED%98%84%EC%A0%95%20%EC%9C%A0%ED%8A%9C%EB%B8%8C%20%EB%B3%B5%EA%B7%80",
-   "news_title": "‘현대家 며느리’ 노현정, 방송 떠난 지 20년 만에 유튜버로 복귀",
-   "news_source": "주간조선",
-   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QZzFuZ0N2dHAyTGNwcTJ2ejkwOFQ3TW9HN2EwQXQ5YVRWZmppU29qMlFSWmlOZG5xNVhjdTBvVE9obHY0NVhFSVRPOXo5T0NjQmg0WXBYX21oYlhUcTdwdk9mTkVIQVJKRDg4?oc=5"
-  },
-  {
-   "rank": 8,
-   "keyword": "오뚜기 개인정보 유출",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%98%A4%EB%9A%9C%EA%B8%B0%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
-   "news_title": "오뚜기도 해킹 피해…고객 개인정보 1,621건 유출",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IOF9JdzJadmNrcko3Uk1uTHJHVHF3cUFPaUxDN25ZSjlUa3ZsNW1vd3FZMTB3OEhJX1NpTjhmakpLZkpiQUdMcWdUNDQ0SW83SVhFa3cyRUotbGh1UzU5MlU5RHVlREk?oc=5"
-  },
-  {
-   "rank": 9,
-   "keyword": "의협 홈페이지 해킹",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%98%ED%98%91%20%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%20%ED%95%B4%ED%82%B9",
+   "link": "https://search.naver.com/search.naver?query=%EB%B2%95%EB%AC%B4%EB%B6%80%20%EC%B6%9C%EC%9E%85%EA%B5%AD%20%ED%95%B4%ED%82%B9%2C%20%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
    "news_title": "‘14만 회원’ 의협, 누리집 해킹…회원 인적사항·의사 면허 정보 유출",
    "news_source": "한겨레",
    "news_url": "https://www.hani.co.kr/arti/society/society_general/1294247.html"
   },
   {
-   "rank": 10,
-   "keyword": "메가커피 손흥민 계약 종료",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%A9%94%EA%B0%80%EC%BB%A4%ED%94%BC%20%EC%86%90%ED%9D%A5%EB%AF%BC%20%EA%B3%84%EC%95%BD%20%EC%A2%85%EB%A3%8C",
-   "news_title": "메가MGC커피, 손흥민과 모델 계약 종료…4년 4개월 동행 마침표",
+   "rank": 3,
+   "keyword": "김민, 신인상 수상 후 침묵",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AF%BC%2C%20%EC%8B%A0%EC%9D%B8%EC%83%81%20%EC%88%98%EC%83%81%20%ED%9B%84%20%EC%B9%A8%EB%AC%B5",
+   "news_title": "김민, 방송사고인 줄…신인상 받고 '입꾹' 퇴장, 전현무도 \"굉장히 당황스럽다\" (MBC 연예대상)",
    "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4446262635"
-  }
- ],
- "community": [
-  {
-   "rank": 11,
-   "title": "상하이에서 안 굶어 뒤지려고 작성한 글",
-   "category": "생활",
-   "source": "더쿠",
-   "url": "https://theqoo.net/hot/4446357012"
+   "news_url": "https://theqoo.net/hot/4446443589"
   },
   {
-   "rank": 12,
-   "title": "프롬프트 한 줄로 다 뽑히는 툴 상상해봤습니다",
-   "category": "IT",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19317207?od=T31&po=0&category=0&groupCd="
+   "rank": 4,
+   "keyword": "일몰법안 처리 촉구",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%AA%B0%EB%B2%95%EC%95%88%20%EC%B2%98%EB%A6%AC%20%EC%B4%89%EA%B5%AC",
+   "news_title": "파견 연장 동의안 국회 통과…'일몰법안' 연내 처리 위기",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915168&plink=RSSLINK&cooper=RSSREADER"
   },
   {
-   "rank": 13,
-   "title": "현재 난리난 오이값 근황",
-   "category": "생활",
-   "source": "더쿠",
-   "url": "https://theqoo.net/hot/4446258844"
+   "rank": 5,
+   "keyword": "계명대 학생총회 대법원장 탄핵",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%84%EB%AA%85%EB%8C%80%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5",
+   "news_title": "계명대·국립경국대 대법원장 탄핵소추 규탄 결의안 가결(종합)",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261230000400053"
+  },
+  {
+   "rank": 6,
+   "keyword": "MBC 연예대상 포토월 구자욱",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=MBC%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81%20%ED%8F%AC%ED%86%A0%EC%9B%94%20%EA%B5%AC%EC%9E%90%EC%9A%B1",
+   "news_title": "MBC 연예대상 포토월 구자욱",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4446412899"
+  },
+  {
+   "rank": 7,
+   "keyword": "김민석 \"조희대 탄핵 앞장선 의원, 내후년",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%AF%BC%EC%84%9D%20%22%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EC%95%9E%EC%9E%A5%EC%84%A0%20%EC%9D%98%EC%9B%90%2C%20%EB%82%B4%ED%9B%84%EB%85%84",
+   "news_title": "김민석 \"조희대 탄핵 앞장선 의원, 내후년 총선에서 가점 줘야\"",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yeHBTUnpWUW9rdGxaWHFFNXVXOVB1WGY4cHhzMXVjdDRKOUd1cWZ5S2V3RVhoS09WQ2Jtdi1sbEtxYTFBX3BqNGltS2tPRFlCVWlKS09rdUFUckdNdzFtMEFnRUFNM05UZklmRlU0MHZ0TjJQeWZ1dzNn0gF6QVVfeXFMT0cxMl9raFo2SEpCMlk5SER2MmJJUlg3c3RtbXc5NVk5cmdLYVh5RENRU0QyNldIX3hiYXdFZDRjdUw5Z3pXTDhuYmlQWE5tV3diclduWkpQNnk3cDJhRldNaXViMWo4eTFacjlFdEFENWI0a2FTZzdCcEE?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "'조석래 사망' 경찰 수사, 동력",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%27%EC%A1%B0%EC%84%9D%EB%9E%98%20%EC%82%AC%EB%A7%9D%27%20%EA%B2%BD%EC%B0%B0%20%EC%88%98%EC%82%AC%2C%20%EB%8F%99%EB%A0%A5",
+   "news_title": "'조석래 사망' 경찰 수사, 동력 잃나…영장심의위 \"청구 부적정\" 결론",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/586/0000145318?ntype=RANKING"
+  },
+  {
+   "rank": 9,
+   "keyword": "MBC 방송연예대상 참석자들",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=MBC%20%EB%B0%A9%EC%86%A1%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81%20%EC%B0%B8%EC%84%9D%EC%9E%90%EB%93%A4",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
+  },
+  {
+   "rank": 10,
+   "keyword": "김진수",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A7%84%EC%88%98",
+   "news_title": "김진수",
+   "news_source": "programs.sbs.co.kr",
+   "news_url": "https://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC485437939"
   }
  ],
+ "community": [],
  "counts": {
   "deals": 26,
   "trends": 10,
-  "community": 3
+  "community": 0
  },
- "digest": "0e671aa68c7e771b462c87f37f566a544ca86292031452d07b848f027b278ccd"
+ "digest": "6216b158dda6c86e0e595b087851408546f440874d9208395fd4230749926b47"
 }
