@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T23:54:14+09:00",
- "updated_label": "12월 30일 23:54",
+ "updated_at": "2026-12-31T00:51:02+09:00",
+ "updated_label": "12월 31일 00:51",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -316,100 +316,122 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "방미통위 YTN 주주 취소 유진 대응",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%A9%EB%AF%B8%ED%86%B5%EC%9C%84%20YTN%20%EC%A3%BC%EC%A3%BC%20%EC%B7%A8%EC%86%8C%20%EC%9C%A0%EC%A7%84%20%EB%8C%80%EC%9D%91",
+   "keyword": "YTN 최대주주 자격 취소",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=YTN%20%EC%B5%9C%EB%8C%80%EC%A3%BC%EC%A3%BC%20%EC%9E%90%EA%B2%A9%20%EC%B7%A8%EC%86%8C",
    "news_title": "[속보] 방미통위 'YTN 최대주주' 자격 직권취소… 유진 \"즉각 소송\"",
    "news_source": "KBC광주방송",
    "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01UXlmcHNpM2xlTkRIbW4wcnVwZmVkanZnSlUyUWVBTEo0aWg2STlvR1JqbDIwT09aOG1CN3Y1akN3a0VxbEJ2SjJYN1ROU1RyeDlNejQ1VGt6R0RWdFpCN0xB?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "김정은 트럼프에 대한 감정 배척",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%ED%8A%B8%EB%9F%BC%ED%94%84%EC%97%90%20%EB%8C%80%ED%95%9C%20%EA%B0%90%EC%A0%95%20%EB%B0%B0%EC%B2%99",
-   "news_title": "김정은 \"트럼프에 여전히 좋은 감정…韓은 무조건적 배척\"",
-   "news_source": "뉴시스",
-   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rYXhMZ3lHWE02a3hlVnBvUmNQWEtiMmRJSEpNZ2hJMTNQelRMVG9JZUZjc1RWOUNUNDhGdEJ6eHlVNnFNVmJVNEFzWWpia2ZfNUQ1U2RGUUhfZDVQNW9HQmxR?oc=5"
+   "keyword": "SBS 연예대상 유재석",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=SBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81%20%EC%9C%A0%EC%9E%AC%EC%84%9D",
+   "news_title": "몇 분후 게시판 글 예상 왜 또 유재석 대상인가요?",
+   "news_source": "엠팍",
+   "news_url": "https://mlbpark.donga.com/mp/b.php?id=202612310120867617&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   },
   {
    "rank": 3,
-   "keyword": "교황 쿠바 대화 촉구",
+   "keyword": "트럼프 쿠바 공습",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B5%90%ED%99%A9%20%EC%BF%A0%EB%B0%94%20%EB%8C%80%ED%99%94%20%EC%B4%89%EA%B5%AC",
-   "news_title": "레오 14세 교황 “미국과 쿠바, 진정성 있는 대화해야...쿠바 국민이 최우선”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMmJiYjBzNmhwTnlnQ3kxbHVmdjV6WlpYN01tVVg4cUFYc3Bvd3VENUttZEw5WmdsWEs1VGFkUm9yYTlJbVAtaVJ5aVZRS3hFNFRCb01qaEE3WUFtLTR1UHgwRWtkWmxENFQxcG1BQlhjTEVSSkJOYzVQbDJkM2tuVjZB?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5",
+   "news_title": "쿠바 공습 하루 뒤…트럼프 \"서반구서 공산주의 몰아낼 것\"",
+   "news_source": "한국경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wYVBZdldzTDQzU0RrenJpYndhU0JvdThZSDF1dWRjV0hrbGl1N3BiME1nX2dEV3NEc2pMWjVEd1JPV0RrY3hid3pGY3E4M3pfYU94QmtUR1dHdw?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "\"전복·소라 다 죽게 생겼다\"…기름 뒤덮인",
+   "keyword": "이정현 검찰총장 후보",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%22%EC%A0%84%EB%B3%B5%C2%B7%EC%86%8C%EB%9D%BC%20%EB%8B%A4%20%EC%A3%BD%EA%B2%8C%20%EC%83%9D%EA%B2%BC%EB%8B%A4%22%E2%80%A6%EA%B8%B0%EB%A6%84%20%EB%92%A4%EB%8D%AE%EC%9D%B8",
-   "news_title": "\"전복·소라 다 죽게 생겼다\"…기름 뒤덮인 제주 비명",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/055/0001414179?ntype=RANKING"
-  },
-  {
-   "rank": 5,
-   "keyword": "김재원",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%9E%AC%EC%9B%90",
-   "news_title": "김재원",
-   "news_source": "제민일보",
-   "news_url": "https://www.jemin.com/news/articleView.html?idxno=856120"
-  },
-  {
-   "rank": 6,
-   "keyword": "sbs",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=sbs",
-   "news_title": "sbs",
-   "news_source": "조선일보",
-   "news_url": "https://www.chosun.com/english/kpop-culture-en/2026/12/30/VE3EEW5DGVCVTH5EUJZSLR5FSY/"
-  },
-  {
-   "rank": 7,
-   "keyword": "압구정 현대아파트 -40프로 이상 폭락.jpg",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%EC%95%84%ED%8C%8C%ED%8A%B8%20-40%ED%94%84%EB%A1%9C%20%EC%9D%B4%EC%83%81%20%ED%8F%AD%EB%9D%BD.jpg",
-   "news_title": "압구정 현대아파트 -40프로 이상 폭락.jpg",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4446930230"
-  },
-  {
-   "rank": 8,
-   "keyword": "윤석열과 대립 후 좌천됐던 이정현, 초대",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9C%A4%EC%84%9D%EC%97%B4%EA%B3%BC%20%EB%8C%80%EB%A6%BD%20%ED%9B%84%20%EC%A2%8C%EC%B2%9C%EB%90%90%EB%8D%98%20%EC%9D%B4%EC%A0%95%ED%98%84%2C%20%EC%B4%88%EB%8C%80",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B2%80%EC%B0%B0%EC%B4%9D%EC%9E%A5%20%ED%9B%84%EB%B3%B4",
    "news_title": "윤석열과 대립 후 좌천됐던 이정현, 초대 검찰총장 후보로···“이 대통령 사건 공소취소 추진 본격화” 관측도",
    "news_source": "경향신문",
    "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydmJnX25KTnJudmR2d2V0MmhjbW4xZnJ0WFduYVJmTWxOWGNhbUZwNVBKczV6STgzZkhXLUoyZkFXX1dKc0NDdUtZQmVxdEp4bC1yQ2dJYVREUdIBX0FVX3lxTE1LRTJJU2E3M01CajV6d1RtZTlGc2hodU9yNUJYY1hybjBxaVI5dE9DVE9sTUJGUUlaaElRN19lZUpjWF9ObTNjZXJfS3R0SHB1dnZ4aTBtb0dqN2IxMTAw?oc=5"
   },
   {
-   "rank": 9,
-   "keyword": "'커피믹스 시대' 열었던 김재명 동서 명예회장",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%27%EC%BB%A4%ED%94%BC%EB%AF%B9%EC%8A%A4%20%EC%8B%9C%EB%8C%80%27%20%EC%97%B4%EC%97%88%EB%8D%98%20%EA%B9%80%EC%9E%AC%EB%AA%85%20%EB%8F%99%EC%84%9C%20%EB%AA%85%EC%98%88%ED%9A%8C%EC%9E%A5",
-   "news_title": "'커피믹스 시대' 열었던 김재명 동서 명예회장 별세…향년 104세",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/001/0016528817?ntype=RANKING"
+   "rank": 5,
+   "keyword": "MBC 연기대상 지성",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=MBC%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EC%A7%80%EC%84%B1",
+   "news_title": "mbc 연기대상",
+   "news_source": "제민일보",
+   "news_url": "https://www.jemin.com/news/articleView.html?idxno=856397"
   },
   {
-   "rank": 10,
-   "keyword": "러, 새해 휴전 직전 우크라 공습…젤렌스키",
+   "rank": 6,
+   "keyword": "새해 첫날 강추위",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%EA%B0%95%EC%B6%94%EC%9C%84",
+   "news_title": "새해 첫날 아침 체감 -20도 강추위…해돋이 오전 7시 32∼48분",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MSXZjOFZJMDM3R0NoUHNhVm5ZZG1SVkFYdDlDVExCaUUtRGtkb0F5SzgwWjZkRWtNUXpjdko5dTJoa0lxYnRQMnNpOUZWNHV6dzc2V2RBWVFfX0nSAWBBVV95cUxOR1d0cTR1ZlNRYXJGbEx1MnFhVjdMVTJEX05YbXZqZWRUczVLZ2dJbGFSYkx3NG1NS0puN3E2WmE4WVpPUU9wWjdXTjZoYU4yS0lBaW5tQmdxdFhXVm9McmI?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "한양증권 인수전",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C%20%EC%9D%B8%EC%88%98%EC%A0%84",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
+  },
+  {
+   "rank": 8,
+   "keyword": "이수정 교수 해임",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%9F%AC%2C%20%EC%83%88%ED%95%B4%20%ED%9C%B4%EC%A0%84%20%EC%A7%81%EC%A0%84%20%EC%9A%B0%ED%81%AC%EB%9D%BC%20%EA%B3%B5%EC%8A%B5%E2%80%A6%EC%A0%A4%EB%A0%8C%EC%8A%A4%ED%82%A4",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%88%98%EC%A0%95%20%EA%B5%90%EC%88%98%20%ED%95%B4%EC%9E%84",
+   "news_title": "'이재명 아들 병역면제' 허위 글 올린 이수정 교수 해임",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/654/0000219841?ntype=RANKING"
+  },
+  {
+   "rank": 9,
+   "keyword": "김정은 트럼프 언급",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%96%B8%EA%B8%89",
    "news_title": "러, 새해 휴전 직전 우크라 공습…젤렌스키 \"北 미사일도 사용\"(종합)",
    "news_source": "연합뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11LUZfWFFVRVRUT3ZackJOeFBzNTl2eVA2ek1zTktZeXhkWjZ0LUZXTWxZbDJ6Ukh6THk2M29GT1RIZjZyNHh4MHFXQnY5a3hLTWJzRFFhZHplZXPSAWBBVV95cUxPdE5Gdmdja05rVG9XT1VWR1J2eHRrTnpyamg2eGtWdHhpbzh3Vk4wNTZOZzNabE1TRWxhSHdjNW84eWNKOHdJRUJVWDYtRHJUTXVjUU5TbDhKREozUnlHNHI?oc=5"
+  },
+  {
+   "rank": 10,
+   "keyword": "AI 기술 개발 경쟁",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=AI%20%EA%B8%B0%EC%88%A0%20%EA%B0%9C%EB%B0%9C%20%EA%B2%BD%EC%9F%81",
+   "news_title": "프론티어 AI 개발에 '베라 루빈' 투입…GPU 8000장 집중 지원",
+   "news_source": "지디넷코리아",
+   "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yaFNMQnRpcmtoVVMxSWVYaEt5ZVRlWW1OVkozbmpLYVdXMkR4UExacXNVbEs5c1FXNHU0d1FPVUdzZXFGNi1PT0FqVWc0eV9jUnlaOS1n?oc=5"
   }
  ],
- "community": [],
+ "community": [
+  {
+   "rank": 7,
+   "title": "쌍용 신형 렉스턴 실물 사진",
+   "category": "생활",
+   "source": "보배드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059351&vdate="
+  },
+  {
+   "rank": 11,
+   "title": "목수 20년 만에 드디어 내 집 인테리어했다",
+   "category": "생활",
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4447002964"
+  },
+  {
+   "rank": 13,
+   "title": "매달 남편과 소개팅 하는 아내",
+   "category": "생활",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19317651?od=T31&po=0&category=0&groupCd="
+  }
+ ],
  "counts": {
   "deals": 16,
   "trends": 10,
-  "community": 0
+  "community": 3
  },
- "digest": "ce3df0b34075e61863624b1fa6e09eb3842256529ea1c3cdbf0df1750f28e0a0"
+ "digest": "6d8bc3e0ba4e3cbdb225411a5a99262d0e4410df3cf5997a01d6d1d3b5a43d1a"
 }
