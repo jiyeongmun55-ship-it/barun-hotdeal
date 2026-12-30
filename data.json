@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T21:55:26+09:00",
- "updated_label": "12월 30일 21:55",
+ "updated_at": "2026-12-30T22:59:36+09:00",
+ "updated_label": "12월 30일 22:59",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -40,25 +40,6 @@
    "low_days": 0,
    "low_price_num": 6970,
    "coupang_url": "https://www.coupang.com/vp/products/4547762840",
-   "own_link": false
-  },
-  {
-   "product_id": "6550033429",
-   "title": "휘슬러 인덕션 카타니아 프라이팬, 24cm, 1개",
-   "category": "생활·주방",
-   "unit": "49,900원/1개당",
-   "discount": "74.3%",
-   "discount_num": 74.3,
-   "price_label": "와우 회원가",
-   "price": "49,900원",
-   "price_num": 49900,
-   "orig_price": "194,000원",
-   "orig_num": 194000,
-   "rocket": true,
-   "is_low": false,
-   "low_days": 0,
-   "low_price_num": 49900,
-   "coupang_url": "https://www.coupang.com/vp/products/6550033429",
    "own_link": false
   },
   {
@@ -335,78 +316,6 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "YTN 최대주주 취소",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=YTN%20%EC%B5%9C%EB%8C%80%EC%A3%BC%EC%A3%BC%20%EC%B7%A8%EC%86%8C",
-   "news_title": "방미통위, YTN 최대주주 변경승인 직권취소…유진 법적 대응 예고",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uRDh3T01rd284TVItQ0ZwWkRxdlBxeFVWWEtSakRlbmRuM1ZxRmdxdlhQSTBmSElFcWdLTXhUbnVmN2lnb3lkMUJCRlZob2E3aWY2dk5EQjRIbmRDTGpoVVpWX2c?oc=5"
-  },
-  {
-   "rank": 2,
-   "keyword": "커피믹스 아버지 별세",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%BB%A4%ED%94%BC%EB%AF%B9%EC%8A%A4%20%EC%95%84%EB%B2%84%EC%A7%80%20%EB%B3%84%EC%84%B8",
-   "news_title": "‘커피믹스 아버지’ 김재명 동서 명예회장 별세…향년 104",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/society/obituary/1294429.html"
-  },
-  {
-   "rank": 3,
-   "keyword": "한국전력 4연승 질주",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%A0%84%EB%A0%A5%204%EC%97%B0%EC%8A%B9%20%EC%A7%88%EC%A3%BC",
-   "news_title": "한국전력 4연승 질주…'구단 해체 논란' OK저축은행은 3연패(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261230177351007"
-  },
-  {
-   "rank": 4,
-   "keyword": "구글 제미나이 코드 유출",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EA%B5%AC%EA%B8%80%20%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4%20%EC%BD%94%EB%93%9C%20%EC%9C%A0%EC%B6%9C",
-   "news_title": "구글, 해킹으로 '제미나이4' 코드 유출…비공개 AI도 피해",
-   "news_source": "지디넷코리아",
-   "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YVjB3ZVpSbWtfaXJieDRNUmZDSEV3bDhpSEktVUtoVG9faGxlVVg2UEVYQTlOSDJzTGlWd3VVRGdVSm9YejMyY1ppZWlydHJXVExhSEpR?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "아이유 지상파 컴백",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20%EC%A7%80%EC%83%81%ED%8C%8C%20%EC%BB%B4%EB%B0%B1",
-   "news_title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261230178100005"
-  },
-  {
-   "rank": 6,
-   "keyword": "미국 베네수엘라 공습",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EB%B2%A0%EB%84%A4%EC%88%98%EC%97%98%EB%9D%BC%20%EA%B3%B5%EC%8A%B5",
-   "news_title": "미국 공습: 베네수엘라, 이란, 쿠바까지...북한 김정은에겐 위기일까, 기회일까?",
-   "news_source": "BBC",
-   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13UU5yOGNmeVNkUGNMY3JHamliX1lNU09zZ1N2eTd2a1lveWtfODZGWTJKRXdaZnJvTW85Z2h1eXY4RFBLeWJiNDFuV1E2cjNKZlFHQXhMWjc4b0k3bmfSAWNBVV95cUxNbmg1c3d6enNmVVlSSXZ5ZHVZQmVFUEpzdlVUekNFM1ZzcGtaUndPbVk4TWE4eld4aVpCZUJaRmNvQU9WWUZrOXNyelBKVnRSWDRhS3U1MnBzTFUwdFBVbGNEWUE?oc=5"
-  },
-  {
-   "rank": 7,
-   "keyword": "압구정 현대아파트 폭락",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%EC%95%84%ED%8C%8C%ED%8A%B8%20%ED%8F%AD%EB%9D%BD",
-   "news_title": "압구정 현대아파트 -40프로 이상 폭락.jpg",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4446930230"
-  },
-  {
-   "rank": 8,
-   "keyword": "미스터 트롯 4",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%8A%A4%ED%84%B0%20%ED%8A%B8%EB%A1%AF%204",
-   "news_title": "미스터 트롯 4",
-   "news_source": "Chosunbiz",
-   "news_url": "https://biz.chosun.com/entertainment/tv/2026/12/30/MM3DMYJRGFQWIZRTMRSDKNZQMU/"
-  },
-  {
-   "rank": 9,
    "keyword": "쎈수학 대표 망치 파손",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EC%8E%88%EC%88%98%ED%95%99%20%EB%8C%80%ED%91%9C%20%EB%A7%9D%EC%B9%98%20%ED%8C%8C%EC%86%90",
@@ -415,42 +324,107 @@
    "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZejVtOC1pLU5hdGNqczBHZGdQdE1BeE5SblRRbGpyNlJobzFRWHBfNmxBRlc0NzY5SHg5blF0VmpsbmNPNlViMWdzN2VBdmpRZUpnWTZpeWtTLVhpMXhUaEVLREhaRzZIcGhnUDctbUQ5ZldRQ0pBX9IBeEFVX3lxTE5tWHlUMHZrbFZPZjhBOU9GT3U2RWtGeW1tR2xlVW1Id1N1ZzNnTlhpZ050S2taOTFha1lMV3pGV2hCN2djV1FWdTBOaXFQTktFUWpzRUx5cU0yTHFaREFXM3ZrNWJVZF9GbzdNSzUzQ1pEWERyaEpHcg?oc=5"
   },
   {
-   "rank": 10,
-   "keyword": "한준호 학력 논란 사과",
+   "rank": 2,
+   "keyword": "SBS 연예대상 남자 3MC",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=SBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81%20%EB%82%A8%EC%9E%90%203MC",
+   "news_title": "SBS연예대상 남자3MC",
+   "news_source": "엠팍",
+   "news_url": "https://mlbpark.donga.com/mp/b.php?id=202612300120865964&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+  },
+  {
+   "rank": 3,
+   "keyword": "미국 쿠바 관계 및 교황 촉구",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%95%99%EB%A0%A5%20%EB%85%BC%EB%9E%80%20%EC%82%AC%EA%B3%BC",
-   "news_title": "'학력 부풀리기 논란' 한준호, 연세대 미래캠퍼스 총학에 사과문",
+   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%BF%A0%EB%B0%94%20%EA%B4%80%EA%B3%84%20%EB%B0%8F%20%EA%B5%90%ED%99%A9%20%EC%B4%89%EA%B5%AC",
+   "news_title": "쿠바에 집착하는 미국…트럼프 ‘돈로주의’, 카리브해 수렁에 빠지나",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZXpyVTd5QjFsMC1IeVJYOEh3M3l0ai1OQlZ2dlZ0SU9hbmRrbXQ4Rkt3WHluRGZ3REhHbVliY0lFSFE0X3M1WXlVcVpNN1pLelFwNVhNd2Iwd1JxQi15UjV5Qm5aenlKMGxFOVAyd0hqbzFDUTR6MTd1eHBNRFQyX3FR?oc=5"
+  },
+  {
+   "rank": 4,
+   "keyword": "아이유 신곡 굿걸레시피",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20%EC%8B%A0%EA%B3%A1%20%EA%B5%BF%EA%B1%B8%EB%A0%88%EC%8B%9C%ED%94%BC",
+   "news_title": "아이유 신곡 ‘굿 걸 레시피’, KBS 부적격 판정…가사 어땠길래",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/001/0016528147?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/025/0003576305?ntype=RANKING"
+  },
+  {
+   "rank": 5,
+   "keyword": "이정현 공소청장 지명",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B3%B5%EC%86%8C%EC%B2%AD%EC%9E%A5%20%EC%A7%80%EB%AA%85",
+   "news_title": "이 대통령, 초대 공소청장 후보로 이정현 지명···‘채널A 수사’ 때 윤석열과 대립",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtVXp1US13OUhZbTNhRlVkUWRPYVV5emtFMmZycm5WbU9zQkVKQmE1OWlhVW1ZczNieTdNdjFWSE80Y1RGY1lic3psZ2VjZ2pFNkNpWDVNSENKd9IBX0FVX3lxTE5XNF93cW1LSjZvbjFLbWNvUmJ4UG1rRmg0VE1GekxmdHIwY0NCLWtwaVExYkQ1a1diUlB6VjVWQzZKWmdON2tSdEF3TElmLU5XN2ZUTkMzVlFOTWlnY2I0?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "새해 한파 체감온도 영하 20도",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%ED%95%9C%ED%8C%8C%20%EC%B2%B4%EA%B0%90%EC%98%A8%EB%8F%84%20%EC%98%81%ED%95%98%2020%EB%8F%84",
+   "news_title": "“K추위 ‘오 마이 갓’”…31일은 영하 5도, 새해 첫날엔 체감온도 영하 20도",
+   "news_source": "매일경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xTGgtWnk2QzNLTUw1OENZc1RuV1puSXg3X3ZxM244M0FNSzN2dE5VNENCWWdXOHNPZGpGWU03Z29IU2t0dTVELWl4UkRJdkYydHlQVg?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "한준호 학력 부풀리기 사과",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%95%99%EB%A0%A5%20%EB%B6%80%ED%92%80%EB%A6%AC%EA%B8%B0%20%EC%82%AC%EA%B3%BC",
+   "news_title": "‘연세대 서울’ 학력 부풀린 한준호, 결국 모교 연세대 미래캠에 사과",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/025/0003576240?ntype=RANKING"
+  },
+  {
+   "rank": 8,
+   "keyword": "YTN 최대주주 자격 취소",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=YTN%20%EC%B5%9C%EB%8C%80%EC%A3%BC%EC%A3%BC%20%EC%9E%90%EA%B2%A9%20%EC%B7%A8%EC%86%8C",
+   "news_title": "[속보] 방미통위, 유진 ‘YTN 최대주주’ 자격 취소…윤 정부 승인 2년10개월 만",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uRDh3T01rd284TVItQ0ZwWkRxdlBxeFVWWEtSakRlbmRuM1ZxRmdxdlhQSTBmSElFcWdLTXhUbnVmN2lnb3lkMUJCRlZob2E3aWY2dk5EQjRIbmRDTGpoVVpWX2c?oc=5"
+  },
+  {
+   "rank": 9,
+   "keyword": "김정은 트럼프 언급 대북 입장",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%96%B8%EA%B8%89%20%EB%8C%80%EB%B6%81%20%EC%9E%85%EC%9E%A5",
+   "news_title": "김정은 \"트럼프에 여전히 좋은 감정\"…한국엔 \"철저한 무시\"(종합)",
+   "news_source": "뉴스1",
+   "news_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KamU5Y0tsVkVrUmRyVU9BVjNlVVVleEhwT1NnTGRHQUZvTjViZGRRb3VUTlA5SV9aUUk2RjFGZk02Q29sd0poZDAySmRqQW9zRDQ3SlA1WHBFUDJoajdj?oc=5"
+  },
+  {
+   "rank": 10,
+   "keyword": "나솔 정숙 근황 화제",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%82%98%EC%86%94%20%EC%A0%95%EC%88%99%20%EA%B7%BC%ED%99%A9%20%ED%99%94%EC%A0%9C",
+   "news_title": "정숙이가 보살이네요",
+   "news_source": "엠팍",
+   "news_url": "https://mlbpark.donga.com/mp/b.php?id=202612300120866021&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   }
  ],
  "community": [
   {
-   "rank": 4,
-   "title": "2019~2026 플스에서 가장 많이 플레이한 게임.jpg",
-   "category": "IT",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19317613?od=T31&po=0&category=0&groupCd="
-  },
-  {
-   "rank": 5,
-   "title": "탑층으로 이사 갔네요",
-   "category": "생활",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19317606?od=T31&po=0&category=0&groupCd="
-  },
-  {
    "rank": 10,
-   "title": "결혼 강력 추천하는 유부녀 ㄷ",
+   "title": "난리난 항구 낚시 금지법",
    "category": "생활",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=801532"
+   "source": "보배드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059344&vdate="
+  },
+  {
+   "rank": 12,
+   "title": "순대 부속 이거 뭔가요? 아시는분",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612300120865970&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   }
  ],
  "counts": {
-  "deals": 17,
+  "deals": 16,
   "trends": 10,
-  "community": 3
+  "community": 2
  },
- "digest": "27966601c48952ce5a52a4b0356e8d3822945ad117bedf4d22dca97c5cd530fc"
+ "digest": "fb18b6c577f40155a77c493a37b18bf73105ac14c23091c52cb1e9db8fe5c4a6"
 }
