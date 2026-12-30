@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T19:48:35+09:00",
- "updated_label": "12월 30일 19:48",
+ "updated_at": "2026-12-30T20:43:08+09:00",
+ "updated_label": "12월 30일 20:43",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -335,15 +335,33 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "YTN 민영화 취소",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=YTN%20%EB%AF%BC%EC%98%81%ED%99%94%20%EC%B7%A8%EC%86%8C",
-   "news_title": "[속보] 방미통위, '2인 체제에서의 YTN 민영화' 취소",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JNW5VUHkzSmJrby1CYm00T1BaWlJuZ1hqT0h1ZVZQVDFWUHNYSzdOZEduOW9TdEJ4dHNOYWt4TFAwWUZVX2lqWGxlWEdEQndLdk40Q2gwSmpsVFZ0NGFtd19PNkNuRkxEejBaR3h3SzdnSjlPc0HSAXZBVV95cUxNSkw4Sl9DU1A4d0czNnZTc2RxcF94bDBDU2tnWjZZdkZBVEw4ZXdFRk1rVTIxXzcwT19EVVlnWjBOZ1czSndZZEdwaUE3clZ4dTIxTzQ5TXdxUWJYRVBDWFduYnFXa0RXTTJuQm1yQk9UU3daQUxB?oc=5"
+   "keyword": "김연경 MBC 연예대상",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%97%B0%EA%B2%BD%20MBC%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81",
+   "news_title": "“큰 용기 드리고파” 코트 넘어 예능 정상에 선 김연경, 여성 운동선수 첫 MBC 연예대상",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JdmlxTXVWVURKOVJsNnlfdV9TYWppS2VhNVVLdVE4elN5dkpTT3F4a19JWmpPVnN2TDlXM21rX09lcmhfdnNpU3NrSlAxZkFsT2RKVW1aN0F1UdIBX0FVX3lxTE9mMjBLTkhUUVFNelFFZDd4NTE5U3dxOTlBLXFhOXVPcWpTVjZxVWRMaUwzeFRDVmltZ3VNZ2RHcEFWUW4xcXZpSlBMUExPNE9fTUE1ODcwMWZaRERvZDdZ?oc=5"
   },
   {
    "rank": 2,
+   "keyword": "조희대 대법원장 격려금 논란",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%EA%B2%A9%EB%A0%A4%EA%B8%88%20%EB%85%BC%EB%9E%80",
+   "news_title": "탄핵소추단 “조희대 대법, 감사원 지적 뒤에도 격려금 2억 집행”",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oLS00RTJrcEszVG9GalJYTDR1ZS1Cb1VPRGdVRW8yZjgtSDQxdi1mSWI4bGhZZlZLM1FYUnVlbGZtTkZKWl9EY0FBZ2RCM2V1Vk85c3QyWGdha3F4V0RwNzJkU1VncXE0TUQ2YUxEUXdjY3M1?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "YTN 최대주주 승인 취소",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=YTN%20%EC%B5%9C%EB%8C%80%EC%A3%BC%EC%A3%BC%20%EC%8A%B9%EC%9D%B8%20%EC%B7%A8%EC%86%8C",
+   "news_title": "방미통위, 유진그룹 YTN 최대주주 승인 처분 취소",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqbDVZM1pTR0hYNDEwNWJDUHU0d2Q5MW9EY19kM092SzFFdUtRQVZBb0xzNV9tNmFhc3FtQ2stZl9MakxTcVVvejctUElHd3RLVnJSZXlZVENqbE00RUx6X2NTM3ZhUQ?oc=5"
+  },
+  {
+   "rank": 4,
    "keyword": "이정현 공소청장 지명",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B3%B5%EC%86%8C%EC%B2%AD%EC%9E%A5%20%EC%A7%80%EB%AA%85",
@@ -352,105 +370,80 @@
    "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtVXp1US13OUhZbTNhRlVkUWRPYVV5emtFMmZycm5WbU9zQkVKQmE1OWlhVW1ZczNieTdNdjFWSE80Y1RGY1lic3psZ2VjZ2pFNkNpWDVNSENKd9IBX0FVX3lxTE5XNF93cW1LSjZvbjFLbWNvUmJ4UG1rRmg0VE1GekxmdHIwY0NCLWtwaVExYkQ1a1diUlB6VjVWQzZKWmdON2tSdEF3TElmLU5XN2ZUTkMzVlFOTWlnY2I0?oc=5"
   },
   {
-   "rank": 3,
-   "keyword": "방탄소년단 뷔 생일",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%A9%ED%83%84%EC%86%8C%EB%85%84%EB%8B%A8%20%EB%B7%94%20%EC%83%9D%EC%9D%BC",
-   "news_title": "#겨울에_태어난_우리의_봄_태형",
-   "news_source": "X 트렌드",
-   "news_url": "https://twitter.com/search?q=%23%EA%B2%A8%EC%9A%B8%EC%97%90_%ED%83%9C%EC%96%B4%EB%82%9C_%EC%9A%B0%EB%A6%AC%EC%9D%98_%EB%B4%84_%ED%83%9C%ED%98%95"
-  },
-  {
-   "rank": 4,
-   "keyword": "국회 일몰법 필리버스터",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B5%AD%ED%9A%8C%20%EC%9D%BC%EB%AA%B0%EB%B2%95%20%ED%95%84%EB%A6%AC%EB%B2%84%EC%8A%A4%ED%84%B0",
-   "news_title": "여야, 이틀째 필리버스터 대치…못 끝내면 일몰법 연내 처리 무산",
-   "news_source": "SBS",
-   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917111&plink=RSSLINK&cooper=RSSREADER"
-  },
-  {
    "rank": 5,
-   "keyword": "미국 쿠바 공습 파장",
+   "keyword": "미국 쿠바 공습 및 트럼프 발언",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%20%ED%8C%8C%EC%9E%A5",
-   "news_title": "미국 공습: 베네수엘라, 이란, 쿠바까지...북한 김정은에겐 위기일까, 기회일까?",
-   "news_source": "BBC",
-   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13UU5yOGNmeVNkUGNMY3JHamliX1lNU09zZ1N2eTd2a1lveWtfODZGWTJKRXdaZnJvTW85Z2h1eXY4RFBLeWJiNDFuV1E2cjNKZlFHQXhMWjc4b0k3bmfSAWNBVV95cUxNbmg1c3d6enNmVVlSSXZ5ZHVZQmVFUEpzdlVUekNFM1ZzcGtaUndPbVk4TWE4eld4aVpCZUJaRmNvQU9WWUZrOXNyelBKVnRSWDRhS3U1MnBzTFUwdFBVbGNEWUE?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%20%EB%B0%8F%20%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%B0%9C%EC%96%B8",
+   "news_title": "[단독 인터뷰] 주한 쿠바대사 “쿠바에 군사기지 둔 건 미국…외교적 해법 외면하는 이유, 미국에 물어야”",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVZklSUFhMZFItREprWGtpMWlLY2NoOWM0al84bzFRNk45UWFpYlNxUVFkbl9CTTQ4dm9Ta29ZNUVUUmRYOWJGel9xMC1HX2RNNWM2ejF6bF9BUdIBX0FVX3lxTE5GcHc5RmNic05GZHhTX3UwQkJxQ3dlVk5uUmhWLVA5TWh0VGhjUFpodE4yVGcwaTNibUVkSGdDa0FvTUdjdHpRYVJydUFndDhCU1FfQURZN294Tm1BbHBr?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "김의겸 탄핵소추단 사임",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%9D%98%EA%B2%B8%20%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%EB%8B%A8%20%EC%82%AC%EC%9E%84",
-   "news_title": "“탄핵 인용 자신없다” 발언 논란에…김의겸, 사과 후 탄핵소추단서 자진 사임",
+   "keyword": "서울 버스기사 승객 구조",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%EB%B2%84%EC%8A%A4%EA%B8%B0%EC%82%AC%20%EC%8A%B9%EA%B0%9D%20%EA%B5%AC%EC%A1%B0",
+   "news_title": "새벽 버스 타다 쓰러진 승객 구한 서울 버스기사",
    "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NZjgzYXk3LVBOWDZWOFZBVVRiSW15MWJiUlZlUFVnWVctRVpFVGIwVm01all4U2h1YmxUSVJHdW16bFRIY3RjTXNJdHFmc3JpZTFRN2YxalN1QdIBX0FVX3lxTE5JdUhXT0xOdkdkTlFrbkJpX09ycFYxT054SmY1d2xnZUpOdmJrQWs1VXhGamJ4Z3EwMW5QcDNmamloUVplMGpxWFhQd3VBem11QUVZUktQRGU2aHAtLUpB?oc=5"
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wV194aU5acm5oQUhERzZEMUtIM3Z0Wkpzek1td0lJM1h1Y3V2UkliU29nNjVuZGx4ZnFpS01fa1ZrVjM1b2Rwc1BtanEwVXdvNVpIa0ZMakI3QdIBX0FVX3lxTE5FYzE4cXAwdDAwMkl0bjlORjJBQUtqb3FWNEhQb1Q1WTdKeHpUUW9tZEJOT1NpRUZnb2kzdE5rbFZ4VXlBSThUSE5CNmxVWXU0MlF3cllvNHhpTjlQVWhv?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "조희대 대법원장 격려금 논란",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%EA%B2%A9%EB%A0%A4%EA%B8%88%20%EB%85%BC%EB%9E%80",
-   "news_title": "'격려금 지급, '대법원장 관여' 감사원 문건 입수'",
-   "news_source": "클리앙",
-   "news_url": "https://www.clien.net/service/board/park/19317551?od=T31&po=0&category=0&groupCd="
+   "keyword": "반포현대 재건축 초과이익환수",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%98%ED%8F%AC%ED%98%84%EB%8C%80%20%EC%9E%AC%EA%B1%B4%EC%B6%95%20%EC%B4%88%EA%B3%BC%EC%9D%B4%EC%9D%B5%ED%99%98%EC%88%98",
+   "news_title": "[속보]서초구, 반포현대에 재초환 부담금 174억 부과···조합원 1인당 2억1850만원",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/032/0003492211?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "박나래 매니저 갑질 무혐의",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%95%EB%82%98%EB%9E%98%20%EB%A7%A4%EB%8B%88%EC%A0%80%20%EA%B0%91%EC%A7%88%20%EB%AC%B4%ED%98%90%EC%9D%98",
-   "news_title": "공소청, ‘매니저 갑질’ 의혹 박나래에 ‘혐의없음’ 처분",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzVGVQTmlkSHZsclFHVGNLZ21sZU1uSVFZTS1rNTk0YVl6VE11Uy1LZDBKczF2TXNvSEV3X1Z0ZV96ajF6akVkTmdnV0F3ZXl0SUVCVlFXMTFxNHNGZlNUN1gxcFlIdTNvN1RDcTBGZHM3QQ?oc=5"
+   "keyword": "제주 앞바다 기름 유출",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%20%EC%95%9E%EB%B0%94%EB%8B%A4%20%EA%B8%B0%EB%A6%84%20%EC%9C%A0%EC%B6%9C",
+   "news_title": "황종우 해수부 장관, 제주 해역 방제 상황 점검",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261230175900056"
   },
   {
    "rank": 9,
-   "keyword": "새해 첫날 한파와 눈",
+   "keyword": "동서식품 창업주 별세",
    "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%ED%95%9C%ED%8C%8C%EC%99%80%20%EB%88%88",
-   "news_title": "아침엔 영하권, 낮엔 영상권…평년 수준 겨울 날씨 계속 전망",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYNGlKWkpqMm9GS04tUkdsakpFWExGMEczdkFyWlB4Xy10bHhHRk8zVlE2XzVlZTF1eUphM240OTlOdHdJSmV2eFdiaTZGRlROUFJDRVNVNXhWWlN6bGh0bjd0WUJxTGVaRm1qaUYxYkw0dw?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%8F%99%EC%84%9C%EC%8B%9D%ED%92%88%20%EC%B0%BD%EC%97%85%EC%A3%BC%20%EB%B3%84%EC%84%B8",
+   "news_title": "국내 커피 시장 개척한 김재명 동서·동서식품 명예회장 별세",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/366/0001214986?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "코스피 5000선 마감",
+   "keyword": "코스피 연말 증시 마감",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%205000%EC%84%A0%20%EB%A7%88%EA%B0%90",
-   "news_title": "거침없이 달린 코스피…5000선 지키고 올해 마침표",
-   "news_source": "한국경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HUl9ZUTdYSVNzQjhZc1V6cXNoOUJDb1l5RzJ4ZzlhMVZkRjRjTWtpMXhaRXY2M1lvaW43alZ4Y0dpY3FncEN2aVUxeW5lS25xQ1dCQkFGekkxZw?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%20%EC%97%B0%EB%A7%90%20%EC%A6%9D%EC%8B%9C%20%EB%A7%88%EA%B0%90",
+   "news_title": "‘다사다난’ 코스피, 올해 마지막 종가 5177…‘일장춘몽’ 뒤 씁쓸한 성적표",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPd3JKWkxSWmY0N2FjNGlmZlU2Y2JBVFNJM3NPdkJBcG5XaVFPV2s2Vy01R1RnWk96ZXFLcWFYT0p2c2tHQlNLTGZ3NXlZdHhCUE44Qjlhb1o0V2xvU2dpVVVFcGZaaWc?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 5,
-   "title": "장례식장 저녁 10시 반쯤 가는거 괜찮을까요",
+   "rank": 4,
+   "title": "부모님 폰 바꿀 때 이것만 걸어두십셔",
    "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612300120863849&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
-  },
-  {
-   "rank": 7,
-   "title": "저도 전기차 대세에 합류했습니다 42",
-   "category": "생활",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=car&no=986264"
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2769179"
   },
   {
    "rank": 10,
-   "title": "난리난 항구 낚시 금지법",
+   "title": "매달 남편과 소개팅하는 아내",
    "category": "생활",
-   "source": "보배드림",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059344&vdate="
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2769291"
   }
  ],
  "counts": {
   "deals": 17,
   "trends": 10,
-  "community": 3
+  "community": 2
  },
- "digest": "0291fa391aca47f2f4d564138bde1b692687f10b9ee5515c1adc1e98ef06fd9d"
+ "digest": "f324ccf52e243be30d9741dbb0e417fd9fe9ae2e3354fb8c287cd32673f8665d"
 }
