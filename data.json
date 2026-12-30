@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T12:54:29+09:00",
- "updated_label": "12월 30일 12:54",
+ "updated_at": "2026-12-30T13:57:25+09:00",
+ "updated_label": "12월 30일 13:57",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -374,115 +374,122 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "SM엔터 엑소 첸백시 전속계약 종료",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=SM%EC%97%94%ED%84%B0%20%EC%97%91%EC%86%8C%20%EC%B2%B8%EB%B0%B1%EC%8B%9C%20%EC%A0%84%EC%86%8D%EA%B3%84%EC%95%BD%20%EC%A2%85%EB%A3%8C",
-   "news_title": "SM엔터테인먼트, 첸백시와 전속계약 종료 공식화…“이제 엑소 멤버 아니다”",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4446642722"
+   "keyword": "트럼프 쿠바 발언",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%BF%A0%EB%B0%94%20%EB%B0%9C%EC%96%B8",
+   "news_title": "트럼프 대통령 “루비오 장관, 미국 측 조건 전달 위해 쿠바와 매시간 대화”",
+   "news_source": "VOA 한국어 홈페이지",
+   "news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxd2tZYVNtbm9rUW1DWUlzVlpyYkw5R0tFY0ZmNVAxSmdCWS1iVGZnNmNrMFg5RVBrRG5OOGhMV3hCS0VJMkRiRE5SR3k4ZHNx0gFTQVVfeXFMTXp2TW93RFhGWWI4XzdwSlYwLXI1WE4zZlMyOGxSY1BfUWIzSGJoNDJvcHNndHRWYlVmM3dmLWtTVWFMYkFPZ0JES2lxbVQyWDJiVlU?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "네이버파이낸셜 두나무 기업결합 불허",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8C%8C%EC%9D%B4%EB%82%B8%EC%85%9C%20%EB%91%90%EB%82%98%EB%AC%B4%20%EA%B8%B0%EC%97%85%EA%B2%B0%ED%95%A9%20%EB%B6%88%ED%97%88",
-   "news_title": "공정위, 네이버·두나무 기업결합 불허…“다수 시장에서 경쟁제한 우려 중대”",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/economy/economy_general/1294313.html"
+   "keyword": "김연경 MBC 연예대상",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%97%B0%EA%B2%BD%20MBC%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81",
+   "news_title": "“큰 용기 드리고파” 코트 넘어 예능 정상에 선 김연경, 여성 운동선수 첫 MBC 연예대상",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JdmlxTXVWVURKOVJsNnlfdV9TYWppS2VhNVVLdVE4elN5dkpTT3F4a19JWmpPVnN2TDlXM21rX09lcmhfdnNpU3NrSlAxZkFsT2RKVW1aN0F1UdIBX0FVX3lxTE9mMjBLTkhUUVFNelFFZDd4NTE5U3dxOTlBLXFhOXVPcWpTVjZxVWRMaUwzeFRDVmltZ3VNZ2RHcEFWUW4xcXZpSlBMUExPNE9fTUE1ODcwMWZaRERvZDdZ?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "미국 쿠바 공습 유엔 비판",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%20%EC%9C%A0%EC%97%94%20%EB%B9%84%ED%8C%90",
-   "news_title": "유엔 안보리 고립된 미국…중·러·영·프, 쿠바 공습 한목소리 비판",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/008/0005461804?ntype=RANKING"
+   "keyword": "신영증권 AI 반성문",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%8B%A0%EC%98%81%EC%A6%9D%EA%B6%8C%20AI%20%EB%B0%98%EC%84%B1%EB%AC%B8",
+   "news_title": "“AI 장밋빛 전망 내려놓지 못했다”…신영증권, 이례적 반성문",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oNWtWVlRDRXpjVmJmVW85NWxEZzRGZTlRR2Q2V29KWXJ6YTdMWDE0WTJWM2FaR2pCWVNZRTZkam5RTmRoeEIyRjQ3QVdkdzdNeERFLUhVY0E5QTFEd1hyNl9pV0xWTEE?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "이수정 교수 해임",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%88%98%EC%A0%95%20%EA%B5%90%EC%88%98%20%ED%95%B4%EC%9E%84",
-   "news_title": "'이재명 아들 군면제' 허위글 올린 이수정 경기대 교수 해임",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/001/0016527356?ntype=RANKING"
+   "keyword": "아이유 KBS 심의 부적격",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20KBS%20%EC%8B%AC%EC%9D%98%20%EB%B6%80%EC%A0%81%EA%B2%A9",
+   "news_title": "아이유, 컴백 전 '날벼락'..타이틀곡 \"욕설·저속한 표현\" KBS 심의 '부적격'[핫피플]",
+   "news_source": "Chosunbiz",
+   "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWC1GNkduWldxM2lRLXVuSnUyQ21nX2cybzB6dWFVYnpZTTcweXFXRlJMR1FtdGJSX25vbmVmLXZ2Z2ZFeXBpaVZxQUJ6dm1hcjZNdGRUWm81YjIzcy16dTRxSTZyamlJZndRT2cwS0hkRm0yZFpNaVN4dVRkN1NxeUdnZDZ4SDFmMXZfa2pkZmJEZzTSAacBQVVfeXFMT0liZVJiU005ZjYyVEFQZlRGNVRjYzdsanREcDVfRE95MTduS3h2MDFxWEx4TXhoSjdoZDdKUWk5UnpUS1dUZTMwSnhjU2FmRC1NYWlMWXRqU0hSRFFRMGh2elMyWDdNMFBsTmVSdjUtY05NOS1nVjJFdVJ1amV3VVNwWjNycm1Xb3B0QmRTSmNVaGhNOGlyYnFKbUdCdmoxNHI3ZkV1cUk?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "박나래 매니저 갑질 무혐의",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%95%EB%82%98%EB%9E%98%20%EB%A7%A4%EB%8B%88%EC%A0%80%20%EA%B0%91%EC%A7%88%20%EB%AC%B4%ED%98%90%EC%9D%98",
-   "news_title": "박나래, 매니저 갑질 누명 벗었다…공소청·노동청 '혐의없음'",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4446671182"
+   "keyword": "이수정 교수 해임 논란",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%88%98%EC%A0%95%20%EA%B5%90%EC%88%98%20%ED%95%B4%EC%9E%84%20%EB%85%BC%EB%9E%80",
+   "news_title": "‘이재명 아들 군면제 허위글’ 이수정 교수 해임…“법적 대응” 반발",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/025/0003576170?ntype=RANKING"
   },
   {
    "rank": 6,
-   "keyword": "제주대 총학생회장 탄핵",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%EB%8C%80%20%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C%EC%9E%A5%20%ED%83%84%ED%95%B5",
-   "news_title": "대법원장 탄핵 ‘규탄’ 빼더니... 제주대 총학생회장 결국 탄핵됐다",
+   "keyword": "태릉CC 아파트 공급",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%83%9C%EB%A6%89CC%20%EC%95%84%ED%8C%8C%ED%8A%B8%20%EA%B3%B5%EA%B8%89",
+   "news_title": "태릉CC, 최고 15층 아파트 짓는다...6,800가구 공급 [현장영상+]",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/023/0004018294?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/052/0002453929?ntype=RANKING"
   },
   {
    "rank": 7,
-   "keyword": "삼성전자 하이닉스 주가 하락",
+   "keyword": "네이버 두나무 합병 불허",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90%20%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%A3%BC%EA%B0%80%20%ED%95%98%EB%9D%BD",
-   "news_title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/009/0005784524?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EB%84%A4%EC%9D%B4%EB%B2%84%20%EB%91%90%EB%82%98%EB%AC%B4%20%ED%95%A9%EB%B3%91%20%EB%B6%88%ED%97%88",
+   "news_title": "공정위, 네이버·두나무 합병 불허…시장 독과점 우려",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUaWZTakJpSVpCSHZIU2pfMUxEdTdzdTZBSmh0cllSVWpINHVBOVJOTUhMV0hFNFFBdVItcTRjQkhiU2tYMTFEM25YYXZwOUUxbWNzSEE2NEhMeTDSAWBBVV95cUxOZ3JvTkpJTExzUm9JcHpkVF9lV1ppUWw0R1hxNmoyTDFDb1BKVWhFdTZwZ09lNGVpa21yclJRanhsaVh0aTg3cEpzTkpRc1M4MkxQUUFqaGIzSXFhR3o2ZVk?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "위고비 마운자로 노화 방지",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%9C%84%EA%B3%A0%EB%B9%84%20%EB%A7%88%EC%9A%B4%EC%9E%90%EB%A1%9C%20%EB%85%B8%ED%99%94%20%EB%B0%A9%EC%A7%80",
-   "news_title": "\"살 빼려 맞은 건데\" 위고비·마운자로, 뜻밖의 효과?...\"노화 늦춘다\"",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/008/0005461814?ntype=RANKING"
+   "keyword": "조희대 탄핵 찬반 갈등",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EC%B0%AC%EB%B0%98%20%EA%B0%88%EB%93%B1",
+   "news_title": "울산대도 ‘조희대 탄핵 규탄’ 결의…“빨갱이는 북한으로” 돌출 발언 눈살",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43Wjd4UE4weDc3LXVDaWluOXlDOEwyc0RzQm5pMTVkbUZxdjl6UFZUNzJvTFV5ME8tT1dIV013bHJ3VEhRX2JZbW5pMUt1cG5Qdi1CWWpwV0gyOUlVTFlZQVhZYlk?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "윤윤수 미스토홀딩스 회장 별세",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%9C%A4%EC%9C%A4%EC%88%98%20%EB%AF%B8%EC%8A%A4%ED%86%A0%ED%99%80%EB%94%A9%EC%8A%A4%20%ED%9A%8C%EC%9E%A5%20%EB%B3%84%EC%84%B8",
-   "news_title": "'샐러리맨 신화' 윤윤수 미스토홀딩스 명예회장 별세…향년 82세",
+   "keyword": "서울 한파 영하 11도",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%20%ED%95%9C%ED%8C%8C%20%EC%98%81%ED%95%98%2011%EB%8F%84",
+   "news_title": "[날씨] 수요일 출근길 영하 11도 강추위…밤부터 제주 눈·비",
    "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261230091200030"
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15UTBkd1Z0Q1o5MWJ6WnQ2bjRlQlBJa1J5RTI1UzhVcUxCeE1GMHphYzN1dzRwOW1KQXRpR0k4cnVMd2wwaVlNbWpKTjM0YVFtUjBtbER1QlNwRWPSAWBBVV95cUxPSTFRUWRxRTk0WmtyWWlZckE1T2NIeHJJcnlPVzdLMDNPa2UwakZNMEFxcXRtT2V6MHNuNXNnZDlmZDJsZjIwYkxlWjd2YzJnX2ZlZHJrUEVuSzJ6WmlIeks?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "음바페 스페인 미녀 열애",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%8C%EB%B0%94%ED%8E%98%20%EC%8A%A4%ED%8E%98%EC%9D%B8%20%EB%AF%B8%EB%85%80%20%EC%97%B4%EC%95%A0",
-   "news_title": "‘볼에 입맞춤’ 축구 스타 음바페 스페인 미녀와 열애 공개…누구길래?",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/009/0005784581?ntype=RANKING"
+   "keyword": "엑소 첸백시 전속계약 종료",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%91%EC%86%8C%20%EC%B2%B8%EB%B0%B1%EC%8B%9C%20%EC%A0%84%EC%86%8D%EA%B3%84%EC%95%BD%20%EC%A2%85%EB%A3%8C",
+   "news_title": "SM엔터테인먼트, 첸백시와 전속계약 종료 공식화…“이제 엑소 멤버 아니다”",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4446642722"
   }
  ],
  "community": [
   {
-   "rank": 11,
-   "title": "이마트24 박은영김밥 개존맛이네요 ㄷ",
+   "rank": 3,
+   "title": "(펌) 중3 딸이 방 정리를 안 합니다",
    "category": "생활",
-   "source": "엠팍",
-   "url": "https://mlbpark.donga.com/mp/b.php?id=202612300120859079&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4446655523"
   },
   {
-   "rank": 13,
-   "title": "맥 타임머신 진짜 좋네요",
+   "rank": 5,
+   "title": "괴수8호 애니 실사화 ㄷㄷ",
    "category": "IT",
    "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19317374?od=T31&po=0&category=0&groupCd="
+   "url": "https://www.clien.net/service/board/park/19317401?od=T31&po=0&category=0&groupCd="
+  },
+  {
+   "rank": 9,
+   "title": "프린세스 메이커2 근황.JPG",
+   "category": "IT",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=gameforum&no=382547"
   }
  ],
  "counts": {
   "deals": 19,
   "trends": 10,
-  "community": 2
+  "community": 3
  },
- "digest": "a84ba504b05bd688d0f9c6603dd5025ed1eae34e95b0f800a2774a7983f7c522"
+ "digest": "ac176ec16d59d449daef284e9c021319487295f88dcf0b38197a0fbca8b93d8f"
 }
