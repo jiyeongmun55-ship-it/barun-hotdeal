@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T17:12:53+09:00",
- "updated_label": "12월 30일 17:12",
+ "updated_at": "2026-12-30T18:51:00+09:00",
+ "updated_label": "12월 30일 18:51",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -157,25 +157,6 @@
    "own_link": false
   },
   {
-   "product_id": "9594074850",
-   "title": "에너자이저 맥스 알카라인 AA 건전지 DP팩, 1개, 16개입",
-   "category": "가전·디지털",
-   "unit": "8,900원/1개당",
-   "discount": "65.6%",
-   "discount_num": 65.6,
-   "price_label": "와우 회원가",
-   "price": "8,900원",
-   "price_num": 8900,
-   "orig_price": "25,900원",
-   "orig_num": 25900,
-   "rocket": true,
-   "is_low": false,
-   "low_days": 0,
-   "low_price_num": 8900,
-   "coupang_url": "https://www.coupang.com/vp/products/9594074850",
-   "own_link": false
-  },
-  {
    "product_id": "8880536594",
    "title": "비네이쳐스 마디에데 근육 관절패치, 40매입, 1개, 1g",
    "category": "생활·주방",
@@ -192,25 +173,6 @@
    "low_days": 0,
    "low_price_num": 7030,
    "coupang_url": "https://www.coupang.com/vp/products/8880536594",
-   "own_link": false
-  },
-  {
-   "product_id": "9690712438",
-   "title": "더함 CHIQ 미니 소형 254L 2도어 냉장고 방문설치, R262GBR1-D2BM",
-   "category": "가전·디지털",
-   "unit": "124원/100ml당",
-   "discount": "61.6%",
-   "discount_num": 61.6,
-   "price_label": "와우 회원가",
-   "price": "314,450원",
-   "price_num": 314450,
-   "orig_price": "819,000원",
-   "orig_num": 819000,
-   "rocket": false,
-   "is_low": false,
-   "low_days": 0,
-   "low_price_num": 314450,
-   "coupang_url": "https://www.coupang.com/vp/products/9690712438",
    "own_link": false
   },
   {
@@ -367,115 +329,121 @@
   }
  ],
  "categories": [
-  "가전·디지털",
   "뷰티·패션",
   "생활·주방"
  ],
  "trends": [
   {
    "rank": 1,
-   "keyword": "이정현 검찰총장 지명",
+   "keyword": "최민희 당원권 정지 가처분",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B2%80%EC%B0%B0%EC%B4%9D%EC%9E%A5%20%EC%A7%80%EB%AA%85",
-   "news_title": "李정부 초대 검찰총장에 이정현 공소청 차장 지명",
+   "link": "https://search.naver.com/search.naver?query=%EC%B5%9C%EB%AF%BC%ED%9D%AC%20%EB%8B%B9%EC%9B%90%EA%B6%8C%20%EC%A0%95%EC%A7%80%20%EA%B0%80%EC%B2%98%EB%B6%84",
+   "news_title": "최민희, ‘당원권 정지 2년’ 징계 효력 정지 가처분 신청",
    "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdWdRVGFFZzhjTDY0eUVNYUp3dHNZRWc1ckgyUjZPY09MTFhvUmdIWjNlcWhpb1hZUDRuOHJjQ0RmLTlKSGRWa3U0V3V6ZlRmdjhzbnNzSEZVSGFOYjVSbnQ3X25DdmxKTTFmTWx0UzlEeDBRWnhEVjBrSVhDdy1iWmkwRXRrdFpUYjNGWW9vVzc?oc=5"
+   "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZnVDSjRDVTlxcTRuUzhkSHVxUDBvaFF3RTRNWFRGQnFqenN5OFg5SGExYXE3dkF6dEhUaHJIMHpqSDRaekFZeVZ2R3o4T2FyM2xrMGNKNGtVc3RubTRMZVR4bHpCMjl5MV8yMFA0YnA5LUlpNzBQNFo0NG1fMEZDYUNLOThwUQ?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "코스피 2026 증시 마감",
+   "keyword": "방미통위 YTN 승인 취소",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%A9%EB%AF%B8%ED%86%B5%EC%9C%84%20YTN%20%EC%8A%B9%EC%9D%B8%20%EC%B7%A8%EC%86%8C",
+   "news_title": "방미통위, 유진이엔티 'YTN 최대주주' 자격 직권 취소",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20261230138652017"
+  },
+  {
+   "rank": 3,
+   "keyword": "김의겸 탄핵소추단 사임",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%9D%98%EA%B2%B8%20%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%EB%8B%A8%20%EC%82%AC%EC%9E%84",
+   "news_title": "“탄핵 인용 자신없다” 발언 논란에…김의겸, 사과 후 탄핵소추단서 자진 사임",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NZjgzYXk3LVBOWDZWOFZBVVRiSW15MWJiUlZlUFVnWVctRVpFVGIwVm01all4U2h1YmxUSVJHdW16bFRIY3RjTXNJdHFmc3JpZTFRN2YxalN1QdIBX0FVX3lxTE5JdUhXT0xOdkdkTlFrbkJpX09ycFYxT054SmY1d2xnZUpOdmJrQWs1VXhGamJ4Z3EwMW5QcDNmamloUVplMGpxWFhQd3VBem11QUVZUktQRGU2aHAtLUpB?oc=5"
+  },
+  {
+   "rank": 4,
+   "keyword": "러시아 우크라이나 광부 고립",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%9F%AC%EC%8B%9C%EC%95%84%20%EC%9A%B0%ED%81%AC%EB%9D%BC%EC%9D%B4%EB%82%98%20%EA%B4%91%EB%B6%80%20%EA%B3%A0%EB%A6%BD",
+   "news_title": "러시아, 새해 휴전 직전 우크라 공습…광부 223명 지하 고립",
+   "news_source": "대전일보",
+   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43TDZmNVEtMjR6R3lzSkhyS1ZTQnROc3Bwckc4aDVGUlZyS2w0RXRvdVpuMWxSLTltSDM0RW4zWWVyd2hWR2lWbC1CbVhfdnpLb0dtUU8wMjF5eDNkZzJEQjRWQ05qUTRyS0x6azZLVdIBc0FVX3lxTE56b1RDVXlNMVFfOGJjaHg3bWZpb2tBOWh4SUNXalh2bC1DaXFSUGxpZktCTFlIbmJrVGJ3TGxBT0EwNndTRnFVTXdKSGJESmRiNHVlVGdfOUNSWTlmWHU1V2htcGUtZU9URWJVdW81MVc2Ukk?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "미국 쿠바 공습 파장",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5%20%ED%8C%8C%EC%9E%A5",
+   "news_title": "‘자유로운 쿠바’ 내세운 트럼프···공습 이후 구상에는 의문 쏟아져",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53V19VRXU2NDRqc3RscXluaFQ0RG5fYXhpMlpNNGJlVjVwc045LXNDV1l0UkZwQWhIYkdFWUhqZDVHb2NJbk45dENQOGUzVEF6dlJndmduajhZd9IBX0FVX3lxTE0tQWZQb1JTbkpJVl84ME40QkFxU2NORGFrV1RmbHlJejczUV9HQl9qWGplU0JPZ285anRZQXM5MWs3Ykd0aF9EVUE0c0lxQzBkYm5qRERrbnFfM1RybXdR?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "방탄소년단 뷔 생일",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%A9%ED%83%84%EC%86%8C%EB%85%84%EB%8B%A8%20%EB%B7%94%20%EC%83%9D%EC%9D%BC",
+   "news_title": "#겨울에_태어난_우리의_봄_태형",
+   "news_source": "X 트렌드",
+   "news_url": "https://twitter.com/search?q=%23%EA%B2%A8%EC%9A%B8%EC%97%90_%ED%83%9C%EC%96%B4%EB%82%9C_%EC%9A%B0%EB%A6%AC%EC%9D%98_%EB%B4%84_%ED%83%9C%ED%98%95"
+  },
+  {
+   "rank": 7,
+   "keyword": "이정현 검찰총장 후보 지명",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B2%80%EC%B0%B0%EC%B4%9D%EC%9E%A5%20%ED%9B%84%EB%B3%B4%20%EC%A7%80%EB%AA%85",
+   "news_title": "[속보] 이 대통령, 검찰총장 후보에 이정현 직무대행 지명",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWenlJdGNwNmRwa2RnV3NBZ2U4Zm1ybVE2T1NMbThzbXBndkVpV1huYUFkYjI3ekVvOTNsU0NDakR3M3cxcGVHRXpqMl9SLWFYWEt1VkdNdVo2dHNRbVVEaUhWZjI2eHFKRjdPQUpGQUl2SzJT?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "공정위 네이버 두나무 불허",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%202026%20%EC%A6%9D%EC%8B%9C%20%EB%A7%88%EA%B0%90",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%B5%EC%A0%95%EC%9C%84%20%EB%84%A4%EC%9D%B4%EB%B2%84%20%EB%91%90%EB%82%98%EB%AC%B4%20%EB%B6%88%ED%97%88",
+   "news_title": "공정위, 네이버·두나무 기업결합 불허…“경쟁 제한 우려 중대”",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HeUhzTXNFU2ZZclRDYmtlNDZGT2JnVGx3WENiMEZoakhfNjl0UlJmcGNZb0xndGFYTTlqTkkyYnFIaV9Ka0g4ZGdERHZLYkEtWFJXVzhZa0Z6ZTdkUDJESHI1M1RBbXIyb0ViLUMzNzFuUQ?oc=5"
+  },
+  {
+   "rank": 9,
+   "keyword": "코스피 5177 마감",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%BD%94%EC%8A%A4%ED%94%BC%205177%20%EB%A7%88%EA%B0%90",
    "news_title": "[증시-마감] 코스피, '개인 1조 매수'에도 하락…5,177.80에 2026년 마감",
    "news_source": "연합인포맥스",
    "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43TmNTa2VKN05Bd3pOSW1RRUhkRENSX25FREZoXzFlX3F2SjRwY2k3M0F0QnlfeHdiSkhjdnNsM2xxamVoa3dHZFJHWlhUTWI0dUYzZ05Zd3g5WVVTN2FibWhLWXdlc2M2WVlJenBVVWk?oc=5"
   },
   {
-   "rank": 3,
-   "keyword": "박나래 매니저 갑질",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%95%EB%82%98%EB%9E%98%20%EB%A7%A4%EB%8B%88%EC%A0%80%20%EA%B0%91%EC%A7%88",
-   "news_title": "\"술잔에 맞아\" 박나래 ‘매니저 갑질’ 무혐의…‘주사이모’ 의혹은?",
-   "news_source": "JTBC",
-   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16enY3bVpVSHFGczZqaWZVTnlMQWFuTllMVWxmSFhybjFJMWxkeGtCLTYwbzYzMk16b1hsQ3BOMjc0OWpzVG42ejhlMkdtWW1NTF9OeQ?oc=5"
-  },
-  {
-   "rank": 4,
-   "keyword": "이수정 교수 해임",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%88%98%EC%A0%95%20%EA%B5%90%EC%88%98%20%ED%95%B4%EC%9E%84",
-   "news_title": "경기대, 이수정 교수 해임…‘이재명 아들 군 면제’ 허위 글 여파",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Xd1llejl3Z0x1VlloUWR5REpxR1lPcG1ZNVJ3NWNjRlM2UV9PcGZtV2U4YnoyWHZUckR6UlpURTFUXzFIM3JreFNGcF9WZjMwdERKOFFuWjAwUm5xVVZieEhQWQ?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "김보경 17년 선수 생활 마침표",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%EB%B3%B4%EA%B2%BD%2017%EB%85%84%20%EC%84%A0%EC%88%98%20%EC%83%9D%ED%99%9C%20%EB%A7%88%EC%B9%A8%ED%91%9C",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
-  },
-  {
-   "rank": 6,
-   "keyword": "새벽 버스 승객 구한 기사",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%83%88%EB%B2%BD%20%EB%B2%84%EC%8A%A4%20%EC%8A%B9%EA%B0%9D%20%EA%B5%AC%ED%95%9C%20%EA%B8%B0%EC%82%AC",
-   "news_title": "새벽 버스서 쓰러진 70대 승객‥버스기사가 구했다",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hUENURHljTldWbGJpUWw1OUphQjMxcGRmT0FsanNUaDlLaUVTN1dpRG1zM3BkTEFJQjlCaUJmUHU4TXRGTHpmY1gyWWhBdFBsVGpPR0FVZVlpYXpTT2R4VExldkRmOF9IRUU3MDAzdzBRMDZfQ3BDcNIBeEFVX3lxTFBrSEw4QjJEU3RlLVpzVmtOWnlQeGpBQUIyRGFGUXpmMlprQkdLRTRVNjFERFA4cUZaN0hjMjVNTVktMUVLYjdrTGF6LWtYeGhRQ3FrSUVtRzFYYnVDNXBackx3RFpoaGtyWDVIQ2ZyMzZQQ2wtNjdPRA?oc=5"
-  },
-  {
-   "rank": 7,
-   "keyword": "션 정혜영 부부 3억 기부",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%85%98%20%EC%A0%95%ED%98%9C%EC%98%81%20%EB%B6%80%EB%B6%80%203%EC%96%B5%20%EA%B8%B0%EB%B6%80",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
-  },
-  {
-   "rank": 8,
-   "keyword": "하계5단지 재정비 착공",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%98%EA%B3%845%EB%8B%A8%EC%A7%80%20%EC%9E%AC%EC%A0%95%EB%B9%84%20%EC%B0%A9%EA%B3%B5",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
-  },
-  {
-   "rank": 9,
-   "keyword": "아이유 KBS 심의 부적격",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%EC%9C%A0%20KBS%20%EC%8B%AC%EC%9D%98%20%EB%B6%80%EC%A0%81%EA%B2%A9",
-   "news_title": "아이유, 컴백 전 '날벼락'..타이틀곡 \"욕설·저속한 표현\" KBS 심의 '부적격'[핫피플]",
-   "news_source": "Chosunbiz",
-   "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWC1GNkduWldxM2lRLXVuSnUyQ21nX2cybzB6dWFVYnpZTTcweXFXRlJMR1FtdGJSX25vbmVmLXZ2Z2ZFeXBpaVZxQUJ6dm1hcjZNdGRUWm81YjIzcy16dTRxSTZyamlJZndRT2cwS0hkRm0yZFpNaVN4dVRkN1NxeUdnZDZ4SDFmMXZfa2pkZmJEZzTSAacBQVVfeXFMT0liZVJiU005ZjYyVEFQZlRGNVRjYzdsanREcDVfRE95MTduS3h2MDFxWEx4TXhoSjdoZDdKUWk5UnpUS1dUZTMwSnhjU2FmRC1NYWlMWXRqU0hSRFFRMGh2elMyWDdNMFBsTmVSdjUtY05NOS1nVjJFdVJ1amV3VVNwWjNycm1Xb3B0QmRTSmNVaGhNOGlyYnFKbUdCdmoxNHI3ZkV1cUk?oc=5"
-  },
-  {
    "rank": 10,
-   "keyword": "네이버 두나무 합병 불허",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%84%A4%EC%9D%B4%EB%B2%84%20%EB%91%90%EB%82%98%EB%AC%B4%20%ED%95%A9%EB%B3%91%20%EB%B6%88%ED%97%88",
-   "news_title": "공정위, 네이버·두나무 기업결합 불허…“경쟁 제한 우려 중대”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HeUhzTXNFU2ZZclRDYmtlNDZGT2JnVGx3WENiMEZoakhfNjl0UlJmcGNZb0xndGFYTTlqTkkyYnFIaV9Ka0g4ZGdERHZLYkEtWFJXVzhZa0Z6ZTdkUDJESHI1M1RBbXIyb0ViLUMzNzFuUQ?oc=5"
+   "keyword": "이수정 교수 해임 논란",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%88%98%EC%A0%95%20%EA%B5%90%EC%88%98%20%ED%95%B4%EC%9E%84%20%EB%85%BC%EB%9E%80",
+   "news_title": "\"'이재명 아들 군면제' 글 9분 만에 지웠는데\"…이수정, 교수 해임에 반발",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/469/0000974516?ntype=RANKING"
   }
  ],
  "community": [
   {
-   "rank": 5,
-   "title": "목욕탕 세신대 사용에 대해",
+   "rank": 6,
+   "title": "시골 소녀가 서울 집값 보고 까무러치는 순간",
    "category": "생활",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19317476?od=T31&po=0&category=0&groupCd="
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2769414"
+  },
+  {
+   "rank": 8,
+   "title": "부모님 폰 바꿀 때 이것만 꼭 걸어두십셔 (사기 기사)",
+   "category": "IT",
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2769179"
   }
  ],
  "counts": {
-  "deals": 19,
+  "deals": 17,
   "trends": 10,
-  "community": 1
+  "community": 2
  },
- "digest": "6683cb125f581be2ca3410934d84f241db23810559743de9c840c5ea86e1e308"
+ "digest": "7e17f96a608340f7ff227d5282415d034cab8c57f7949c99710d87ae9cfa3e7d"
 }
