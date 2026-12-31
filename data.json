@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T18:52:44+09:00",
- "updated_label": "12월 31일 18:52",
+ "updated_at": "2026-12-31T19:50:27+09:00",
+ "updated_label": "12월 31일 19:50",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -336,108 +336,115 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "제주도 유조선 기름 유출",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%EB%8F%84%20%EC%9C%A0%EC%A1%B0%EC%84%A0%20%EA%B8%B0%EB%A6%84%20%EC%9C%A0%EC%B6%9C",
-   "news_title": "유조선 기름 유출에 제주 초비상…\"추가 유입 가능성은 낮아\"(종합)",
-   "news_source": "뉴스1",
-   "news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85Uzl5YjFQcmxmcTNKQ3RxclBGY3BWZWFwVWpLamhkYkRnZWRtdE9lVzNKY2hMRk1tMmUwZkdLdE1DaENGTlVDMkZzT2dDd0ht?oc=5"
+   "keyword": "네팔 실종 한국인 시신 확인",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%84%A4%ED%8C%94%20%EC%8B%A4%EC%A2%85%20%ED%95%9C%EA%B5%AD%EC%9D%B8%20%EC%8B%9C%EC%8B%A0%20%ED%99%95%EC%9D%B8",
+   "news_title": "네팔 대홍수로 실종된 한국인 9명 중 2명 시신 확인",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/052/0002454543?ntype=RANKING"
   },
   {
    "rank": 2,
-   "keyword": "조성현 대령 징역 구형",
+   "keyword": "미국 이란 군사 긴장",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%EC%84%B1%ED%98%84%20%EB%8C%80%EB%A0%B9%20%EC%A7%95%EC%97%AD%20%EA%B5%AC%ED%98%95",
-   "news_title": "[속보] 종합특검, ’서강대교 회군’ 조성현 대령에 징역 7년 구형",
+   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%9D%B4%EB%9E%80%20%EA%B5%B0%EC%82%AC%20%EA%B8%B4%EC%9E%A5",
+   "news_title": "\"트럼프, 이란 공격 재개 심각하게 검토\"…각료회의 소집",
    "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81SGdDSVowSW1uRGhKRFBRai1HZG1wYTlDaWM0RWZ3eWk4N1ptektPSy1HWi12UjlZOXc1ZGlVdm1xUnhEdDFJNzFVOW9yU0dUTm1VOC14QldDZEN6VHREZ0RqQXlsdlk?oc=5"
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2ZnkzSG5YSUo4MHphX3pOLWNYcFhaUmRvSEF5eVRvMnVkTjl6OTNaNk55VmJkdU82bXNabGxVUDNTYnJkOGZrMjNMVzE3Z2RQTGlDbmlpc2o1WG9lYk1sbU9XY1N3Tlk?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "네팔 실종 한국인 시신",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%84%A4%ED%8C%94%20%EC%8B%A4%EC%A2%85%20%ED%95%9C%EA%B5%AD%EC%9D%B8%20%EC%8B%9C%EC%8B%A0",
-   "news_title": "네팔 홍수 넉달 만에 한국인 실종자 2명 신원 확인",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/052/0002454475?ntype=RANKING"
+   "keyword": "여야 일몰법 처리 합의",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%95%BC%20%EC%9D%BC%EB%AA%B0%EB%B2%95%20%EC%B2%98%EB%A6%AC%20%ED%95%A9%EC%9D%98",
+   "news_title": "일몰법안 8건 처리 무산 위기…국힘 “3건이라도 이송하라” 민주 “전례 없다”",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtMVBrTlNKN25GVk9mc2dKUXRaMjVhdzFzV3A4c3M2Nkc3NE1aZ1ZJdVR2Yzg0QnJselZwOU1Yam80YnhoY0JrRW5OQWNUZlp3UDd2ZG9SWU0yNFEtWkFXbVhBSmxZQWNLNTlUeWVVQkhNZXNk?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "박철민 모친상",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%95%EC%B2%A0%EB%AF%BC%20%EB%AA%A8%EC%B9%9C%EC%83%81",
-   "news_title": "[부고] 박철민(배우)씨 모친상",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EeldfZXFtbGMwZVVCRGhXejV2bXZ5cjd1N0syMXlWQmhnU3FmN2J4SEp5T0VabnF1SG13LUlZb1JyTUtoLXo4bW1KLUtNRXR1Q2ZSejFtX3hvQ1HSAWBBVV95cUxOSGZRendsdEd2QXpHVGVzNHBTd05EbEsyQVdmQUJxVjRoWDV0VDkxQXlMSTZNbjFFOEFOckZaU3VaaFFIUGxtZ0xPeVlIZFU1T04tUWhKVXdSR3I4ZVlvc0E?oc=5"
+   "keyword": "한은 이전 및 지방이전 반대",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%9D%80%20%EC%9D%B4%EC%A0%84%20%EB%B0%8F%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%8C%80",
+   "news_title": "'지방 이전 반대' 한은·예보 6개 기관 노조, 광화문서 공동 집회",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uTzhuU1dGdnFGSldvMXp0dnRrV25ZZ2l4SFVXazZ2SmhPTGR1bVc2X285YldmbnV5WnQ4N2xFcnRFUGxJV1MwWThJLXEtV0ZSMk5qVzdwcFJUbHdVandHMTN2dWhXVlp3TWZ6U0RadkpHR3huN0HSAXZBVV95cUxPb3Q1ZkRHZTVrY1M1WHhTR0t2Qlo5b0RiMFdUWjk0NTQyaXZrTDhFLTJYYTJEUWZLMWFQTGV4b2ZFMEl5RlY3UlYydDlzYjcxS1hVc1BuSDJKaDhvMTctbHpla1p2ejRfR0dFdVdyT0lXWVktSmtn?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "서동주 코인 손실",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EB%8F%99%EC%A3%BC%20%EC%BD%94%EC%9D%B8%20%EC%86%90%EC%8B%A4",
-   "news_title": "코인 3배 잭팟에 집까지 샀던 서동주…'280만닉스'에 들어갔다가 손실 무려",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/215/0001278105?ntype=RANKING"
+   "keyword": "SBS 연예대상",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=SBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81",
+   "news_title": "sbs 연기대상",
+   "news_source": "조선일보",
+   "news_url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/31/GJSDCZRUMNSTQOBTGYYDSYZVMQ/"
   },
   {
    "rank": 6,
-   "keyword": "송지효 파격 드레스",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%86%A1%EC%A7%80%ED%9A%A8%20%ED%8C%8C%EA%B2%A9%20%EB%93%9C%EB%A0%88%EC%8A%A4",
-   "news_title": "“이렇게 과감했나”…‘속옷 CEO’ 송지효, 역대급 노출 드레스 [포착]",
-   "news_source": "TWIG",
-   "news_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcXVSZ1FDUUdTNk9jaGYwa2dEM3VCRXhiei1WejVlRVlmNUgxem5VOUNUREY3N2FoMk9ySlA3cHJTdXJPaHFkUVZCb19fblNZZkRtaWFBVHE4WTYxY19IV3BkUURCSEdFZ2lwQ0F6bjhDTlpaMEJhMF85WG5yaF9FSU83T3c?oc=5"
+   "keyword": "유튜버 화폐 발행 거절 내사",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%ED%8A%9C%EB%B2%84%20%ED%99%94%ED%8F%90%20%EB%B0%9C%ED%96%89%20%EA%B1%B0%EC%A0%88%20%EB%82%B4%EC%82%AC",
+   "news_title": "'한은 이전, 화폐 발행 거절해 보복' 주장 유튜버‥경찰, 내사 착수",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yNnVUY1pfT3ZEdGZJNWVxT1JHY2JqX0hzMDRiakU4WDVpSnZkay1oRThNVkM5TWtLbGhVSFI5S0dXRWs2MVAzTWNUUlRnd2l2VjhlUlZwVlZiZEk5Smh4QUNkZEFNdl9sM1VxeVgxX0FVUXdjRG11SdIBeEFVX3lxTE82ajRLSXk2WDhaRW84bWFPTXVrSnk5ay1NSE12SWNadUxXdjZDNWpKZjVkSzFuSllIQURpcmlYNjR3ZDhxV2xac1gzLUttX0NUYzI4OFBpZU5pbkg2QTI3cUo5OTljcWExcGRzLU9xZDZLbWhMY05Sbg?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "이수정 교수 해임 반발",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%88%98%EC%A0%95%20%EA%B5%90%EC%88%98%20%ED%95%B4%EC%9E%84%20%EB%B0%98%EB%B0%9C",
-   "news_title": "교수 해임된 이수정 “9분만에 삭제한 글에 인생 박탈” 반발",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/025/0003576542?ntype=RANKING"
+   "keyword": "휘발유 최고가격제 해제",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%9C%98%EB%B0%9C%EC%9C%A0%20%EC%B5%9C%EA%B3%A0%EA%B0%80%EA%B2%A9%EC%A0%9C%20%ED%95%B4%EC%A0%9C",
+   "news_title": "휘발유 최고가격제 내일부터 해제…등유·경유 ‘유지’",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9keXVyb3lWLThCM3BfVmtjSHNZa081alFkMGdqdFdKZ1lSa291QXh1YzN1bjkzXzJfRE1aNE95Z2JUSTEwdjRUNUFKT0JYYV9LbUwzQUVfTnk3QmpETXJZOXQ3U1M2QQ?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "경기 광주 가구공장 화재",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EA%B2%BD%EA%B8%B0%20%EA%B4%91%EC%A3%BC%20%EA%B0%80%EA%B5%AC%EA%B3%B5%EC%9E%A5%20%ED%99%94%EC%9E%AC",
-   "news_title": "경기 광주 가구 제조공장에서 큰불...소방 대응 1단계",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/052/0002454494?ntype=RANKING"
-  },
-  {
-   "rank": 9,
-   "keyword": "배스킨라빈스 신메뉴",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%B0%EC%8A%A4%ED%82%A8%EB%9D%BC%EB%B9%88%EC%8A%A4%20%EC%8B%A0%EB%A9%94%EB%89%B4",
-   "news_title": "배스킨라빈스",
-   "news_source": "로이슈",
-   "news_url": "https://www.lawissue.co.kr/view.php?ud=202612310954084228204ead0791_12"
-  },
-  {
-   "rank": 10,
-   "keyword": "이혜영 이상민 빚 변제",
+   "keyword": "이혜영 이상민 관련 발언 사과",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%ED%98%9C%EC%98%81%20%EC%9D%B4%EC%83%81%EB%AF%BC%20%EB%B9%9A%20%EB%B3%80%EC%A0%9C",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%ED%98%9C%EC%98%81%20%EC%9D%B4%EC%83%81%EB%AF%BC%20%EA%B4%80%EB%A0%A8%20%EB%B0%9C%EC%96%B8%20%EC%82%AC%EA%B3%BC",
    "news_title": "이혜영, ’이상민 빚 40억 대납’ 발언 사과…“부정확한 표현 탓“",
    "news_source": "연합뉴스TV",
    "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kRmlsUW1xYzl6WjBzT0hJeXI0V2l3b2pzbkIyYmY4ZzZaWEVJYUtiTDBtR04tOU84OEo1TGtCVlExS2d3WWp6TDNod2RidmF2cTFNcmVDU2pHZWdFWUpSSFdTanZEMXc?oc=5"
+  },
+  {
+   "rank": 9,
+   "keyword": "김흥국 근황",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B9%80%ED%9D%A5%EA%B5%AD%20%EA%B7%BC%ED%99%A9",
+   "news_title": "김흥국",
+   "news_source": "매일경제",
+   "news_url": "https://www.mk.co.kr/news/culture/12247017"
+  },
+  {
+   "rank": 10,
+   "keyword": "새해 첫날 한파와 해돋이",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%ED%95%9C%ED%8C%8C%EC%99%80%20%ED%95%B4%EB%8F%8B%EC%9D%B4",
+   "news_title": "새해 첫날 영하 16도 강추위…전국 대부분서 해돋이 볼 수 있다",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeG4tTkhfZVo1bWRpSVpCcTZ5VUE4VEFaQXdwVUhDalNfOEtoTHBiNkpYY2ZMMk85eGo0UEQ1eFFmeTJHVkgwVTVVSXBCS1Vfbnk0NnhISmJ4UW5PZXhmNUpDcGZMQ1ZqckhTQWI5ckNCSzdSZHdOTVpUWGxwUFZlcTREMmdKUHctTE5HcXdkdHEwR2lLbHRZ?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 11,
-   "title": "목포식 간짜장 중깐",
+   "rank": 12,
+   "title": "소방관을 웃게 만든 할머니의 한마디",
    "category": "생활",
-   "source": "인벤",
-   "url": "https://www.inven.co.kr/board/webzine/2097/2769490"
+   "source": "보배드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059528&vdate="
+  },
+  {
+   "rank": 13,
+   "title": "스벅 프리퀀시 교환원합니다",
+   "category": "생활",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202612310120876434&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=donga.com"
   }
  ],
  "counts": {
   "deals": 17,
   "trends": 10,
-  "community": 1
+  "community": 2
  },
- "digest": "8e7ff2c86662e89838f598d67428b3778f02f32d42d8e6d2ba400303c79c80c7"
+ "digest": "3d494ba53fed0caa85baf0b69f8a6cbaa42636ed85a1afb2c47baf16434aaeaa"
 }
