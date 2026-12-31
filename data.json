@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T01:49:32+09:00",
- "updated_label": "01월 01일 01:49",
+ "updated_at": "2027-01-01T02:46:27+09:00",
+ "updated_label": "01월 01일 02:46",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -336,115 +336,143 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "소지섭 연기대상 대상",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%86%8C%EC%A7%80%EC%84%AD%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EB%8C%80%EC%83%81",
-   "news_title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4447745420"
-  },
-  {
-   "rank": 2,
-   "keyword": "KBS MBC 연기대상",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=KBS%20MBC%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81",
-   "news_title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xdVdmRkVxQXhvRGtGZVF4bUpzRzVVZ0RfNzE5bHZQd1lHOU9QNmY5b3lWa09pVVhZQ19MSDZUWkhFeERnQVlpUUMzeDJlSWhhWnVnTFJzd2NmWTDSAWBBVV95cUxNMnNPVWlTWXZYWXNPdDc1dlZ6M20yYmQzOFlJenpkWjBnOU1HT1U4Nmx1T0tOVVNjUXMxZmJLVktkdWRxcHdGQldiWExJblMtTXVyUF9kUmE1dFdnU1lWYVc?oc=5"
-  },
-  {
-   "rank": 3,
-   "keyword": "휘발유 최고가격 해제",
+   "keyword": "휘발유 최고가격제 해제",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%9C%98%EB%B0%9C%EC%9C%A0%20%EC%B5%9C%EA%B3%A0%EA%B0%80%EA%B2%A9%20%ED%95%B4%EC%A0%9C",
+   "link": "https://search.naver.com/search.naver?query=%ED%9C%98%EB%B0%9C%EC%9C%A0%20%EC%B5%9C%EA%B3%A0%EA%B0%80%EA%B2%A9%EC%A0%9C%20%ED%95%B4%EC%A0%9C",
    "news_title": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장",
    "news_source": "한겨레",
    "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByeGRfejZyUG5USlViemdLYmRVQzQ0cXI1ZjZqdG1vbThjcUtrYWpoR3JjTTQwM0lNaHJ2ZXZ6VE1yZVNRUEdGbnBhdnFPMWlmMEhYNjY3VUF2bUVuc0JnQWsxZjE1M19yRy1QWVVoOVI1QQ?oc=5"
   },
   {
+   "rank": 2,
+   "keyword": "초지능 AI 2027 전망",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EC%B4%88%EC%A7%80%EB%8A%A5%20AI%202027%20%EC%A0%84%EB%A7%9D",
+   "news_title": "초지능 AI, ‘공장 일꾼’ 휴머노이드… 새해 AI는 세상을 어떻게 바꿀까",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3B5XzlwU1UzaFJ3cWFjdFRaMFlueVlnam95anhFT0JMR0x5NDdYZm5KRnlYWm9rOTdlcWlQaXcyUWYxTldBZktGdUg4bzVHeWpBeEhOYzdLdWlDdGlsQ3lnS3VKOG1hU0REVEhYUTdiR2tYSnE2YkIwTTV2VWhOTC1NVQ?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "소지섭 연기대상 대상",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%86%8C%EC%A7%80%EC%84%AD%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EB%8C%80%EC%83%81",
+   "news_title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20270101003400005"
+  },
+  {
    "rank": 4,
-   "keyword": "캄보디아 한국인 석방",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84%20%ED%95%9C%EA%B5%AD%EC%9D%B8%20%EC%84%9D%EB%B0%A9",
-   "news_title": "‘캄보디아 구금’ 경주시 공무원 등 한국인 2명, 18일 만에 석방",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bTR0NG4tYjg2UTRnWE5Zem5fSWxpOXQyektxaTBTZk91VlF6OFhjdmhGQ2JSY3B3QWdqeUhYU1pySk9YZDhpVE9uQVJWU1hITkZ0bjV4WDl3RnRCZGJoMXJVcXM?oc=5"
+   "keyword": "남궁민 장혁 연기대상",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EB%82%A8%EA%B6%81%EB%AF%BC%20%EC%9E%A5%ED%98%81%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81",
+   "news_title": "남궁민·장혁, ‘KBS 연기대상’ 공동 대상…그랜드슬램·16년 만의 영광",
+   "news_source": "JTBC",
+   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55bC1QNEFGOU1ISUw0NkNOTWppbVFVNzdEdE01bmlqTUNZeVhNOVgxYldjVUtrSzdaaklJaFZRUFBlcDR4VllPUVdXNmVMTnVQemdHZw?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "여야 일몰법 극적 합의",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%95%BC%20%EC%9D%BC%EB%AA%B0%EB%B2%95%20%EA%B7%B9%EC%A0%81%20%ED%95%A9%EC%9D%98",
-   "news_title": "여야, 지방세법안 등 2건 막판 합의 처리…남은 일몰법안 3건은 1월 중에",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XRnZ6VndzYzBkWThQN2VvS1dLTXVIbmJFdDVhb09aV3NrTmVZUlFXRldvRFAyQ2tkOVVxRFh1QlIyM1N4WTRZanhSSDN4LVZlMkNQclBWbnNwU3VVOV9tQmVUT2NLTFFhdWc?oc=5"
+   "keyword": "여야 일몰법 처리 합의",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%95%BC%20%EC%9D%BC%EB%AA%B0%EB%B2%95%20%EC%B2%98%EB%A6%AC%20%ED%95%A9%EC%9D%98",
+   "news_title": "지방세기본법·지방세법 일몰 4시간 앞두고 본회의 통과",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZa2lCMmxyTFlITzhrZnczSENTMU1FWTFhZ1VIV2VkRXFTREY0V0lxcFVpMThGWTJaVXBJSFhmZFVtbGlBNlBJMTBoc3FXV0h4Q2V1d25fX2dBd9IBX0FVX3lxTE11aW5TeDJLWHVZRGRWekJMd2tudThVWHN4bTVQTFFSQndzbDR3Q0tNR2tpbVBMeXU0ZWhQb0ZWS1ZSakhCZHhEckMxbWxHODUwM0Q4WWdsUG5fUnVVTkxz?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "새해 첫날 한파 폭설",
+   "keyword": "새해 첫날 한파와 대설",
    "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4",
+   "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%ED%95%9C%ED%8C%8C%EC%99%80%20%EB%8C%80%EC%84%A4",
    "news_title": "세밑 한파 밀려온다…긴 한파에 서해안 많은 눈",
    "news_source": "KBS 뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkLWdIejBsM3RaU29IbEtEVzZfX09Ed3BiY1dmOXN3OHFDdnZ3cnVTWHE2UWY4R19tM1I1TVpIWG5ONWM3ejVudmpLSHBKWGo5dWhXTUtPSjVTN1U?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "트럼프 이란 공격 재개",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%9D%B4%EB%9E%80%20%EA%B3%B5%EA%B2%A9%20%EC%9E%AC%EA%B0%9C",
-   "news_title": "“이스라엘군, 경계 태세 격상···트럼프가 이란 공격 재개하면 동참 가능성”",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pSTUtRkhPRHVDTkhhOHZWTVBOU2lIQmZrakVWeExHSGxZZG1HeFJEYm5sWUYtejF5aGM3ZE9XOTZXMFhPYnViLW4tWnZNdk9JTzBZdDFZMXRHd9IBX0FVX3lxTFBiUmh4QjE5cWpMcWhzTHBCaEF5amJpQnJPZUxzd1JEUUdQTkhvckpHcExwSVR1SmY2V0t1SG5MWEQtWnZPSjMzTnkzZ0pPRDNackRBS0dON3FKQXZ6NzRF?oc=5"
+   "keyword": "MBC 가요대제전 콜라보",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=MBC%20%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%9C%EC%A0%84%20%EC%BD%9C%EB%9D%BC%EB%B3%B4",
+   "news_title": "[2026 MBC 가요대제전] IVE 안유진 X ADP 우찬 - Only One (보아 커버)",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4447652794"
   },
   {
    "rank": 8,
-   "keyword": "대법원장 탄핵소추 공방",
+   "keyword": "제천 약사 약혼자 살해",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%20%EA%B3%B5%EB%B0%A9",
-   "news_title": "‘격려금 지급 주체’ 놓고 국회 탄핵소추단·조 대법원장 측 충돌",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDNmZ5U0dQSUs4aktYY0ZGS1JNV0liWU9obkpMNXZJdl80N3BQWjAtT0VsNVpVRVBXaTdiRG5pMGtlbzlOUElDWURjVDJpazNybm83dU1sbFVxZ9IBX0FVX3lxTFBDUnZCSUZYM1RteVlyMnVTck9KeWkzaUlkQnVySXlBMDROT29ISXRZVHN3WHRhTWtrcHZxcEdMd2xDVmtXaV9OWjRQMlRxREJsaFdTNXVCM215ckpOSUNB?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%B2%9C%20%EC%95%BD%EC%82%AC%20%EC%95%BD%ED%98%BC%EC%9E%90%20%EC%82%B4%ED%95%B4",
+   "news_title": "공소청, 제천 약혼남 살해 피의자 신상정보 공개 결정",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjRzdlWVJuLTYzQ19kMzF4MF85UUYtWTJEUXByVUQtSFB6LUJDQ3pyYTViZzNHVlpxU1JScUdoU0pFSjhYTm9vVFJoLVpqcnNDWmZfaEtSYXBJdnNhU3Qta3ViNG9QUTA?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "울산 HD 포포비치 감독",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%9A%B8%EC%82%B0%20HD%20%ED%8F%AC%ED%8F%AC%EB%B9%84%EC%B9%98%20%EA%B0%90%EB%8F%85",
-   "news_title": "",
-   "news_source": "",
-   "news_url": ""
+   "keyword": "조희대 직무정지 가처분",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EC%A7%81%EB%AC%B4%EC%A0%95%EC%A7%80%20%EA%B0%80%EC%B2%98%EB%B6%84",
+   "news_title": "조희대 측, 직무정지 가처분 검토...초안 작성",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaE1jQk5oYVpndmlNQ1VPMlF6Smp0M2hOc3RVOWRZSGdQOXI5N1Z6Uy1YaDZvV2VJejFFNkd0RmJGY0Y5Nm9DMGt0NFEyQXplczdvRkZ1bUlwSkNDbVdoTzlQU1JOLVpxQkY4LVBjcDlQRWcwZWxHU2daZWdGdk5Yek8teHgxZkE?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "제야의 종 타종 행사",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%95%BC%EC%9D%98%20%EC%A2%85%20%ED%83%80%EC%A2%85%20%ED%96%89%EC%82%AC",
-   "news_title": "2027년 붉은 양의 해 시작! '제야의 종' 타종 행사 [현장영상+]",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/052/0002454640?ntype=RANKING"
+   "keyword": "캄보디아 석방 공무원",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84%20%EC%84%9D%EB%B0%A9%20%EA%B3%B5%EB%AC%B4%EC%9B%90",
+   "news_title": "‘캄보디아 구금’ 경주시 공무원 등 한국인 2명, 18일 만에 석방",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bTR0NG4tYjg2UTRnWE5Zem5fSWxpOXQyektxaTBTZk91VlF6OFhjdmhGQ2JSY3B3QWdqeUhYU1pySk9YZDhpVE9uQVJWU1hITkZ0bjV4WDl3RnRCZGJoMXJVcXM?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 8,
-   "title": "아내가 안 무섭다고 해서 계속 고친 공포게임",
+   "rank": 4,
+   "title": "남편을 소중히 여기세요",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10245753"
+  },
+  {
+   "rank": 5,
+   "title": "아내가 안 무섭다고 해서 계속 고친 조선 배경 공포게임",
    "category": "IT",
    "source": "인벤",
    "url": "https://www.inven.co.kr/board/webzine/2097/2769826"
   },
   {
-   "rank": 11,
-   "title": "진짜 퀄리티 미친거 같은 한국 딸기 품종들",
+   "rank": 7,
+   "title": "어느 순간 유명한 관광 코스급 음식이 된 물건",
    "category": "생활",
    "source": "더쿠",
-   "url": "https://theqoo.net/hot/4447532387"
+   "url": "https://theqoo.net/hot/4447683938"
+  },
+  {
+   "rank": 12,
+   "title": "우리 나라 게임중 1등은 던파???",
+   "category": "IT",
+   "source": "엠팍",
+   "url": "https://mlbpark.donga.com/mp/b.php?id=202701010120881546&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=naver.com"
+  },
+  {
+   "rank": 13,
+   "title": "삼국지1(1985년작) 엔딩봤네요.",
+   "category": "IT",
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2769820"
+  },
+  {
+   "rank": 14,
+   "title": "타종보면서 케잌 하나 잘랐네요",
+   "category": "생활",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19318253?od=T31&po=0&category=0&groupCd="
   }
  ],
  "counts": {
   "deals": 17,
   "trends": 10,
-  "community": 2
+  "community": 6
  },
- "digest": "5167c5697ceb7bdfb00e2c97bcf305a3440984dbbe8232391f1b43c4094ea0eb"
+ "digest": "f6bf622fdb5f80aa21452c239541c4abc7abe4bc54904c87fd0bbdb0fe2c3c64"
 }
