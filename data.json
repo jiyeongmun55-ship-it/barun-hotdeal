@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T05:41:16+09:00",
- "updated_label": "01월 01일 05:41",
+ "updated_at": "2027-01-01T06:39:12+09:00",
+ "updated_label": "01월 01일 06:39",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -336,60 +336,33 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "트럼프 이란 공포",
+   "keyword": "한국은행 이전 갈등",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%9D%B4%EB%9E%80%20%EA%B3%B5%ED%8F%AC",
-   "news_title": "트럼프 이란 다시 때리나…유가 5% 폭등, 금리인상 공포",
-   "news_source": "한국경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OdDBrUnNLNkNLcDdIQVlqN0lUcGxPSm5zNmlidUNnZnRjSWJINURtOVE2cGRCVkJBMUdoNm50b3hsdnRJVnhpcGprYm5mbGdqQVc3TWNaM0tIdw?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%9D%B4%EC%A0%84%20%EA%B0%88%EB%93%B1",
+   "news_title": "경찰 ‘한국은행 보복 이전설’ 주장한 유튜버 내사 착수",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PNzdaaS1fWlR5VlhsTkJmNjNEMFNqaTNuZXRocFR2VTYxaHRSRkJJOEcwUHk0SkNHUmRCRm5rRjFMUXdUOU43eDBDaFF6Zlg1OFJwQm8xRnc0aUE?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "일몰법 국회 통과",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%AA%B0%EB%B2%95%20%EA%B5%AD%ED%9A%8C%20%ED%86%B5%EA%B3%BC",
+   "keyword": "가수 비 미얀마 공연",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%88%98%20%EB%B9%84%20%EB%AF%B8%EC%96%80%EB%A7%88%20%EA%B3%B5%EC%97%B0",
+   "news_title": "“군부 이미지 세탁” 논란속…가수 비, 공연위해 미얀마 도착",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/020/0003773839?ntype=RANKING"
+  },
+  {
+   "rank": 3,
+   "keyword": "여야 일몰법안 극적 처리",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%95%BC%20%EC%9D%BC%EB%AA%B0%EB%B2%95%EC%95%88%20%EA%B7%B9%EC%A0%81%20%EC%B2%98%EB%A6%AC",
    "news_title": "‘치킨게임’ 여야, 4시간 남기고…5개 법안 일몰 면해",
    "news_source": "동아일보",
    "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SQ3VXM3lIRU1wN3Y1dlpFMTVLS3ZSV2hZUWVjN3ZxbWxUNXBCRHB6cXFmT3daRVVuci1pcWNuOHZSUVExSmNCR1cyYm41MEstWllZLWJMU1RRUVdDRFZ4c01JWHVSeERsYVh3WldHbFVxM25JbEpr0gFmQVVfeXFMTmMxYmd2QS1sQ05tbHB3bG5wUDdWREYtaDJJM3BycTIzVDYtZFBNRkFxLVEzQnJnTlc1T2dGUmxnMHJUMzRYcHh3Vm1HdlE2QnpwdW94VUd4MU5nSWhZWXVqTUZTbnNn?oc=5"
   },
   {
-   "rank": 3,
-   "keyword": "네팔 실종자 시신 발견",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%84%A4%ED%8C%94%20%EC%8B%A4%EC%A2%85%EC%9E%90%20%EC%8B%9C%EC%8B%A0%20%EB%B0%9C%EA%B2%AC",
-   "news_title": "'네팔 대홍수' 4개월 만에 실종 한국인 2명 시신 발견‥남은 실종자 7명",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/214/0001545659?ntype=RANKING"
-  },
-  {
    "rank": 4,
-   "keyword": "북항 돔구장 건립",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EB%B6%81%ED%95%AD%20%EB%8F%94%EA%B5%AC%EC%9E%A5%20%EA%B1%B4%EB%A6%BD",
-   "news_title": "부산 북항 돔구장 건립…롯데 홈구장 사직구장 재건축 어쩌나",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jODlGRlhOZV8zbTZfWHFDODl2aHdrNm9kNERaYWZXQWotT3YxUzhfNDNiOC1CRUItVGwzMVpDa3hOWUYyaXktdFdZb2JmTDc2aW9FN0J1Vm5nZHPSAWBBVV95cUxQa3Z6NWt3YjJGVVcwU1h2YmVyZjRrdGxmY2ZScmo5SkZQdVdBcFFuVXVZLTc1Qk40ZTJ6TkNTRlRvX0thYXZ3T1FRc2pua0dnUklWMFhoVEVIMXVEYzlPOWc?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "윤석열 영치금 논란",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9C%A4%EC%84%9D%EC%97%B4%20%EC%98%81%EC%B9%98%EA%B8%88%20%EB%85%BC%EB%9E%80",
-   "news_title": "윤석열 면회 간 목사 “윤, 감옥서 철들어…더 큰 일 하고 있다”",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/028/0002839436?ntype=RANKING"
-  },
-  {
-   "rank": 6,
-   "keyword": "KBS 연기대상",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=KBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81",
-   "news_title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xdVdmRkVxQXhvRGtGZVF4bUpzRzVVZ0RfNzE5bHZQd1lHOU9QNmY5b3lWa09pVVhZQ19MSDZUWkhFeERnQVlpUUMzeDJlSWhhWnVnTFJzd2NmWTDSAWBBVV95cUxNMnNPVWlTWXZYWXNPdDc1dlZ6M20yYmQzOFlJenpkWjBnOU1HT1U4Nmx1T0tOVVNjUXMxZmJLVktkdWRxcHdGQldiWExJblMtTXVyUF9kUmE1dFdnU1lWYVc?oc=5"
-  },
-  {
-   "rank": 7,
    "keyword": "새해 첫날 한파",
    "category": "생활",
    "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%ED%95%9C%ED%8C%8C",
@@ -398,47 +371,74 @@
    "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2FoSERFNmZrVzBzdlhyenlYb0hjNzZfS2FPdWV2bUNBN3h6VHcxb2hpZ01yUHlkRkxQZXZMc0xBeGJSQXpBNm9PRzdBWnl3WEdjNTBDY3hQRElZWmJGd3gzOTByYlEtQUdOUXdoeURxUTlPbXl2OWZLT19WeTl1QUx3bElxWURXamZDQUx3SFM?oc=5"
   },
   {
-   "rank": 8,
-   "keyword": "MC몽 파혼설",
+   "rank": 5,
+   "keyword": "약혼녀 잔혹 살해",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%BD%ED%98%BC%EB%85%80%20%EC%9E%94%ED%98%B9%20%EC%82%B4%ED%95%B4",
+   "news_title": "파혼 통보한 약혼남 살해…‘경동맥 어디인지’ 검색했다",
+   "news_source": "JTBC",
+   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Za0lMMmZGa1R3b01VZGs1VTdVWDUtZTk3NEdlWUl4VFVkd2hqRnpNQXViRkFGTHV3czU0TzYxRElZRjNsZDMtSGNQSGdreVVVM3BMWQ?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "중국 산둥반도 핵잠 기지",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B5%AD%20%EC%82%B0%EB%91%A5%EB%B0%98%EB%8F%84%20%ED%95%B5%EC%9E%A0%20%EA%B8%B0%EC%A7%80",
+   "news_title": "美 “中, 산둥반도에 두번째 전략핵잠 기지 구축”",
+   "news_source": "동아일보",
+   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IZkZOOTM1ZmE3UVppc050ZnJlaklMS1hELW5KNEhVbEQxUENIdUs3VEo5OG9RUW9vNUszQVh3LUlZWFpIRzBvSzMzTjJEUHZmUi1DWVZNYlRGVEREV1J2Mi1iSXRZWmVSQ0djdHlxNDJiY1HSAWZBVV95cUxQR05PS0k1RlRSYlJqbms2YndQV2d5M0ZwTjlSamhTNTBuMlk5eFA3WFlRcGE4aW5UVkYtVkZlZ2xKTk0tUVp2ZXk0MGtzOWN0X1ZMTXd0OFB3UW92VXBocTFpem1ERGc?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "KBS 연기대상 남궁민 장혁",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=MC%EB%AA%BD%20%ED%8C%8C%ED%98%BC%EC%84%A4",
-   "news_title": "결혼 이틀 앞두고 \"없던 일로\"…MC몽, 파혼설에 내놓은 해명",
-   "news_source": "머니투데이",
-   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TaWNLYXhCV2VzOTBVMTNwYUc5RGxUYWZsV2M5ZVJmTENCdEF2QktjbzdFRERJQjR1cktJX2FwLTF5VTgzT1ZFSmIyR21MYndTMUJ6N3ROVGx2bUNwazR3WFc2NlJBYng0dzFpVXlDbExOSmfSAXhBVV95cUxPa1cxOWY1VmZzQXN6czViMExhSm1haXgyeTNxN1ZueWpiYUJTcGMzT1dwVDBJVllHbWdiTkZBeDduN1YtMm1LWjhmUm5SSVRQbnBLQlNka3lFU0E3NzRNSlFVWmRTVFpKSFU4MkJnUHNUY2hTVXBiOGo?oc=5"
+   "link": "https://search.naver.com/search.naver?query=KBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EB%82%A8%EA%B6%81%EB%AF%BC%20%EC%9E%A5%ED%98%81",
+   "news_title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xdVdmRkVxQXhvRGtGZVF4bUpzRzVVZ0RfNzE5bHZQd1lHOU9QNmY5b3lWa09pVVhZQ19MSDZUWkhFeERnQVlpUUMzeDJlSWhhWnVnTFJzd2NmWTDSAWBBVV95cUxNMnNPVWlTWXZYWXNPdDc1dlZ6M20yYmQzOFlJenpkWjBnOU1HT1U4Nmx1T0tOVVNjUXMxZmJLVktkdWRxcHdGQldiWExJblMtTXVyUF9kUmE1dFdnU1lWYVc?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "AI 기술 발전과 통제",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=AI%20%EA%B8%B0%EC%88%A0%20%EB%B0%9C%EC%A0%84%EA%B3%BC%20%ED%86%B5%EC%A0%9C",
+   "news_title": "배경훈 부총리 \"AI 강국 굳힌다…프론티어 AI 개발 착수”",
+   "news_source": "지디넷코리아",
+   "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Cd19TWW51NFZYTEhfMXB6TlJLZU5QU1kyWXVWa1VkVUgtQ2JUbmRZc2wwRnRVbnFPTzlLRTItUWUyYzAxWTFIS3d3dTN5Q0pfTWhVU2VB?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "SBS 연기대상",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81",
-   "news_title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4447745420"
+   "keyword": "노후 적정 생활비",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EB%85%B8%ED%9B%84%20%EC%A0%81%EC%A0%95%20%EC%83%9D%ED%99%9C%EB%B9%84",
+   "news_title": "“평범한 노후생활에 月202만원 필요”… 국민연금 수급은 평균 71만원 그쳐",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/020/0003773894?ntype=RANKING"
   },
   {
    "rank": 10,
-   "keyword": "초지능 AI 전망",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%B4%88%EC%A7%80%EB%8A%A5%20AI%20%EC%A0%84%EB%A7%9D",
-   "news_title": "초지능 AI, ‘공장 일꾼’ 휴머노이드… 새해 AI는 세상을 어떻게 바꿀까",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT3B5XzlwU1UzaFJ3cWFjdFRaMFlueVlnam95anhFT0JMR0x5NDdYZm5KRnlYWm9rOTdlcWlQaXcyUWYxTldBZktGdUg4bzVHeWpBeEhOYzdLdWlDdGlsQ3lnS3VKOG1hU0REVEhYUTdiR2tYSnE2YkIwTTV2VWhOTC1NVQ?oc=5"
+   "keyword": "트럼프 이란 공격",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%9D%B4%EB%9E%80%20%EA%B3%B5%EA%B2%A9",
+   "news_title": "\"트럼프, 이란 대규모 공격재개 검토…각료회의 열어\"(종합2보)",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wZHlnMjhLS2RnMUh6cnd2RWY1NXJFNXBtREkwQkdGNmk1ZU96Z2lTeVYtUklFdHFicE9GY05qcVJNNzI1dHNVLUtFeUtDazRrZklQcHdFNTc5R1nSAWBBVV95cUxQd3JidklkVm01Z1llaGxoT0FHTmRURTMwa1BDOGRVdmt1Nl9LcWFNQzFsMlJub0NWOFBrVTlvMG5vM2pheE1QOWdSUExVM0pZS0x2TUJWVEc1STUtZ3RuQUo?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 9,
-   "title": "아내가 안 무섭다고 해서 계속 고친 조선 배경 공포게임",
-   "category": "IT",
-   "source": "인벤",
-   "url": "https://www.inven.co.kr/board/webzine/2097/2769826"
-  },
-  {
-   "rank": 11,
+   "rank": 3,
    "title": "눈내리는 날 개를 밖에 뒀다고 동물학대로 신고당함",
    "category": "생활",
    "source": "클리앙",
    "url": "https://www.clien.net/service/board/park/19318266?od=T31&po=0&category=0&groupCd="
+  },
+  {
+   "rank": 10,
+   "title": "아내가 안 무섭다고 해서 계속 고친 조선 배경 공포게임",
+   "category": "IT",
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2769826"
   }
  ],
  "counts": {
@@ -446,5 +446,5 @@
   "trends": 10,
   "community": 2
  },
- "digest": "3c2f712725848e58281b5b0e1d73cf11deec209e3269258b2bc22e6e22a4b84a"
+ "digest": "81c229aa739cfab934e29b5f67c860c5fbde4709df0c6514a3164c4a60817a6a"
 }
