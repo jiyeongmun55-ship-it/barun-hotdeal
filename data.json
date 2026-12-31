@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T12:53:09+09:00",
- "updated_label": "12월 31일 12:53",
+ "updated_at": "2026-12-31T13:57:02+09:00",
+ "updated_label": "12월 31일 13:57",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -176,25 +176,6 @@
    "own_link": false
   },
   {
-   "product_id": "8074429608",
-   "title": "브라이튼 셀본 확장형 캐리어 20인치 24인치 28인치",
-   "category": "생활·주방",
-   "unit": "",
-   "discount": "59.7%",
-   "discount_num": 59.7,
-   "price_label": "와우 회원가",
-   "price": "43,920원",
-   "price_num": 43920,
-   "orig_price": "109,000원",
-   "orig_num": 109000,
-   "rocket": true,
-   "is_low": false,
-   "low_days": 0,
-   "low_price_num": 43920,
-   "coupang_url": "https://www.coupang.com/vp/products/8074429608",
-   "own_link": false
-  },
-  {
    "product_id": "6107186047",
    "title": "부케가르니 에코 주방세제 레몬향, 1L, 2개",
    "category": "생활·주방",
@@ -328,25 +309,6 @@
    "own_link": false
   },
   {
-   "product_id": "8336764829",
-   "title": "HanilMedical 탄소열선 프리미엄 전기요 HL-S214(23), 샌드베이지, 중(100 x 180cm)",
-   "category": "계절·방한",
-   "unit": "",
-   "discount": "50.2%",
-   "discount_num": 50.2,
-   "price_label": "와우 회원가",
-   "price": "28,890원",
-   "price_num": 28890,
-   "orig_price": "58,000원",
-   "orig_num": 58000,
-   "rocket": true,
-   "is_low": false,
-   "low_days": 0,
-   "low_price_num": 28890,
-   "coupang_url": "https://www.coupang.com/vp/products/8336764829",
-   "own_link": false
-  },
-  {
    "product_id": "8192729378",
    "title": "페브리즈 에어 화장실용 탈취제 프레시 스카이 본품, 165g, 4개",
    "category": "생활·주방",
@@ -367,7 +329,6 @@
   }
  ],
  "categories": [
-  "계절·방한",
   "뷰티·패션",
   "생활·주방",
   "식품·음료"
@@ -378,66 +339,12 @@
    "keyword": "부산 인천 돔구장",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EB%B6%80%EC%82%B0%20%EC%9D%B8%EC%B2%9C%20%EB%8F%94%EA%B5%AC%EC%9E%A5",
-   "news_title": "[속보] 문체부, 대규모 돔구장 후보지로 부산 북항 선정...중규모는 인천 문학",
+   "news_title": "문체부, 대규모 돔구장 후보지로 부산 북항 선정...중규모는 인천 문학",
    "news_source": "조선일보",
    "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeEljTktzZ0IteXJscm91bURJcWptUkNqT0hHWFBjM0k0cGNrOFFhUlI3UDdvbTJ0aEs0NlRyNGlXWF9xaUo1UGlMSC00dF8xWERNV1k3eWo1MGt6Q21Rem9NWlozZE00QlpCODZxZTBaNlgwZ2MxcXJTQmxnXzNPOEdYcTBKNnI4aTRhRVVVY2o?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "지방 국립대 등록금",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%EB%B0%A9%20%EA%B5%AD%EB%A6%BD%EB%8C%80%20%EB%93%B1%EB%A1%9D%EA%B8%88",
-   "news_title": "새해 혼인신고 부부에 100만원…지방 국립대 신입생 등록금 전액 지원",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tRTNCc2kzbDdDNjhZNGRvcEFCWVl1RllmM09MX3FtN2xUclc3bXlqWWhpVXRQc2k5S2hseWZ0OTBGU2RhRHhTcVBHZFpmRHd3X3RPdlBhTWRfRVdNcGt3cDJoTENSSTA?oc=5"
-  },
-  {
-   "rank": 3,
-   "keyword": "이승우 이적 K리그",
-   "category": "스포츠",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%8A%B9%EC%9A%B0%20%EC%9D%B4%EC%A0%81%20K%EB%A6%AC%EA%B7%B8",
-   "news_title": "이승우",
-   "news_source": "동아일보",
-   "news_url": "https://www.donga.com/news/Sports/article/all/20261231/135296561/1"
-  },
-  {
-   "rank": 4,
-   "keyword": "새해 한파 특보",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%ED%95%9C%ED%8C%8C%20%ED%8A%B9%EB%B3%B4",
-   "news_title": "[속보] '새해 한파'에 중부·경북 한파특보...서울 체감 -23℃",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/052/0002454326?ntype=RANKING"
-  },
-  {
-   "rank": 5,
-   "keyword": "해군 여성 사단장",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%B4%EA%B5%B0%20%EC%97%AC%EC%84%B1%20%EC%82%AC%EB%8B%A8%EC%9E%A5",
-   "news_title": "첫 해군 출신 합참 작전본부장, 女사단장 탄생",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmM4d3poZlV0dFI5bkg5TjgtbDh0SHpOWHo2Wjh3emdNZjVFOTZDQXZZVE1IMDFuXzFBWjdoUTl3ell6bWN1YlVRWmg1SXRaYVprVVNTUFRHUG1aeUtEc0FuSjlmM0RHTFBPZVhxTDNjLTNFZXRrYm16RHExV0N4V2NyR3RQVGQtelM0cU4xQ0VOQQ?oc=5"
-  },
-  {
-   "rank": 6,
-   "keyword": "윤석열 영치금 논란",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9C%A4%EC%84%9D%EC%97%B4%20%EC%98%81%EC%B9%98%EA%B8%88%20%EB%85%BC%EB%9E%80",
-   "news_title": "윤석열 부부 '21억 영치금'‥이젠 용도 증명해야 외부 송금",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxWVBnT1YxcWMwQmZYbkRZclRxX1p1eWZhMF95enlHVjRLb0xOTUNaNm1QNzVTem9DNWYyY0JFOGRJa1BOS2l4RnJxWnF0cjZ0VXkyRGJNZ3RvVnJSYVJoVVQ5Y1ZyMk9OR1dhZ1AtNzRscGM4azNMSdIBeEFVX3lxTE5UaUw3UkpnZGNpV0NGQXZ2NXFWVXByX0lxVFE0UmF0b2dKYUFpMFo3UXd1bENoQzVqLVYwVU94RUxzeUViVzREemdXUWI0SFlPYnItbHBwUzQxOFkxUkFuaTRnRktVRlJrWTU3UUJpYnBpdUl3SVFVMA?oc=5"
-  },
-  {
-   "rank": 7,
-   "keyword": "유재석 대상 수상",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%EC%9E%AC%EC%84%9D%20%EB%8C%80%EC%83%81%20%EC%88%98%EC%83%81",
-   "news_title": "“언젠가 감사히 사라지겠다” 유재석, 9번째 SBS 연예대상…대상 트로피만 ‘22개’",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1makdHeWJHNmh1WlRmeHdBQXlkTGV2MTlwTTJYWDA0aFcwaWFFN1VBRVp0bUc4U0dMWFlGdzV0dk9WTENrVHFGdWZ4WVpkNjI4QURSQXVSSm0xd9IBX0FVX3lxTE81V0lXQkdZZjc1S3U5azI0ekFwY3YyVlhmbG9vaXpyQmxvRzZUZGFGTkdybGxVX0xlWmxrdDBVMzlQY2hKaXd5aUlDaGNMUHFuWEc5dnRwaWdiRGJ2RkFr?oc=5"
-  },
-  {
-   "rank": 8,
    "keyword": "10대 전 연인 살해",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=10%EB%8C%80%20%EC%A0%84%20%EC%97%B0%EC%9D%B8%20%EC%82%B4%ED%95%B4",
@@ -446,44 +353,98 @@
    "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IY0VJMHQ4bW0xYWs3d1M5WHdkR053dVNFQXlEMjFDRE9ZREVnejdoWDRPVkdqRm91THV5cFVvTE5Nb2lCVlU4R1VwUlA4ZHJkeTE0RUJ3OFR5a2vSAWBBVV95cUxNOG4wemRoUHFJbmgzV3JjdmhWZzZpdmZyQjBJTHdHUm1MTlc5TGtwUlFEMVhuM2FuU1dTS0oyRVhUTkNweUtmNlBlVlpDRVc0NkhPWHM2M08yMWJyUlBVcmQ?oc=5"
   },
   {
-   "rank": 9,
-   "keyword": "러우크라 휴전",
+   "rank": 3,
+   "keyword": "지방 국립대 등록금 무료",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%A7%80%EB%B0%A9%20%EA%B5%AD%EB%A6%BD%EB%8C%80%20%EB%93%B1%EB%A1%9D%EA%B8%88%20%EB%AC%B4%EB%A3%8C",
+   "news_title": "새해부터 혼인신고 하면 100만원…비수도권 30개 국립대 등록금 무료",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HTXBCSmxwOXhfWmMzVTBMbG9WdDFzQno2ZFd1eFQyeDRvRG5wSXh3QXY4R1VSeFdFTW5DRURSdWNzQXdzS0J5NF8zN1YtVW5VYXZ1VmZSMEFKdkU?oc=5"
+  },
+  {
+   "rank": 4,
+   "keyword": "한은 예보 노조 지방이전 반대",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%9D%80%20%EC%98%88%EB%B3%B4%20%EB%85%B8%EC%A1%B0%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%8C%80",
+   "news_title": "한은·예보 등 6개 노조 \"원칙 없는 지방이전 즉각 철회하라\"",
+   "news_source": "KB Think",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uRExiV1lUeG1fTkhlbTVKV2oyb19IN3dUaE5maVI5RTNZellCaWNkLW1DcWt0NUxOS3JOUHFSQXQ2RG5kQVZaNUVXQjZ4OHRhSXNBdFVPelMzakJtZXQweU1wMnJTMlk1YXFxU3Yxc2ZOUQ?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "조희대 탄핵 심판",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%9F%AC%EC%9A%B0%ED%81%AC%EB%9D%BC%20%ED%9C%B4%EC%A0%84",
-   "news_title": "러·우크라, 포로 350명씩 교환하고 새해 휴전 발효···휴전 직전 대규모 공습도",
+   "link": "https://search.naver.com/search.naver?query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EC%8B%AC%ED%8C%90",
+   "news_title": "조희대 탄핵 심판 본궤도…“회피 전략” vs “입증은 국회가” [뉴스in뉴스]",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53UDF5aTNTQ3M0bnFxS3hBNV9WS1FPalRQZ0lwbkxtdUc0OUZ1ZHpTSFE2OEdlMDZQRkNSZW9wY3IzSjJHNVIySm9rOVQwcEhHem5pRnVFT01Ydm8?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "이재명 돌멩이 발언",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8F%8C%EB%A9%A9%EC%9D%B4%20%EB%B0%9C%EC%96%B8",
+   "news_title": "이재명 “돌멩이들 도와줘” 호소하자…김민석 “나는 이름부터 ‘돌 석’”",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tRG1BU0pBSGE3RldnN0Rndkl4Z3d2TUxId3MwSXAtSWpZem5zSTFkT2k4TWtvdEc3c3hVTVZlOENOXzRGMDFHZXNNNUY1UVR4dVhOZEh0NE9jaHVyQzBHc3B5N2ZtSUlnbnc?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "윤부부 영치금 논란",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9C%A4%EB%B6%80%EB%B6%80%20%EC%98%81%EC%B9%98%EA%B8%88%20%EB%85%BC%EB%9E%80",
+   "news_title": "尹부부 '21억원 옥테크' 논란에…영치금 외부반출시 용도 증명해야",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/001/0016529181?ntype=RANKING"
+  },
+  {
+   "rank": 8,
+   "keyword": "트럼프 이란 군사작전",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%9D%B4%EB%9E%80%20%EA%B5%B0%EC%82%AC%EC%9E%91%EC%A0%84",
+   "news_title": "트럼프, 이란 대규모 군사작전 재개 검토…30일 국가안보팀 회의 소집",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zYmY1bUFPZ0pTM3REcWJaMng3WWhDelJxN3dBcXl5TFVzVFBHNU15ZlA3aHdMWlMwWjhOOW02ZVZySzJlNnp5ampiS1JTd3V4V0RoSUJsN1pYNEhZUDhSV3pGOXNGd0NZWVR3Wnk5bw?oc=5"
+  },
+  {
+   "rank": 9,
+   "keyword": "SBS 연예대상 유재석",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=SBS%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81%20%EC%9C%A0%EC%9E%AC%EC%84%9D",
+   "news_title": "“언젠가 감사히 사라지겠다” 유재석, 9번째 SBS 연예대상…대상 트로피만 ‘22개’",
    "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aXzJrLWdmQVV1SW9TVGpqVl9UbGhCa1ZRdEptV0FQYU92aUN2SHRrbHdwWHp6X0FLNHd2M3FvRG9IZHJmU1VtV1lURnI0LUxyVmpXLXY0WGhud9IBX0FVX3lxTE5XTnNad3ltSnIybDhhVHRNcE10VnlEMmhkekhzYXF5SU14aWpFQnZoakstbDB6and6ZkJ0NEhoeGdXZmZDeVhvZXhHcFBGVExhSldUX3pMcUNDUWVIY2pZ?oc=5"
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1makdHeWJHNmh1WlRmeHdBQXlkTGV2MTlwTTJYWDA0aFcwaWFFN1VBRVp0bUc4U0dMWFlGdzV0dk9WTENrVHFGdWZ4WVpkNjI4QURSQXVSSm0xd9IBX0FVX3lxTE81V0lXQkdZZjc1S3U5azI0ekFwY3YyVlhmbG9vaXpyQmxvRzZUZGFGTkdybGxVX0xlWmxrdDBVMzlQY2hKaXd5aUlDaGNMUHFuWEc5dnRwaWdiRGJ2RkFr?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "하이브 수사 연루",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%98%EC%9D%B4%EB%B8%8C%20%EC%88%98%EC%82%AC%20%EC%97%B0%EB%A3%A8",
-   "news_title": "[단독] ‘백상예술대상 주관’ HLL중앙, 하이브 품으로…우협 선정",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4447255518"
+   "keyword": "새해 한파 체감 영하",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%ED%95%9C%ED%8C%8C%20%EC%B2%B4%EA%B0%90%20%EC%98%81%ED%95%98",
+   "news_title": "2026년 마지막 밤, 체감 영하 20도…비 오거나 눈 내린다",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iZFBiUXpwQmVxY2RtNnQ0dGN4RVVJeF8zZUJZOHJFX3BjRkU0OVByblMzOWZvYURUWGEtN3NzLVdIZ1NhS2FFZkN4N29fQ3g2Z3liN3FOaHpUN2hldVc0QWpEUzUwUzdydXI5clpjd3Q1dw?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 7,
-   "title": "충격적이라는 요즘 조각 케이크 가격",
-   "category": "생활",
-   "source": "보배드림",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059441&vdate="
-  },
-  {
-   "rank": 11,
-   "title": "건강을 위해 통밀 파스타를 많이 샀습니다",
+   "rank": 4,
+   "title": "이혼하는 부부 특징",
    "category": "생활",
    "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19317877?od=T31&po=0&category=0&groupCd="
+   "url": "https://www.clien.net/service/board/park/19317899?od=T31&po=0&category=0&groupCd="
+  },
+  {
+   "rank": 14,
+   "title": "키즈카페 배너 멘트가 눈에 거슬린다는 애엄마",
+   "category": "생활",
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2769510"
   }
  ],
  "counts": {
-  "deals": 19,
+  "deals": 17,
   "trends": 10,
   "community": 2
  },
- "digest": "7b43866e6b74699607ec07110c4e2df6fa05e4b532f5a8abca0ff8adf5cbd9ae"
+ "digest": "018080e0705db92c878e47f6755d97f53b027b3ff2014ebc68bd710d0e339e8f"
 }
