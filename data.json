@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T21:54:44+09:00",
- "updated_label": "12월 31일 21:54",
+ "updated_at": "2026-12-31T22:59:44+09:00",
+ "updated_label": "12월 31일 22:59",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -336,108 +336,122 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "연말 방송연예대상",
+   "keyword": "이혜영 이상민 40억 대납 발언 사과",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%B0%EB%A7%90%20%EB%B0%A9%EC%86%A1%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81",
-   "news_title": "kbs 연기대상",
-   "news_source": "Chosunbiz",
-   "news_url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/31/ME3DAMTBMQYDKZJYGZQTINRUGE/"
-  },
-  {
-   "rank": 2,
-   "keyword": "트럼프 이란 공격 재개 검토",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%9D%B4%EB%9E%80%20%EA%B3%B5%EA%B2%A9%20%EC%9E%AC%EA%B0%9C%20%EA%B2%80%ED%86%A0",
-   "news_title": "트럼프 '이란 재공습 검토 보도'에 유가 5%대 급등",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtSWZ4bTFJOGRnbm1fSnlPc1E1MVE3SVRyU2t6VTM0LWN2UlhubzJITExXaFg1NGZkWVowaUN0RDVpekd6VHF3dFBGdmVRWEo1d0tXV3JDQlhEeTTSAWBBVV95cUxQQm9NdXpucDFIWEV6WFRBeUcyQlNLZ1ZHMkhiSnU1TWxqUkVXaE9xRTFQYUZZTEdIR1FlOHNiVDBnRDFidm5lQlVQT1k0VHdwTHdPSmZWd2ZxdWxzY3Q5SGU?oc=5"
-  },
-  {
-   "rank": 3,
-   "keyword": "이혜영 이상민 관련 발언 사과",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%ED%98%9C%EC%98%81%20%EC%9D%B4%EC%83%81%EB%AF%BC%20%EA%B4%80%EB%A0%A8%20%EB%B0%9C%EC%96%B8%20%EC%82%AC%EA%B3%BC",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%ED%98%9C%EC%98%81%20%EC%9D%B4%EC%83%81%EB%AF%BC%2040%EC%96%B5%20%EB%8C%80%EB%82%A9%20%EB%B0%9C%EC%96%B8%20%EC%82%AC%EA%B3%BC",
    "news_title": "이혜영, ’이상민 빚 40억 대납’ 발언 사과…“부정확한 표현 탓“",
    "news_source": "연합뉴스TV",
    "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kRmlsUW1xYzl6WjBzT0hJeXI0V2l3b2pzbkIyYmY4ZzZaWEVJYUtiTDBtR04tOU84OEo1TGtCVlExS2d3WWp6TDNod2RidmF2cTFNcmVDU2pHZWdFWUpSSFdTanZEMXc?oc=5"
   },
   {
+   "rank": 2,
+   "keyword": "SBS 연기대상 수상자 화제",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EC%88%98%EC%83%81%EC%9E%90%20%ED%99%94%EC%A0%9C",
+   "news_title": "남지현",
+   "news_source": "Chosunbiz",
+   "news_url": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/MM2DIZTBHAZDSZBRGE2GGODGMI/"
+  },
+  {
+   "rank": 3,
+   "keyword": "서강대교 조성현 대령 징역 구형",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EA%B0%95%EB%8C%80%EA%B5%90%20%EC%A1%B0%EC%84%B1%ED%98%84%20%EB%8C%80%EB%A0%B9%20%EC%A7%95%EC%97%AD%20%EA%B5%AC%ED%98%95",
+   "news_title": "특검, ‘서강대교 회군’ 조성현 대령 ‘내란 혐의’ 징역 7년 구형",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ISERUbXlMRHRTTFNNbGMwQkp5cUE0ZHN2a3d3bzJhdk40bDkxOG9JUGJGQjg4WkMyVHVOZDdHeGM2dUtGaFV3MFZqaHRTS2VmNEc5VnFoZFJweXoyVmRkOTNldUZKZjcyZ0JFWWlZYkt0Zw?oc=5"
+  },
+  {
    "rank": 4,
-   "keyword": "여야 일몰법 처리 합의",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%95%BC%20%EC%9D%BC%EB%AA%B0%EB%B2%95%20%EC%B2%98%EB%A6%AC%20%ED%95%A9%EC%9D%98",
-   "news_title": "지방세기본법·지방세법, 일몰 앞두고 가까스로 본회의 통과",
-   "news_source": "YTN",
-   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EUE9Sdy1XcURrZzFMZFp2MXhYVXROaFpVM29aZHVzNVFvYWJBLVpiMEhDdXpIczFWN1ZEaHJBTHFNcl9Qb0hqZjNtcWNTRU9pb0phMVoxWnVVM2lxN0E?oc=5"
+   "keyword": "테슬라 제미나이 주차장 주행",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%ED%85%8C%EC%8A%AC%EB%9D%BC%20%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4%20%EC%A3%BC%EC%B0%A8%EC%9E%A5%20%EC%A3%BC%ED%96%89",
+   "news_title": "“운전 배운 적도 없는데”…테슬라 몰고 주차장 완주한 제미나이",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/009/0005785584?ntype=RANKING"
   },
   {
    "rank": 5,
-   "keyword": "네팔 실종 한국인 시신 발견",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%84%A4%ED%8C%94%20%EC%8B%A4%EC%A2%85%20%ED%95%9C%EA%B5%AD%EC%9D%B8%20%EC%8B%9C%EC%8B%A0%20%EB%B0%9C%EA%B2%AC",
-   "news_title": "네팔 홍수 4개월 만에…실종된 한국인 2명 시신 찾았다",
-   "news_source": "SBS",
-   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918690&plink=RSSLINK&cooper=RSSREADER"
+   "keyword": "휘발유 최고가격 해제",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%ED%9C%98%EB%B0%9C%EC%9C%A0%20%EC%B5%9C%EA%B3%A0%EA%B0%80%EA%B2%A9%20%ED%95%B4%EC%A0%9C",
+   "news_title": "석유 최고가격제, 새해 첫날 휘발유부터 풀린다…경유·등유는 연장",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByeGRfejZyUG5USlViemdLYmRVQzQ0cXI1ZjZqdG1vbThjcUtrYWpoR3JjTTQwM0lNaHJ2ZXZ6VE1yZVNRUEdGbnBhdnFPMWlmMEhYNjY3VUF2bUVuc0JnQWsxZjE1M19yRy1QWVVoOVI1QQ?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "새해 첫날 강추위",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%EA%B0%95%EC%B6%94%EC%9C%84",
-   "news_title": "새해 첫날 영하 16도 강추위…전국 대부분서 해돋이 볼 수 있다",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeG4tTkhfZVo1bWRpSVpCcTZ5VUE4VEFaQXdwVUhDalNfOEtoTHBiNkpYY2ZMMk85eGo0UEQ1eFFmeTJHVkgwVTVVSXBCS1Vfbnk0NnhISmJ4UW5PZXhmNUpDcGZMQ1ZqckhTQWI5ckNCSzdSZHdOTVpUWGxwUFZlcTREMmdKUHctTE5HcXdkdHEwR2lLbHRZ?oc=5"
+   "keyword": "여야 일몰법 처리 합의",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%95%BC%20%EC%9D%BC%EB%AA%B0%EB%B2%95%20%EC%B2%98%EB%A6%AC%20%ED%95%A9%EC%9D%98",
+   "news_title": "[속보] 국민의힘 \"밤 8시 필리버스터 중단‥지방세·지방세기본법 처리\"",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lUDVZU1NxY3lOQl9PTnlTeDFjTnk3eTl3US03bkRhd2dCTTJ2Ym9wX1NlbUZpQUJJMllSZGJVNGlNTVU1Y2taZDg1TjRNR2R4ck81THQwYjRGWFFHM3A2UFE4VjMzajI0b0ZvVFZZSU5jM1NGWUZ5QXNB0gF6QVVfeXFMUDVEYzVvaGF0SmFnNllMdUtnRnc5NnRTUGluUG9sZV9YS2cwMDc2dEx1ckJKdUc2aUttWm1ZLUxPTkdFTXJVekhRNUJ3R3ctRWVJWFlZTHBKRDRNLVJDMEFoS2QtWXVrSUtkM2tsU213WVA0TWZmeFRvV1E?oc=5"
   },
   {
    "rank": 7,
    "keyword": "캄보디아 구금 공무원 석방",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84%20%EA%B5%AC%EA%B8%88%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EC%84%9D%EB%B0%A9",
-   "news_title": "[단독]“브로커 피하려 캄보디아 택했다”던 경주시···결국 브로커 낀 거래였나",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xSHhqV3pzVDRzNXE2eXhDTFFkQjliSHhJWUVMNEYzYmh4OVNaTy1LVWpGQkF3ek5yQi1Pek4wNmY2RDN6Q1l3MjltYTJYNU9qLV9CczR0dDZGZ9IBX0FVX3lxTE1yNVViTzAxQW5GLUNnLXBRTzRWRV82RU5sSnFIaHlnVDc4U0RoUDA0N3dTdjg5S3BtMk9kcE55WXlnaVo3czBBX2FHSGNFVHh5aFV6WklnVjZ0TXNRRVNz?oc=5"
+   "news_title": "‘캄보디아 구금’ 경주시 공무원 등 한국인 2명, 18일 만에 석방",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/028/0002839487?ntype=RANKING"
   },
   {
    "rank": 8,
-   "keyword": "시진핑 신년사 발표",
+   "keyword": "제천 약혼남 살해 신상공개",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%8B%9C%EC%A7%84%ED%95%91%20%EC%8B%A0%EB%85%84%EC%82%AC%20%EB%B0%9C%ED%91%9C",
-   "news_title": "시진핑, 신년사서 경제회복력·AI 부각…내년 당대회 결속 강조(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20261231162851083"
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%B2%9C%20%EC%95%BD%ED%98%BC%EB%82%A8%20%EC%82%B4%ED%95%B4%20%EC%8B%A0%EC%83%81%EA%B3%B5%EA%B0%9C",
+   "news_title": "공소청, 제천 약혼남 살해 피의자 신상정보 공개 결정",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjRzdlWVJuLTYzQ19kMzF4MF85UUYtWTJEUXByVUQtSFB6LUJDQ3pyYTViZzNHVlpxU1JScUdoU0pFSjhYTm9vVFJoLVpqcnNDWmZfaEtSYXBJdnNhU3Qta3ViNG9QUTA?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "송지효 파격 드레스 화제",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%86%A1%EC%A7%80%ED%9A%A8%20%ED%8C%8C%EA%B2%A9%20%EB%93%9C%EB%A0%88%EC%8A%A4%20%ED%99%94%EC%A0%9C",
-   "news_title": "“이렇게 과감했나”…‘속옷 CEO’ 송지효, 역대급 노출 드레스 [포착]",
-   "news_source": "TWIG",
-   "news_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcXVSZ1FDUUdTNk9jaGYwa2dEM3VCRXhiei1WejVlRVlmNUgxem5VOUNUREY3N2FoMk9ySlA3cHJTdXJPaHFkUVZCb19fblNZZkRtaWFBVHE4WTYxY19IV3BkUURCSEdFZ2lwQ0F6bjhDTlpaMEJhMF85WG5yaF9FSU83T3c?oc=5"
+   "keyword": "트럼프 이란 공격 재개 검토",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%9D%B4%EB%9E%80%20%EA%B3%B5%EA%B2%A9%20%EC%9E%AC%EA%B0%9C%20%EA%B2%80%ED%86%A0",
+   "news_title": "\"트럼프, 이란 대규모 공격재개 검토…각료회의 열어\"(종합2보)",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wZHlnMjhLS2RnMUh6cnd2RWY1NXJFNXBtREkwQkdGNmk1ZU96Z2lTeVYtUklFdHFicE9GY05qcVJNNzI1dHNVLUtFeUtDazRrZklQcHdFNTc5R1nSAWBBVV95cUxQd3JidklkVm01Z1llaGxoT0FHTmRURTMwa1BDOGRVdmt1Nl9LcWFNQzFsMlJub0NWOFBrVTlvMG5vM2pheE1QOWdSUExVM0pZS0x2TUJWVEc1STUtZ3RuQUo?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "이수정 교수 해임 반발",
+   "keyword": "네팔 실종 한국인 시신 발견",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%88%98%EC%A0%95%20%EA%B5%90%EC%88%98%20%ED%95%B4%EC%9E%84%20%EB%B0%98%EB%B0%9C",
-   "news_title": "교수 해임된 이수정 “9분만에 삭제한 글에 인생 박탈” 반발",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/025/0003576542?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EB%84%A4%ED%8C%94%20%EC%8B%A4%EC%A2%85%20%ED%95%9C%EA%B5%AD%EC%9D%B8%20%EC%8B%9C%EC%8B%A0%20%EB%B0%9C%EA%B2%AC",
+   "news_title": "네팔 홍수 4개월 만에…실종된 한국인 2명 시신 찾았다",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918690&plink=RSSLINK&cooper=RSSREADER"
   }
  ],
  "community": [
   {
-   "rank": 6,
-   "title": "진짜 퀄리티 미친거 같은 한국 딸기 품종들",
+   "rank": 9,
+   "title": "롯데 몽쉘통통 근황",
    "category": "생활",
-   "source": "더쿠",
-   "url": "https://theqoo.net/hot/4447532387"
+   "source": "인벤",
+   "url": "https://www.inven.co.kr/board/webzine/2097/2769575"
+  },
+  {
+   "rank": 11,
+   "title": "알리 투야 스마트 플러그 쉽게 맛탱이가네요",
+   "category": "IT",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=diy&no=29410"
+  },
+  {
+   "rank": 15,
+   "title": "소방관을 웃게 만든 할머니의 한마디",
+   "category": "생활",
+   "source": "보배드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059528&vdate="
   }
  ],
  "counts": {
   "deals": 17,
   "trends": 10,
-  "community": 1
+  "community": 3
  },
- "digest": "2251d1216a17f6282b2f596fdcfcf18de6c8d2a194b0dae7f10ae9c9dd660fcf"
+ "digest": "1aed6e53fc3bf4465580f4b187dd2f3388fc917453152605ece77e71a08d15fa"
 }
