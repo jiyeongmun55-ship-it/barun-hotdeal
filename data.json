@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T06:39:12+09:00",
- "updated_label": "01월 01일 06:39",
+ "updated_at": "2027-01-01T07:40:27+09:00",
+ "updated_label": "01월 01일 07:40",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -336,33 +336,42 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "한국은행 이전 갈등",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%9D%B4%EC%A0%84%20%EA%B0%88%EB%93%B1",
-   "news_title": "경찰 ‘한국은행 보복 이전설’ 주장한 유튜버 내사 착수",
-   "news_source": "KBS 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PNzdaaS1fWlR5VlhsTkJmNjNEMFNqaTNuZXRocFR2VTYxaHRSRkJJOEcwUHk0SkNHUmRCRm5rRjFMUXdUOU43eDBDaFF6Zlg1OFJwQm8xRnc0aUE?oc=5"
+   "keyword": "이재명 대통령 신년사",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%8B%A0%EB%85%84%EC%82%AC",
+   "news_title": "[속보] 李대통령 “정치갈등에 국가미래 망쳐선 안돼”…일몰법 처리 촉구",
+   "news_source": "매일경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBydTJHcV80M2Vlc3RobmhGb3J4ekhHem0xSjJnSzl0aGJjM2l2enRsc1UyTkJEZUNZMFZIcmtmOFJ0bmtaVGphQ05xNU03OXd5UENfdkdB?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "가수 비 미얀마 공연",
+   "keyword": "소지섭 연기대상",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%88%98%20%EB%B9%84%20%EB%AF%B8%EC%96%80%EB%A7%88%20%EA%B3%B5%EC%97%B0",
-   "news_title": "“군부 이미지 세탁” 논란속…가수 비, 공연위해 미얀마 도착",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/020/0003773839?ntype=RANKING"
+   "link": "https://search.naver.com/search.naver?query=%EC%86%8C%EC%A7%80%EC%84%AD%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81",
+   "news_title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4447745420"
   },
   {
    "rank": 3,
-   "keyword": "여야 일몰법안 극적 처리",
+   "keyword": "선관위 직원 구속",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%A0%EA%B4%80%EC%9C%84%20%EC%A7%81%EC%9B%90%20%EA%B5%AC%EC%86%8D",
+   "news_title": "‘보안 부실 은폐’ 선관위 직원 2명, 오늘 구속기로",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0c3Z4TXMzdnk4OFNzSk16VFpvVnVDVW5meWphUGFVbmpic0Rrd3g5Wm52NVFLVFFsSFpVX3UzczdGOGVPRFUzVjdBbU40Skk3ZnhacFVWQ2N4MFk?oc=5"
+  },
+  {
+   "rank": 4,
+   "keyword": "일몰법안 극적 처리",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%AC%EC%95%BC%20%EC%9D%BC%EB%AA%B0%EB%B2%95%EC%95%88%20%EA%B7%B9%EC%A0%81%20%EC%B2%98%EB%A6%AC",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%BC%EB%AA%B0%EB%B2%95%EC%95%88%20%EA%B7%B9%EC%A0%81%20%EC%B2%98%EB%A6%AC",
    "news_title": "‘치킨게임’ 여야, 4시간 남기고…5개 법안 일몰 면해",
    "news_source": "동아일보",
    "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SQ3VXM3lIRU1wN3Y1dlpFMTVLS3ZSV2hZUWVjN3ZxbWxUNXBCRHB6cXFmT3daRVVuci1pcWNuOHZSUVExSmNCR1cyYm41MEstWllZLWJMU1RRUVdDRFZ4c01JWHVSeERsYVh3WldHbFVxM25JbEpr0gFmQVVfeXFMTmMxYmd2QS1sQ05tbHB3bG5wUDdWREYtaDJJM3BycTIzVDYtZFBNRkFxLVEzQnJnTlc1T2dGUmxnMHJUMzRYcHh3Vm1HdlE2QnpwdW94VUd4MU5nSWhZWXVqTUZTbnNn?oc=5"
   },
   {
-   "rank": 4,
+   "rank": 5,
    "keyword": "새해 첫날 한파",
    "category": "생활",
    "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%ED%95%9C%ED%8C%8C",
@@ -371,55 +380,46 @@
    "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2FoSERFNmZrVzBzdlhyenlYb0hjNzZfS2FPdWV2bUNBN3h6VHcxb2hpZ01yUHlkRkxQZXZMc0xBeGJSQXpBNm9PRzdBWnl3WEdjNTBDY3hQRElZWmJGd3gzOTByYlEtQUdOUXdoeURxUTlPbXl2OWZLT19WeTl1QUx3bElxWURXamZDQUx3SFM?oc=5"
   },
   {
-   "rank": 5,
-   "keyword": "약혼녀 잔혹 살해",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%BD%ED%98%BC%EB%85%80%20%EC%9E%94%ED%98%B9%20%EC%82%B4%ED%95%B4",
-   "news_title": "파혼 통보한 약혼남 살해…‘경동맥 어디인지’ 검색했다",
-   "news_source": "JTBC",
-   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Za0lMMmZGa1R3b01VZGs1VTdVWDUtZTk3NEdlWUl4VFVkd2hqRnpNQXViRkFGTHV3czU0TzYxRElZRjNsZDMtSGNQSGdreVVVM3BMWQ?oc=5"
-  },
-  {
    "rank": 6,
-   "keyword": "중국 산둥반도 핵잠 기지",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B5%AD%20%EC%82%B0%EB%91%A5%EB%B0%98%EB%8F%84%20%ED%95%B5%EC%9E%A0%20%EA%B8%B0%EC%A7%80",
-   "news_title": "美 “中, 산둥반도에 두번째 전략핵잠 기지 구축”",
-   "news_source": "동아일보",
-   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IZkZOOTM1ZmE3UVppc050ZnJlaklMS1hELW5KNEhVbEQxUENIdUs3VEo5OG9RUW9vNUszQVh3LUlZWFpIRzBvSzMzTjJEUHZmUi1DWVZNYlRGVEREV1J2Mi1iSXRZWmVSQ0djdHlxNDJiY1HSAWZBVV95cUxQR05PS0k1RlRSYlJqbms2YndQV2d5M0ZwTjlSamhTNTBuMlk5eFA3WFlRcGE4aW5UVkYtVkZlZ2xKTk0tUVp2ZXk0MGtzOWN0X1ZMTXd0OFB3UW92VXBocTFpem1ERGc?oc=5"
+   "keyword": "가수 비 미얀마",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%88%98%20%EB%B9%84%20%EB%AF%B8%EC%96%80%EB%A7%88",
+   "news_title": "가수 비, 논란 속 미얀마 도착…주최 측 \"공연 예정대로 진행\"",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/469/0000974874?ntype=RANKING"
   },
   {
    "rank": 7,
-   "keyword": "KBS 연기대상 남궁민 장혁",
+   "keyword": "유재석 연예대상",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=KBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EB%82%A8%EA%B6%81%EB%AF%BC%20%EC%9E%A5%ED%98%81",
+   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%EC%9E%AC%EC%84%9D%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81",
+   "news_title": "“언젠가 감사히 사라지겠다” 유재석, 9번째 SBS 연예대상…대상 트로피만 ‘22개’",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1makdHeWJHNmh1WlRmeHdBQXlkTGV2MTlwTTJYWDA0aFcwaWFFN1VBRVp0bUc4U0dMWFlGdzV0dk9WTENrVHFGdWZ4WVpkNjI4QURSQXVSSm0xd9IBX0FVX3lxTE81V0lXQkdZZjc1S3U5azI0ekFwY3YyVlhmbG9vaXpyQmxvRzZUZGFGTkdybGxVX0xlWmxrdDBVMzlQY2hKaXd5aUlDaGNMUHFuWEc5dnRwaWdiRGJ2RkFr?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "인천공항 흡연 목격담",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD%20%ED%9D%A1%EC%97%B0%20%EB%AA%A9%EA%B2%A9%EB%8B%B4",
+   "news_title": "“인천공항 맞아?” 걸리면 최대 10만원인데…캐리어에 앉아 담배 ‘뻑뻑’, 잇단 목격담에 결국",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/011/0004698579?ntype=RANKING"
+  },
+  {
+   "rank": 9,
+   "keyword": "KBS 연기대상",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=KBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81",
    "news_title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
    "news_source": "연합뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xdVdmRkVxQXhvRGtGZVF4bUpzRzVVZ0RfNzE5bHZQd1lHOU9QNmY5b3lWa09pVVhZQ19MSDZUWkhFeERnQVlpUUMzeDJlSWhhWnVnTFJzd2NmWTDSAWBBVV95cUxNMnNPVWlTWXZYWXNPdDc1dlZ6M20yYmQzOFlJenpkWjBnOU1HT1U4Nmx1T0tOVVNjUXMxZmJLVktkdWRxcHdGQldiWExJblMtTXVyUF9kUmE1dFdnU1lWYVc?oc=5"
   },
   {
-   "rank": 8,
-   "keyword": "AI 기술 발전과 통제",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=AI%20%EA%B8%B0%EC%88%A0%20%EB%B0%9C%EC%A0%84%EA%B3%BC%20%ED%86%B5%EC%A0%9C",
-   "news_title": "배경훈 부총리 \"AI 강국 굳힌다…프론티어 AI 개발 착수”",
-   "news_source": "지디넷코리아",
-   "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Cd19TWW51NFZYTEhfMXB6TlJLZU5QU1kyWXVWa1VkVUgtQ2JUbmRZc2wwRnRVbnFPTzlLRTItUWUyYzAxWTFIS3d3dTN5Q0pfTWhVU2VB?oc=5"
-  },
-  {
-   "rank": 9,
-   "keyword": "노후 적정 생활비",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%85%B8%ED%9B%84%20%EC%A0%81%EC%A0%95%20%EC%83%9D%ED%99%9C%EB%B9%84",
-   "news_title": "“평범한 노후생활에 月202만원 필요”… 국민연금 수급은 평균 71만원 그쳐",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/020/0003773894?ntype=RANKING"
-  },
-  {
    "rank": 10,
-   "keyword": "트럼프 이란 공격",
+   "keyword": "트럼프 이란 공습",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%9D%B4%EB%9E%80%20%EA%B3%B5%EA%B2%A9",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%9D%B4%EB%9E%80%20%EA%B3%B5%EC%8A%B5",
    "news_title": "\"트럼프, 이란 대규모 공격재개 검토…각료회의 열어\"(종합2보)",
    "news_source": "연합뉴스",
    "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wZHlnMjhLS2RnMUh6cnd2RWY1NXJFNXBtREkwQkdGNmk1ZU96Z2lTeVYtUklFdHFicE9GY05qcVJNNzI1dHNVLUtFeUtDazRrZklQcHdFNTc5R1nSAWBBVV95cUxQd3JidklkVm01Z1llaGxoT0FHTmRURTMwa1BDOGRVdmt1Nl9LcWFNQzFsMlJub0NWOFBrVTlvMG5vM2pheE1QOWdSUExVM0pZS0x2TUJWVEc1STUtZ3RuQUo?oc=5"
@@ -428,23 +428,30 @@
  "community": [
   {
    "rank": 3,
-   "title": "눈내리는 날 개를 밖에 뒀다고 동물학대로 신고당함",
-   "category": "생활",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19318266?od=T31&po=0&category=0&groupCd="
-  },
-  {
-   "rank": 10,
    "title": "아내가 안 무섭다고 해서 계속 고친 조선 배경 공포게임",
    "category": "IT",
    "source": "인벤",
    "url": "https://www.inven.co.kr/board/webzine/2097/2769826"
+  },
+  {
+   "rank": 10,
+   "title": "새해 첫 꿈 AI로 영상으로 만들었습니다",
+   "category": "IT",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19318277?od=T31&po=0&category=0&groupCd="
+  },
+  {
+   "rank": 11,
+   "title": "새로운 테슬라 옵티머스 3세대 영상",
+   "category": "IT",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19318274?od=T31&po=0&category=0&groupCd="
   }
  ],
  "counts": {
   "deals": 17,
   "trends": 10,
-  "community": 2
+  "community": 3
  },
- "digest": "81c229aa739cfab934e29b5f67c860c5fbde4709df0c6514a3164c4a60817a6a"
+ "digest": "5b17f5c84fb8b33f654e6d530be799933e5b1510d0cb65671e12b4bcdfa99976"
 }
