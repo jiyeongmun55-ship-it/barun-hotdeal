@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T17:52:42+09:00",
- "updated_label": "01월 01일 17:52",
+ "updated_at": "2027-01-01T18:50:48+09:00",
+ "updated_label": "01월 01일 18:50",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -356,122 +356,100 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "장동혁 서울역 시위",
+   "keyword": "프로배구 대한항공, 새해 첫날 삼성화재",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%8F%99%ED%98%81%20%EC%84%9C%EC%9A%B8%EC%97%AD%20%EC%8B%9C%EC%9C%84",
-   "news_title": "신년부터 吳·韓 때린 장동혁 \"반드시 재징계, 뭘 통합하자는 거냐\"",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLUliT05zYUV1QkJhcjhRZ2Nfbm5GSmRHVlRoMmRlVGxadHlXaWJ6OUpwZ3Y1RFRPVW1TOUZVeU5KdmQzLTVuY0JDd3VmZVFVUGNyTzF3dGtLMGI0TjR0Vkw3RkY1NkxZMk10WThneEdPT3RzYU9xa3d5bDZGb2dBbjg0ZzFqUQ?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%ED%94%84%EB%A1%9C%EB%B0%B0%EA%B5%AC%20%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5%2C%20%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%EC%82%BC%EC%84%B1%ED%99%94%EC%9E%AC",
+   "news_title": "프로배구 대한항공, 새해 첫날 삼성화재 완파하고 2위 탈환(종합)",
+   "news_source": "연합뉴스",
+   "news_url": "https://www.yna.co.kr/view/AKR20270101052151007"
   },
   {
    "rank": 2,
-   "keyword": "문재인 전 대통령 김민석 면담",
+   "keyword": "文, 김민석 만나 ’통합’ 강조…“당내 분란에",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%AC%B8%EC%9E%AC%EC%9D%B8%20%EC%A0%84%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EA%B9%80%EB%AF%BC%EC%84%9D%20%EB%A9%B4%EB%8B%B4",
-   "news_title": "문재인 \"양극화 그늘 속 정치가 품격과 안정 되찾길\"",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUMUlvRzNIQnlacXg3bUhyWURJYVZUVTFjV2UwR19aUDRvSjIxQm9BdlhlR0puOEtRSTZ5Y2taRy1rbk50ZTJ2RHg2TDRKMkZGXzV4V2E2cWxpS0NOU1FHWF9HYmNpeEZGa0FoaXhEeGZGemU3alRuWDNR0gF6QVVfeXFMTlJ3VG95b0RkNW5NMVpScGVmTXRxV0dfYTRmMHp5NERzMVRTVTBpMjZOajQ0VDVuVjk0Y0pEYXdhbE1ud2Z5eGFyOVFFNUlHQjliMEhKaTZ2ZV91TkF1LUpMWlQ1bEtjV3U0MnVPYnBLNzFnUEJjUFV3bmc?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%E6%96%87%2C%20%EA%B9%80%EB%AF%BC%EC%84%9D%20%EB%A7%8C%EB%82%98%20%E2%80%99%ED%86%B5%ED%95%A9%E2%80%99%20%EA%B0%95%EC%A1%B0%E2%80%A6%E2%80%9C%EB%8B%B9%EB%82%B4%20%EB%B6%84%EB%9E%80%EC%97%90",
+   "news_title": "文, 김민석 만나 ’통합’ 강조…“당내 분란에 경제 성과 묻혀“",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TNklYY2tCcWVOcU9WVlFVYnNualVxZWRibGpMZXJSNzRZeUQtdm5nVk1fbFJmajBkbUFOdzYzUUdLRklwSTBLZFcxbGg2MEFOSFRhQ2N6dWVBdmVFMHY2aUhfdXJnMXM?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "가수 비 미얀마 공연 논란",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%88%98%20%EB%B9%84%20%EB%AF%B8%EC%96%80%EB%A7%88%20%EA%B3%B5%EC%97%B0%20%EB%85%BC%EB%9E%80",
-   "news_title": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95NlpaVEowZko4WF9JaXYta2ZXZHBXVXR1T21EMGloU1F0alpSTGdrRFp1RkdQamtsNVVRZVF4RFlXTGNEZ29jV0g3QTN5X0FyQ1hGaWNBRUJJT0XSAWBBVV95cUxQQk9YZE1LZWNkMDBYT3A4T3BRdjRoZDJ3U0tiRUs4UjBkQi1nWEk3eGg5LWxEQlFraXVxTGRlVnE4ZllDTS1iSWEzWGhfX210b1Q0b3RJYVEyN2Nza3hmQzM?oc=5"
+   "keyword": "미얀마 돈 논란 해명",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EC%96%80%EB%A7%88%20%EB%8F%88%20%EB%85%BC%EB%9E%80%20%ED%95%B4%EB%AA%85",
+   "news_title": "유엔 보고관까지 말렸는데…비, 미얀마 공연 논란에 해명",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/015/0005372207?ntype=RANKING"
   },
   {
    "rank": 4,
-   "keyword": "롯데월드타워 카운트다운",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%ED%83%80%EC%9B%8C%20%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4",
-   "news_title": "역대급이였던 롯데월드타워 새해맞이 불꽃놀이",
-   "news_source": "인벤",
-   "news_url": "https://www.inven.co.kr/board/webzine/2097/2770079"
+   "keyword": "한준호 영문 프로필 오류",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%98%81%EB%AC%B8%20%ED%94%84%EB%A1%9C%ED%95%84%20%EC%98%A4%EB%A5%98",
+   "news_title": "한준호 ‘서울대 철학과’ 표기 오류···행안부 “장관 프로필 수정 중 임시 파일 노출”",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNE9RZDVWUEhzdlo1TDFic0JpQzc2elBXY01MV1Vna3AyekdGTWRSSTh2S3htQy1NZldKcERnSTNzWGhFWDJOWVByR2ZiWk9LWTdMTXVUcUtOZ9IBX0FVX3lxTE9WR1JBVzVMMTAwa2pjX0xSRzBpTTRNbUdDTEZRNmRWa0VMQ3ZNc0Zfd1VpRmlETU5EMmFZTzVpZVZkVW5yaFhqSkoybzBWanJMSk9Xa2RXVFZzei1adG1J?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "중국차 미국 판매 금지",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B5%AD%EC%B0%A8%20%EB%AF%B8%EA%B5%AD%20%ED%8C%90%EB%A7%A4%20%EA%B8%88%EC%A7%80",
-   "news_title": "中, 중국차 美판매 금지법에 보복 예고‥\"WTO 원칙 위반, 매우 악질적\"",
-   "news_source": "MBC 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53aDlXT0R2bTlZZnBIRFRhY1d3WmtoUGdYS1lpWDUzTmZTeko1SFMwajducF9ScnlvZkJ1RUhVSmY1VWRRYzZ1UEdOTjJBWUlrc1hZYlRXTk5wSHB2a0ZQNFZQRm9NRlhvSTRucF9CQ2I2NVVjLUHSAXZBVV95cUxPTHc0OEdoMzR2MnN1MlBaSUw1Z2w0MGV5TE5FZnN5SzI1NlBqakRXR3JaaEc3aFQtWXRDNWNmRVdweF9qRUN4TmkwY1Z3MDZXdXI5Q1BYd3FUM0hxdHFFa2QxWGlXbnZrdnh0MmhiazhUdHIxQnNR?oc=5"
+   "keyword": "“새해 일출 보러갔다가 얼어죽는줄”…영하",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%E2%80%9C%EC%83%88%ED%95%B4%20%EC%9D%BC%EC%B6%9C%20%EB%B3%B4%EB%9F%AC%EA%B0%94%EB%8B%A4%EA%B0%80%20%EC%96%BC%EC%96%B4%EC%A3%BD%EB%8A%94%EC%A4%84%E2%80%9D%E2%80%A6%EC%98%81%ED%95%98",
+   "news_title": "“새해 일출 보러갔다가 얼어죽는줄”…영하 15도 맹추위에 눈까지 [날씨]",
+   "news_source": "매일경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11U05uT21Mc0dYZU5fRG9YNVhKTy1qS2kzMmF1SVRDRWpweUFtd0QwRmdfS1dmVFF5cVJGcWc0bUZrZVY0V0hvamQ4RXpqaVQ4cGx6bA?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "KF-21 보라매 공군 인도",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=KF-21%20%EB%B3%B4%EB%9D%BC%EB%A7%A4%20%EA%B3%B5%EA%B5%B0%20%EC%9D%B8%EB%8F%84",
-   "news_title": "새벽 뚫고 'KF-21' 날았다‥한반도 상공에서 본 새해 첫 '여명' [현장영상]",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/214/0001545777?ntype=RANKING"
+   "keyword": "끝내 미얀마 공연한 비…“피 묻은 돈",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%81%9D%EB%82%B4%20%EB%AF%B8%EC%96%80%EB%A7%88%20%EA%B3%B5%EC%97%B0%ED%95%9C%20%EB%B9%84%E2%80%A6%E2%80%9C%ED%94%BC%20%EB%AC%BB%EC%9D%80%20%EB%8F%88",
+   "news_title": "끝내 미얀마 공연한 비…“피 묻은 돈, 기부라도” 유엔 특별보고관 비판",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9heGNtdXFSVWF1T1RnTkczWVY3VTRFRVp0aHlHQ0o4aTRFMTRDY1pCcE92WVBlSnE0d1NjRVVVT0FXUjBpck9nMUJpWDhZa1lkN2dINUlLY3BuSVcyMGlXTHd2aHNJa05uOUxjUDFwVG5SQQ?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "양양군수 새해인사",
+   "keyword": "반성 자화자찬 신년사",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%96%91%EC%96%91%EA%B5%B0%EC%88%98%20%EC%83%88%ED%95%B4%EC%9D%B8%EC%82%AC",
-   "news_title": "양양군수 새해인사 영상 도랏",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4447882440"
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%98%EC%84%B1%20%EC%9E%90%ED%99%94%EC%9E%90%EC%B0%AC%20%EC%8B%A0%EB%85%84%EC%82%AC",
+   "news_title": "국힘, 이 대통령 신년사에 \"반성 없는 자화자찬·자기모순\"",
+   "news_source": "SBS",
+   "news_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919621&plink=RSSLINK&cooper=RSSREADER"
   },
   {
    "rank": 8,
-   "keyword": "새해 첫날 한파와 폭설",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%ED%95%9C%ED%8C%8C%EC%99%80%20%ED%8F%AD%EC%84%A4",
-   "news_title": "새해 첫날 서울 영하 14도 ‘꽁꽁’…서해안·제주에는 폭설",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KUUFEUzhsU2V1RUtmMU13S2U2aDBPckh1cjJUdzlTby1OMTVoRGd0N19mbW5OcXdiRlplUGxBc2Nmak5aR1JuTXNmazhZa2RkN0Z2NE1oZWtWZ3JPeTBoaDAxUnYxVHdsZWc1OXl1VnhEdw?oc=5"
+   "keyword": "2026 SBS 연기대상 수상자들",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=2026%20SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EC%88%98%EC%83%81%EC%9E%90%EB%93%A4",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
   },
   {
    "rank": 9,
-   "keyword": "트럼프 관세 및 쿠바 압박",
+   "keyword": "‘솔로지옥3’ 이관희·유시은 2027년 연내",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EA%B4%80%EC%84%B8%20%EB%B0%8F%20%EC%BF%A0%EB%B0%94%20%EC%95%95%EB%B0%95",
-   "news_title": "트럼프 “카스트로 일가 쿠바 떠날 것…모든 선택지 열려 있어”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oSnFtT2lfNEhWYWVVelRCV1R6MUN4bk1yWUtsSmVfbUVKeS1fLWJmUXl3QzlNdWxxODRBN291UUZ3VWZKcW1Kc21PdjBCcGJpSktabzIzelNWdkF1bnowcFp2LXRVYUtYQzNSbzd1aw?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%E2%80%98%EC%86%94%EB%A1%9C%EC%A7%80%EC%98%A53%E2%80%99%20%EC%9D%B4%EA%B4%80%ED%9D%AC%C2%B7%EC%9C%A0%EC%8B%9C%EC%9D%80%202027%EB%85%84%20%EC%97%B0%EB%82%B4",
+   "news_title": "‘솔로지옥3’ 이관희·유시은 2027년 연내 결혼 발표",
+   "news_source": "JTBC",
+   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zbGItRnlfYmstTXBxNnJhdmZnbUE3aFk1dFB1eW9MZVMtTGJfVlphdFdwNExBdTkzbEhGVHh5UElnbDNTcWNNS2FlY3p0elM2Q0xDSw?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "예비신부 문신 갈등",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%98%88%EB%B9%84%EC%8B%A0%EB%B6%80%20%EB%AC%B8%EC%8B%A0%20%EA%B0%88%EB%93%B1",
-   "news_title": "예비 남편이 문신 문제로 뭐라 해서 속상하다는 여자",
-   "news_source": "인벤",
-   "news_url": "https://www.inven.co.kr/board/webzine/2097/2770084"
+   "keyword": "강신철, 국방장관 사상 첫 전투기 '직접",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%95%EC%8B%A0%EC%B2%A0%2C%20%EA%B5%AD%EB%B0%A9%EC%9E%A5%EA%B4%80%20%EC%82%AC%EC%83%81%20%EC%B2%AB%20%EC%A0%84%ED%88%AC%EA%B8%B0%20%27%EC%A7%81%EC%A0%91",
+   "news_title": "강신철, 국방장관 사상 첫 전투기 '직접 지휘비행'",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/079/0004225946?ntype=RANKING"
   }
  ],
- "community": [
-  {
-   "rank": 5,
-   "title": "장염의 충격적인 진실 ㄷㄷ",
-   "category": "생활",
-   "source": "더쿠",
-   "url": "https://theqoo.net/hot/4447957997"
-  },
-  {
-   "rank": 10,
-   "title": "두유제조기 되게 좋네요 ㅎㅎ 21",
-   "category": "생활",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246066"
-  },
-  {
-   "rank": 11,
-   "title": "이마트 포터블 스크린 후기입니다 9",
-   "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=receive&no=69743"
-  }
- ],
+ "community": [],
  "counts": {
   "deals": 18,
   "trends": 10,
-  "community": 3
+  "community": 0
  },
- "digest": "863fcdca91a00496108a69dd78e072be057c18e0b6efafbfefbf350cbb4542bf"
+ "digest": "b760af9a66e4d830c9c3fca5a99876524f92e7771a517127053da6c5c770effa"
 }
