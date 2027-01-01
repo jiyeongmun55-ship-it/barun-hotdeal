@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T14:00:18+09:00",
- "updated_label": "01월 01일 14:00",
+ "updated_at": "2027-01-01T14:57:55+09:00",
+ "updated_label": "01월 01일 14:57",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -356,115 +356,100 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "현충원 참배 신년사",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%98%84%EC%B6%A9%EC%9B%90%20%EC%B0%B8%EB%B0%B0%20%EC%8B%A0%EB%85%84%EC%82%AC",
-   "news_title": "[포토] 이 대통령, 현충원 참배…방명록엔 “함께 행복한 나라”",
+   "keyword": "가수 비 미얀마 공연 논란",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%88%98%20%EB%B9%84%20%EB%AF%B8%EC%96%80%EB%A7%88%20%EA%B3%B5%EC%97%B0%20%EB%85%BC%EB%9E%80",
+   "news_title": "끝내 미얀마 공연한 비…“피 묻은 돈, 기부라도” 유엔 특보 비판",
    "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DVjdKQ1pJdnVGYWhLWXY4QWZ6Q3d5T2JSQWpsbVpTMWdPMW82VDFzazlkU2VsNEluWnpGNTZ1UWh4S2JBRFpjWmVjWXhOV0dmSy1ORzAyRDZsMmRRS2l3eWl3Z0lVUWFQWUVj?oc=5"
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9heGNtdXFSVWF1T1RnTkczWVY3VTRFRVp0aHlHQ0o4aTRFMTRDY1pCcE92WVBlSnE0d1NjRVVVT0FXUjBpck9nMUJpWDhZa1lkN2dINUlLY3BuSVcyMGlXTHd2aHNJa05uOUxjUDFwVG5SQQ?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "SBS 연기대상 소지섭",
+   "keyword": "인도 카슈미르 눈사태",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B8%EB%8F%84%20%EC%B9%B4%EC%8A%88%EB%AF%B8%EB%A5%B4%20%EB%88%88%EC%82%AC%ED%83%9C",
+   "news_title": "인도령 카슈미르 눈사태로 최소 65명 사망",
+   "news_source": "동아일보",
+   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Xc2hRSDZ3MGN6X1RQYmpWUVA3WGd0UEdxSHFpdG4yYVBreDBDV2JsM2tOZjI2MUhXWDRTZ0VzUHdMbGtCUFkzZmVGaVNhS2dSRHBuNmRkOUkwV0VOMXBaSVJJNGJteENsV2NkNEZKbUhCc2_SAWZBVV95cUxPbDNDcWpNNWdWUGxrQnFldm9vM2R6Z1hScVpLVWhiTzR5WnhrTDZJSUtMM2E5a2FkSjI0b0VPS2pwRmJGc0NnWVBCUWpqRTIxdU54RjFKQ2tUTm9iZ0szYVppN0lsY2c?oc=5"
+  },
+  {
+   "rank": 3,
+   "keyword": "테슬라 옵티머스 3세대 공개",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%ED%85%8C%EC%8A%AC%EB%9D%BC%20%EC%98%B5%ED%8B%B0%EB%A8%B8%EC%8A%A4%203%EC%84%B8%EB%8C%80%20%EA%B3%B5%EA%B0%9C",
+   "news_title": "사람 조종 없이 드리블·슛…테슬라, 휴머노이드 ‘옵티머스 3세대’ 공개",
+   "news_source": "한겨레",
+   "news_url": "https://www.hani.co.kr/arti/economy/global/1294665.html"
+  },
+  {
+   "rank": 4,
+   "keyword": "세계 부자 순위 변동",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%84%B8%EA%B3%84%20%EB%B6%80%EC%9E%90%20%EC%88%9C%EC%9C%84%20%EB%B3%80%EB%8F%99",
+   "news_title": "‘불륜’ 젠슨 황, 세계 부자 16위 추락…이재용 95위, 1위 누구?",
+   "news_source": "JTBC",
+   "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fSVl5UGZpakQtRVZrMjJZeFdUNEtMZHE0dW9XVXd4Rk04VTllc3EzSVRna19EdDRPdEZ5eXBmNnB0N1drNnhuY3M2R1Y2OHNyYW5OeA?oc=5"
+  },
+  {
+   "rank": 5,
+   "keyword": "이관희 유시은 결혼설",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81%20%EC%86%8C%EC%A7%80%EC%84%AD",
+   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EA%B4%80%ED%9D%AC%20%EC%9C%A0%EC%8B%9C%EC%9D%80%20%EA%B2%B0%ED%98%BC%EC%84%A4",
+   "news_title": "'솔로지옥' 시리즈 1호 부부 탄생? 이관희·유시은, 연내 결혼설",
+   "news_source": "뉴스1",
+   "news_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VN2pjMjQ3MkZyZnlpd1lnSUpoSHctZHZaMS0wM2xKdzNVRnpiY2NmdXVxWlFWTE05VTRTdEpnRUEwcWZTeGZ1YlVVbWR6Z01DV09UZE13enBUSnc3VWtKQ05JMlI?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "2026 SBS 연기대상",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=2026%20SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81",
    "news_title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
    "news_source": "더쿠",
    "news_url": "https://theqoo.net/hot/4447745420"
   },
   {
-   "rank": 3,
-   "keyword": "가수 비 미얀마 공연",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%88%98%20%EB%B9%84%20%EB%AF%B8%EC%96%80%EB%A7%88%20%EA%B3%B5%EC%97%B0",
-   "news_title": "가수 비, 미얀마 공연 논란 첫 입장...\"군부와 무관 확인\"",
-   "news_source": "YTN",
-   "news_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45Rk1qUHF2a29taEpsY3VxQTVYNHY2aGZnM2lINTVQWDRrUWhfaWlPUlc0SFl1NXROZkRaUWlkS2swVzlWZzNGZ2themVZNjdkTWQzaVQ4R3hOZlZHUVE?oc=5"
-  },
-  {
-   "rank": 4,
-   "keyword": "역대 최대 수출 실적",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%97%AD%EB%8C%80%20%EC%B5%9C%EB%8C%80%20%EC%88%98%EC%B6%9C%20%EC%8B%A4%EC%A0%81",
-   "news_title": "2026년 수출 ‘역대 최대’ 1조1931억달러…세계 4위 전망",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IVFZoV0l4LTNvZkZ5TFNLVWNsUGlGdFlQX3U3R002el9WZ29Dcl9YWDRRQWN4aE51T3NJbDBfQy1IYUlKWkVBd0RKTG4zekZTaEtsUGxxT01TdHhCOEIxWFpLQXhNb0xBQnc?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "오세훈 서울시장 신년",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%98%A4%EC%84%B8%ED%9B%88%20%EC%84%9C%EC%9A%B8%EC%8B%9C%EC%9E%A5%20%EC%8B%A0%EB%85%84",
-   "news_title": "국힘 서울시당 단배식 온 오세훈 \"반목 대신 통합…저부터 앞장\"",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20270101040300001"
-  },
-  {
-   "rank": 6,
-   "keyword": "제주 한림항 어선 화재",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%20%ED%95%9C%EB%A6%BC%ED%95%AD%20%EC%96%B4%EC%84%A0%20%ED%99%94%EC%9E%AC",
-   "news_title": "제주 한림항 어선 2척 화재 막바지 진압 중…인명피해 없어(종합)",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20270101034452056"
-  },
-  {
    "rank": 7,
-   "keyword": "서울대 구글 메일 해킹",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EB%8C%80%20%EA%B5%AC%EA%B8%80%20%EB%A9%94%EC%9D%BC%20%ED%95%B4%ED%82%B9",
-   "news_title": "서울대 구글 연동 메일 이용자 개인정보 유출…“긴급 보안 조치”",
-   "news_source": "한겨레",
-   "news_url": "https://www.hani.co.kr/arti/society/society_general/1294654.html"
+   "keyword": "트럼프 반공법 및 관세 압박",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%B0%98%EA%B3%B5%EB%B2%95%20%EB%B0%8F%20%EA%B4%80%EC%84%B8%20%EC%95%95%EB%B0%95",
+   "news_title": "트럼프, 쿠바 연계 단체에 '매카시즘 시대 반공법' 적용 검토 지시",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVTnZ4aDJpZzc5bmxkc0RIaDZnUXlFeTd6TlBOckprV0NaaEF2NmFkNEl0ejVXZTQ4em42bjRXdmRKck1rVU1ham9rYU91b0hHZzR3RC1iVExzTE82eHJEcGtEQVhZNTdxMndQZ0tXclg4Z2JPc3fSAXZBVV95cUxPV1JQdUt1VUdjQXNoSExxU1BwMVAwMllXWmNwRFp6T09DZlREeHdsOXVqUjNhSVJERFhiTFZHSkh6ZFJNeHk0U1Z3VVFMN3pJdGVFbW5LTGhlMHF6UHQySmFpRDlSeXpCeDBTMEIyRVJRdjZiYnJn?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "대법원장 탄핵 공방",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%20%EA%B3%B5%EB%B0%A9",
-   "news_title": "“조희대 탄핵소추 철회하라” 2차 총궐기 예고 대학생들 요구에···전용기 “헌재 결정으로 결론 내려져야”",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13ZFNNblFQMWhMSXhOTGJJVE5lQ2k2YXcxalZiVVlqRVhoQ3p2M3oydnpqdVZLM0ZiYjJfN0hxdGNtQlBFRUpUMHBOS2VYZkduVDAtNXNvZWtGQdIBX0FVX3lxTE9mTUw5OEc3TDRaSnp1dDhGSVk1ellMN2pNRVhKU0FkRTlQTlVHWGJ0eV9GMWt5NFBsZmlRcDNXZEtoalpSN0w0TlRMOUhudGQzOWVLNGdOWVJxa3c2enlj?oc=5"
+   "keyword": "건강보험공단 재정 논란",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EA%B3%B5%EB%8B%A8%20%EC%9E%AC%EC%A0%95%20%EB%85%BC%EB%9E%80",
+   "news_title": "건보료 5천억 해드신 건강보험공단 노조 성명문(feat. 환수 거부)",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4447960822"
   },
   {
    "rank": 9,
-   "keyword": "장동혁 당권 방어",
+   "keyword": "제주 한림항 어선 화재",
    "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%8F%99%ED%98%81%20%EB%8B%B9%EA%B6%8C%20%EB%B0%A9%EC%96%B4",
-   "news_title": "장동혁 \"징계소송, 대법까지 갈 것…8월까지 임기 채울 것\"",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LVFBMWldqQWZaRldHX05LUUxCa2VKdHhLdkpGcjJGOTk5ZTlTRDNibjFCSC01RVJwQkNiSHlKY2RkMnVrNk82bjVwa3ZfTTNDb3gwT0pfeDZyMEhGc3JKMk1aT1ZETWM?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%20%ED%95%9C%EB%A6%BC%ED%95%AD%20%EC%96%B4%EC%84%A0%20%ED%99%94%EC%9E%AC",
+   "news_title": "제주 한림항 어선에 불…강풍에 연기 주택가로 [현장영상]",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11NUN0QWNLQkFLV3A0ZklzREdVVFhUYmJlaEFYNGptWUtvRTlqYnlGcHJ3NjBOSkVrNGJHdzU2WjE1cGgxcVlvWWIxa3k5YlI4TnBlUXZKZ1VNV2c?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "새해 첫날 한파 폭설",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4",
-   "news_title": "새해 첫날 서울 영하 14도 ‘꽁꽁’…서해안·제주에는 폭설",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KUUFEUzhsU2V1RUtmMU13S2U2aDBPckh1cjJUdzlTby1OMTVoRGd0N19mbW5OcXdiRlplUGxBc2Nmak5aR1JuTXNmazhZa2RkN0Z2NE1oZWtWZ3JPeTBoaDAxUnYxVHdsZWc1OXl1VnhEdw?oc=5"
+   "keyword": "전세대출 규제 강화",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%84%EC%84%B8%EB%8C%80%EC%B6%9C%20%EA%B7%9C%EC%A0%9C%20%EA%B0%95%ED%99%94",
+   "news_title": "“오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규제 강화",
+   "news_source": "매일경제 마켓",
+   "news_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40bXdqcXl4a0JjUTFWRTJVZlR5Z1pIZVF3VldpVWNWYW95NGJ4WkZfMHIzbDB6NU1LOHAyaWVXRlIxZFNrN2RVTTNKME83YmJ0M3c?oc=5"
   }
  ],
- "community": [
-  {
-   "rank": 9,
-   "title": "매달 남편과 소개팅하는 아내 ㄷ 31",
-   "category": "생활",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=humor&no=801822"
-  },
-  {
-   "rank": 12,
-   "title": "아내가 안 무섭다고 해서 계속 고친 조선 배경 공포게임",
-   "category": "IT",
-   "source": "인벤",
-   "url": "https://www.inven.co.kr/board/webzine/2097/2769826"
-  }
- ],
+ "community": [],
  "counts": {
   "deals": 18,
   "trends": 10,
-  "community": 2
+  "community": 0
  },
- "digest": "44acafcba180bcdd261791dbe783e2289b6734afb7879a21ff79cd002da826d4"
+ "digest": "ffe01795189084513c9c16d64892b1071e7c2261a4c43f1ff44ef7cff4fc87f1"
 }
