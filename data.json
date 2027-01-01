@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T16:12:21+09:00",
- "updated_label": "01월 01일 16:12",
+ "updated_at": "2027-01-01T17:52:42+09:00",
+ "updated_label": "01월 01일 17:52",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -356,108 +356,122 @@
  "trends": [
   {
    "rank": 1,
-   "keyword": "가수 비 미얀마 공연",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%88%98%20%EB%B9%84%20%EB%AF%B8%EC%96%80%EB%A7%88%20%EA%B3%B5%EC%97%B0",
-   "news_title": "가수 비, 미얀마 공연 논란에 \"정치적 목적 없는 민간 문화 행사\"…공연 주최 측 군부 연계 의혹도 부인",
-   "news_source": "KBC광주방송",
-   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95VE5LX3pvelFROXl1djZiSHI0aHpxaElWUXhhdGkyeGVRc1EteHRud1Jwd1FIdUsybEdfRXQ3dVktNF93OWZFZWFsMVdmdEtTSVBNa0c2N090YS03THNiUTdB?oc=5"
+   "keyword": "장동혁 서울역 시위",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%9E%A5%EB%8F%99%ED%98%81%20%EC%84%9C%EC%9A%B8%EC%97%AD%20%EC%8B%9C%EC%9C%84",
+   "news_title": "신년부터 吳·韓 때린 장동혁 \"반드시 재징계, 뭘 통합하자는 거냐\"",
+   "news_source": "조선일보",
+   "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLUliT05zYUV1QkJhcjhRZ2Nfbm5GSmRHVlRoMmRlVGxadHlXaWJ6OUpwZ3Y1RFRPVW1TOUZVeU5KdmQzLTVuY0JDd3VmZVFVUGNyTzF3dGtLMGI0TjR0Vkw3RkY1NkxZMk10WThneEdPT3RzYU9xa3d5bDZGb2dBbjg0ZzFqUQ?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "외식 물가 김밥 1위",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EC%99%B8%EC%8B%9D%20%EB%AC%BC%EA%B0%80%20%EA%B9%80%EB%B0%A5%201%EC%9C%84",
-   "news_title": "가장 가파르게 오른 외식 메뉴는 '김밥'...5.4% ↑",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/052/0002454828?ntype=RANKING"
+   "keyword": "문재인 전 대통령 김민석 면담",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%AC%B8%EC%9E%AC%EC%9D%B8%20%EC%A0%84%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EA%B9%80%EB%AF%BC%EC%84%9D%20%EB%A9%B4%EB%8B%B4",
+   "news_title": "문재인 \"양극화 그늘 속 정치가 품격과 안정 되찾길\"",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUMUlvRzNIQnlacXg3bUhyWURJYVZUVTFjV2UwR19aUDRvSjIxQm9BdlhlR0puOEtRSTZ5Y2taRy1rbk50ZTJ2RHg2TDRKMkZGXzV4V2E2cWxpS0NOU1FHWF9HYmNpeEZGa0FoaXhEeGZGemU3alRuWDNR0gF6QVVfeXFMTlJ3VG95b0RkNW5NMVpScGVmTXRxV0dfYTRmMHp5NERzMVRTVTBpMjZOajQ0VDVuVjk0Y0pEYXdhbE1ud2Z5eGFyOVFFNUlHQjliMEhKaTZ2ZV91TkF1LUpMWlQ1bEtjV3U0MnVPYnBLNzFnUEJjUFV3bmc?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "정용진 마러라고 파티",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%A0%95%EC%9A%A9%EC%A7%84%20%EB%A7%88%EB%9F%AC%EB%9D%BC%EA%B3%A0%20%ED%8C%8C%ED%8B%B0",
-   "news_title": "‘입장료 330만원’ 트럼프의 마러라고 파티… 거기서 포착된 정용진 회장",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/023/0004018730?ntype=RANKING"
+   "keyword": "가수 비 미얀마 공연 논란",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EA%B0%80%EC%88%98%20%EB%B9%84%20%EB%AF%B8%EC%96%80%EB%A7%88%20%EA%B3%B5%EC%97%B0%20%EB%85%BC%EB%9E%80",
+   "news_title": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95NlpaVEowZko4WF9JaXYta2ZXZHBXVXR1T21EMGloU1F0alpSTGdrRFp1RkdQamtsNVVRZVF4RFlXTGNEZ29jV0g3QTN5X0FyQ1hGaWNBRUJJT0XSAWBBVV95cUxQQk9YZE1LZWNkMDBYT3A4T3BRdjRoZDJ3U0tiRUs4UjBkQi1nWEk3eGg5LWxEQlFraXVxTGRlVnE4ZllDTS1iSWEzWGhfX210b1Q0b3RJYVEyN2Nza3hmQzM?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "건강보험공단 재정 논란",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EA%B3%B5%EB%8B%A8%20%EC%9E%AC%EC%A0%95%20%EB%85%BC%EB%9E%80",
-   "news_title": "건보료 5천억 해드신 건강보험공단 노조 성명문(feat. 환수 거부)",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4447960822"
+   "keyword": "롯데월드타워 카운트다운",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C%ED%83%80%EC%9B%8C%20%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4",
+   "news_title": "역대급이였던 롯데월드타워 새해맞이 불꽃놀이",
+   "news_source": "인벤",
+   "news_url": "https://www.inven.co.kr/board/webzine/2097/2770079"
   },
   {
    "rank": 5,
-   "keyword": "한국 무역 신기록 달성",
+   "keyword": "중국차 미국 판매 금지",
    "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EA%B5%AD%20%EB%AC%B4%EC%97%AD%20%EC%8B%A0%EA%B8%B0%EB%A1%9D%20%EB%8B%AC%EC%84%B1",
-   "news_title": "2026년 수출 ‘역대 최대’ 1조1931억달러…세계 4위 전망",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IVFZoV0l4LTNvZkZ5TFNLVWNsUGlGdFlQX3U3R002el9WZ29Dcl9YWDRRQWN4aE51T3NJbDBfQy1IYUlKWkVBd0RKTG4zekZTaEtsUGxxT01TdHhCOEIxWFpLQXhNb0xBQnc?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EC%A4%91%EA%B5%AD%EC%B0%A8%20%EB%AF%B8%EA%B5%AD%20%ED%8C%90%EB%A7%A4%20%EA%B8%88%EC%A7%80",
+   "news_title": "中, 중국차 美판매 금지법에 보복 예고‥\"WTO 원칙 위반, 매우 악질적\"",
+   "news_source": "MBC 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53aDlXT0R2bTlZZnBIRFRhY1d3WmtoUGdYS1lpWDUzTmZTeko1SFMwajducF9ScnlvZkJ1RUhVSmY1VWRRYzZ1UEdOTjJBWUlrc1hZYlRXTk5wSHB2a0ZQNFZQRm9NRlhvSTRucF9CQ2I2NVVjLUHSAXZBVV95cUxPTHc0OEdoMzR2MnN1MlBaSUw1Z2w0MGV5TE5FZnN5SzI1NlBqakRXR3JaaEc3aFQtWXRDNWNmRVdweF9qRUN4TmkwY1Z3MDZXdXI5Q1BYd3FUM0hxdHFFa2QxWGlXbnZrdnh0MmhiazhUdHIxQnNR?oc=5"
   },
   {
    "rank": 6,
-   "keyword": "2026 SBS 연기대상",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=2026%20SBS%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81",
-   "news_title": "2026 SBS 연기대상 대상 🏆 <소지섭> 🏆",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4447745420"
+   "keyword": "KF-21 보라매 공군 인도",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=KF-21%20%EB%B3%B4%EB%9D%BC%EB%A7%A4%20%EA%B3%B5%EA%B5%B0%20%EC%9D%B8%EB%8F%84",
+   "news_title": "새벽 뚫고 'KF-21' 날았다‥한반도 상공에서 본 새해 첫 '여명' [현장영상]",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/214/0001545777?ntype=RANKING"
   },
   {
    "rank": 7,
-   "keyword": "이관희 유시은 결혼",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B4%EA%B4%80%ED%9D%AC%20%EC%9C%A0%EC%8B%9C%EC%9D%80%20%EA%B2%B0%ED%98%BC",
-   "news_title": "이관희♥유시은, 부부된다..결혼식 예행→'3천만원' 커플템 끼더니 \"올해 결혼\"[핫피플]",
-   "news_source": "Chosunbiz",
-   "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTkVnTDY3T2tiSC1ubktqc3o5Y2xJTkVCWnJJRkJHRFo2T0N5V3NvY2dET25XbUphSFBkdk8wT3pUY1hRcGdfek84YkVmMUVPOEZISzRkaXFkRHJEZ1pDNExMQThIX2s1YUFjcWVJTERxVHA4S2ktbmFTdklTTDZYR2ZmR2FIQm9wV3o1Nm1mVERNTWPSAacBQVVfeXFMT2hHeUNtXzRTd2dza1RhTWxXa2ViTXIxcmFmeExneWZRSHYxVFBuc1hhTGt5UWdJVmtsRmxzVGpLam9zNjlwZloxV2lQYXpLbUwtZ3RhUWhrcDl5UWpzMFZxVEpkRXI1OTNpeTBmWFpQLUhPMW9kcGZHZk5fZWNWRWxXOURpem43MVpqOXZaaExfcG5nZkFCZWk5Y1RkWFpSbDRCdEdtOVE?oc=5"
+   "keyword": "양양군수 새해인사",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%96%91%EC%96%91%EA%B5%B0%EC%88%98%20%EC%83%88%ED%95%B4%EC%9D%B8%EC%82%AC",
+   "news_title": "양양군수 새해인사 영상 도랏",
+   "news_source": "더쿠",
+   "news_url": "https://theqoo.net/hot/4447882440"
   },
   {
    "rank": 8,
-   "keyword": "있지 류진 접촉사고",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%9E%88%EC%A7%80%20%EB%A5%98%EC%A7%84%20%EC%A0%91%EC%B4%89%EC%82%AC%EA%B3%A0",
-   "news_title": "있지 류진, 접촉사고로 무대인사 불참…\"크게 다치진 않아\"",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDdWd4czU3bm1rTXdtM1hXamFrOTZHbkEyZlBacU1ZN3RRVkVOMi1IZnNjbEwyN0ZDel9nNmllMU5XMV83SGVRb2hPcmpvX0NkUFVYUmpteld2dTTSAWBBVV95cUxNYlhBTWJrZUQzX2Y1MVlUT1AzWmY5ZkVpSUc1OVVKSkhDTUxTbVFhTld4R0F3dWlfUXR6Slo2MjVlWXlIWVdKQ0pjR1ZSMTJKMFFEeWo0RWZUWFNmbnB2ZWc?oc=5"
+   "keyword": "새해 첫날 한파와 폭설",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%ED%95%9C%ED%8C%8C%EC%99%80%20%ED%8F%AD%EC%84%A4",
+   "news_title": "새해 첫날 서울 영하 14도 ‘꽁꽁’…서해안·제주에는 폭설",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KUUFEUzhsU2V1RUtmMU13S2U2aDBPckh1cjJUdzlTby1OMTVoRGd0N19mbW5OcXdiRlplUGxBc2Nmak5aR1JuTXNmazhZa2RkN0Z2NE1oZWtWZ3JPeTBoaDAxUnYxVHdsZWc1OXl1VnhEdw?oc=5"
   },
   {
    "rank": 9,
-   "keyword": "2027년 우주쇼 풍성",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=2027%EB%85%84%20%EC%9A%B0%EC%A3%BC%EC%87%BC%20%ED%92%8D%EC%84%B1",
-   "news_title": "2027년 밤하늘 우주쇼 풍성… 슈퍼문·유성우·일식 잇따라",
-   "news_source": "라디오코리아",
-   "news_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ManAzT1hWaDBDWGlOSXhFSW1yMklNS0FGUkJRMUQ2Vm5KNTBlV3hab0dtTXFna1RyNHpHU0VZbXVDNU5yckNXdTJkX2FPOUxMNXlNVUI2YzljMWFUVlhkaGd5R1k?oc=5"
+   "keyword": "트럼프 관세 및 쿠바 압박",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EA%B4%80%EC%84%B8%20%EB%B0%8F%20%EC%BF%A0%EB%B0%94%20%EC%95%95%EB%B0%95",
+   "news_title": "트럼프 “카스트로 일가 쿠바 떠날 것…모든 선택지 열려 있어”",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oSnFtT2lfNEhWYWVVelRCV1R6MUN4bk1yWUtsSmVfbUVKeS1fLWJmUXl3QzlNdWxxODRBN291UUZ3VWZKcW1Kc21PdjBCcGJpSktabzIzelNWdkF1bnowcFp2LXRVYUtYQzNSbzd1aw?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "서울대 구글 메일 유출",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EB%8C%80%20%EA%B5%AC%EA%B8%80%20%EB%A9%94%EC%9D%BC%20%EC%9C%A0%EC%B6%9C",
-   "news_title": "서울대 구글 연동 메일 이용자 개인정보 유출…“긴급 보안 조치”",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83dmFyNUNrZzFkQmJ4ZllSTGllbDg4N1FGXzhBd2Y0U1NYQmlhUHZoMzlVdFB3ZFROaTF0S1BiTkM2bTM5cy1MR1FaVjJqbVNoMzJWbGRBbEk0VW5KLXAzQ2cwNzJnOEt1blEwMEozX0EtUQ?oc=5"
+   "keyword": "예비신부 문신 갈등",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%98%88%EB%B9%84%EC%8B%A0%EB%B6%80%20%EB%AC%B8%EC%8B%A0%20%EA%B0%88%EB%93%B1",
+   "news_title": "예비 남편이 문신 문제로 뭐라 해서 속상하다는 여자",
+   "news_source": "인벤",
+   "news_url": "https://www.inven.co.kr/board/webzine/2097/2770084"
   }
  ],
  "community": [
   {
-   "rank": 7,
-   "title": "[챕터2 추가] 아내가 안 무섭다고 해서 계속 고친 조선 공포게임",
+   "rank": 5,
+   "title": "장염의 충격적인 진실 ㄷㄷ",
+   "category": "생활",
+   "source": "더쿠",
+   "url": "https://theqoo.net/hot/4447957997"
+  },
+  {
+   "rank": 10,
+   "title": "두유제조기 되게 좋네요 ㅎㅎ 21",
+   "category": "생활",
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246066"
+  },
+  {
+   "rank": 11,
+   "title": "이마트 포터블 스크린 후기입니다 9",
    "category": "IT",
-   "source": "인벤",
-   "url": "https://www.inven.co.kr/board/webzine/2097/2769826"
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/view.php?id=receive&no=69743"
   }
  ],
  "counts": {
   "deals": 18,
   "trends": 10,
-  "community": 1
+  "community": 3
  },
- "digest": "ce35f18d1f75a061ad35eb53476724f9ad08cba49e5d22d059d1973e21eb4004"
+ "digest": "863fcdca91a00496108a69dd78e072be057c18e0b6efafbfefbf350cbb4542bf"
 }
