@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T20:20:01+09:00",
- "updated_label": "01월 02일 20:20",
+ "updated_at": "2027-01-03T03:15:07+09:00",
+ "updated_label": "01월 03일 03:15",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -398,9 +398,9 @@
    "keyword": "미국 이란 공습",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%9D%B4%EB%9E%80%20%EA%B3%B5%EC%8A%B5",
-   "news_title": "안보실, 중동 상황 관련 긴급 NSC 실무조정회의 개최…기업·선박 안전 점검",
-   "news_source": "경향신문",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rNlViN3FqQVo0U0xaUVVzejNTVXF0bjNacE5JVjAtLWhaNHc4N1Q2NkVySnBReFY5NGtLZUlZd1l0WlZidjNVM1k1SHZYdExDOVk5MUg0bDBfQdIBX0FVX3lxTE8zQ0JMUjczUkVUWFB6bE81aWMwVlRWd2ZsTGVObnkycjNabHIwTHZ5c3E3b1VTdW9IeU8tOFZlSVBHMF9tMmdsNlZ5VDNXUk1tZU13c2Q1cWtWdVVHcERj?oc=5"
+   "news_title": "트럼프 “이란, 미군 겨냥 생화학 무기 사용 승인…핵 못 갖게 공격 계속”",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94RGVNcjFMUUQ5NEVYaE03TkU2NEEyUUhuMmFYMEM5akk0VjJyR1Flc2E0YXJZeUU0d3pwSFFUb0RKak4xbzZUWUN1OEgtQXVteVR5bFF0V3hTTkk2Ny1JeFk1ZTJfdXJsRU5GdVZTYw?oc=5"
   },
   {
    "rank": 2,
@@ -413,90 +413,97 @@
   },
   {
    "rank": 3,
-   "keyword": "한파 빙판길 비상",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%ED%8C%8C%20%EB%B9%99%ED%8C%90%EA%B8%B8%20%EB%B9%84%EC%83%81",
-   "news_title": "강한 바람에 얼어붙은 새해 연휴…오늘 밤사이 전국 빙판길·살얼음 비상",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ycU94VUNnOEFYOU90OEhJY3MwWlAtMlJ0NmJBNnpRLWN0M09fRnJFaWRuU2JwMnpvYTI4bG1xaVM2NUJuQWZpXzFmVTA4TjJMNGNBNDFSVHpENl9nLWxNbTg2T2dNbFA1ZTREbEIySENVQQ?oc=5"
+   "keyword": "동거녀 살해 30대 구속",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EB%8F%99%EA%B1%B0%EB%85%80%20%EC%82%B4%ED%95%B4%2030%EB%8C%80%20%EA%B5%AC%EC%86%8D",
+   "news_title": "결별 요구한 동거 여자친구 살해한 30대 남성 구속",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CUFFaRVlSWWlYVk9BTzFjekpsdG5TbHhNMHFld0EtWjFrM2NGRnRUZ1paNkw1UDVaNzhGT1NaOHh3eWI3VU5IS0Z4WHJrb1o2eU5CR240THp2djDSAWBBVV95cUxPOExQRjltbGp1bzdJeTc3dEdwaVhGN1FVcjVaQVFYSkpITkNqNU1IQjkzb3ZLOGtRbzlmOTRlVTN4U1VNRXphRnVJV18tcHJ4WVhOU3VjQllHYTUyNng0NVk?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "노현정 방송 복귀",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%85%B8%ED%98%84%EC%A0%95%20%EB%B0%A9%EC%86%A1%20%EB%B3%B5%EA%B7%80",
-   "news_title": "'현대家 며느리' 노현정, 20년 만에 방송 복귀…'친정' KBS 예능 출연",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/277/0005863451?ntype=RANKING"
+   "keyword": "제주 해안 기름 유출",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EC%A0%9C%EC%A3%BC%20%ED%95%B4%EC%95%88%20%EA%B8%B0%EB%A6%84%20%EC%9C%A0%EC%B6%9C",
+   "news_title": "제주 해안 덮친 기름에 '빨간불'…특별재난지역 선포 요청",
+   "news_source": "한국경제",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VX2k4N3VfM2l2YXRGSUJZWVZfbEFydHk4X3lMNnBhU2VVWFNWazZyckFHaDgwdVVKQnRSNXhCd0NmNF9fdlRWYmlLUkVQdUV0elMwcnVQNHQzQQ?oc=5"
   },
   {
    "rank": 5,
-   "keyword": "한준호 제주 유출",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%A0%9C%EC%A3%BC%20%EC%9C%A0%EC%B6%9C",
-   "news_title": "한준호, 새해 첫 행보로 제주 기름유출 피해 현장 긴급 방문",
-   "news_source": "KBS 뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JeDFJLW1UX0s5MjNaRWlBTndtQXQ1dTdmWFFKUWthUXdWeGVxdXRISTZXQTdNUlVMX0plWnNuQ1pzeC1SRWRiMkpIV2lqTDJzaUF3d1lSa1h0WGs?oc=5"
+   "keyword": "로또 1등 31억 당첨",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EB%A1%9C%EB%98%90%201%EB%93%B1%2031%EC%96%B5%20%EB%8B%B9%EC%B2%A8",
+   "news_title": "로또 1등 31억 당첨자 10명 중 9명이 자동선택…전국 명당 판매처 보니",
+   "news_source": "네이버 뉴스",
+   "news_url": "https://n.news.naver.com/article/009/0005785988?ntype=RANKING"
   },
   {
    "rank": 6,
-   "keyword": "국제 유가 급등",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EA%B5%AD%EC%A0%9C%20%EC%9C%A0%EA%B0%80%20%EA%B8%89%EB%93%B1",
-   "news_title": "[속보] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53dld1YWVjYXRMeTBDZWozbHAxWnk2aDJMQV9CTjRPTGxKU0pKdFNzS19GT3V2OWZWdms5b3hwcVN2VjNSaHdpT3l3aDV3WTg0Q0FvTU9PSkNUQTjSAWBBVV95cUxNTzFRMHRIcFRueDRJZzRubmtPOWZwWHFCQWlfbzc5b0F2eFFRaVhGalk0d2pmdHYxTVBYWWNrTkxmLWhKMUM0ZWkzeVFzb3lrRmxqQmlwV3BEMUlQS0FTcHA?oc=5"
+   "keyword": "고려대 해킹 개인정보 유출",
+   "category": "IT",
+   "link": "https://search.naver.com/search.naver?query=%EA%B3%A0%EB%A0%A4%EB%8C%80%20%ED%95%B4%ED%82%B9%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%20%EC%9C%A0%EC%B6%9C",
+   "news_title": "고려대, 해킹으로 교직원 개인정보 유출…주민번호·계좌번호까지",
+   "news_source": "연합뉴스TV",
+   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmZk5GZG9TU3o2V2c3ZDBRWlpQdUhfbmZwUGtuMlQycnJkX2lFeFVnbDh1RWE4R1BpZ1JxZXFFNlBuVU5pb0xheUFWZzlSU1N3eHluMlJlUWNyc3V4Z2FHbkEtUnF2WXM?oc=5"
   },
   {
    "rank": 7,
-   "keyword": "아야세 하루카 결혼",
-   "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%95%BC%EC%84%B8%20%ED%95%98%EB%A3%A8%EC%B9%B4%20%EA%B2%B0%ED%98%BC",
-   "news_title": "아야세 하루카, 11살 연하 아이돌과 결혼 발표…“변함없이 성실하게”",
-   "news_source": "동아일보",
-   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04Q2loa1ZEeWh3SUt3QTFXbEFQTWRlekNEekVPMWVmNWFmc1ZsekdLTFB6SFFHM1BrbU4xcV9iMml1ZFYxeXV6ZTl2SWVyTFJMb3EyTkVTdEJfblFmYi1HS1R4ZkgwN2xxMzNoMnBQd21sM3A2ZlHSAWZBVV95cUxQOGJNV3lCM3ROMTQ2T08wYUZ1OXNhcGJEbVRYa09CWGU5VVVxenZkWXpxSkJXeS0wNFBlMU1yNUdScmVZamxyTkdxa2xTeWpMYkxTc2F0OEFyTElVa1JKcHl1VzBXTEE?oc=5"
+   "keyword": "수출 1조 달러 돌파",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EC%88%98%EC%B6%9C%201%EC%A1%B0%20%EB%8B%AC%EB%9F%AC%20%EB%8F%8C%ED%8C%8C",
+   "news_title": "수출 1조달러 시대 열었다…증가분 4분의 3이 반도체",
+   "news_source": "매일신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05aldJbVNhY2hrQVM1ZFotZURSTmc1VU5wRHRDWWFPcHhCSTBBdS16ZTRCSmUtcjNhYnpSb04zWmlianc3ZnozY1ZFVGdBWlpWa2ItTzYzWTZMb2l1LUNvR1N3?oc=5"
   },
   {
    "rank": 8,
-   "keyword": "건보공단 5000억",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B1%B4%EB%B3%B4%EA%B3%B5%EB%8B%A8%205000%EC%96%B5",
-   "news_title": "건강보험공단 5000억 삥땅친거 공개과정의 타임라인",
-   "news_source": "엠팍",
-   "news_url": "https://mlbpark.donga.com/mp/b.php?id=202701020120897731&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=kakao.com"
+   "keyword": "신한은행 3연패 탈출",
+   "category": "스포츠",
+   "link": "https://search.naver.com/search.naver?query=%EC%8B%A0%ED%95%9C%EC%9D%80%ED%96%89%203%EC%97%B0%ED%8C%A8%20%ED%83%88%EC%B6%9C",
+   "news_title": "",
+   "news_source": "",
+   "news_url": ""
   },
   {
    "rank": 9,
-   "keyword": "KTX 서울역 사고",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=KTX%20%EC%84%9C%EC%9A%B8%EC%97%AD%20%EC%82%AC%EA%B3%A0",
-   "news_title": "서울역 진입하던 KTX, 선로 무단 진입자와 충돌…20대 남성 다리 절단 중상",
-   "news_source": "KBC광주방송",
-   "news_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kb1RibFJ4RG95aS0yaG9uWHlGa01vV2NNd29vM1JyWHFRSVhGcHBiaDRPaVNTRXhvVVF0b1U0MHNYSlJSWTRqNHE1eEJQNWNSbG4zWTdtXzVEYXNKR0tJeQ?oc=5"
+   "keyword": "영하 15도 한파 폭설",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%EC%98%81%ED%95%98%2015%EB%8F%84%20%ED%95%9C%ED%8C%8C%20%ED%8F%AD%EC%84%A4",
+   "news_title": "오늘도 최저 영하 15도 ‘꽁꽁’…오후엔 전국 곳곳 ‘눈 소식’",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mdzNxRXJuSk5ReGViMnVDSTFqNUtiSXNYY1BtdnJMaE8tSHJTOEtsWjVYZHdSbmhROFk5eHAxSnJxbFRudVI2YV9TbnlNNEN0V21IaDdjTlFIbUZPeTZ6Y3JPeHZvZjBaUFBmZ2tZbUFuZw?oc=5"
   },
   {
    "rank": 10,
-   "keyword": "BYD 파산설",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=BYD%20%ED%8C%8C%EC%82%B0%EC%84%A4",
-   "news_title": "BYD 파산설..ㄷㄷ 49",
-   "news_source": "뽐뿌",
-   "news_url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10247212"
+   "keyword": "유혜정 서용빈 재회",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%9C%A0%ED%98%9C%EC%A0%95%20%EC%84%9C%EC%9A%A9%EB%B9%88%20%EC%9E%AC%ED%9A%8C",
+   "news_title": "유혜정·서용빈, '이혼 20년만' 재회..딸 '긴급 수술'→응급실 쓰리샷 포착[핫피플]",
+   "news_source": "Chosunbiz",
+   "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXQxODV6S0N5c0JYMmNEV3UtTDEtbnYxWkdrdWtpMzRRVEhZVUc3cWNfdnVabF93UURwaXRjblBUMzZCaXFZdm14U0lnNnFvcnJLTU1kLTNSTHhNSE80dllyUTUwRDQwNThFOHNKTTRjNlZwTkx2YW1tMmZlV2plQUZkT2hNeWhQWnRJc1ItQ1lGZ1E?oc=5"
   }
  ],
  "community": [
   {
-   "rank": 5,
-   "title": "가슴이 작아 고민하는 여자",
+   "rank": 4,
+   "title": "진짜 주4일 너무 좋네요",
    "category": "생활",
-   "source": "보배드림",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059893&vdate="
+   "source": "뽐뿌",
+   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10247702"
+  },
+  {
+   "rank": 7,
+   "title": "중고지만 인생 드림카 샀습니다 축하해주세요",
+   "category": "생활",
+   "source": "클리앙",
+   "url": "https://www.clien.net/service/board/park/19319012?od=T31&po=0&category=0&groupCd="
   }
  ],
  "counts": {
   "deals": 20,
   "trends": 10,
-  "community": 1
+  "community": 2
  },
- "digest": "b9cedef982babebf93bb1de477251ac05308c3485711c6ca019b91f3cffb4fe5"
+ "digest": "b073d48d32d7dd0d57f0d395c53055ead1d2d838a35b88c43e513c052f32c511"
 }
