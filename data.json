@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T12:21:00+09:00",
- "updated_label": "01월 02일 12:21",
+ "updated_at": "2027-01-02T20:20:01+09:00",
+ "updated_label": "01월 02일 20:20",
  "disclosure": "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
  "deals": [
   {
@@ -398,126 +398,105 @@
    "keyword": "미국 이란 공습",
    "category": "이슈",
    "link": "https://search.naver.com/search.naver?query=%EB%AF%B8%EA%B5%AD%20%EC%9D%B4%EB%9E%80%20%EA%B3%B5%EC%8A%B5",
-   "news_title": "트럼프 “이란에 현대사 유례없는 공습”…이스라엘, 모즈타바 암살 시도",
-   "news_source": "한겨레",
-   "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOTR5MWJLeFBfSlNfUjlGXzRfejdyNzVMOE1pQ2tROWcyOE1JN25VU0R4TFJKS0Zkdk10MU9Pd0RXT2Y1WTJ4Um5veWtKVmwwRFZpY09nVXF4a2U0ajc2OEhnSjBHa1dHQ0NWbFAwUVFmYzloYmN2WFFXakNhYjd4TkJn?oc=5"
+   "news_title": "안보실, 중동 상황 관련 긴급 NSC 실무조정회의 개최…기업·선박 안전 점검",
+   "news_source": "경향신문",
+   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rNlViN3FqQVo0U0xaUVVzejNTVXF0bjNacE5JVjAtLWhaNHc4N1Q2NkVySnBReFY5NGtLZUlZd1l0WlZidjNVM1k1SHZYdExDOVk5MUg0bDBfQdIBX0FVX3lxTE8zQ0JMUjczUkVUWFB6bE81aWMwVlRWd2ZsTGVObnkycjNabHIwTHZ5c3E3b1VTdW9IeU8tOFZlSVBHMF9tMmdsNlZ5VDNXUk1tZU13c2Q1cWtWdVVHcERj?oc=5"
   },
   {
    "rank": 2,
-   "keyword": "박보영 공명 열애설",
+   "keyword": "박보영 공명 열애",
    "category": "연예",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%95%EB%B3%B4%EC%98%81%20%EA%B3%B5%EB%AA%85%20%EC%97%B4%EC%95%A0%EC%84%A4",
-   "news_title": "배우 박보영, 4살 연하 공명과 열애설…새해 첫 커플 탄생 ’주목’",
-   "news_source": "연합뉴스TV",
-   "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GRGlaMS1QRXUyM0dXc0FxZXBlT3ZYcUgtZ0xtRkVwOUtuYXlia1h5Zm9UcDRTTm5Ub1AxTEkyNjB3aUp6VWhoaFZlTVA3eDUza1pkUmRGWklqc2x0YjdJX2VPaFYzV3c?oc=5"
+   "link": "https://search.naver.com/search.naver?query=%EB%B0%95%EB%B3%B4%EC%98%81%20%EA%B3%B5%EB%AA%85%20%EC%97%B4%EC%95%A0",
+   "news_title": "\"이러니 몰랐지\" 박보영♥공명, 열애 인정…핑계고 시상식 다시보니",
+   "news_source": "머니투데이",
+   "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSMm56elRTN25LakZ2U09lSVAycExuaEtmMlNnXzBSRWc5YTdFWW42QXREdGF3cENGRWVwanMtdTlfREcwa1JLa0w0R1loLVR5aG1OMktkQ0FyNFNBenJ2dEk0LUN4alJSS0V5ZXZjSUtjMEnSAXhBVV95cUxNcWl1VGJ6dVhIN1NSM2tNNGEzZTFTSFUyWi1vZk1lbjRTNHFGT011Z2poam96eTJCQUZ0RHpnMzhWQ2k3RVZULUk5ODFLMkVZY190RFI3Y2kxaUItdFhUeTBFTHJMTTlqOHpodGFtU1NKZUNoXzNMT1E?oc=5"
   },
   {
    "rank": 3,
-   "keyword": "건강보험공단 횡령 오류",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EA%B3%B5%EB%8B%A8%20%ED%9A%A1%EB%A0%B9%20%EC%98%A4%EB%A5%98",
-   "news_title": "5·6급 직원을 4급으로 입력해 월급 더 타간 건보공단",
-   "news_source": "더쿠",
-   "news_url": "https://theqoo.net/hot/4448215780"
+   "keyword": "한파 빙판길 비상",
+   "category": "생활",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%ED%8C%8C%20%EB%B9%99%ED%8C%90%EA%B8%B8%20%EB%B9%84%EC%83%81",
+   "news_title": "강한 바람에 얼어붙은 새해 연휴…오늘 밤사이 전국 빙판길·살얼음 비상",
+   "news_source": "한겨레",
+   "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ycU94VUNnOEFYOU90OEhJY3MwWlAtMlJ0NmJBNnpRLWN0M09fRnJFaWRuU2JwMnpvYTI4bG1xaVM2NUJuQWZpXzFmVTA4TjJMNGNBNDFSVHpENl9nLWxNbTg2T2dNbFA1ZTREbEIySENVQQ?oc=5"
   },
   {
    "rank": 4,
-   "keyword": "서울역 선로 진입 사고",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EC%84%9C%EC%9A%B8%EC%97%AD%20%EC%84%A0%EB%A1%9C%20%EC%A7%84%EC%9E%85%20%EC%82%AC%EA%B3%A0",
-   "news_title": "서울역 진입하던 KTX, 선로 진입자와 충돌…1명 병원 이송",
-   "news_source": "연합뉴스",
-   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByME9HY1ZPY1IxLUFubFlNNWxiMnZXM3lSUEp5VjNyWHpXRTBuNzRRdjJiMHFBUzdVZ245SkFXYWZFM19qVzhtMHFBWUcwdzBZdlprR0pNeGMwd2PSAWBBVV95cUxNTkY3a185UVhWcEdQVGVaNlRvUWUyc0hDaUthdHFSS1N0RzZTNXJyZGZKWWhUd2dKeE5IVV83T05iXzQyLS1MQzJXekRSelM4dnFvTkZTb3hReUs1bHlibG4?oc=5"
-  },
-  {
-   "rank": 5,
-   "keyword": "새해 첫주 강추위 폭설",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%83%88%ED%95%B4%20%EC%B2%AB%EC%A3%BC%20%EA%B0%95%EC%B6%94%EC%9C%84%20%ED%8F%AD%EC%84%A4",
-   "news_title": "새해 첫 주말 강추위…전라권 폭설, 서울 아침 영하 10도",
-   "news_source": "조선일보",
-   "news_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ281R3kzeWxVVTV6Wjhic3pBNTc4bF9WUkJuc1VIVHRPSVFVYmp3a0xmZ1pSdmowVWZXbEp1RlVfdTZpYndHZjBpdnVjVUd1SlRaYVo5S2JHRy1UaW9OVG5YUDNaMkRYc0U3ODhtTlhpOHh5c09kWmxtbG5ncXJUZ05fNVItV0ptMjhObmNEb3lCdG0wUjdZ?oc=5"
-  },
-  {
-   "rank": 6,
-   "keyword": "광주 유명 식당 잠적",
-   "category": "이슈",
-   "link": "https://search.naver.com/search.naver?query=%EA%B4%91%EC%A3%BC%20%EC%9C%A0%EB%AA%85%20%EC%8B%9D%EB%8B%B9%20%EC%9E%A0%EC%A0%81",
-   "news_title": "광주 동구 40년 유명 식당 돌연 영업 중단…식당 주인 '수십억 계' 운영하다 잠적",
-   "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/002/0002473044?ntype=RANKING"
-  },
-  {
-   "rank": 7,
-   "keyword": "반도체 수출 세계 4위",
-   "category": "경제",
-   "link": "https://search.naver.com/search.naver?query=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%20%EC%84%B8%EA%B3%84%204%EC%9C%84",
-   "news_title": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞",
-   "news_source": "한국경제",
-   "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dzVab2ZrbWNEdUdyY3BkV3ZUX1owYmppZjBXZ3VIcl9zVUpISmJwQmRsOEdoY0xlZWFWSFUySWRqSDVjVlREdnVMNXI3bkZRcWRKZWl1R2x6QQ?oc=5"
-  },
-  {
-   "rank": 8,
-   "keyword": "아이폰20 프로 베젤",
-   "category": "IT",
-   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%9D%B4%ED%8F%B020%20%ED%94%84%EB%A1%9C%20%EB%B2%A0%EC%A0%A4",
-   "news_title": "\"아이폰20 프로, 베젤 없앤다\"…화면 가장자리 빛 굴절 기술 주목",
-   "news_source": "지디넷코리아",
-   "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00RXR3RjRCZVFaTHZBNmgyVHF6eGRDbm5KWnphejA5TDNVOGRRZDJ6cDNnNFdkdDQxRlc5OXF1bzhmbE53Z0k5Z3liZzJNS2dMVWlNZ1JB?oc=5"
-  },
-  {
-   "rank": 9,
-   "keyword": "인천 정전 피해",
-   "category": "생활",
-   "link": "https://search.naver.com/search.naver?query=%EC%9D%B8%EC%B2%9C%20%EC%A0%95%EC%A0%84%20%ED%94%BC%ED%95%B4",
-   "news_title": "인천 논현동 일대 정전…5천여세대 한때 불편",
-   "news_source": "연합뉴스",
-   "news_url": "https://www.yna.co.kr/view/AKR20270102041000065"
-  },
-  {
-   "rank": 10,
    "keyword": "노현정 방송 복귀",
    "category": "연예",
    "link": "https://search.naver.com/search.naver?query=%EB%85%B8%ED%98%84%EC%A0%95%20%EB%B0%A9%EC%86%A1%20%EB%B3%B5%EA%B7%80",
-   "news_title": "‘현대家 며느리’ 노현정, 20년 만에 KBS로…유튜브 이어 예능까지",
+   "news_title": "'현대家 며느리' 노현정, 20년 만에 방송 복귀…'친정' KBS 예능 출연",
    "news_source": "네이버 뉴스",
-   "news_url": "https://n.news.naver.com/article/009/0005785903?ntype=RANKING"
+   "news_url": "https://n.news.naver.com/article/277/0005863451?ntype=RANKING"
+  },
+  {
+   "rank": 5,
+   "keyword": "한준호 제주 유출",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%A0%9C%EC%A3%BC%20%EC%9C%A0%EC%B6%9C",
+   "news_title": "한준호, 새해 첫 행보로 제주 기름유출 피해 현장 긴급 방문",
+   "news_source": "KBS 뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JeDFJLW1UX0s5MjNaRWlBTndtQXQ1dTdmWFFKUWthUXdWeGVxdXRISTZXQTdNUlVMX0plWnNuQ1pzeC1SRWRiMkpIV2lqTDJzaUF3d1lSa1h0WGs?oc=5"
+  },
+  {
+   "rank": 6,
+   "keyword": "국제 유가 급등",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=%EA%B5%AD%EC%A0%9C%20%EC%9C%A0%EA%B0%80%20%EA%B8%89%EB%93%B1",
+   "news_title": "[속보] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+   "news_source": "연합뉴스",
+   "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53dld1YWVjYXRMeTBDZWozbHAxWnk2aDJMQV9CTjRPTGxKU0pKdFNzS19GT3V2OWZWdms5b3hwcVN2VjNSaHdpT3l3aDV3WTg0Q0FvTU9PSkNUQTjSAWBBVV95cUxNTzFRMHRIcFRueDRJZzRubmtPOWZwWHFCQWlfbzc5b0F2eFFRaVhGalk0d2pmdHYxTVBYWWNrTkxmLWhKMUM0ZWkzeVFzb3lrRmxqQmlwV3BEMUlQS0FTcHA?oc=5"
+  },
+  {
+   "rank": 7,
+   "keyword": "아야세 하루카 결혼",
+   "category": "연예",
+   "link": "https://search.naver.com/search.naver?query=%EC%95%84%EC%95%BC%EC%84%B8%20%ED%95%98%EB%A3%A8%EC%B9%B4%20%EA%B2%B0%ED%98%BC",
+   "news_title": "아야세 하루카, 11살 연하 아이돌과 결혼 발표…“변함없이 성실하게”",
+   "news_source": "동아일보",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04Q2loa1ZEeWh3SUt3QTFXbEFQTWRlekNEekVPMWVmNWFmc1ZsekdLTFB6SFFHM1BrbU4xcV9iMml1ZFYxeXV6ZTl2SWVyTFJMb3EyTkVTdEJfblFmYi1HS1R4ZkgwN2xxMzNoMnBQd21sM3A2ZlHSAWZBVV95cUxQOGJNV3lCM3ROMTQ2T08wYUZ1OXNhcGJEbVRYa09CWGU5VVVxenZkWXpxSkJXeS0wNFBlMU1yNUdScmVZamxyTkdxa2xTeWpMYkxTc2F0OEFyTElVa1JKcHl1VzBXTEE?oc=5"
+  },
+  {
+   "rank": 8,
+   "keyword": "건보공단 5000억",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=%EA%B1%B4%EB%B3%B4%EA%B3%B5%EB%8B%A8%205000%EC%96%B5",
+   "news_title": "건강보험공단 5000억 삥땅친거 공개과정의 타임라인",
+   "news_source": "엠팍",
+   "news_url": "https://mlbpark.donga.com/mp/b.php?id=202701020120897731&p=1&b=bullpen&m=view&select=&query=&subselect=&subquery=&user=&site=kakao.com"
+  },
+  {
+   "rank": 9,
+   "keyword": "KTX 서울역 사고",
+   "category": "이슈",
+   "link": "https://search.naver.com/search.naver?query=KTX%20%EC%84%9C%EC%9A%B8%EC%97%AD%20%EC%82%AC%EA%B3%A0",
+   "news_title": "서울역 진입하던 KTX, 선로 무단 진입자와 충돌…20대 남성 다리 절단 중상",
+   "news_source": "KBC광주방송",
+   "news_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kb1RibFJ4RG95aS0yaG9uWHlGa01vV2NNd29vM1JyWHFRSVhGcHBiaDRPaVNTRXhvVVF0b1U0MHNYSlJSWTRqNHE1eEJQNWNSbG4zWTdtXzVEYXNKR0tJeQ?oc=5"
+  },
+  {
+   "rank": 10,
+   "keyword": "BYD 파산설",
+   "category": "경제",
+   "link": "https://search.naver.com/search.naver?query=BYD%20%ED%8C%8C%EC%82%B0%EC%84%A4",
+   "news_title": "BYD 파산설..ㄷㄷ 49",
+   "news_source": "뽐뿌",
+   "news_url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10247212"
   }
  ],
  "community": [
   {
-   "rank": 7,
-   "title": "일본 추운집 이슈길래 내 일본인 친구 집 온도 보여드림",
+   "rank": 5,
+   "title": "가슴이 작아 고민하는 여자",
    "category": "생활",
-   "source": "더쿠",
-   "url": "https://theqoo.net/hot/4448201552"
-  },
-  {
-   "rank": 11,
-   "title": "딸둘 아빠의 샤워후 몸가림 조심 문제",
-   "category": "생활",
-   "source": "인벤",
-   "url": "https://www.inven.co.kr/board/webzine/2097/2770309"
-  },
-  {
-   "rank": 14,
-   "title": "SSD 가격이 미쳐버렸군요",
-   "category": "IT",
-   "source": "뽐뿌",
-   "url": "https://www.ppomppu.co.kr/zboard/zboard.php?id=freeboard&no=10246689"
-  },
-  {
-   "rank": 15,
-   "title": "[뻘글]버거킹 아침식사!",
-   "category": "생활",
-   "source": "클리앙",
-   "url": "https://www.clien.net/service/board/park/19318705?od=T31&po=0&category=0&groupCd="
+   "source": "보배드림",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1059893&vdate="
   }
  ],
  "counts": {
   "deals": 20,
   "trends": 10,
-  "community": 4
+  "community": 1
  },
- "digest": "be32e2ba4c4ddc2090b02bef37f6cff6c9c07eee48a62e4abe1e989a02b66e2a"
+ "digest": "b9cedef982babebf93bb1de477251ac05308c3485711c6ca019b91f3cffb4fe5"
 }
